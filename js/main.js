@@ -3,7 +3,7 @@
 import { parsePuzzle } from './game.js';
 import { settings, saveSettings, stats, loadProgress, usedHints, fmtTime } from './store.js';
 import { createSky, starPoints, constellationName, starChart } from './sky.js';
-import { icon, openSheet, longDate, applyTheme, esc, settingsHtml, settingsClick } from './ui.js';
+import { icon, openSheet, toast, longDate, applyTheme, esc, settingsHtml, settingsClick } from './ui.js';
 import { renderPlay } from './play.js';
 
 const LAUNCH = '2026-12-01';
@@ -12,7 +12,8 @@ const sky = createSky(document.getElementById('sky'));
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const local = ['localhost', '127.0.0.1'].includes(location.hostname);
 // ?today=YYYY-MM-DD previews another day's front page, on your own machine only (so nobody plays ahead online).
-const today = (local && new URLSearchParams(location.search).get('today')) || iso(new Date());
+const todayNow = () => (local && new URLSearchParams(location.search).get('today')) || iso(new Date());
+let today = todayNow();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
 let index = [];
@@ -121,7 +122,7 @@ function renderCollection(c) {
 function renderHome(tab = 'today') {
   const d = longDate(today);
   const daily = index.filter((e) => !e.theme && e.date <= today);
-  const todays = daily.at(-1);
+  const todays = daily[daily.length - 1];
   const past = daily.slice(0, -1).reverse();
   const themed = index.filter((e) => e.theme && e.date <= today).reverse();
   const st = stats(index, today);
@@ -173,6 +174,7 @@ function renderHome(tab = 'today') {
 
 // Every solved puzzle hangs its constellation in the night sky, and in paper mode it's printed in the almanac.
 async function showConstellations(entries) {
+  const almanac = app.querySelector('.almanac');
   const solved = entries.filter((e) => loadProgress(e.id)?.solvedAt);
   const list = (await Promise.all(solved.map(async (e) => {
     const p = await getPuzzle(e.id).catch(() => null);
@@ -180,9 +182,9 @@ async function showConstellations(entries) {
     const { featured, pts, edges } = starPoints(p);
     return { id: e.id, p, pts, edges, n: p.w, name: constellationName(featured.answer, usedHints(loadProgress(e.id))) };
   }))).filter(Boolean);
+  if (!almanac?.isConnected) return; // the player left the front page while the puzzles loaded
   sky.setSaved(list);
-  const almanac = app.querySelector('.almanac');
-  if (!almanac || !list.length) return;
+  if (!list.length) return;
   almanac.querySelector('.almanac-list').innerHTML = list.reverse().map((c) => `<li><a href="#/play/${c.id}">${starChart(c.p)}<span>${esc(c.name)}</span><small>${esc(c.p.collection ? `${c.p.collection.title} ${c.p.collection.n}` : longDate(c.p.date).short)}</small></a></li>`).join('');
   almanac.hidden = false;
 }
@@ -234,7 +236,9 @@ function installSheet() {
   }));
 }
 
+let routeSeq = 0;
 async function route() {
+  const seq = ++routeSeq;
   const hash = location.hash;
   const m = hash.match(/^#\/play\/([\w-]+)$/);
   const col = hash.match(/^#\/c\/([\w-]+)$/) && collections.find((c) => c.slug === hash.slice(4));
@@ -242,9 +246,14 @@ async function route() {
   let puzzle = null, nav = { back: '#/' };
   if (toPlay) {
     // Dated puzzles stay locked until their day.
-    if (index.find((e) => e.id === m[1])?.date > today) return void (location.hash = '#/');
+    const locked = index.find((e) => e.id === m[1] && e.date > today);
+    if (locked) { toast(`That one comes out on ${longDate(locked.date).monthDay}. No peeking!`); return void (location.hash = '#/'); }
     puzzle = await getPuzzle(m[1]).catch(() => null);
-    if (!puzzle) return void (location.hash = '#/');
+    if (seq !== routeSeq) return; // a newer tap won while this puzzle was loading
+    if (!puzzle) {
+      toast(navigator.onLine ? 'Couldn’t open that puzzle.' : 'You’re offline, and that puzzle isn’t saved on this device yet.');
+      return void (location.hash = '#/');
+    }
     const c = puzzle.collection && collections.find((x) => x.slug === puzzle.collection.slug);
     if (c) nav = { back: `#/c/${c.slug}`, next: c.puzzles[c.puzzles.findIndex((e) => e.id === puzzle.id) + 1]?.id };
   }
@@ -287,10 +296,22 @@ addEventListener('themechange', () => {
 });
 addEventListener('hashchange', route);
 
+async function loadLists() {
+  index = await (await fetch('puzzles/index.json', { cache: 'no-cache' })).json();
+  collections = await fetch('puzzles/collections.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+}
+
+// A home-screen app can stay open for days. Coming back on a new day reloads the lists and shows the new puzzle.
+document.addEventListener('visibilitychange', async () => {
+  if (document.hidden || todayNow() === today) return;
+  today = todayNow();
+  await loadLists().catch(() => {});
+  if (!location.hash.startsWith('#/play/')) route();
+});
+
 (async () => {
   try {
-    index = await (await fetch('puzzles/index.json', { cache: 'no-cache' })).json();
-    collections = await fetch('puzzles/collections.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    await loadLists();
   } catch {
     app.innerHTML = '<p class="empty-note" style="padding:40px">Couldn’t load the puzzles. Check your connection and refresh.</p>';
     return;

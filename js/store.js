@@ -6,10 +6,29 @@ const read = (k, dflt) => { try { return JSON.parse(localStorage.getItem(KEY + k
 const write = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch {} };
 
 export const DEFAULTS = { theme: 'night', autocheck: false, skipFilled: true, timer: true, sound: true, haptics: true };
-export const settings = { ...DEFAULTS, ...read('settings', {}) };
+const THEMES = ['paper', 'night', 'auto'];
+// Saved data is checked on the way in, so a corrupted or hand-edited save can't break a screen.
+const savedSettings = read('settings', {});
+export const settings = Object.fromEntries(Object.entries(DEFAULTS).map(([k, v]) => {
+  const s = savedSettings?.[k];
+  return [k, typeof s === typeof v && (k !== 'theme' || THEMES.includes(s)) ? s : v];
+}));
 export const saveSettings = () => write('settings', settings);
 
-export const loadProgress = (id) => read(`p:${id}`, null);
+function cleanProgress(p) {
+  if (!p || typeof p !== 'object' || !Array.isArray(p.entries) || !p.entries.every((e) => typeof e === 'string' && /^[A-Z]?$/.test(e))) return null;
+  const n = p.entries.length;
+  const flags = (a) => (Array.isArray(a) && a.length === n ? a.map(Boolean) : Array(n).fill(false));
+  const num = (v) => (Number.isFinite(v) && v >= 0 ? v : 0);
+  const h = p.hints && typeof p.hints === 'object' ? p.hints : {};
+  return {
+    entries: p.entries, revealed: flags(p.revealed), wrong: flags(p.wrong),
+    nudged: Array.isArray(p.nudged) ? p.nudged.filter(Number.isInteger) : [],
+    hints: { nudges: num(h.nudges), letters: num(h.letters), words: num(h.words) },
+    elapsed: num(p.elapsed), solvedAt: Number.isFinite(p.solvedAt) && p.solvedAt > 0 ? p.solvedAt : null,
+  };
+}
+export const loadProgress = (id) => cleanProgress(read(`p:${id}`, null));
 export const saveProgress = (id, state) => write(`p:${id}`, state);
 
 export function allProgress(ids) {

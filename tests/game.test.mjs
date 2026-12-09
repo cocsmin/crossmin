@@ -88,3 +88,18 @@ test('every puzzle has a frozen star answer and at least three notes', () => {
     assert.ok(q.slots.filter((s) => s.about).length >= 3, `${f} notes`);
   }
 });
+
+test('a corrupted save is cleaned up or ignored, never trusted', async () => {
+  const mem = new Map();
+  globalThis.localStorage = { getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, String(v)) };
+  const { loadProgress } = await import('../js/store.js');
+  mem.set('crossmin:p:a', '"just a string"');
+  mem.set('crossmin:p:b', JSON.stringify({ entries: 'ABC', solvedAt: 'yes' }));
+  mem.set('crossmin:p:c', JSON.stringify({ entries: ['A', '', 'B'], solvedAt: 5, elapsed: -100, hints: null, revealed: [1] }));
+  mem.set('crossmin:p:d', '{broken');
+  assert.equal(loadProgress('a'), null);
+  assert.equal(loadProgress('b'), null);
+  assert.equal(loadProgress('d'), null);
+  const c = loadProgress('c');
+  assert.deepEqual([c.elapsed, c.solvedAt, c.revealed, c.hints.letters], [0, 5, [false, false, false], 0]);
+});

@@ -25,7 +25,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   <section class="play">
     <header class="play-head">
       <a class="icon-btn" href="${nav.back}" aria-label="Back">${icon('back')}</a>
-      <div class="title"><span class="label">${esc(label)}<span class="timer" role="timer" aria-label="Time spent"></span></span><strong>${esc(title)}</strong></div>
+      <div class="title"><span class="label"><span class="label-name">${esc(label)}</span><span class="timer" role="timer" aria-label="Time spent"></span></span><strong>${esc(title)}</strong></div>
       <button class="check-btn" data-act="check" aria-label="Check the puzzle for wrong letters">${icon('check')}<span>Check</span></button>
       <button class="icon-btn" data-act="menu" aria-label="Puzzle options">${icon('more')}</button>
     </header>
@@ -52,6 +52,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     gridEl.append(el);
     return el;
   });
+  const ltrs = cells.map((el) => el.querySelector('.ltr')); // not lastChild: a tap ripple is briefly appended after it
 
   listsEl.innerHTML = ['across', 'down'].map((dir) => `<section><h3>${dir}</h3><ol>${puzzle.slots.filter((s) => s.dir === dir)
     .map((s) => `<li><button data-slot="${s.index}"><b>${s.num}</b><span>${esc(s.clue)}</span></button></li>`).join('')}</ol></section>`).join('');
@@ -62,7 +63,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     const wordCells = new Set(slot.cells);
     cells.forEach((el, i) => {
       if (puzzle.sol[i] === null) return;
-      const ltr = el.lastChild;
+      const ltr = ltrs[i];
       if (ltr.textContent !== game.entries[i]) {
         ltr.textContent = game.entries[i];
         ltr.classList.remove('ink');
@@ -245,7 +246,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     toast(bad ? `${bad} ${bad === 1 ? 'letter is' : 'letters are'} wrong. Marked in red.` : 'No mistakes so far.');
   }
 
-  let solvedShown = wasSolved;
+  let solvedShown = wasSolved, solvedTimer = 0;
   const stamp = (still) => gridEl.insertAdjacentHTML('beforeend', `<div class="stamp${still ? ' still' : ''}" aria-hidden="true">Solved<small>${esc(tag)}</small></div>`);
   function onSolved() {
     solvedShown = true;
@@ -259,7 +260,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     }
     buzz();
     sound('solve');
-    setTimeout(solvedSheet, night ? 2600 : 1300);
+    solvedTimer = setTimeout(solvedSheet, night ? 2600 : 1300);
   }
 
   function solvedSheet() {
@@ -292,17 +293,25 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
         <button class="btn" data-s="share">${icon('share')} Share</button>
         <a class="btn ghost" href="${nav.next ? `#/play/${nav.next}` : nav.back}" data-s="home">${nav.next ? 'Next puzzle' : col ? 'Back to the collection' : 'Front page'}</a>
       </div>
-      ${notes.length ? `<div class="notes"><span class="label">Notes from this grid</span>${notes.map((s) => `<p><b>${s.answer}</b>&ensp;${esc(s.about)}</p>`).join('')}</div>` : ''}`, (dlg, close) => {
+      ${notes.length ? `<div class="notes"><span class="label">Notes from this grid</span>${notes.map((s) => `<p><b>${esc(s.answer)}</b>&ensp;${esc(s.about)}</p>`).join('')}</div>` : ''}`, (dlg, close) => {
       dlg.addEventListener('click', async (e) => {
         const a = e.target.closest('[data-s]')?.dataset.s;
         if (a === 'home') close();
         if (a !== 'share') return;
         const text = `Crossmin, ${tag}\n✦ Solved in ${fmtTime(game.elapsed)}, ${hintText}\n${name}`;
         const url = location.href.split('#')[0];
+        // Share menu first; if there isn't one (or it fails), copy; if copying is blocked too, say so.
         try {
-          if (navigator.share) await navigator.share({ text, url });
-          else { await navigator.clipboard.writeText(`${text}\n${url}`); toast('Copied. Paste it to your friends.'); }
-        } catch {}
+          if (navigator.share) return void (await navigator.share({ text, url }));
+        } catch (err) {
+          if (err.name === 'AbortError') return; // they closed the share menu
+        }
+        try {
+          await navigator.clipboard.writeText(`${text}\n${url}`);
+          toast('Copied. Paste it to your friends.');
+        } catch {
+          toast('Couldn’t copy here. A screenshot works too!');
+        }
       });
     });
   }
@@ -313,9 +322,14 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     gridEl.classList.add('solved');
     if (document.documentElement.dataset.theme === 'paper') stamp(true);
   }
+  // Switching to paper on a solved grid prints the stamp (night hides it with CSS).
+  const onTheme = () => { if (game.solved && document.documentElement.dataset.theme === 'paper' && !gridEl.querySelector('.stamp')) stamp(true); };
+  addEventListener('themechange', onTheme);
 
   return () => {
     clearInterval(timer);
+    clearTimeout(solvedTimer); // leaving right after solving: don't pop the results over the next screen
+    removeEventListener('themechange', onTheme);
     save();
     removeEventListener('keydown', onKey);
     document.removeEventListener('visibilitychange', onVis);

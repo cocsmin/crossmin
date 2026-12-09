@@ -184,8 +184,10 @@ export function celebrate(gridEl, puzzle, name) {
   const ctx = canvas.getContext('2d');
   ctx.scale(dpr, dpr);
   const { pts, edges } = starPoints(puzzle);
-  const pad = box.width * (0.12 / 1.24), cell = (box.width - 2 * pad) / puzzle.w;
-  const P = pts.map((p) => ({ x: pad + p.x * cell, y: pad + p.y * cell, m: p.m }));
+  // The canvas overhangs the grid by 12% on each side; criss-cross grids can be wider than tall.
+  const padX = box.width * (0.12 / 1.24), padY = box.height * (0.12 / 1.24);
+  const cellW = (box.width - 2 * padX) / puzzle.w, cellH = (box.height - 2 * padY) / puzzle.h;
+  const P = pts.map((p) => ({ x: padX + p.x * cellW, y: padY + p.y * cellH, m: p.m }));
   const t0 = performance.now();
   const frame = (t) => {
     const k = (t - t0) / 1000;

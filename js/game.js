@@ -42,7 +42,7 @@ export class Game {
     this.hints = saved.hints ?? { nudges: 0, letters: 0, words: 0 };
     this.elapsed = saved.elapsed ?? 0;
     this.solvedAt = saved.solvedAt ?? null;
-    this.dir = 'across';
+    this.dir = puzzle.slots[0].dir;
     this.cell = puzzle.slots[0].cells[0];
     this.skipFilled = true;
   }
@@ -105,7 +105,7 @@ export class Game {
     const cells = this.slot.cells;
     const pos = cells.indexOf(i);
     if (pos > 0) this.cell = cells[pos - 1];
-    else { this.stepSlot(-1); this.cell = this.slot.cells.at(-1); }
+    else { this.stepSlot(-1); this.cell = this.slot.cells[this.slot.cells.length - 1]; }
     if (!this.locked(this.cell)) { this.entries[this.cell] = ''; this.wrong[this.cell] = false; }
   }
 
