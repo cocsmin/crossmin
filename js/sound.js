@@ -1,6 +1,6 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Sound effects, synthesized live with the Web Audio API: no recordings, nothing to license.
-// Paper sounds like a pencil and a rubber stamp; night types with soft, low taps and celebrates with little bells.
+// Paper sounds like a pencil and a rubber stamp; night types with soft, round notes and celebrates with little bells.
 import { settings } from './store.js';
 
 let ctx = null, stale = false, resumedAt = 0;
@@ -72,16 +72,14 @@ const night = () => document.documentElement.dataset.theme === 'night';
 const NOTE = (n) => 440 * 2 ** ((n - 69) / 12); // MIDI note number to Hz
 
 const SOUNDS = {
-  // Night keys: a soft, low tap (a felt-tipped tock), well below the shrill range the ear is most sensitive to.
-  key: (c) => {
-    if (!night()) return noise(c, { freq: 2800 + Math.random() * 900, dur: 0.022, vol: 0.09 });
-    tone(c, { f: 600 + Math.random() * 50, f2: 470, dur: 0.065, vol: 0.035, attack: 0.003 });
-    noise(c, { freq: 900, dur: 0.014, vol: 0.02, type: 'lowpass', q: 0.7 });
-  },
-  del: (c) => {
-    if (!night()) return noise(c, { freq: 1500, dur: 0.04, vol: 0.08, q: 0.6 });
-    tone(c, { f: 430, f2: 310, dur: 0.075, vol: 0.035, attack: 0.003 });
-  },
+  // Night keys: one pure, rounded note, like a soft drop of water. No noise (that reads as scratchy),
+  // and a gentle 10 ms swell so it never ticks.
+  key: (c) => night()
+    ? tone(c, { f: 523, f2: 494, dur: 0.12, vol: 0.035, attack: 0.01 })
+    : noise(c, { freq: 2800 + Math.random() * 900, dur: 0.022, vol: 0.09 }),
+  del: (c) => night()
+    ? tone(c, { f: 392, f2: 370, dur: 0.12, vol: 0.035, attack: 0.01 })
+    : noise(c, { freq: 1500, dur: 0.04, vol: 0.08, q: 0.6 }),
   hint: (c) => [76, 80, 83].forEach((n, i) => tone(c, { f: NOTE(n), at: i * 0.06, dur: 0.35, vol: 0.035 })),
   ok: (c) => [79, 86].forEach((n, i) => tone(c, { f: NOTE(n), at: i * 0.08, dur: 0.3, vol: 0.04 })),
   wrong: (c) => [62, 57].forEach((n, i) => tone(c, { f: NOTE(n), at: i * 0.11, dur: 0.22, type: 'triangle', vol: 0.06 })),
