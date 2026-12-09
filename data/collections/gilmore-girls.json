@@ -79,8 +79,8 @@
      "nudge": "What the Easter bunny hides"
     },
     "HAT": {
-     "clue": "Luke's is always on backwards",
-     "nudge": "Fedora or beanie"
+     "clue": "Woolly thing Lorelai pulls on to go out in the snow",
+     "nudge": "\"Top ___\" (Fred Astaire film)"
     },
     "INN": {
      "clue": "The Dragonfly, for one",
@@ -193,7 +193,7 @@
      "nudge": "Hot ___"
     },
     "GAZEBO": {
-     "clue": "Centerpiece of the square, where every festival seems to happen",
+     "clue": "Centerpiece of the square, where every festival happens",
      "nudge": "Garden structure with a roof and open sides"
     },
     "GIG": {
@@ -215,11 +215,11 @@
     },
     "LOGAN": {
      "clue": "Huntzberger heir Rory dates at Yale",
-     "nudge": "Wolverine's real first name",
+     "nudge": "Wolverine's alias, and a Hugh Jackman film",
      "about": "Matt Czuchry played Logan."
     },
     "NIGHT": {
-     "clue": "Movie ___, a Lorelai-and-Rory ritual with way too much junk food",
+     "clue": "Movie ___, Lorelai and Rory's junk-food ritual",
      "nudge": "\"Good ___, and good luck\""
     },
     "SNOW": {
@@ -314,12 +314,12 @@
      "nudge": "What Cinderella goes to"
     },
     "BERTA": {
-     "clue": "The Gilmores' later maid, who speaks a language nobody can place",
-     "nudge": "Bertha, minus the H",
+     "clue": "Emily's maid, who speaks a language nobody can place",
+     "nudge": "Old name meaning 'bright', common in Spain and Italy",
      "about": "Rose Abdoo played Berta, and also Gypsy the mechanic."
     },
     "BILL": {
-     "clue": "What comes at the end of a fancy club dinner",
+     "clue": "What a waiter brings at the end of a fancy dinner",
      "nudge": "Duck's beak"
     },
     "CAR": {
@@ -327,16 +327,15 @@
      "nudge": "Bumper ___s (fairground ride)"
     },
     "CHECK": {
-     "clue": "What a waiter brings at the end of a fancy dinner",
+     "clue": "What Richard writes to cover the Chilton tuition",
      "nudge": "Chess move that threatens the king"
     },
     "DAR": {
      "clue": "Emily's patriotic society, by initials",
-     "nudge": "Starts like 'darling'",
-     "about": "It stands for Daughters of the American Revolution."
+     "nudge": "___ es Salaam (Tanzanian city)"
     },
     "DEAL": {
-     "clue": "Lorelai's arrangement: Chilton tuition in exchange for Friday dinners",
+     "clue": "Lorelai's tuition-for-Friday-dinners arrangement",
      "nudge": "\"Big ___!\" (so what?)",
      "about": "The weekly dinners started because Lorelai needed money for Rory's school."
     },
@@ -427,7 +426,7 @@
    "clues": {
     "DAILY": {
      "clue": "Like Rory's Yale paper, by its publishing schedule",
-     "nudge": "Every single day"
+     "nudge": "___ Planet (Superman's paper)"
     },
     "DEAN": {
      "clue": "Rory's first boyfriend, Forester",
@@ -436,7 +435,7 @@
     },
     "DORM": {
      "clue": "Rory's freshman home at Yale",
-     "nudge": "Starts like 'dormant'"
+     "nudge": "Where an RA keeps the peace"
     },
     "EDITOR": {
      "clue": "Rory's top job at Yale's student paper",

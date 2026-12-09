@@ -188,7 +188,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
       <h2>Stuck on ${name}?</h2>
       <p class="sub">${esc(s.clue)}</p>
       <div class="ladder">
-        <button class="rung" data-h="nudge" ${nudged ? 'disabled' : ''}><span class="step">1</span><span><strong>Nudge me</strong><span>${nudged ? 'Already showing under the clue' : 'An easier clue for the same answer'}</span></span></button>
+        <button class="rung" data-h="nudge" ${nudged ? 'disabled' : ''}><span class="step">1</span><span><strong>Nudge me</strong><span>${nudged ? 'Already showing under the clue' : 'A different way into the same answer'}</span></span></button>
         <button class="rung" data-h="letter"><span class="step">2</span><span><strong>Show a letter</strong><span>Fills one square in this word</span></span></button>
         <button class="rung" data-h="word"><span class="step">3</span><span><strong>Show the word</strong><span>Fills all of ${name}</span></span></button>
         <button class="rung" data-h="check"><span class="step">${icon('check')}</span><span><strong>Check this word</strong><span>Marks any wrong letters</span></span></button>

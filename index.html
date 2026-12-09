@@ -3,7 +3,7 @@
 <html lang="en" data-theme="night">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-JGwJGRUrPUm8Y4vQuCGufg/HY8bR0e5PRgXi55TIt90='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Jg282WU7hXSI8jy8RH+XKQuGTY4iMYydRv5TajxAC0c='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Crossmin</title>
@@ -28,9 +28,13 @@
     // Apply the saved theme before first paint so there is no flash.
     try {
       const t = JSON.parse(localStorage.getItem('crossmin:settings') || '{}').theme || 'night';
-      const r = t === 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'night') : t === 'paper' ? 'paper' : 'night';
+      let r = t === 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'night') : t === 'paper' ? 'paper' : 'night';
+      // A link straight into Gilmore Grids opens in its pink look, not night first (setSkin in ui.js keeps it in step).
+      // shortcut: the one skinned series is matched by slug here; add others if another series gets a skin.
+      if (/^#\/(c\/gilmore-girls$|play\/gilmore-girls-)/.test(location.hash)) { document.documentElement.dataset.skin = 'kawaii'; r = 'paper'; }
       document.documentElement.dataset.theme = r;
-      if (r === 'paper') document.querySelector('meta[name=theme-color]').content = '#ece7dc';
+      const meta = document.querySelector('meta[name=theme-color]');
+      if (document.documentElement.dataset.skin) meta.content = '#fff0f6'; else if (r === 'paper') meta.content = '#ece7dc';
     } catch {}
   </script>
   <link rel="stylesheet" href="css/style.css">

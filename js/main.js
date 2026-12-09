@@ -266,13 +266,13 @@ async function route() {
     if (c) nav = { back: `#/c/${c.slug}`, next: c.puzzles[c.puzzles.findIndex((e) => e.id === puzzle.id) + 1]?.id };
   }
   if (hash.startsWith('#/c/') && !col) return void (location.hash = '#/collections');
+  // A series with its own look (Gilmore Grids) wears it on its page and on its puzzles.
+  const skin = (toPlay ? collections.find((x) => x.slug === puzzle.collection?.slug) : col)?.skin;
   const render = () => {
     cleanup?.();
     cleanup = null;
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
     sky.setSaved([]); // constellations belong to the front page; renderHome puts them back
-    // A series with its own look (Gilmore Grids) wears it on its page and on its puzzles.
-    const skin = (toPlay ? collections.find((x) => x.slug === puzzle.collection?.slug) : col)?.skin;
     setSkin(skin);
     kawaii(skin === 'kawaii');
     if (toPlay) cleanup = renderPlay(app, puzzle, nav);
@@ -281,10 +281,32 @@ async function route() {
     scrollTo(0, 0);
     onScroll();
   };
-  document.documentElement.classList.toggle('back', !toPlay);
-  if (document.startViewTransition && !reduce.matches && !document.hidden && app.childElementCount) document.startViewTransition(render).ready.catch(() => {});
-  else render();
+  const root = document.documentElement;
+  root.classList.toggle('back', !toPlay);
+  if (!document.startViewTransition || reduce.matches || document.hidden || !app.childElementCount) return render();
+  if ((root.dataset.skin ?? '') === (skin ?? '')) return void document.startViewTransition(render).ready.catch(() => {});
+  // Into or out of a skin: a fade would blend the two palettes into mud, so the new look blooms open
+  // from your tap instead, and on the way out the old one closes back into it.
+  const leaving = !skin;
+  const tap = lastTap && performance.now() - lastTap.t < 1500 ? lastTap : { x: innerWidth / 2, y: innerHeight / 2 };
+  const r = Math.hypot(Math.max(tap.x, innerWidth - tap.x), Math.max(tap.y, innerHeight - tap.y));
+  const frames = [`circle(0px at ${tap.x}px ${tap.y}px)`, `circle(${r}px at ${tap.x}px ${tap.y}px)`];
+  if (leaving) frames.reverse();
+  root.classList.add('skin-tx');
+  root.classList.toggle('skin-out', leaving);
+  const t = (skinTx = document.startViewTransition(render));
+  let clip;
+  t.ready.then(() => (clip = root.animate({ clipPath: frames }, {
+    duration: 720, easing: 'cubic-bezier(0.65, 0, 0.35, 1)', pseudoElement: `::view-transition-${leaving ? 'old' : 'new'}(root)`,
+  })), () => {});
+  // A quick second tap cuts this one short: stop its circle, and leave the classes to the newer skin change.
+  t.finished.catch(() => {}).finally(() => {
+    clip?.cancel();
+    if (skinTx === t) root.classList.remove('skin-tx', 'skin-out');
+  });
 }
+let skinTx = null, lastTap = null;
+addEventListener('pointerdown', (e) => (lastTap = { x: e.clientX, y: e.clientY, t: performance.now() }), { capture: true, passive: true });
 
 // Sunset scroll: the dusk glow sinks and the stars come out as you scroll down the front page.
 let ticking = false;

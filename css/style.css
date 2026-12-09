@@ -530,6 +530,9 @@ button.link { color: inherit; text-decoration: underline; text-decoration-thickn
 html.theme-tx::view-transition-old(root), html.theme-tx::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 html.back::view-transition-old(root) { animation-name: page-fade; }
 html.back::view-transition-new(root) { animation-name: page-back; transform-origin: 0% 50%; }
+/* Into or out of a skin, the page is revealed by a growing (or closing) circle instead; see route() in main.js */
+html.skin-tx::view-transition-old(root), html.skin-tx::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+html.skin-out::view-transition-old(root) { z-index: 1; }
 @keyframes page-out { to { transform: perspective(1400px) rotateY(-28deg) translateX(-6%); opacity: 0; } }
 @keyframes page-in { from { transform: translateX(4%) scale(0.985); opacity: 0; } }
 @keyframes page-fade { to { opacity: 0; transform: scale(0.985); } }
