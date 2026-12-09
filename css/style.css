@@ -396,7 +396,10 @@ dialog.sheet::backdrop { background: var(--scrim); opacity: 0; transition: opaci
 dialog.sheet[open]::backdrop { opacity: 1; }
 @starting-style { dialog.sheet[open]::backdrop { opacity: 0; } }
 @media (min-width: 700px) { dialog.sheet { margin: auto; border-radius: 22px; translate: 0 24px; } }
+dialog.sheet { overscroll-behavior: contain; }
+dialog.sheet.dragging { transition: none; } /* follow the finger exactly while swiping down */
 .sheet-body { padding: 10px 22px calc(22px + var(--safe-b)); }
+.sheet-body:focus { outline: none; }
 .sheet-grab { width: 40px; height: 5px; border-radius: 99px; background: var(--hair); margin: 0 auto 12px; }
 .sheet h2 { font-weight: 800; font-size: 25px; letter-spacing: -0.025em; line-height: 1.1; margin-bottom: 4px; text-wrap: balance; }
 .sheet .sub { color: var(--ink-soft); font-size: 16px; margin-bottom: 16px; }

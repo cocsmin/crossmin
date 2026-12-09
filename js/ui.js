@@ -42,26 +42,56 @@ export function openSheet(html, bind) {
   const opened = performance.now();
   const dlg = document.createElement('dialog');
   dlg.className = 'sheet';
-  dlg.innerHTML = `<div class="sheet-body"><div class="sheet-grab" aria-hidden="true"></div>${html}</div>`;
+  // Focus lands on the sheet itself, not its first button, so nothing looks selected when it opens.
+  dlg.innerHTML = `<div class="sheet-body" tabindex="-1" autofocus><div class="sheet-grab" aria-hidden="true"></div>${html}</div>`;
   document.getElementById('sheet-root').append(dlg);
   const close = () => dlg.open && dlg.close();
   dlg.addEventListener('close', () => setTimeout(() => dlg.remove(), 400));
   // Backdrop tap closes, but not the second half of a double tap that opened it.
   dlg.addEventListener('click', (e) => { if (e.target === dlg && performance.now() - opened > 400) close(); });
-  let y0 = null;
-  dlg.addEventListener('pointerdown', (e) => {
-    if (dlg.scrollTop === 0 && e.clientY - dlg.getBoundingClientRect().top < 44) y0 = e.clientY;
-  });
-  dlg.addEventListener('pointermove', (e) => { if (y0 !== null) dlg.style.translate = `0 ${Math.max(0, e.clientY - y0)}px`; });
-  dlg.addEventListener('pointerup', (e) => {
+
+  // Swipe down to close, like a phone's own sheets: pull from anywhere while the sheet is scrolled to the top.
+  // Touch events, not pointer events: the browser cancels a pointer drag as soon as it thinks you're scrolling.
+  let y0 = null, dy = 0, t0 = 0, dragging = false;
+  const begin = (y) => { y0 = y; dy = 0; t0 = performance.now(); dragging = false; };
+  const move = (y, e) => {
     if (y0 === null) return;
-    const dy = e.clientY - y0;
+    dy = y - y0;
+    if (!dragging) {
+      if (dy < -6 || dlg.scrollTop > 0) return void (y0 = null); // scrolling the content: leave it alone
+      if (dy < 8) return;
+      dragging = true;
+      dlg.classList.add('dragging');
+    }
+    if (e.cancelable) e.preventDefault();
+    dlg.style.translate = `0 ${Math.max(0, dy)}px`;
+  };
+  const end = () => {
+    if (y0 === null) return;
     y0 = null;
-    dlg.style.translate = '';
-    if (dy > 70) close();
+    if (!dragging) return;
+    dragging = false;
+    dlg.classList.remove('dragging');
+    dlg.style.translate = ''; // it slides home, or out from where your finger let go
+    const flick = dy > 30 && dy / (performance.now() - t0) > 0.5;
+    if (flick || dy > Math.min(120, dlg.offsetHeight * 0.3)) close();
+  };
+  dlg.addEventListener('touchstart', (e) => { if (e.touches.length === 1) begin(e.touches[0].clientY); else y0 = null; }, { passive: true });
+  dlg.addEventListener('touchmove', (e) => move(e.touches[0].clientY, e), { passive: false });
+  dlg.addEventListener('touchend', end);
+  dlg.addEventListener('touchcancel', end);
+  // With a mouse, drag the grab bar.
+  dlg.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.clientY - dlg.getBoundingClientRect().top > 44) return;
+    begin(e.clientY);
+    dlg.setPointerCapture(e.pointerId);
   });
+  dlg.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') move(e.clientY, e); });
+  dlg.addEventListener('pointerup', (e) => { if (e.pointerType === 'mouse') end(); });
+
   bind?.(dlg, close);
   dlg.showModal();
+  dlg.querySelector('.sheet-body').focus({ preventScroll: true });
   return close;
 }
 
