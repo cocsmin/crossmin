@@ -1,0 +1,117 @@
+// Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
+// Small shared UI pieces: icons, bottom sheets, toast, dates, theme switching.
+import { settings, saveSettings } from './store.js';
+
+const PATHS = {
+  back: '<path d="M19 12H5M11 18l-6-6 6-6"/>',
+  more: '<circle cx="5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="19" cy="12" r="1.2" fill="currentColor"/>',
+  left: '<path d="M15 18l-6-6 6-6"/>',
+  right: '<path d="M9 18l6-6-6-6"/>',
+  bulb: '<path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1V16h5v-.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  share: '<path d="M12 3v12M7.5 7.5L12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>',
+  del: '<path d="M9 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7 6-7zM13 9.5l5 5M18 9.5l-5 5"/>',
+  swap: '<path d="M7 4v16M3.5 7.5L7 4l3.5 3.5M17 20V4M13.5 16.5L17 20l3.5-3.5"/>',
+  moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+  sliders: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+};
+export const icon = (name) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${PATHS[name]}</svg>`;
+
+export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+export function longDate(iso) {
+  const d = new Date(`${iso}T12:00:00`);
+  const f = (o) => d.toLocaleDateString('en-US', o);
+  return { weekday: f({ weekday: 'long' }), monthDay: f({ month: 'long', day: 'numeric' }), short: f({ weekday: 'short', month: 'short', day: 'numeric' }), full: f({ weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) };
+}
+
+let toastTimer;
+export function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+}
+
+// Bottom sheet built on <dialog>: focus trap, Escape and backdrop close come for free. Swipe down to dismiss.
+export function openSheet(html, bind) {
+  const dlg = document.createElement('dialog');
+  dlg.className = 'sheet';
+  dlg.innerHTML = `<div class="sheet-body"><div class="sheet-grab" aria-hidden="true"></div>${html}</div>`;
+  document.getElementById('sheet-root').append(dlg);
+  const close = () => dlg.open && dlg.close();
+  dlg.addEventListener('close', () => setTimeout(() => dlg.remove(), 400));
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  let y0 = null;
+  dlg.addEventListener('pointerdown', (e) => {
+    if (dlg.scrollTop === 0 && e.clientY - dlg.getBoundingClientRect().top < 44) y0 = e.clientY;
+  });
+  dlg.addEventListener('pointermove', (e) => { if (y0 !== null) dlg.style.translate = `0 ${Math.max(0, e.clientY - y0)}px`; });
+  dlg.addEventListener('pointerup', (e) => {
+    if (y0 === null) return;
+    const dy = e.clientY - y0;
+    y0 = null;
+    dlg.style.translate = '';
+    if (dy > 70) close();
+  });
+  bind?.(dlg, close);
+  dlg.showModal();
+  return close;
+}
+
+const resolveTheme = () => (settings.theme === 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'night') : settings.theme);
+
+// Theme switch sweeps across the screen from the button you pressed, like a flashlight.
+export function applyTheme(origin) {
+  const next = resolveTheme();
+  const root = document.documentElement;
+  if (root.dataset.theme === next) return;
+  const set = () => {
+    root.dataset.theme = next;
+    document.querySelectorAll('meta[name=theme-color]').forEach((m) => (m.content = next === 'paper' ? '#ece7dc' : '#0a1024'));
+    dispatchEvent(new Event('themechange'));
+  };
+  if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches || !origin || document.hidden) return set();
+  const r = origin.getBoundingClientRect();
+  const x = r.left + r.width / 2, y = r.top + r.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.classList.add('theme-tx');
+  const t = document.startViewTransition(set);
+  t.ready.then(() => root.animate(
+    { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+    { duration: 650, easing: 'cubic-bezier(0.65, 0, 0.35, 1)', pseudoElement: '::view-transition-new(root)' },
+  ), () => {});
+  t.finished.catch(() => {}).finally(() => root.classList.remove('theme-tx'));
+}
+matchMedia('(prefers-color-scheme: light)').addEventListener('change', () => settings.theme === 'auto' && applyTheme());
+
+const TOGGLES = [
+  ['autocheck', 'Autocheck', 'Mark wrong letters as you type'],
+  ['skipFilled', 'Skip filled squares', 'Jump over letters you already have'],
+  ['timer', 'Show timer', 'It keeps counting either way'],
+  ['haptics', 'Haptics', 'A tiny buzz on key presses, where the phone allows'],
+];
+
+export const settingsHtml = () => `
+  <div class="menu-group"><span class="label">Look</span><div class="seg">${['paper', 'night', 'auto']
+    .map((t) => `<button data-theme-pick="${t}" aria-pressed="${settings.theme === t}">${t[0].toUpperCase() + t.slice(1)}</button>`).join('')}</div></div>
+  ${TOGGLES.map(([k, title, sub]) => `<div class="toggle"><span>${title}<small>${sub}</small></span><button class="switch" role="switch" aria-checked="${settings[k]}" data-set="${k}" aria-label="${title}"></button></div>`).join('')}`;
+
+// Handles clicks on the settings controls inside a sheet. Returns true if the click was a setting.
+export function settingsClick(e, dlg, onChange) {
+  const set = e.target.closest('[data-set]');
+  const pick = e.target.closest('[data-theme-pick]');
+  if (set) {
+    settings[set.dataset.set] = !settings[set.dataset.set];
+    set.ariaChecked = settings[set.dataset.set];
+  } else if (pick) {
+    settings.theme = pick.dataset.themePick;
+    dlg.querySelectorAll('[data-theme-pick]').forEach((b) => (b.ariaPressed = b === pick));
+    applyTheme(pick);
+  } else return false;
+  saveSettings();
+  onChange?.();
+  return true;
+}

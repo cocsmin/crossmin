@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-01",
+ "rows": [
+  "##YUM",
+  "#GOBI",
+  "CRUEL",
+  "PURR#",
+  "ABS##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "YUM"
+  },
+  {
+   "dir": "across",
+   "answer": "GOBI"
+  },
+  {
+   "dir": "across",
+   "answer": "CRUEL"
+  },
+  {
+   "dir": "across",
+   "answer": "PURR"
+  },
+  {
+   "dir": "across",
+   "answer": "ABS"
+  },
+  {
+   "dir": "down",
+   "answer": "YOURS"
+  },
+  {
+   "dir": "down",
+   "answer": "UBER"
+  },
+  {
+   "dir": "down",
+   "answer": "MIL"
+  },
+  {
+   "dir": "down",
+   "answer": "GRUB"
+  },
+  {
+   "dir": "down",
+   "answer": "CPA"
+  }
+ ]
+}

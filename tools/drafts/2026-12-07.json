@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-07",
+ "rows": [
+  "FEAR#",
+  "ERGO#",
+  "DROVE",
+  "#ONER",
+  "#LYRE"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "FEAR"
+  },
+  {
+   "dir": "across",
+   "answer": "ERGO"
+  },
+  {
+   "dir": "across",
+   "answer": "DROVE"
+  },
+  {
+   "dir": "across",
+   "answer": "ONER"
+  },
+  {
+   "dir": "across",
+   "answer": "LYRE"
+  },
+  {
+   "dir": "down",
+   "answer": "FED"
+  },
+  {
+   "dir": "down",
+   "answer": "ERROL"
+  },
+  {
+   "dir": "down",
+   "answer": "AGONY"
+  },
+  {
+   "dir": "down",
+   "answer": "ROVER"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  }
+ ]
+}

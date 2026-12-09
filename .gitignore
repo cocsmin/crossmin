@@ -1,0 +1,5 @@
+tools/cache/
+node_modules/
+.DS_Store
+.omc/
+.claude/settings.local.json

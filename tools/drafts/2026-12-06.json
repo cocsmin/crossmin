@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-06",
+ "rows": [
+  "#FIN#",
+  "ROGUE",
+  "SALTS",
+  "SLOTS",
+  "#SOY#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "FIN"
+  },
+  {
+   "dir": "across",
+   "answer": "ROGUE"
+  },
+  {
+   "dir": "across",
+   "answer": "SALTS"
+  },
+  {
+   "dir": "across",
+   "answer": "SLOTS"
+  },
+  {
+   "dir": "across",
+   "answer": "SOY"
+  },
+  {
+   "dir": "down",
+   "answer": "FOALS"
+  },
+  {
+   "dir": "down",
+   "answer": "IGLOO"
+  },
+  {
+   "dir": "down",
+   "answer": "NUTTY"
+  },
+  {
+   "dir": "down",
+   "answer": "RSS"
+  },
+  {
+   "dir": "down",
+   "answer": "ESS"
+  }
+ ]
+}

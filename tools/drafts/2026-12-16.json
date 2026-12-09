@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-16",
+ "rows": [
+  "#PRIM",
+  "#RENO",
+  "GOCUP",
+  "OMAR#",
+  "DOPE#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PRIM"
+  },
+  {
+   "dir": "across",
+   "answer": "RENO"
+  },
+  {
+   "dir": "across",
+   "answer": "GOCUP"
+  },
+  {
+   "dir": "across",
+   "answer": "OMAR"
+  },
+  {
+   "dir": "across",
+   "answer": "DOPE"
+  },
+  {
+   "dir": "down",
+   "answer": "PROMO"
+  },
+  {
+   "dir": "down",
+   "answer": "RECAP"
+  },
+  {
+   "dir": "down",
+   "answer": "INURE"
+  },
+  {
+   "dir": "down",
+   "answer": "MOP"
+  },
+  {
+   "dir": "down",
+   "answer": "GOD"
+  }
+ ]
+}

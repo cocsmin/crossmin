@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-27",
+ "rows": [
+  "##JET",
+  "#EURO",
+  "FAIRY",
+  "ORCS#",
+  "PLY##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "JET"
+  },
+  {
+   "dir": "across",
+   "answer": "EURO"
+  },
+  {
+   "dir": "across",
+   "answer": "FAIRY"
+  },
+  {
+   "dir": "across",
+   "answer": "ORCS"
+  },
+  {
+   "dir": "across",
+   "answer": "PLY"
+  },
+  {
+   "dir": "down",
+   "answer": "JUICY"
+  },
+  {
+   "dir": "down",
+   "answer": "ERRS"
+  },
+  {
+   "dir": "down",
+   "answer": "TOY"
+  },
+  {
+   "dir": "down",
+   "answer": "EARL"
+  },
+  {
+   "dir": "down",
+   "answer": "FOP"
+  }
+ ]
+}

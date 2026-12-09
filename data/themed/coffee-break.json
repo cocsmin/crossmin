@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-09",
+ "slug": "coffee-break",
+ "title": "Coffee Break",
+ "theme": "Coffee",
+ "rows": [
+  "#SLOT",
+  "#CAFE",
+  "GOTTA",
+  "ANTE#",
+  "SEEN#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "SLOT"
+  },
+  {
+   "dir": "across",
+   "answer": "CAFE"
+  },
+  {
+   "dir": "across",
+   "answer": "GOTTA"
+  },
+  {
+   "dir": "across",
+   "answer": "ANTE"
+  },
+  {
+   "dir": "across",
+   "answer": "SEEN"
+  },
+  {
+   "dir": "down",
+   "answer": "SCONE"
+  },
+  {
+   "dir": "down",
+   "answer": "LATTE"
+  },
+  {
+   "dir": "down",
+   "answer": "OFTEN"
+  },
+  {
+   "dir": "down",
+   "answer": "TEA"
+  },
+  {
+   "dir": "down",
+   "answer": "GAS"
+  }
+ ],
+ "clues": {
+  "CAFE": {
+   "clue": "Where the baristas work",
+   "nudge": "Coffee shop",
+   "about": "From the French word for coffee, which came from the Turkish kahve."
+  },
+  "LATTE": {
+   "clue": "Order with a leaf drawn in the foam",
+   "nudge": "Espresso plus lots of steamed milk",
+   "about": "Latte means milk in Italian, so ordering one in Italy may get you a glass of milk."
+  },
+  "SCONE": {
+   "clue": "Pastry to go with your morning cup",
+   "nudge": "Crumbly British bake"
+  },
+  "TEA": {
+   "clue": "What the coffee-hater orders instead",
+   "nudge": "Earl Grey, for one"
+  }
+ },
+ "featured": "LATTE"
+}

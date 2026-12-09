@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-31",
+ "rows": [
+  "RINK#",
+  "ENERO",
+  "ADLIB",
+  "MILLI",
+  "#EELS"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "RINK"
+  },
+  {
+   "dir": "across",
+   "answer": "ENERO"
+  },
+  {
+   "dir": "across",
+   "answer": "ADLIB"
+  },
+  {
+   "dir": "across",
+   "answer": "MILLI"
+  },
+  {
+   "dir": "across",
+   "answer": "EELS"
+  },
+  {
+   "dir": "down",
+   "answer": "REAM"
+  },
+  {
+   "dir": "down",
+   "answer": "INDIE"
+  },
+  {
+   "dir": "down",
+   "answer": "NELLE"
+  },
+  {
+   "dir": "down",
+   "answer": "KRILL"
+  },
+  {
+   "dir": "down",
+   "answer": "OBIS"
+  }
+ ]
+}

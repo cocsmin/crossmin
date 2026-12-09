@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-11",
+ "rows": [
+  "#USE#",
+  "GNASH",
+  "RINSE",
+  "UTTER",
+  "#SON#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "USE"
+  },
+  {
+   "dir": "across",
+   "answer": "GNASH"
+  },
+  {
+   "dir": "across",
+   "answer": "RINSE"
+  },
+  {
+   "dir": "across",
+   "answer": "UTTER"
+  },
+  {
+   "dir": "across",
+   "answer": "SON"
+  },
+  {
+   "dir": "down",
+   "answer": "UNITS"
+  },
+  {
+   "dir": "down",
+   "answer": "SANTO"
+  },
+  {
+   "dir": "down",
+   "answer": "ESSEN"
+  },
+  {
+   "dir": "down",
+   "answer": "GRU"
+  },
+  {
+   "dir": "down",
+   "answer": "HER"
+  }
+ ]
+}

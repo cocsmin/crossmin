@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-19",
+ "rows": [
+  "#GLUE",
+  "PROSY",
+  "LEVEE",
+  "ACERS",
+  "NODS#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "GLUE"
+  },
+  {
+   "dir": "across",
+   "answer": "PROSY"
+  },
+  {
+   "dir": "across",
+   "answer": "LEVEE"
+  },
+  {
+   "dir": "across",
+   "answer": "ACERS"
+  },
+  {
+   "dir": "across",
+   "answer": "NODS"
+  },
+  {
+   "dir": "down",
+   "answer": "GRECO"
+  },
+  {
+   "dir": "down",
+   "answer": "LOVED"
+  },
+  {
+   "dir": "down",
+   "answer": "USERS"
+  },
+  {
+   "dir": "down",
+   "answer": "EYES"
+  },
+  {
+   "dir": "down",
+   "answer": "PLAN"
+  }
+ ]
+}

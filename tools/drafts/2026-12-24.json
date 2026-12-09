@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-24",
+ "rows": [
+  "PURE#",
+  "SNORT",
+  "STORY",
+  "TIMON",
+  "#LYRE"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PURE"
+  },
+  {
+   "dir": "across",
+   "answer": "SNORT"
+  },
+  {
+   "dir": "across",
+   "answer": "STORY"
+  },
+  {
+   "dir": "across",
+   "answer": "TIMON"
+  },
+  {
+   "dir": "across",
+   "answer": "LYRE"
+  },
+  {
+   "dir": "down",
+   "answer": "PSST"
+  },
+  {
+   "dir": "down",
+   "answer": "UNTIL"
+  },
+  {
+   "dir": "down",
+   "answer": "ROOMY"
+  },
+  {
+   "dir": "down",
+   "answer": "ERROR"
+  },
+  {
+   "dir": "down",
+   "answer": "TYNE"
+  }
+ ]
+}

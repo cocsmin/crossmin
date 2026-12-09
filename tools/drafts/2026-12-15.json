@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-15",
+ "rows": [
+  "#PLUM",
+  "#LOSE",
+  "GUNIT",
+  "AMEN#",
+  "BERG#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PLUM"
+  },
+  {
+   "dir": "across",
+   "answer": "LOSE"
+  },
+  {
+   "dir": "across",
+   "answer": "GUNIT"
+  },
+  {
+   "dir": "across",
+   "answer": "AMEN"
+  },
+  {
+   "dir": "across",
+   "answer": "BERG"
+  },
+  {
+   "dir": "down",
+   "answer": "PLUME"
+  },
+  {
+   "dir": "down",
+   "answer": "LONER"
+  },
+  {
+   "dir": "down",
+   "answer": "USING"
+  },
+  {
+   "dir": "down",
+   "answer": "MET"
+  },
+  {
+   "dir": "down",
+   "answer": "GAB"
+  }
+ ]
+}

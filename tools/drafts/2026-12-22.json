@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-22",
+ "rows": [
+  "TUBA#",
+  "IRIS#",
+  "NADIR",
+  "#LEDE",
+  "#STEP"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TUBA"
+  },
+  {
+   "dir": "across",
+   "answer": "IRIS"
+  },
+  {
+   "dir": "across",
+   "answer": "NADIR"
+  },
+  {
+   "dir": "across",
+   "answer": "LEDE"
+  },
+  {
+   "dir": "across",
+   "answer": "STEP"
+  },
+  {
+   "dir": "down",
+   "answer": "TIN"
+  },
+  {
+   "dir": "down",
+   "answer": "URALS"
+  },
+  {
+   "dir": "down",
+   "answer": "BIDET"
+  },
+  {
+   "dir": "down",
+   "answer": "ASIDE"
+  },
+  {
+   "dir": "down",
+   "answer": "REP"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-25",
+ "rows": [
+  "#ARGH",
+  "#BEAU",
+  "GOLEM",
+  "IDOL#",
+  "NESS#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "ARGH"
+  },
+  {
+   "dir": "across",
+   "answer": "BEAU"
+  },
+  {
+   "dir": "across",
+   "answer": "GOLEM"
+  },
+  {
+   "dir": "across",
+   "answer": "IDOL"
+  },
+  {
+   "dir": "across",
+   "answer": "NESS"
+  },
+  {
+   "dir": "down",
+   "answer": "ABODE"
+  },
+  {
+   "dir": "down",
+   "answer": "RELOS"
+  },
+  {
+   "dir": "down",
+   "answer": "GAELS"
+  },
+  {
+   "dir": "down",
+   "answer": "HUM"
+  },
+  {
+   "dir": "down",
+   "answer": "GIN"
+  }
+ ]
+}

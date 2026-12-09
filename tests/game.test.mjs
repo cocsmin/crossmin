@@ -1,0 +1,75 @@
+// Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
+// Run: npm test
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { parsePuzzle, Game } from '../js/game.js';
+
+const ipuz = JSON.parse(fs.readFileSync(new URL('../puzzles/2026-12-01.ipuz', import.meta.url)));
+const p = parsePuzzle(ipuz, '2026-12-01');
+// ##YUM / #GOBI / CRUEL / PURR# / ABS##
+const at = (r, c) => r * 5 + c;
+
+test('finds slots, numbers and clues', () => {
+  assert.equal(p.slots.length, 10);
+  const gobi = p.slots.find((s) => s.answer === 'GOBI');
+  assert.deepEqual([gobi.dir, gobi.num, gobi.clue], ['across', 4, 'Mongolian desert']);
+  assert.match(gobi.about, /dinosaur/);
+  assert.ok(p.slots.every((s) => s.clue && s.nudge));
+});
+
+test('typing fills a word then jumps to the next empty clue', () => {
+  const g = new Game(p);
+  assert.equal(g.cell, at(0, 2));
+  for (const ch of 'YUM') g.type(ch);
+  assert.equal(g.slot.answer, 'GOBI');
+  assert.equal(g.cell, at(1, 1));
+});
+
+test('skips filled squares and wraps inside the word', () => {
+  const g = new Game(p);
+  g.select(at(1, 2)); // O of GOBI
+  g.type('O'); g.type('B'); g.type('I');
+  assert.equal(g.cell, at(1, 1)); // wrapped back to the empty G
+});
+
+test('backspace clears, then walks back', () => {
+  const g = new Game(p);
+  g.type('Y'); g.type('U');
+  g.backspace(); // current cell (M) is empty: step back and clear U
+  assert.equal(g.entries[at(0, 3)], '');
+  assert.equal(g.cell, at(0, 3));
+});
+
+test('tapping the selected square switches direction', () => {
+  const g = new Game(p);
+  g.select(at(2, 2));
+  assert.equal(g.dir, 'across');
+  g.select(at(2, 2));
+  assert.equal(g.dir, 'down');
+});
+
+test('hint ladder: nudge, letter, word; solving locks the grid', () => {
+  const g = new Game(p);
+  g.selectSlot(p.slots.findIndex((s) => s.answer === 'GOBI'));
+  g.nudge(); g.nudge();
+  assert.equal(g.hints.nudges, 1);
+  g.revealLetter();
+  assert.equal(g.entries[at(1, 1)], 'G');
+  g.revealWord();
+  assert.deepEqual([g.hints.letters, g.hints.words], [1, 1]);
+  assert.equal(g.reveal('puzzle') > 0, true);
+  assert.ok(g.solved);
+  g.type('X');
+  assert.notEqual(g.entries[g.cell], 'X');
+});
+
+test('check marks only wrong letters; state survives a save', () => {
+  const g = new Game(p);
+  g.type('Y'); g.type('A');
+  g.check('word');
+  assert.deepEqual([g.wrong[at(0, 2)], g.wrong[at(0, 3)]], [false, true]);
+  const again = new Game(p, JSON.parse(JSON.stringify(g)));
+  assert.equal(again.entries[at(0, 3)], 'A');
+  assert.equal(again.wrong[at(0, 3)], true);
+});

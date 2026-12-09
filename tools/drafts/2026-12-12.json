@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-12",
+ "rows": [
+  "##TRY",
+  "#SHOE",
+  "SPECS",
+  "PARK#",
+  "ARE##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TRY"
+  },
+  {
+   "dir": "across",
+   "answer": "SHOE"
+  },
+  {
+   "dir": "across",
+   "answer": "SPECS"
+  },
+  {
+   "dir": "across",
+   "answer": "PARK"
+  },
+  {
+   "dir": "across",
+   "answer": "ARE"
+  },
+  {
+   "dir": "down",
+   "answer": "THERE"
+  },
+  {
+   "dir": "down",
+   "answer": "ROCK"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "SPAR"
+  },
+  {
+   "dir": "down",
+   "answer": "SPA"
+  }
+ ]
+}

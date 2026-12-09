@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-13",
+ "rows": [
+  "SEA##",
+  "AXES#",
+  "WIGAN",
+  "#TINE",
+  "##SEW"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "SEA"
+  },
+  {
+   "dir": "across",
+   "answer": "AXES"
+  },
+  {
+   "dir": "across",
+   "answer": "WIGAN"
+  },
+  {
+   "dir": "across",
+   "answer": "TINE"
+  },
+  {
+   "dir": "across",
+   "answer": "SEW"
+  },
+  {
+   "dir": "down",
+   "answer": "SAW"
+  },
+  {
+   "dir": "down",
+   "answer": "EXIT"
+  },
+  {
+   "dir": "down",
+   "answer": "AEGIS"
+  },
+  {
+   "dir": "down",
+   "answer": "SANE"
+  },
+  {
+   "dir": "down",
+   "answer": "NEW"
+  }
+ ]
+}

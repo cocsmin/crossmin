@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-23",
+ "rows": [
+  "#TWO#",
+  "CRAWL",
+  "COINS",
+  "ROVED",
+  "#PER#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TWO"
+  },
+  {
+   "dir": "across",
+   "answer": "CRAWL"
+  },
+  {
+   "dir": "across",
+   "answer": "COINS"
+  },
+  {
+   "dir": "across",
+   "answer": "ROVED"
+  },
+  {
+   "dir": "across",
+   "answer": "PER"
+  },
+  {
+   "dir": "down",
+   "answer": "TROOP"
+  },
+  {
+   "dir": "down",
+   "answer": "WAIVE"
+  },
+  {
+   "dir": "down",
+   "answer": "OWNER"
+  },
+  {
+   "dir": "down",
+   "answer": "CCR"
+  },
+  {
+   "dir": "down",
+   "answer": "LSD"
+  }
+ ]
+}

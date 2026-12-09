@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-14",
+ "rows": [
+  "ALGA#",
+  "SELL#",
+  "KNEES",
+  "#TAXI",
+  "#OMAN"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "ALGA"
+  },
+  {
+   "dir": "across",
+   "answer": "SELL"
+  },
+  {
+   "dir": "across",
+   "answer": "KNEES"
+  },
+  {
+   "dir": "across",
+   "answer": "TAXI"
+  },
+  {
+   "dir": "across",
+   "answer": "OMAN"
+  },
+  {
+   "dir": "down",
+   "answer": "ASK"
+  },
+  {
+   "dir": "down",
+   "answer": "LENTO"
+  },
+  {
+   "dir": "down",
+   "answer": "GLEAM"
+  },
+  {
+   "dir": "down",
+   "answer": "ALEXA"
+  },
+  {
+   "dir": "down",
+   "answer": "SIN"
+  }
+ ]
+}

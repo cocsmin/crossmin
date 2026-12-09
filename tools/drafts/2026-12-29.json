@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-29",
+ "rows": [
+  "JARS#",
+  "ABATE",
+  "INNIT",
+  "LEDES",
+  "#ROSY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "JARS"
+  },
+  {
+   "dir": "across",
+   "answer": "ABATE"
+  },
+  {
+   "dir": "across",
+   "answer": "INNIT"
+  },
+  {
+   "dir": "across",
+   "answer": "LEDES"
+  },
+  {
+   "dir": "across",
+   "answer": "ROSY"
+  },
+  {
+   "dir": "down",
+   "answer": "JAIL"
+  },
+  {
+   "dir": "down",
+   "answer": "ABNER"
+  },
+  {
+   "dir": "down",
+   "answer": "RANDO"
+  },
+  {
+   "dir": "down",
+   "answer": "STIES"
+  },
+  {
+   "dir": "down",
+   "answer": "ETSY"
+  }
+ ]
+}

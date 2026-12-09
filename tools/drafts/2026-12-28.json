@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-28",
+ "rows": [
+  "##FOX",
+  "#BRIE",
+  "COULD",
+  "AXIS#",
+  "NYT##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "FOX"
+  },
+  {
+   "dir": "across",
+   "answer": "BRIE"
+  },
+  {
+   "dir": "across",
+   "answer": "COULD"
+  },
+  {
+   "dir": "across",
+   "answer": "AXIS"
+  },
+  {
+   "dir": "across",
+   "answer": "NYT"
+  },
+  {
+   "dir": "down",
+   "answer": "FRUIT"
+  },
+  {
+   "dir": "down",
+   "answer": "OILS"
+  },
+  {
+   "dir": "down",
+   "answer": "XED"
+  },
+  {
+   "dir": "down",
+   "answer": "BOXY"
+  },
+  {
+   "dir": "down",
+   "answer": "CAN"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-17",
+ "rows": [
+  "#TIDY",
+  "#IDLE",
+  "STEIN",
+  "ALAS#",
+  "MELT#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TIDY"
+  },
+  {
+   "dir": "across",
+   "answer": "IDLE"
+  },
+  {
+   "dir": "across",
+   "answer": "STEIN"
+  },
+  {
+   "dir": "across",
+   "answer": "ALAS"
+  },
+  {
+   "dir": "across",
+   "answer": "MELT"
+  },
+  {
+   "dir": "down",
+   "answer": "TITLE"
+  },
+  {
+   "dir": "down",
+   "answer": "IDEAL"
+  },
+  {
+   "dir": "down",
+   "answer": "DLIST"
+  },
+  {
+   "dir": "down",
+   "answer": "YEN"
+  },
+  {
+   "dir": "down",
+   "answer": "SAM"
+  }
+ ]
+}

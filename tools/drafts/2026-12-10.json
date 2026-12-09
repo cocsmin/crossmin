@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-10",
+ "rows": [
+  "##UGH",
+  "#FRAU",
+  "LEASH",
+  "YELP#",
+  "ESS##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "UGH"
+  },
+  {
+   "dir": "across",
+   "answer": "FRAU"
+  },
+  {
+   "dir": "across",
+   "answer": "LEASH"
+  },
+  {
+   "dir": "across",
+   "answer": "YELP"
+  },
+  {
+   "dir": "across",
+   "answer": "ESS"
+  },
+  {
+   "dir": "down",
+   "answer": "URALS"
+  },
+  {
+   "dir": "down",
+   "answer": "GASP"
+  },
+  {
+   "dir": "down",
+   "answer": "HUH"
+  },
+  {
+   "dir": "down",
+   "answer": "FEES"
+  },
+  {
+   "dir": "down",
+   "answer": "LYE"
+  }
+ ]
+}

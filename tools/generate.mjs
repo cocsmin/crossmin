@@ -1,0 +1,199 @@
+// Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
+// Fills mini crossword grids from the Spread the Wordlist dictionary.
+// Usage: node tools/generate.mjs --from 2026-12-01 --count 46
+// Writes tools/drafts/<date>.json (solution grids only) and prints answers that still need clues.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { readClues } from './clues.mjs';
+
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const CACHE = path.join(ROOT, 'tools/cache');
+const DRAFTS = path.join(ROOT, 'tools/drafts');
+const STWL = 'https://www.spreadthewordlist.com/downloads/';
+// Everyday-English word frequencies (OpenSubtitles), used only to prefer common words. Never committed.
+const FREQ = 'https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/';
+
+const arg = (name, dflt) => {
+  const i = process.argv.indexOf(`--${name}`);
+  return i > -1 ? process.argv[i + 1] : dflt;
+};
+
+async function download(base, file) {
+  const dest = path.join(CACHE, file);
+  if (fs.existsSync(dest)) return fs.readFileSync(dest, 'utf8');
+  fs.mkdirSync(CACHE, { recursive: true });
+  const res = await fetch(base + file);
+  if (!res.ok) throw new Error(`Download failed: ${file} (${res.status})`);
+  const text = await res.text();
+  fs.writeFileSync(dest, text);
+  return text;
+}
+
+// Function words that make a multi-word entry a "partial" (e.g. NEWTO = "new to"): weak fill, skipped.
+const PARTIAL = new Set('i my we you a an the to of in on at by for so as or and is it me us up be am are was no not too'.split(' '));
+// Allowed in the list but not what anyone wants in a friendly mini.
+// Second line: legal but joyless fill found while reviewing generated grids.
+const BLOCK = new Set(['ANUS', 'ARSE', 'ASS', 'ASSES', 'BOOBS', 'BUTT', 'CRAP', 'DAMN', 'NAZI', 'NAZIS', 'NEGRA', 'PENIS', 'PORN', 'RAPE', 'SEXY', 'SLUT', 'TITS', 'TURDS', 'ISIS', 'KKK',
+  'ARFED', 'HIALL', 'OCTAD', 'SACRA', 'XAXES', 'LDOPA', 'SDSU', 'HSU', 'SSR', 'ATS', 'AAVE', 'GSA', 'LYES', 'XES', 'NANAS', 'IOTAS', 'LIRAS', 'ERM', 'SLO', 'MDT', 'TSO', 'LOA', 'DIS', 'XEM', 'SEX', 'YEE', 'TEM', 'OKING', 'MES', 'ELL', 'SKAI']);
+
+export async function loadWords(maxLen) {
+  const dict = (await download(STWL, 'spreadthewordlist_caps.dict')).trim().split('\n');
+  const forms = (await download(STWL, 'spreadthewordlist_forms.dict')).trim().split('\n');
+  if (dict.length !== forms.length) throw new Error('Word list files are out of sync');
+  const rank = new Map((await download(FREQ, 'en_50k.txt')).trim().split('\n').map((l, i) => [l.split(' ')[0].toUpperCase(), i]));
+  // Common words win: top 10k of everyday English counts fully, rarer words fade, unknown words are a last resort.
+  const common = (w) => { const r = rank.get(w); return r === undefined ? 0 : r < 10000 ? 1 : r < 25000 ? 0.5 : 0.2; };
+  const byLen = {};
+  for (let i = 0; i < dict.length; i++) {
+    const [word, s] = dict[i].split(';');
+    const form = forms[i].slice(0, forms[i].lastIndexOf(';'));
+    const score = Number(s);
+    if (score < 50 || word.length < 3 || word.length > maxLen || !/^[A-Z]+$/.test(word) || BLOCK.has(word)) continue;
+    // Letters, spaces, hyphens only; no possessives or plural names (ELSAS, KFCS).
+    if (!/^[A-Za-z -]+$/.test(form) || /[A-Z]s$/.test(form) || /^-|-$/.test(form)) continue;
+    const tokens = form.toLowerCase().split(/[ -]/);
+    if (tokens.length > 1 && (PARTIAL.has(tokens[0]) || PARTIAL.has(tokens.at(-1)))) continue;
+    const kind = /^[a-z]+$/.test(form) ? 'word' : /^[a-z -]+$/.test(form) ? 'phrase' : 'proper';
+    const base = kind === 'word' ? 10 * common(word) || 0.1 : kind === 'phrase' ? 3 : 2 * common(word) || 0.05;
+    // Squared so everyday words clearly beat crossword-only fill (ALEE, ODIST).
+    const weight = (base * (score === 55 ? 1 : 0.5)) ** 2;
+    (byLen[word.length] ??= []).push({ word, form, kind, weight });
+  }
+  return byLen;
+}
+
+// Black-square layouts for a 5x5 mini, all rotationally symmetric.
+export const PATTERNS = [
+  ['#....', '.....', '.....', '.....', '....#'],
+  ['....#', '.....', '.....', '.....', '#....'],
+  ['##...', '#....', '.....', '....#', '...##'],
+  ['...##', '....#', '.....', '#....', '##...'],
+  ['#...#', '.....', '.....', '.....', '#...#'],
+  ['#....', '#....', '.....', '....#', '....#'],
+  ['....#', '....#', '.....', '#....', '#....'],
+];
+
+export function slotsOf(rows) {
+  const h = rows.length, w = rows[0].length, slots = [];
+  for (const dir of ['across', 'down']) {
+    for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) {
+      const open = (rr, cc) => rr >= 0 && cc >= 0 && rr < h && cc < w && rows[rr][cc] !== '#';
+      const [dr, dc] = dir === 'across' ? [0, 1] : [1, 0];
+      if (!open(r, c) || open(r - dr, c - dc)) continue;
+      const cells = [];
+      for (let rr = r, cc = c; open(rr, cc); rr += dr, cc += dc) cells.push([rr, cc]);
+      if (cells.length > 1) slots.push({ dir, cells });
+    }
+  }
+  return slots;
+}
+
+export function mulberry32(seed) {
+  return () => {
+    seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+export const hash = (s) => [...s].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) | 0, 7);
+
+export function makeFiller(byLen) {
+  const memo = new Map();
+  const candidates = (pattern) => {
+    let list = memo.get(pattern);
+    if (!list) {
+      list = (byLen[pattern.length] ?? []).filter((e) => [...pattern].every((ch, i) => ch === '.' || e.word[i] === ch));
+      memo.set(pattern, list);
+    }
+    return list;
+  };
+
+  // Backtracking fill with most-constrained-slot-first; returns rows or null when the node budget runs out.
+  return function fill(layout, rng, used, { budget = 20000, seedWords = [] } = {}) {
+    const grid = layout.map((r) => [...r]);
+    const slots = slotsOf(layout);
+    const placed = new Set(seedWords);
+    const patternOf = (s) => s.cells.map(([r, c]) => grid[r][c]).join('');
+    let nodes = 0;
+    const solve = () => {
+      if (++nodes > budget) return false;
+      let best = null, bestList = null;
+      for (const s of slots) {
+        const p = patternOf(s);
+        // A slot completed by its crossings must still spell a real entry.
+        if (!p.includes('.')) { if (candidates(p).length === 0) return false; continue; }
+        const list = candidates(p).filter((e) => !placed.has(e.word));
+        if (!bestList || list.length < bestList.length) { best = s; bestList = list; }
+        if (list.length === 0) return false;
+      }
+      if (!best) return true;
+      // Weighted random order (Efraimidis-Spirakis); words used in earlier puzzles are discouraged.
+      const ordered = bestList
+        .map((e) => ({ e, k: Math.pow(rng(), 1 / (e.weight / (1 + 6 * (used.get(e.word) ?? 0)))) }))
+        .sort((a, b) => b.k - a.k)
+        .slice(0, 40);
+      const before = best.cells.map(([r, c]) => grid[r][c]);
+      for (const { e } of ordered) {
+        best.cells.forEach(([r, c], i) => (grid[r][c] = e.word[i]));
+        placed.add(e.word);
+        if (solve()) return true;
+        placed.delete(e.word);
+        best.cells.forEach(([r, c], i) => (grid[r][c] = before[i]));
+      }
+      return false;
+    };
+    return solve() ? grid.map((r) => r.join('')) : null;
+  };
+}
+
+export function entryInfo(byLen) {
+  const info = new Map();
+  for (const list of Object.values(byLen)) for (const e of list) info.set(e.word, e);
+  return info;
+}
+
+async function main() {
+  const from = arg('from', new Date().toISOString().slice(0, 10));
+  const count = Number(arg('count', 30));
+  const byLen = await loadWords(5);
+  const info = entryInfo(byLen);
+  const fill = makeFiller(byLen);
+  fs.mkdirSync(DRAFTS, { recursive: true });
+
+  // Count words already used by existing drafts so new puzzles favour fresh ones.
+  const used = new Map();
+  for (const f of fs.readdirSync(DRAFTS)) {
+    for (const s of JSON.parse(fs.readFileSync(path.join(DRAFTS, f))).answers) used.set(s.answer, (used.get(s.answer) ?? 0) + 1);
+  }
+
+  const day = new Date(`${from}T12:00:00Z`);
+  for (let n = 0; n < count; n++, day.setUTCDate(day.getUTCDate() + 1)) {
+    const date = day.toISOString().slice(0, 10);
+    const file = path.join(DRAFTS, `${date}.json`);
+    if (fs.existsSync(file)) continue;
+    const rng = mulberry32(hash(date));
+    let rows = null;
+    for (let attempt = 0; !rows && attempt < 200; attempt++) {
+      const layout = PATTERNS[Math.floor(rng() * PATTERNS.length)];
+      rows = fill(layout, rng, used);
+      if (!rows) continue;
+      const words = slotsOf(rows).map((s) => s.cells.map(([r, c]) => rows[r][c]).join(''));
+      // A friendly mini: no repeated answers, at most two names/abbreviations.
+      if (new Set(words).size !== words.length || words.filter((w) => info.get(w).kind === 'proper').length > 2) rows = null;
+    }
+    if (!rows) throw new Error(`Could not fill a grid for ${date}`);
+    const answers = slotsOf(rows).map((s) => ({ dir: s.dir, answer: s.cells.map(([r, c]) => rows[r][c]).join('') }));
+    answers.forEach((a) => used.set(a.answer, (used.get(a.answer) ?? 0) + 1));
+    fs.writeFileSync(file, JSON.stringify({ date, rows, answers }, null, 1) + '\n');
+    console.log(date, rows.join(' '));
+  }
+
+  const clues = readClues();
+  const missing = [...used.keys()].filter((w) => !clues.has(w)).sort();
+  console.log(`\n${missing.length} answers need clues:`);
+  console.log(missing.map((w) => `${w} (${info.get(w)?.form ?? '?'})`).join('\n'));
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) main();

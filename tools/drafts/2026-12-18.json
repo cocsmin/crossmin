@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-18",
+ "rows": [
+  "OUCH#",
+  "UNION",
+  "STAVE",
+  "TIRES",
+  "#EARS"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "OUCH"
+  },
+  {
+   "dir": "across",
+   "answer": "UNION"
+  },
+  {
+   "dir": "across",
+   "answer": "STAVE"
+  },
+  {
+   "dir": "across",
+   "answer": "TIRES"
+  },
+  {
+   "dir": "across",
+   "answer": "EARS"
+  },
+  {
+   "dir": "down",
+   "answer": "OUST"
+  },
+  {
+   "dir": "down",
+   "answer": "UNTIE"
+  },
+  {
+   "dir": "down",
+   "answer": "CIARA"
+  },
+  {
+   "dir": "down",
+   "answer": "HOVER"
+  },
+  {
+   "dir": "down",
+   "answer": "NESS"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+// Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
+// Offline support. Puzzle index: network first, so new puzzles show up.
+// Everything else: stale-while-revalidate, so code updates land on the next visit without a version bump.
+const VERSION = 'crossmin-v1';
+const SHELL = [
+  './', 'index.html', 'css/style.css', 'manifest.webmanifest',
+  'js/main.js', 'js/play.js', 'js/game.js', 'js/store.js', 'js/sky.js', 'js/ui.js',
+  'fonts/newsreader.woff2', 'fonts/newsreader-italic.woff2', 'fonts/archivo.woff2',
+  'icons/icon.svg', 'icons/icon-192.png',
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', (e) => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  const keep = (res) => { if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy)); } return res; };
+  if (url.pathname.endsWith('/puzzles/index.json')) {
+    e.respondWith(fetch(e.request).then(keep)
+      .catch(() => caches.match(e.request, { ignoreSearch: true })));
+    return;
+  }
+  // Everything else: answer from cache at once, refresh it in the background for next time.
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((hit) => {
+    const net = fetch(e.request).then(keep);
+    if (hit) { e.waitUntil(net.catch(() => {})); return hit; }
+    return net;
+  }));
+});

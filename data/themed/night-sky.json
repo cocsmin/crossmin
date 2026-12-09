@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-06",
+ "slug": "night-sky",
+ "title": "Night Sky",
+ "theme": "Night sky",
+ "rows": [
+  "#HOPS",
+  "TERRA",
+  "ONION",
+  "SCOPE",
+  "HENS#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HOPS"
+  },
+  {
+   "dir": "across",
+   "answer": "TERRA"
+  },
+  {
+   "dir": "across",
+   "answer": "ONION"
+  },
+  {
+   "dir": "across",
+   "answer": "SCOPE"
+  },
+  {
+   "dir": "across",
+   "answer": "HENS"
+  },
+  {
+   "dir": "down",
+   "answer": "HENCE"
+  },
+  {
+   "dir": "down",
+   "answer": "ORION"
+  },
+  {
+   "dir": "down",
+   "answer": "PROPS"
+  },
+  {
+   "dir": "down",
+   "answer": "SANE"
+  },
+  {
+   "dir": "down",
+   "answer": "TOSH"
+  }
+ ],
+ "clues": {
+  "ORION": {
+   "clue": "Hunter in the winter sky",
+   "nudge": "Constellation with a three-star belt",
+   "about": "Orion's belt is three bright stars in a row. Follow it down and to the left and you reach Sirius, the brightest star at night."
+  },
+  "SCOPE": {
+   "clue": "Stargazer's tube, for short",
+   "nudge": "Range, or a short telescope"
+  },
+  "TERRA": {
+   "clue": "Our planet, to a Roman stargazer",
+   "nudge": "___ firma (solid ground)"
+  }
+ },
+ "featured": "ORION"
+}

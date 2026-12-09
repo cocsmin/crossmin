@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE. -->
+<!-- Source for icons/og.png (link preview). Render: see README. -->
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: N; src: url(../../fonts/newsreader.woff2); font-weight: 200 800; }
+@font-face { font-family: N; src: url(../../fonts/newsreader-italic.woff2); font-weight: 200 800; font-style: italic; }
+@font-face { font-family: A; src: url(../../fonts/archivo.woff2); font-weight: 100 900; font-stretch: 62% 125%; }
+html,body { margin:0; width:1200px; height:630px; overflow:hidden; }
+body { color:#efe7d4; font-family:N; display:grid; place-items:center;
+  background: radial-gradient(120% 70% at 50% -15%, rgba(255,150,105,.28), transparent 60%), radial-gradient(80% 60% at 90% -5%, rgba(214,120,190,.14), transparent 65%), linear-gradient(180deg,#121a3a,#0a1024 50%,#060a18); }
+canvas { position:absolute; inset:0; }
+.m { position:relative; width:860px; text-align:center; }
+.d { display:flex; justify-content:space-between; font:600 17px A; font-stretch:78%; letter-spacing:.16em; text-transform:uppercase; padding:12px 0 11px; border-top:1.5px solid rgba(239,231,212,.75); border-bottom:1.5px solid rgba(239,231,212,.75); }
+h1 { font-weight:760; font-size:188px; line-height:.92; letter-spacing:-.035em; margin:34px 0 8px; font-variation-settings:'opsz' 72; }
+h1 em { font-weight:520; letter-spacing:-.02em; }
+p { font-style:italic; font-size:34px; color:#a3abc1; margin:0 0 26px; }
+.r { border-bottom:5px double rgba(239,231,212,.75); }
+</style></head><body>
+<canvas id="c" width="1200" height="630"></canvas>
+<div class="m"><div class="d"><span>Vol. I</span><span>A daily mini crossword</span><span>No ads</span></div>
+<h1>Cross<em>min</em></h1><p>Every square fit to fill. Hints whenever you want them.</p><div class="r"></div></div>
+<script>
+const x = c.getContext('2d'); let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+for (let i = 0; i < 260; i++) { x.fillStyle = `rgba(245,240,228,${.2 + r() * .7})`; x.beginPath(); x.arc(r() * 1200, r() * 630, r() ** 3 * 1.6 + .3, 0, 7); x.fill(); }
+</script></body></html>

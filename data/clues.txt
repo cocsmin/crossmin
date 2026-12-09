@@ -1,0 +1,335 @@
+# Crossmin clue bank. Copyright (c) 2026 Cosmin Secrier.
+# All rights reserved. See LICENSE.
+# ANSWER | clue | nudge (easier second clue) | about (optional fact shown after solving)
+ABATE | Let up, as a storm | Die down |
+ABNER | Li'l ___ (old comic strip hillbilly) | Biblical general, or a Dogpatch cartoon guy | Li'l Abner ran in newspapers from 1934 to 1977.
+ABODE | Humble ___ (home, jokingly) | Place where someone lives |
+ABS | Six-pack muscles | Core muscles, for short |
+ACE | Serve that can't be returned | Card that can be high or low |
+ACERS | Maples, to a gardener | Japanese ___ (red-leaved garden trees) | Acer is the botanical name for the maple genus.
+ADLIB | Improvise a line | Say something that isn't in the script | Written with a hyphen: ad-lib, from the Latin "ad libitum," at pleasure.
+AEGIS | Under the ___ of (protected by) | Sponsorship or protection | In Greek myth, the aegis was the shield carried by Zeus and Athena.
+AGE | Get older | Number of candles on a cake |
+AGONY | Extreme pain | "The ___ of defeat" |
+ALAS | "Sadly..." | Poetic sigh of regret |
+ALEXA | Amazon's voice assistant | "___, play some jazz" |
+ALGA | Single seaweed cell | Pond-scum organism, singular | Alga is the singular of algae.
+ALLEY | Bowling lane | Narrow back street |
+ALTHO | Even though, in shorthand | Clipped "although" |
+AMEN | Prayer closer | "So be it!" |
+AMUSE | Tickle, as one's funny bone | Entertain |
+ANNAN | Kofi ___, former U.N. chief | Nobel Peace laureate from Ghana | Kofi Annan led the United Nations from 1997 to 2006.
+APGOV | High school class with a May exam, informally | Advanced Placement civics course (2 wds.) | Short for AP U.S. Government and Politics.
+APIA | Capital of Samoa | Pacific capital on the island of Upolu |
+ARE | "You ___ here" (map words) | Exist, plurally |
+ARGH | Pirate's grunt of frustration | Cry when the jar won't open |
+ASAHI | Japanese beer brand | Brewery whose name means "morning sun" |
+ASIDE | Stage whisper to the audience | Remark the other characters can't hear |
+ASK | Pose a question | Inquire |
+ATE | Had dinner | Dined |
+AXES | Lumberjacks' tools | Chopping tools, or the lines on a graph |
+AXIS | Line through a spinning globe | The Earth spins on one |
+BAH | "___, humbug!" | Scrooge's scoff |
+BALI | Indonesian island famed for its beaches | Tropical island east of Java |
+BASSO | Deep-voiced opera singer | Lowest male voice, in Italian |
+BEAU | Sweetheart | Boyfriend, old-style |
+BEIGE | Sandy neutral color | Khaki-ish shade |
+BEING | Human ___ | Living creature |
+BERG | Floating chunk of ice | Iceberg, for short |
+BETA | Test version of an app | Second Greek letter |
+BIDET | Bathroom fixture popular in Europe | Low basin for washing up |
+BIRTH | Day one of a life | Delivery room event |
+BLAH | Dull and boring | "Yada yada, ___ ___" |
+BOO | Halloween shout | Sound from a ghost or an unhappy crowd |
+BOXY | Square-shaped, like some old Volvos | Like a cube |
+BRIE | Soft French cheese | Cheese with a white rind |
+BRO | Dude | Brother, informally |
+CALM | Serene | "Keep ___ and carry on" |
+CAN | Soup container | Is able to |
+CANAL | Panama or Suez waterway | Venetian gondola route |
+CANOE | Paddled boat | A kayak's open-top cousin |
+CCR | "Proud Mary" band, for short | Creedence Clearwater Revival, initially |
+CENA | John ___, wrestler turned actor | "You can't see me" wrestler |
+CHIPS | Salsa scoopers | Snack in a crinkly bag |
+CIARA | Singer of the 2004 hit "Goodies" | R&B star married to Russell Wilson |
+COIN | Penny or quarter | Flip one to decide |
+COINS | Change in a pocket | Quarters and dimes |
+COP | Officer | Police officer, informally |
+COULD | "If I ___ turn back time..." | Was able to |
+CPA | Tax pro, for short | Certified accountant's letters |
+CRAB | Sideways-walking sea creature | Grumpy person, or a pinching crustacean |
+CRAWL | What babies do before walking | Move on hands and knees |
+CRUEL | Heartless | Mean and unkind |
+DLIST | Category for very minor celebs | Below the C-list | Written D-list.
+DOPE | Really cool, in slang | Awesome, informally (or a dummy) |
+DROVE | Took the car | Steered (past tense) |
+EARL | British noble | Countess's husband |
+EARS | Corn units, or listeners | What you hear with |
+EEK | Cry at the sight of a mouse | Shriek of fright |
+EELS | Slippery swimmers | Unagi, at a sushi bar |
+EHS | Canadian interjections, stereotypically | "Huh?" sounds |
+ELGAR | "Pomp and Circumstance" composer | English composer Edward ___ | Edward Elgar's march is played at countless graduations.
+ELSE | "Or ___!" | Otherwise |
+EMCEE | Host of a show | Master of ceremonies | From MC, short for master of ceremonies.
+EMU | Big flightless Australian bird | An ostrich look-alike from Down Under |
+ENERO | January, in Spanish | First month in Madrid |
+ENVY | The green-eyed monster | Jealousy |
+EPCOT | Disney World park with a giant golf-ball dome | Home of Spaceship Earth |
+ERE | Before, poetically | "___ long" (soon, old-style) |
+ERGO | Therefore | "I think, ___ I am" |
+ERROL | Swashbuckling actor Flynn | Flynn who played Robin Hood |
+ERROR | Mistake | A typo, for one |
+ERRS | Makes a mistake | Goofs |
+ESS | Letter shaped like a snake | Curvy letter |
+ESSEN | German city on the Ruhr | Ruhr city that's also German for "to eat" |
+ETSY | Online marketplace for crafts | Website for handmade goods |
+EURO | Currency in Paris and Rome | Money in Madrid |
+EXECS | Corner-office folks | Company bigwigs |
+EXIT | Red sign over a door | Way out |
+EYES | Windows to the soul, it's said | Organs of sight |
+FAIRY | Tinker Bell, for one | Tooth ___ |
+FEAR | Phobia | Dread |
+FED | Gave dinner to | Nourished |
+FEES | Charges | Bank charges |
+FIN | Shark's dorsal feature | Fish's swimming part |
+FOALS | Baby horses | Young colts and fillies |
+FOP | Overdressed dandy | Vain man about town |
+FOX | Sly animal | It's "quick" and "brown" in a famous pangram |
+FRAU | German wife | Mrs., in Munich |
+FRUIT | Apple or orange | Produce aisle category |
+GAB | Chat | Gift of ___ |
+GAELS | Celts of Ireland and Scotland | Speakers of Irish or Scottish Gaelic |
+GAS | Fill up the tank | Gasoline |
+GASP | Sharp intake of breath | Sound of shock |
+GAY | Merry, in old carols | "Don we now our ___ apparel" |
+GIN | Martini base | Rummy variant |
+GLEAM | Shine | Twinkle in an eye |
+GLUE | Elmer's product | Sticky stuff |
+GNASH | Grind, as teeth | What frustrated teeth might do |
+GOBI | Mongolian desert | Desert spanning Mongolia and northern China | The Gobi is one of Asia's largest deserts and a famous source of dinosaur fossils.
+GOCUP | Take-out drink cup in New Orleans (hyph.) | Cup "for the road" | New Orleans lets you walk the streets with a drink, as long as it's in a go-cup.
+GOD | Zeus or Thor | Deity |
+GOLEM | Clay creature of Jewish folklore | Animated figure from a Prague legend |
+GRECO | El ___ (Spanish Renaissance painter) | Painter nicknamed "The Greek" | El Greco was born on Crete and worked in Toledo, Spain.
+GRU | "Despicable Me" villain | Boss of the Minions |
+GRUB | Food, informally | Chow |
+GUNIT | 50 Cent's rap crew (hyph.) | Hip-hop group with Lloyd Banks |
+GYMS | Places to work out | Fitness centers |
+HEHE | Little giggle in a text | Typed snicker |
+HER | "___ Majesty" | Not him |
+HOOTS | Owl sounds | Barrels of laughs |
+HOVER | Float in place, like a hummingbird | Stay in the air without moving |
+HUH | "Come again?" | Confused grunt |
+HULA | Hawaiian dance | ___ hoop |
+HUM | Sing without words | Buzz softly |
+HYPER | Bouncing off the walls | Overly energetic |
+IDEAL | Perfect | Model of perfection |
+IDLE | Not working | Like an engine at a red light |
+IDLY | Lazily | Without purpose |
+IDOL | American ___ | Pop star worshipped by fans |
+IGLOO | Snow-block house | Inuit dome |
+IMAGE | Picture | Mirror reflection |
+INDIE | Not from a major label | Small-studio, like some films |
+INNES | Laura ___ of "ER" | Actress who played Dr. Kerry Weaver |
+INNIT | "Isn't it?" in London slang | British tag question |
+INURE | Toughen (to) | Make used to hardship |
+IRIS | Colored part of the eye | Flower named for a Greek goddess |
+ISLE | Small island | Man or Wight, for example |
+ISSUE | Magazine edition | Problem |
+ITEM | Couple who are dating | Entry on a list |
+JAIL | Monopoly corner | Lockup |
+JARS | Jam containers | Pickle containers |
+JET | Fast plane | Boeing 747, for one |
+JUICY | Full of gossip | Like a ripe peach |
+KNEES | Leg joints | Where your legs bend |
+KRILL | Tiny crustaceans eaten by whales | Whale food |
+LEASH | Dog walker's need | Strap on a pup |
+LEDE | Opening of a news story | Journalist's first sentence | Spelled "lede" so it isn't confused with "lead," the metal once used for type.
+LEDES | Article openers | News story intros |
+LENTO | Slowly, in music | Tempo slower than andante |
+LEVEE | River embankment | Flood barrier along the Mississippi |
+LONER | Solitary type | One who prefers their own company |
+LOSE | Misplace | Not win |
+LOVED | Adored | Cherished |
+LSD | Psychedelic letters | Acid, chemically abbreviated |
+LUAUS | Hawaiian feasts | Pig roasts in Honolulu |
+LYE | Soap-making chemical | Caustic substance |
+LYRE | Harp-like instrument of ancient Greece | Instrument of Apollo |
+MAMMA | "___ Mia!" | ABBA musical's first word |
+MATE | Chess-ending word | Partner or buddy |
+MEATY | Substantial, like a good argument | Having lots of beef |
+MELT | What ice does in the sun | Grilled sandwich with cheese |
+MET | Ran into | NYC opera house, familiarly |
+MIL | One-thousandth of an inch | A million, in slang |
+MILLI | ___ Vanilli (lip-syncing duo) | Prefix meaning one-thousandth |
+MINE | "You're ___" (Valentine words) | Belonging to me |
+MOP | Kitchen floor cleaner | Shaggy hairdo, or a cleaning tool |
+NADIR | Lowest point | Opposite of zenith |
+NALA | Simba's love in "The Lion King" | Lioness of Pride Rock |
+NAME | "Hello, my ___ is..." | Moniker |
+NAMED | Called | Gave a title to |
+NANA | Grandma | Dog nanny in "Peter Pan" |
+NARY | "___ a word" | Not a single |
+NELLE | Harper Lee's real first name | First name of the "To Kill a Mockingbird" author | Her full name was Nelle Harper Lee. Nelle is Ellen spelled backward, after her grandmother.
+NEON | Glowing sign gas | Gas in bright city signs |
+NESS | Loch ___ | Scottish lake with a "monster" |
+NEW | Brand-___ | Not used |
+NICER | Kinder | More pleasant |
+NODS | Gestures of agreement | Silent yeses |
+NUTTY | Bonkers | Like trail mix |
+NYLON | Stocking material | Synthetic fabric |
+NYT | Paper with a famous crossword, briefly | The Gray Lady, initially |
+OBIS | Kimono sashes | Japanese belts |
+OBIT | Life summary in a newspaper | Death notice, briefly |
+OCEAN | The Pacific, for one | Big blue body of water |
+OILS | Painter's medium | Cooking fats in bottles |
+OLAF | Snowman in "Frozen" | "Some people are worth melting for" snowman |
+OMAN | Sultanate on the Arabian Peninsula | Country whose capital is Muscat |
+OMAR | Poet ___ Khayyam | "The Wire" stickup man |
+OMNIS | Old Dodge compacts | Dodge cars of the 1980s |
+ONE | The loneliest number | Single digit before two |
+ONER | Someone unique, in British slang | One of a kind, informally |
+ONES | Singles in a wallet | George Washington bills |
+OPAH | Colorful moonfish | Big round fish popular in Hawaii | The opah is one of the only fish that can warm its whole body.
+OPENS | Unlocks | Debuts, as a show |
+ORCS | Tolkien brutes | Soldiers of Mordor |
+OSLO | Capital of Norway | City where the Nobel Peace Prize is awarded |
+OUCH | "That hurt!" | Stubbed-toe cry |
+OUST | Kick out | Remove from office |
+OWNER | Proprietor | A pet's person |
+PAL | Buddy | Chum |
+PARK | Leave the car | Central ___ |
+PENAL | ___ code | Relating to punishment |
+PER | Each | "Miles ___ hour" |
+PLAN | Blueprint | Scheme |
+PLUM | Purple fruit | Choice, as a job |
+PLUME | Showy feather | Column of smoke |
+PLY | Toilet paper layer | Two-___ |
+PRIM | Stiffly proper | Prudish |
+PRO | Expert | Opposite of con |
+PROMO | Ad, for short | Promotional spot |
+PROSY | Dull and ordinary, as writing | Unpoetic |
+PSST | "Hey, over here!" | Whispered attention-getter |
+PURE | Unmixed | Like driven snow |
+PURR | Happy cat sound | An engine's smooth sound |
+RAGE | Fury | Road ___ |
+RANDO | Some random person, in slang | Stranger in your replies |
+REAM | 500 sheets of paper | Paper quantity |
+RECAP | Quick summary | "Previously on..." segment |
+RELOS | Job moves, in office jargon | Relocations, informally |
+RENO | "The Biggest Little City in the World" | Nevada city near Lake Tahoe |
+REP | Gym count | Sales agent, briefly |
+RINK | Hockey surface | Skating venue |
+RINSE | Shampoo step after lathering | Wash out lightly |
+ROCK | Stone | Genre for the Rolling Stones |
+ROGUE | Scoundrel | ___ wave (giant ocean swell) |
+ROOF | Where Santa lands | Top of a house |
+ROOMY | Spacious | Having lots of space |
+ROSY | Optimistic | Pinkish |
+ROVED | Wandered | Roamed |
+ROVER | Mars explorer | Land ___ |
+RSS | Blog feed format | News feed letters |
+RURAL | Countrified | Not urban |
+SALTS | Bath ___ | Seasons, in a way |
+SAM | Uncle ___ | Gamgee of Middle-earth |
+SAMSA | Gregor ___, Kafka's bug-man | "The Metamorphosis" protagonist | Gregor Samsa wakes up one morning transformed into a giant insect.
+SAMUS | Metroid heroine ___ Aran | Bounty hunter in Nintendo's Metroid |
+SANE | Of sound mind | Rational |
+SANS | Without, in fonts | Comic ___ (much-mocked font) |
+SANTO | Saint, in Spanish | Espiritu ___ |
+SAW | Carpenter's tool | Old saying |
+SEA | Ocean | The Mediterranean, for one |
+SELL | Put on the market | Market |
+SEW | Stitch | Use a needle and thread |
+SHEAR | Clip, as a sheep | Cut wool |
+SHOE | Sneaker | A horse's metal footwear |
+SIN | Transgression | Wrongdoing |
+SISAL | Rope fiber | Twine material from agave |
+SLOTS | Casino machines | Openings |
+SNORT | Laugh through the nose | Horse sound |
+SOLE | Shoe bottom | Only |
+SON | Junior | Male child |
+SOY | Tofu source | ___ sauce |
+SPA | Place for a massage | Day ___ |
+SPAR | Box for practice | Ship's mast |
+SPECS | Eyeglasses, informally | Technical details |
+STAVE | Ward (off) | Barrel slat |
+STEIN | Beer mug | Oktoberfest mug |
+STEP | Stair | Footfall |
+STIES | Pig pens | Messy rooms, figuratively |
+STORY | Tale | Building floor |
+SUIT | Spades or hearts | Business attire |
+SUSS | Figure (out) | Work out, in British slang |
+TAG | "You're it!" game | Price ___ |
+TAIGA | Siberian forest | Subarctic evergreen forest | The taiga is the world's largest land biome.
+TAXI | Yellow cab | What a plane does on the runway |
+TAXIS | Yellow cabs | NYC cabs |
+THERE | "Hi ___!" | Not here |
+TIDY | Neat | Orderly |
+TIMON | Pumbaa's meerkat pal | "Hakuna Matata" singer |
+TIN | Metal in cans | Element Sn |
+TINE | Fork prong | Antler point |
+TIRES | Goodyear products | Gets weary |
+TITLE | Book name | Championship belt, for one |
+TOES | Piggies, in a nursery rhyme | Foot digits |
+TONG | Chinese secret society | Underworld society in old Chinatown films |
+TOY | Plaything | Lego set, for one |
+TROOP | Scout group | Band of soldiers |
+TRY | Attempt | Rugby score |
+TSK | Sound of disapproval | "___, ___!" (shame on you) |
+TUBA | Big brass instrument | Oompah maker |
+TWO | It takes this many to tango | A pair |
+TYNE | River through Newcastle | English river (or actress Daly) |
+TYPE | Keyboard action | Sort or kind |
+UBER | Ride-share app | Super, in German |
+UGH | "Gross!" | Sound of disgust |
+UNION | Labor group | Marriage |
+UNITS | Measurements | Apartments in a building |
+UNTIE | Undo, as laces | Loosen a knot |
+UNTIL | Up to the time of | Till |
+URALS | Mountains dividing Europe and Asia | Russian range |
+USAIN | Sprinter Bolt | First name of the world's fastest man |
+USE | Employ | Utilize |
+USERS | App audience | People with accounts |
+USING | Employing | Utilizing |
+USSR | Former Soviet letters | CCCP, in English |
+USUAL | Regular order at a diner | Customary |
+UTTER | Say | Total, as in "___ nonsense" |
+WAIVE | Give up, as a right | Forgo |
+WELLS | H.G. who wrote "The Time Machine" | Wishing ___ |
+WIG | Hairpiece | A toupee's cousin |
+WIGAN | English town famous for rugby league | Town in Orwell's "The Road to ___ Pier" |
+XED | Crossed out | Marked with a cross | Written X-ed.
+YELP | Puppy's cry | Review site for restaurants |
+YEN | Craving | Japanese currency |
+YES | "Absolutely!" | Opposite of no |
+YOURS | "Sincerely ___" | Belonging to you |
+YUM | "Delicious!" | Sound at a tasty bite |
+ANTE | Poker stake put in before the deal | Chips tossed in to start a hand | Antes make sure every hand of poker has something in the pot.
+AVAST | "Stop!" on a pirate ship | Old sailor's command to halt | It comes from the Dutch "houd vast", meaning hold fast.
+CAFE | Spot for a latte and a croissant | Coffee shop | From the French word for coffee.
+CAPE | Superhero's flowing garment | Sleeveless cloak | Capes are also headlands, like Cape Cod or the Cape of Good Hope.
+COCOA | Hot drink topped with marshmallows | Chocolate powder | Cocoa comes from beans that grow in pods on the cacao tree.
+ELF | Pointy-eared helper in a workshop | Santa's little helper | In Norse myth, elves were powerful beings long before they made toys.
+GOTTA | "I ___ go!" | Have to, casually | Short for "got to".
+HATS | Fedoras and berets | Things worn on heads |
+HENCE | Therefore | For this reason | It can also mean "from now", as in "a week hence".
+HENS | Egg layers in a coop | Female chickens |
+HOPS | Bunny's moves | Small jumps | Hops are also the cone-shaped flowers that make beer bitter.
+HOST | Party thrower | One who welcomes the guests |
+LATTE | Espresso drink with lots of steamed milk | Milky coffee order | Latte means milk in Italian, so ordering one in Italy may get you a glass of milk.
+OFTEN | Many times | Frequently |
+ONION | Vegetable that makes you cry | Layered bulb in a salad | Cutting one releases a gas that stings the eyes.
+ORION | Constellation with a famous belt | The hunter of the winter sky | Orion's belt is three bright stars in a row, easy to spot on winter nights.
+OVAL | Egg shape | Shape of a racetrack |
+PARTS | Pieces | Roles in a play |
+PROPS | Stage swords and teacups | Credit, in slang |
+SCARF | Winter neck wrap | Knitted neck warmer |
+SCONE | Crumbly pastry served with jam and cream | British bake, often with raisins |
+SCOPE | Range or extent | Telescope, for short |
+SEEN | Spotted | Noticed |
+SHH | "Quiet, please!" | Librarian's sound |
+SLOT | Coin opening | Narrow opening in a vending machine |
+TEA | Earl Grey or chamomile | Drink steeped in hot water |
+TERRA | ___ firma (solid ground) | Earth, in Latin | Terra is Latin for earth, which is where terrain and territory come from.
+TOSH | Nonsense, to a Brit | Rubbish talk |

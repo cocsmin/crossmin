@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-20",
+ "rows": [
+  "#TONG",
+  "#APIA",
+  "EXECS",
+  "MINE#",
+  "USSR#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TONG"
+  },
+  {
+   "dir": "across",
+   "answer": "APIA"
+  },
+  {
+   "dir": "across",
+   "answer": "EXECS"
+  },
+  {
+   "dir": "across",
+   "answer": "MINE"
+  },
+  {
+   "dir": "across",
+   "answer": "USSR"
+  },
+  {
+   "dir": "down",
+   "answer": "TAXIS"
+  },
+  {
+   "dir": "down",
+   "answer": "OPENS"
+  },
+  {
+   "dir": "down",
+   "answer": "NICER"
+  },
+  {
+   "dir": "down",
+   "answer": "GAS"
+  },
+  {
+   "dir": "down",
+   "answer": "EMU"
+  }
+ ]
+}

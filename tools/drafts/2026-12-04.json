@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-04",
+ "rows": [
+  "##WIG",
+  "#BETA",
+  "ALLEY",
+  "CALM#",
+  "EHS##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "WIG"
+  },
+  {
+   "dir": "across",
+   "answer": "BETA"
+  },
+  {
+   "dir": "across",
+   "answer": "ALLEY"
+  },
+  {
+   "dir": "across",
+   "answer": "CALM"
+  },
+  {
+   "dir": "across",
+   "answer": "EHS"
+  },
+  {
+   "dir": "down",
+   "answer": "WELLS"
+  },
+  {
+   "dir": "down",
+   "answer": "ITEM"
+  },
+  {
+   "dir": "down",
+   "answer": "GAY"
+  },
+  {
+   "dir": "down",
+   "answer": "BLAH"
+  },
+  {
+   "dir": "down",
+   "answer": "ACE"
+  }
+ ]
+}

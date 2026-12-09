@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-09",
+ "rows": [
+  "ATE##",
+  "GYMS#",
+  "EPCOT",
+  "#EELS",
+  "##EEK"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "ATE"
+  },
+  {
+   "dir": "across",
+   "answer": "GYMS"
+  },
+  {
+   "dir": "across",
+   "answer": "EPCOT"
+  },
+  {
+   "dir": "across",
+   "answer": "EELS"
+  },
+  {
+   "dir": "across",
+   "answer": "EEK"
+  },
+  {
+   "dir": "down",
+   "answer": "AGE"
+  },
+  {
+   "dir": "down",
+   "answer": "TYPE"
+  },
+  {
+   "dir": "down",
+   "answer": "EMCEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SOLE"
+  },
+  {
+   "dir": "down",
+   "answer": "TSK"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-08",
+ "rows": [
+  "#OBIT",
+  "#CENA",
+  "BEING",
+  "RAGE#",
+  "ONES#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "OBIT"
+  },
+  {
+   "dir": "across",
+   "answer": "CENA"
+  },
+  {
+   "dir": "across",
+   "answer": "BEING"
+  },
+  {
+   "dir": "across",
+   "answer": "RAGE"
+  },
+  {
+   "dir": "across",
+   "answer": "ONES"
+  },
+  {
+   "dir": "down",
+   "answer": "OCEAN"
+  },
+  {
+   "dir": "down",
+   "answer": "BEIGE"
+  },
+  {
+   "dir": "down",
+   "answer": "INNES"
+  },
+  {
+   "dir": "down",
+   "answer": "TAG"
+  },
+  {
+   "dir": "down",
+   "answer": "BRO"
+  }
+ ]
+}

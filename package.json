@@ -1,0 +1,16 @@
+{
+  "name": "crossmin",
+  "description": "A tiny daily crossword with unlimited hints.",
+  "author": "Cosmin Secrier",
+  "license": "UNLICENSED",
+  "homepage": "https://cocsmin.github.io/crossmin/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cocsmin/crossmin.git"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

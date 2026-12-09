@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-30",
+ "rows": [
+  "##PRO",
+  "#NEON",
+  "CANOE",
+  "OLAF#",
+  "PAL##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PRO"
+  },
+  {
+   "dir": "across",
+   "answer": "NEON"
+  },
+  {
+   "dir": "across",
+   "answer": "CANOE"
+  },
+  {
+   "dir": "across",
+   "answer": "OLAF"
+  },
+  {
+   "dir": "across",
+   "answer": "PAL"
+  },
+  {
+   "dir": "down",
+   "answer": "PENAL"
+  },
+  {
+   "dir": "down",
+   "answer": "ROOF"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "NALA"
+  },
+  {
+   "dir": "down",
+   "answer": "COP"
+  }
+ ]
+}

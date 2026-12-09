@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-02",
+ "rows": [
+  "#CRAB",
+  "#HULA",
+  "BIRTH",
+  "OPAH#",
+  "OSLO#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "CRAB"
+  },
+  {
+   "dir": "across",
+   "answer": "HULA"
+  },
+  {
+   "dir": "across",
+   "answer": "BIRTH"
+  },
+  {
+   "dir": "across",
+   "answer": "OPAH"
+  },
+  {
+   "dir": "across",
+   "answer": "OSLO"
+  },
+  {
+   "dir": "down",
+   "answer": "CHIPS"
+  },
+  {
+   "dir": "down",
+   "answer": "RURAL"
+  },
+  {
+   "dir": "down",
+   "answer": "ALTHO"
+  },
+  {
+   "dir": "down",
+   "answer": "BAH"
+  },
+  {
+   "dir": "down",
+   "answer": "BOO"
+  }
+ ]
+}

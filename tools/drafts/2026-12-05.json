@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-05",
+ "rows": [
+  "#HEHE",
+  "NYLON",
+  "APGOV",
+  "MEATY",
+  "ERRS#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HEHE"
+  },
+  {
+   "dir": "across",
+   "answer": "NYLON"
+  },
+  {
+   "dir": "across",
+   "answer": "APGOV"
+  },
+  {
+   "dir": "across",
+   "answer": "MEATY"
+  },
+  {
+   "dir": "across",
+   "answer": "ERRS"
+  },
+  {
+   "dir": "down",
+   "answer": "HYPER"
+  },
+  {
+   "dir": "down",
+   "answer": "ELGAR"
+  },
+  {
+   "dir": "down",
+   "answer": "HOOTS"
+  },
+  {
+   "dir": "down",
+   "answer": "ENVY"
+  },
+  {
+   "dir": "down",
+   "answer": "NAME"
+  }
+ ]
+}

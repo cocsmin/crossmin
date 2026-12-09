@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-20",
+ "slug": "winter-holidays",
+ "title": "Winter Holidays",
+ "theme": "Winter holidays",
+ "rows": [
+  "#CAPE",
+  "#OVAL",
+  "SCARF",
+  "HOST#",
+  "HATS#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "CAPE"
+  },
+  {
+   "dir": "across",
+   "answer": "OVAL"
+  },
+  {
+   "dir": "across",
+   "answer": "SCARF"
+  },
+  {
+   "dir": "across",
+   "answer": "HOST"
+  },
+  {
+   "dir": "across",
+   "answer": "HATS"
+  },
+  {
+   "dir": "down",
+   "answer": "COCOA"
+  },
+  {
+   "dir": "down",
+   "answer": "AVAST"
+  },
+  {
+   "dir": "down",
+   "answer": "PARTS"
+  },
+  {
+   "dir": "down",
+   "answer": "ELF"
+  },
+  {
+   "dir": "down",
+   "answer": "SHH"
+  }
+ ],
+ "clues": {
+  "SCARF": {
+   "clue": "Wrap for a snowy walk",
+   "nudge": "Knitted neck warmer"
+  },
+  "HATS": {
+   "clue": "Beanies and bobble toppers",
+   "nudge": "Headwear"
+  },
+  "COCOA": {
+   "clue": "Mug of it by the fire",
+   "nudge": "Hot chocolate",
+   "about": "Cocoa comes from beans that grow in pods on the cacao tree. The Aztecs drank it bitter and spiced."
+  },
+  "ELF": {
+   "clue": "Worker at the North Pole",
+   "nudge": "Santa's little helper"
+  }
+ },
+ "featured": "COCOA"
+}

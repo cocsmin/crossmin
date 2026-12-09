@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-26",
+ "rows": [
+  "#SUIT",
+  "BASSO",
+  "AMUSE",
+  "LUAUS",
+  "ISLE#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "SUIT"
+  },
+  {
+   "dir": "across",
+   "answer": "BASSO"
+  },
+  {
+   "dir": "across",
+   "answer": "AMUSE"
+  },
+  {
+   "dir": "across",
+   "answer": "LUAUS"
+  },
+  {
+   "dir": "across",
+   "answer": "ISLE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAMUS"
+  },
+  {
+   "dir": "down",
+   "answer": "USUAL"
+  },
+  {
+   "dir": "down",
+   "answer": "ISSUE"
+  },
+  {
+   "dir": "down",
+   "answer": "TOES"
+  },
+  {
+   "dir": "down",
+   "answer": "BALI"
+  }
+ ]
+}

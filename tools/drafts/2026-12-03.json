@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-03",
+ "rows": [
+  "#COIN",
+  "MAMMA",
+  "ANNAN",
+  "TAIGA",
+  "ELSE#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "COIN"
+  },
+  {
+   "dir": "across",
+   "answer": "MAMMA"
+  },
+  {
+   "dir": "across",
+   "answer": "ANNAN"
+  },
+  {
+   "dir": "across",
+   "answer": "TAIGA"
+  },
+  {
+   "dir": "across",
+   "answer": "ELSE"
+  },
+  {
+   "dir": "down",
+   "answer": "CANAL"
+  },
+  {
+   "dir": "down",
+   "answer": "OMNIS"
+  },
+  {
+   "dir": "down",
+   "answer": "IMAGE"
+  },
+  {
+   "dir": "down",
+   "answer": "NANA"
+  },
+  {
+   "dir": "down",
+   "answer": "MATE"
+  }
+ ]
+}
