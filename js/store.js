@@ -5,7 +5,7 @@ const KEY = 'crossmin:';
 const read = (k, dflt) => { try { return JSON.parse(localStorage.getItem(KEY + k)) ?? dflt; } catch { return dflt; } };
 const write = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch {} };
 
-export const DEFAULTS = { theme: 'night', autocheck: false, skipFilled: true, timer: true, haptics: true };
+export const DEFAULTS = { theme: 'night', autocheck: false, skipFilled: true, timer: true, sound: true, haptics: true };
 export const settings = { ...DEFAULTS, ...read('settings', {}) };
 export const saveSettings = () => write('settings', settings);
 

@@ -13,24 +13,28 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 ## What it does
 
 - **A new 5×5 every day**, an archive of past days, and themed specials.
+- **Collections**: series of puzzles on one subject that you can play any time, as many as you like, in any grid size up to 9×9 Midis and beyond.
 - **A hint ladder on every clue.** First an easier second clue, then one letter, then the whole word. Unlimited, no shame.
-- Check or reveal a square, a word or the whole grid, optional autocheck, a timer, streaks and best times.
-- **Two looks.** *Paper* is a newsprint front page, with a red rubber stamp when you finish. *Night* is the same newspaper under a starry sky. The black squares are windows onto the stars, and every puzzle you solve draws a constellation named after its star answer (*Emcee Major* with no hints, *Emcee Minor* with some).
-- **Made for phones.** Custom keyboard, safe-area aware, installable to the home screen, works offline.
+- **A Check button** that marks wrong letters in red once you want to know. It lights up when the grid is full. Reveal a square, a word or the whole grid from the menu, plus optional autocheck, a timer, streaks and best times.
+- **Notes after every solve**: a short fact about some of the answers.
+- **Two looks.** *Paper* is a newsprint front page, with a red rubber stamp when you finish and a newspaper clipping that prints your constellation as an almanac star chart. *Night* is the same newspaper under a starry sky. The black squares are dark windows with stars in them, and every puzzle you solve draws a constellation in the sky, named after its star answer (*Emcee Major* with no hints, *Emcee Minor* with some).
+- **Sounds** made live with the Web Audio API: a pencil tick on paper, glass and little bells at night. No audio files.
+- **Made for phones.** Custom keyboard, safe-area aware, installable to the home screen with steps for your exact browser, works offline.
 - Progress lives in your browser's local storage. No accounts, no tracking, no server.
 
 ## How it's built
 
 - Plain HTML, CSS and JavaScript modules. No framework, no build step, hosted on GitHub Pages.
 - Grids are made ahead of time by `tools/generate.mjs`: a backtracking filler (most-constrained slot first, weighted shuffle, seeded per date) over Spread the Wordlist, weighted towards everyday words so the fill isn't crosswordese.
-- Clues were written with Claude (in Claude Code) into `data/clues.txt`. Each answer has a clue, an easier nudge and a short note shown after you solve. `tools/build.mjs` turns grids and clues into [ipuz](http://ipuz.org/) files and refuses to build if a clue gives its answer away.
+- Clues and notes were written with Claude (in Claude Code) into `data/clues.txt`. Each answer has a clue, an easier nudge and a short note shown after you solve. `tools/build.mjs` turns grids and clues into [ipuz](http://ipuz.org/) files and refuses to build if a clue gives its answer away.
 - No AI runs on the site and there are no API keys anywhere in it.
 
 ```
 js/game.js    puzzle engine (no DOM), covered by tests/game.test.mjs
 js/play.js    puzzle screen: grid, clue bar, keyboard, hints, solve moment
 js/main.js    router and front page
-js/sky.js     starfield, shooting stars, constellations
+js/sky.js     starfield, shooting stars, constellations, printed star charts
+js/sound.js   synthesized sound effects
 js/ui.js      sheets, icons, theme switch
 sw.js         offline cache
 ```
@@ -41,7 +45,7 @@ sw.js         offline cache
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. Add `?today=2026-12-20` to the URL to see the front page as it will look on another day.
+Open http://localhost:8000. Add `?today=2026-12-20` to the URL to see the front page as it will look on another day. This only works on your own machine, so nobody can play ahead on the live site.
 
 ## Making more puzzles
 
@@ -52,10 +56,22 @@ node tools/build.mjs                                     # writes puzzles/*.ipuz
 npm test
 ```
 
+### Collections
+
+```
+node tools/collection.mjs --slug video-games --title "Video Games" --blurb "Boss fights and power-ups." --size 9 --count 3 --words "MARIO,ZELDA,SONIC,..."
+# add clues for the answers it lists (in data/clues.txt, or per puzzle under "clues")
+node tools/build.mjs
+```
+
+A collection is one file, `data/collections/<slug>.json`, with `slug`, `title`, `blurb` and a list of `puzzles` (each with `rows`, optional `title`, `featured` and `clues`). The build writes `puzzles/<slug>-<n>.ipuz` and `puzzles/collections.json`. Grids of any size are filled from random rotationally symmetric layouts where every square is checked both ways.
+
+### Themed specials
+
 A themed puzzle is a JSON file in `data/themed/` with `date`, `slug`, `title`, `theme`, `rows` (the filled grid, `#` for black squares) and optional `featured` (the answer the solve constellation is named after) and `clues` that override the bank for that puzzle only: `{ "ANSWER": { "clue": "...", "nudge": "...", "about": "..." } }`.
 
 ## Copyright
 
 © 2026 Cosmin Secrier. All rights reserved.
 
-The source is public so you can see how Crossmin is built, but the code, puzzles, clues and artwork may not be copied, reused or redistributed without permission. See [LICENSE](LICENSE). The fonts and word lists belong to their authors, see [CREDITS.md](CREDITS.md).
+The source is public so you can see how Crossmin is built, but the code, puzzles, clues, notes and artwork may not be copied, reused or redistributed without permission. See [LICENSE](LICENSE). The fonts and word lists belong to their authors, see [CREDITS.md](CREDITS.md).

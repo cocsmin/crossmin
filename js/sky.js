@@ -39,6 +39,40 @@ export function starPoints(puzzle, seed = puzzle.id) {
   return { featured, pts, edges: constellation(pts) };
 }
 
+// Paper mode prints the same constellation as an almanac star chart: ink on newsprint.
+export function starChart(puzzle) {
+  const r = rng(`${puzzle.id}:chart`);
+  const { pts, edges } = starPoints(puzzle);
+  const f = (n) => n.toFixed(1);
+  const P = pts.map((p) => ({ x: 50 + (p.x / puzzle.w - 0.5) * 62, y: 50 + (p.y / puzzle.h - 0.5) * 62, m: p.m }));
+  const field = Array.from({ length: 36 }, () => {
+    const a = r() * 6.283, d = Math.sqrt(r()) * 43;
+    return `<circle cx="${f(50 + Math.cos(a) * d)}" cy="${f(50 + Math.sin(a) * d)}" r="${(0.25 + r() * 0.45).toFixed(2)}"/>`;
+  }).join('');
+  const ticks = Array.from({ length: 36 }, (_, i) => {
+    const a = (i / 36) * 6.283, c = Math.cos(a), s = Math.sin(a), l = i % 3 ? 44.6 : 43.2;
+    return `M${f(50 + c * 46)} ${f(50 + s * 46)}L${f(50 + c * l)} ${f(50 + s * l)}`;
+  }).join('');
+  return `<svg class="chart" viewBox="0 0 100 100" aria-hidden="true">
+    <circle class="rim" cx="50" cy="50" r="46"/>
+    <g class="mesh"><ellipse cx="50" cy="50" rx="23" ry="46"/><ellipse cx="50" cy="50" rx="46" ry="23"/><path d="M50 4v92M4 50h92"/></g>
+    <path class="ticks" d="${ticks}"/>
+    <g class="field">${field}</g>
+    <g class="lines">${edges.map(([a, b]) => `<line x1="${f(P[a].x)}" y1="${f(P[a].y)}" x2="${f(P[b].x)}" y2="${f(P[b].y)}"/>`).join('')}</g>
+    <g class="stars">${P.map((p) => `<circle cx="${f(p.x)}" cy="${f(p.y)}" r="${(1.4 + p.m * 1.3).toFixed(2)}"/>`).join('')}</g>
+  </svg>`;
+}
+
+// Ragged top and bottom edges for a newspaper clipping, the same for a puzzle every time.
+export function tornEdge(seed) {
+  const r = rng(`${seed}:torn`), top = [], bottom = [];
+  for (let i = 0; i <= 25; i++) {
+    top.push(`${i * 4}% ${(r() * 1.8).toFixed(2)}%`);
+    bottom.push(`${100 - i * 4}% ${(100 - r() * 1.8).toFixed(2)}%`);
+  }
+  return `polygon(${[...top, ...bottom].join(',')})`;
+}
+
 export function constellationName(answer, hinted) {
   const name = answer[0] + answer.slice(1).toLowerCase();
   return `${name} ${hinted ? 'Minor' : 'Major'}`;
@@ -104,7 +138,7 @@ export function createSky(canvas) {
       ctx.fillStyle = `rgba(255,236,196,${0.7 * tw})`;
       ctx.beginPath(); ctx.arc(p.x, p.y, 1 + p.m, 0, 6.283); ctx.fill();
     }
-    ctx.font = 'italic 11px Newsreader, Georgia, serif';
+    ctx.font = 'italic 500 11px "Libre Franklin", system-ui, sans-serif';
     ctx.fillStyle = 'rgba(242,196,109,0.32)';
     ctx.fillText(c.name, c.x - c.s / 2, y0 + c.s / 2 + 14);
   }

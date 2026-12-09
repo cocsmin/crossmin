@@ -2,7 +2,7 @@
 // Crossmin: router and the front page.
 import { parsePuzzle } from './game.js';
 import { settings, saveSettings, stats, loadProgress, usedHints, fmtTime } from './store.js';
-import { createSky, starPoints, constellationName } from './sky.js';
+import { createSky, starPoints, constellationName, starChart } from './sky.js';
 import { icon, openSheet, longDate, applyTheme, esc, settingsHtml, settingsClick } from './ui.js';
 import { renderPlay } from './play.js';
 
@@ -10,11 +10,13 @@ const LAUNCH = '2026-12-01';
 const app = document.getElementById('app');
 const sky = createSky(document.getElementById('sky'));
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-// ?today=YYYY-MM-DD lets you preview another day's front page.
-const today = new URLSearchParams(location.search).get('today') ?? iso(new Date());
+const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+// ?today=YYYY-MM-DD previews another day's front page, on your own machine only (so nobody plays ahead online).
+const today = (local && new URLSearchParams(location.search).get('today')) || iso(new Date());
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
 let index = [];
+let collections = []; // [{ slug, title, blurb, puzzles: [{ id, n, title, w, mask }] }]
 let cleanup = null;
 const puzzles = new Map();
 
@@ -40,7 +42,73 @@ function status(entry) {
   return { cls: '', text: 'Not started', action: 'Play', p };
 }
 
-function renderHome() {
+const row = (e, i, name, sub) => {
+  const st = status(e);
+  return `<li style="--i:${i}"><a href="#/play/${e.id}">${thumb(e, st.p?.entries)}<span class="day">${esc(name)}<small>${esc(sub)}</small></span><span class="leader"></span><span class="status ${st.cls}">${st.text}</span></a></li>`;
+};
+const solvedIn = (c) => c.puzzles.filter((e) => loadProgress(e.id)?.solvedAt).length;
+
+function topbar(back) {
+  const night = document.documentElement.dataset.theme === 'night';
+  return `<nav class="topbar" aria-label="Quick settings">
+      ${back ? `<a class="icon-btn back" href="${back}" aria-label="Back">${icon('back')}</a>` : ''}
+      <button class="icon-btn" data-h="theme" aria-label="${night ? 'Switch to paper' : 'Switch to night'}">${icon(night ? 'sun' : 'moon')}</button>
+      <button class="icon-btn" data-h="settings" aria-label="Settings">${icon('sliders')}</button>
+    </nav>`;
+}
+
+const colophon = () => `<footer class="colophon">
+      <button data-h="about">About Crossmin</button>
+      <button data-h="install" ${installed() ? 'hidden' : ''}>Add to home screen</button>
+      <button data-h="settings">Settings</button>
+      <a href="https://github.com/cocsmin/crossmin">Source</a>
+      <p class="copyright">© 2026 Cosmin Secrier. All rights reserved.</p>
+    </footer>`;
+
+function bindChrome(root) {
+  root.addEventListener('click', (e) => {
+    const h = e.target.closest('[data-h]')?.dataset.h;
+    if (h === 'theme') {
+      settings.theme = document.documentElement.dataset.theme === 'night' ? 'paper' : 'night';
+      saveSettings();
+      applyTheme(e.target.closest('button'));
+    }
+    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device.</p>${settingsHtml()}`, (dlg) => dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)));
+    if (h === 'about') aboutSheet();
+    if (h === 'install') installSheet();
+  });
+}
+
+function collectionsHtml() {
+  if (!collections.length) return `<section class="empty-cols"><h2>Collections are coming</h2><p>Runs of puzzles on one subject, like video games, that you can play any time, as many as you like. Some will be bigger 9×9 grids. The first ones land here soon.</p></section>`;
+  return `<ol class="collections">${collections.map((c, i) => {
+    const done = solvedIn(c), total = c.puzzles.length, sizes = [...new Set(c.puzzles.map((e) => `${e.w}×${e.mask.length / e.w}`))].join(', ');
+    return `<li style="--i:${i}"><a href="#/c/${c.slug}"><span class="label">${total} ${total === 1 ? 'puzzle' : 'puzzles'} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
+  }).join('')}</ol>`;
+}
+
+function renderCollection(c) {
+  const done = solvedIn(c);
+  app.innerHTML = `
+  <div class="home">
+    ${topbar('#/collections')}
+    <header class="col-head">
+      <span class="label">Collection</span>
+      <h1>${esc(c.title)}</h1>
+      ${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}
+      <span class="progress" style="--p:${c.puzzles.length ? done / c.puzzles.length : 0}"><span></span></span>
+      <span class="label">${done} of ${c.puzzles.length} solved</span>
+    </header>
+    <ol class="archive">${c.puzzles.map((e, i) => {
+      const size = `${e.w}×${e.mask.length / e.w}`;
+      return row(e, i, e.title, e.title === `No. ${e.n}` ? size : `No. ${e.n} · ${size}`);
+    }).join('')}</ol>
+    ${colophon()}
+  </div>`;
+  bindChrome(app.querySelector('.home'));
+}
+
+function renderHome(tab = 'today') {
   const d = longDate(today);
   const daily = index.filter((e) => !e.theme && e.date <= today);
   const todays = daily.at(-1);
@@ -48,26 +116,23 @@ function renderHome() {
   const themed = index.filter((e) => e.theme && e.date <= today).reverse();
   const st = stats(index, today);
   const issue = Math.round((new Date(`${today}T12:00`) - new Date(`${LAUNCH}T12:00`)) / 864e5) + 1;
-  const night = document.documentElement.dataset.theme === 'night';
   const s = todays && status(todays);
   const isToday = todays?.date === today;
-
-  const row = (e, i) => {
-    const st = status(e), dd = longDate(e.date);
-    return `<li style="--i:${i}"><a href="#/play/${e.id}">${thumb(e, st.p?.entries)}<span class="day">${esc(e.theme ? e.title : dd.monthDay)}<small>${e.theme ? `Themed · ${dd.short}` : dd.weekday}</small></span><span class="leader"></span><span class="status ${st.cls}">${st.text}</span></a></li>`;
-  };
+  const dated = (e, i) => { const dd = longDate(e.date); return row(e, i, e.theme ? e.title : dd.monthDay, e.theme ? `Themed · ${dd.short}` : dd.weekday); };
 
   app.innerHTML = `
   <div class="home">
-    <nav class="topbar" aria-label="Quick settings">
-      <button class="icon-btn" data-h="theme" aria-label="${night ? 'Switch to paper' : 'Switch to night'}">${icon(night ? 'sun' : 'moon')}</button>
-      <button class="icon-btn" data-h="settings" aria-label="Settings">${icon('sliders')}</button>
-    </nav>
+    ${topbar()}
     <header class="masthead">
-      <div class="dateline"><span class="label">Vol. I · No. ${issue}</span><span class="label">${d.full}</span><span class="label">No ads</span></div>
+      <div class="dateline"><span class="label">Vol. I · No. ${issue}</span><span class="label"><span class="wide">${d.full}</span><span class="narrow">${d.short}</span></span><span class="label">No ads</span></div>
       <h1 class="nameplate">Cross<em>min</em></h1>
       <p class="motto">Every square fit to fill</p>
     </header>
+    <nav class="sections" aria-label="Sections">
+      <a href="#/" ${tab === 'today' ? 'aria-current="page"' : ''}>Today</a>
+      <a href="#/collections" ${tab === 'collections' ? 'aria-current="page"' : ''}>Collections</a>
+    </nav>
+    ${tab === 'collections' ? collectionsHtml() : `
     ${todays ? `
     <section class="lead" aria-labelledby="lead-title">
       <a class="lead-link" href="#/play/${todays.id}">
@@ -85,70 +150,103 @@ function renderHome() {
       <div><span class="label">Streak</span><b>${st.streak} ${st.streak === 1 ? 'day' : 'days'}</b></div>
       <div><span class="label">Best time</span><b>${st.best ? fmtTime(st.best) : '–'}</b></div>
     </section>
-    ${themed.length ? `<div class="section-head"><h2>Specials</h2><span class="label">Themed</span></div><ol class="archive">${themed.map(row).join('')}</ol>` : ''}
+    <section class="almanac" hidden aria-label="Your star charts"><div class="section-head"><h2>The almanac</h2><span class="label">Your star charts</span></div><ol class="almanac-list"></ol></section>
+    ${themed.length ? `<div class="section-head"><h2>Specials</h2><span class="label">Themed</span></div><ol class="archive">${themed.map(dated).join('')}</ol>` : ''}
     <div class="section-head"><h2>From the archive</h2><span class="label">${past.length} ${past.length === 1 ? 'puzzle' : 'puzzles'}</span></div>
-    ${past.length ? `<ol class="archive">${past.map(row).join('')}</ol>` : `<p class="empty-note">The archive starts tomorrow.</p>`}
-    <footer class="colophon">
-      <button data-h="about">About Crossmin</button>
-      <button data-h="settings">Settings</button>
-      <a href="https://github.com/cocsmin/crossmin">Source</a>
-      <p class="copyright">© 2026 Cosmin Secrier. All rights reserved.</p>
-    </footer>
+    ${past.length ? `<ol class="archive">${past.map(dated).join('')}</ol>` : `<p class="empty-note">The archive starts tomorrow.</p>`}`}
+    ${colophon()}
   </div>`;
 
-  app.querySelector('.home').addEventListener('click', (e) => {
-    const h = e.target.closest('[data-h]')?.dataset.h;
-    if (h === 'theme') {
-      settings.theme = document.documentElement.dataset.theme === 'night' ? 'paper' : 'night';
-      saveSettings();
-      applyTheme(e.target.closest('button'));
-    }
-    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device.</p>${settingsHtml()}`, (dlg) => dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)));
-    if (h === 'about') aboutSheet();
-  });
-  showConstellations(daily);
+  bindChrome(app.querySelector('.home'));
+  if (tab === 'today') showConstellations([...index.filter((e) => e.date <= today), ...collections.flatMap((c) => c.puzzles)]);
 }
 
-// Every solved puzzle hangs its constellation in the night sky.
-async function showConstellations(daily) {
-  const solved = daily.filter((e) => loadProgress(e.id)?.solvedAt);
-  const list = await Promise.all(solved.map(async (e) => {
+// Every solved puzzle hangs its constellation in the night sky, and in paper mode it's printed in the almanac.
+async function showConstellations(entries) {
+  const solved = entries.filter((e) => loadProgress(e.id)?.solvedAt);
+  const list = (await Promise.all(solved.map(async (e) => {
     const p = await getPuzzle(e.id).catch(() => null);
     if (!p) return null;
     const { featured, pts, edges } = starPoints(p);
-    return { id: e.id, pts, edges, n: p.w, name: constellationName(featured.answer, usedHints(loadProgress(e.id))) };
-  }));
-  sky.setSaved(list.filter(Boolean));
+    return { id: e.id, p, pts, edges, n: p.w, name: constellationName(featured.answer, usedHints(loadProgress(e.id))) };
+  }))).filter(Boolean);
+  sky.setSaved(list);
+  const almanac = app.querySelector('.almanac');
+  if (!almanac || !list.length) return;
+  almanac.querySelector('.almanac-list').innerHTML = list.reverse().map((c) => `<li><a href="#/play/${c.id}">${starChart(c.p)}<span>${esc(c.name)}</span><small>${esc(c.p.collection ? `${c.p.collection.title} ${c.p.collection.n}` : longDate(c.p.date).short)}</small></a></li>`).join('');
+  almanac.hidden = false;
 }
 
 function aboutSheet() {
   openSheet(`
     <h2>About Crossmin</h2>
     <div class="about">
-      <p>A tiny daily crossword for Cosmin and friends. No ads, no daily limits, and hints whenever you want them: a nudge, a letter, or the whole word.</p>
-      <p><b>How to play.</b> Tap a square to start. Tap it again, or tap the clue, to switch between across and down. The light bulb opens the hints.</p>
-      <p><b>Your sky.</b> In night mode, every puzzle you solve becomes a constellation named after its star answer: Major if you used no hints, Minor if you did.</p>
-      <p><b>On your phone.</b> Add Crossmin to your home screen (Share, then Add to Home Screen) and it opens like an app, even offline.</p>
+      <p>A tiny daily crossword for me and my friends. No ads, no daily limits, and hints whenever you want them: a nudge, a letter, or the whole word.</p>
+      <p><b>How to play.</b> Tap a square to start. Tap it again, or tap the clue, to switch between across and down. The light bulb opens the hints. When the grid is full, Check marks any wrong letters in red.</p>
+      <p><b>Your sky.</b> Every puzzle you solve becomes a constellation named after its star answer: Major if you used no hints, Minor if you did. At night it hangs in the sky. On paper it’s printed as a star chart in the almanac.</p>
+      <p><b>On your phone.</b> Crossmin can live on your home screen and open like an app, even offline. <button class="link" data-a="install">Show me how</button></p>
       <p><b>Copyright.</b> © 2026 Cosmin Secrier. All rights reserved. The code, puzzles, clues and artwork may not be copied or reused without permission. The <a href="https://github.com/cocsmin/crossmin">source</a> is public to read.</p>
-      <p><b>Credits.</b> Grids are built with <a href="https://www.spreadthewordlist.com/">Spread the Wordlist</a> by Brooke Husic and Enrique Henestroza Anguiano (CC BY-NC-SA 4.0), with word frequencies from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0). Neither list is included in the site. Type is Newsreader (© The Newsreader Project Authors) and Archivo (© The Archivo Project Authors), both under the SIL Open Font License 1.1. <a href="https://github.com/cocsmin/crossmin/blob/main/CREDITS.md">Full credits</a>.</p>
+      <p><b>Credits.</b> Grids are built with <a href="https://www.spreadthewordlist.com/">Spread the Wordlist</a> by Brooke Husic and Enrique Henestroza Anguiano (CC BY-NC-SA 4.0), with word frequencies from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0). Neither list is included in the site. Type is Newsreader (© The Newsreader Project Authors) for the nameplate and Libre Franklin (© The Libre Franklin Project Authors) for everything else, both under the SIL Open Font License 1.1. Sounds are made live in your browser, no recordings. <a href="https://github.com/cocsmin/crossmin/blob/main/CREDITS.md">Full credits</a>.</p>
       <p><b>Privacy.</b> Your progress is saved in this browser only. Nothing is tracked.</p>
-    </div>`);
+    </div>`, (dlg, close) => dlg.addEventListener('click', (e) => { if (e.target.closest('[data-a="install"]')) { close(); installSheet(); } }));
+}
+
+// Home-screen install. Chrome and Edge hand us a prompt; Safari needs steps, which differ by browser.
+let installPrompt = null;
+addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; });
+const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+
+function installSteps() {
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (installed()) return { text: 'You’re already playing from your home screen.' };
+  if (/FBAN|FBAV|Instagram|Snapchat|TikTok|LinkedInApp|Line\/|GSA\//.test(ua)) return { text: 'You opened Crossmin inside another app, which can’t add it to your home screen. Open the menu in this app and choose Open in browser (or copy the link into Safari or Chrome), then come back here.' };
+  if (ios && /CriOS|FxiOS|EdgiOS/.test(ua)) return { steps: ['Tap the Share button (the square with an arrow) in the address bar.', 'Scroll down and tap <b>Add to Home Screen</b>. If it isn’t there, tap <b>More</b> first.', 'Tap <b>Add</b>.'] };
+  if (ios) return { steps: ['Tap <b>•••</b> next to the address bar. On older iPhones, tap the Share button (the square with an arrow) at the bottom instead.', 'Tap <b>Share</b> if you see it, then scroll down and tap <b>Add to Home Screen</b>.', 'Leave <b>Open as Web App</b> on and tap <b>Add</b>.'], note: 'On iPhone the home-screen app keeps its own progress, separate from Safari.' };
+  if (/SamsungBrowser/.test(ua)) return { steps: ['Tap the menu (three lines) at the bottom.', 'Tap <b>Add page to</b>, then <b>Home screen</b>.'] };
+  if (/Android/.test(ua)) return { steps: ['Tap <b>⋮</b> at the top right of Chrome.', 'Tap <b>Add to Home screen</b> or <b>Install app</b>.', 'Tap <b>Install</b>.'] };
+  return { steps: ['In Chrome or Edge, click the install icon at the right end of the address bar.', 'In Safari on a Mac, choose <b>File › Add to Dock</b>.'] };
+}
+
+function installSheet() {
+  const { text, steps, note } = installSteps();
+  openSheet(`
+    <h2>Add Crossmin to your home screen</h2>
+    <p class="sub">It opens full screen like an app and works offline.</p>
+    ${installPrompt ? '<button class="btn" data-a="prompt">Install Crossmin</button>' : ''}
+    ${text ? `<p class="about">${text}</p>` : `<ol class="steps">${steps.map((s) => `<li><span>${s}</span></li>`).join('')}</ol>`}
+    ${note ? `<p class="note">${note}</p>` : ''}`, (dlg, close) => dlg.addEventListener('click', async (e) => {
+    if (!e.target.closest('[data-a="prompt"]') || !installPrompt) return;
+    installPrompt.prompt();
+    await installPrompt.userChoice.catch(() => {});
+    installPrompt = null;
+    close();
+  }));
 }
 
 async function route() {
-  const m = location.hash.match(/^#\/play\/([\w-]+)$/);
+  const hash = location.hash;
+  const m = hash.match(/^#\/play\/([\w-]+)$/);
+  const col = hash.match(/^#\/c\/([\w-]+)$/) && collections.find((c) => c.slug === hash.slice(4));
   const toPlay = !!m;
-  let puzzle = null;
+  let puzzle = null, nav = { back: '#/' };
   if (toPlay) {
+    // Dated puzzles stay locked until their day.
+    if (index.find((e) => e.id === m[1])?.date > today) return void (location.hash = '#/');
     puzzle = await getPuzzle(m[1]).catch(() => null);
     if (!puzzle) return void (location.hash = '#/');
+    const c = puzzle.collection && collections.find((x) => x.slug === puzzle.collection.slug);
+    if (c) nav = { back: `#/c/${c.slug}`, next: c.puzzles[c.puzzles.findIndex((e) => e.id === puzzle.id) + 1]?.id };
   }
+  if (hash.startsWith('#/c/') && !col) return void (location.hash = '#/collections');
   const render = () => {
     cleanup?.();
     cleanup = null;
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
-    if (toPlay) cleanup = renderPlay(app, puzzle);
-    else renderHome();
+    sky.setSaved([]); // constellations belong to the front page; renderHome puts them back
+    if (toPlay) cleanup = renderPlay(app, puzzle, nav);
+    else if (col) renderCollection(col);
+    else renderHome(hash === '#/collections' ? 'collections' : 'today');
     scrollTo(0, 0);
     onScroll();
   };
@@ -182,6 +280,7 @@ addEventListener('hashchange', route);
 (async () => {
   try {
     index = await (await fetch('puzzles/index.json', { cache: 'no-cache' })).json();
+    collections = await fetch('puzzles/collections.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
   } catch {
     app.innerHTML = '<p class="empty-note" style="padding:40px">Couldn’t load the puzzles. Check your connection and refresh.</p>';
     return;

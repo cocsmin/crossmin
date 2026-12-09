@@ -27,13 +27,14 @@ export function parsePuzzle(ipuz, id) {
       slots.push(slot);
     }
   }
-  return { id, w, h, sol, numbers, slots, cellSlots, title: ipuz.title, date: ipuz.date, theme: ipuz['com.crossmin:theme'], featured: ipuz['com.crossmin:featured'] };
+  return { id, w, h, sol, numbers, slots, cellSlots, title: ipuz.title, date: ipuz.date, theme: ipuz['com.crossmin:theme'], featured: ipuz['com.crossmin:featured'], collection: ipuz['com.crossmin:collection'] ?? null };
 }
 
 export class Game {
   constructor(puzzle, saved = {}) {
     this.p = puzzle;
     const n = puzzle.sol.length;
+    if (saved.entries?.length !== n) saved = {}; // progress saved for a different grid: start fresh
     this.entries = saved.entries ?? Array(n).fill('');
     this.revealed = saved.revealed ?? Array(n).fill(false);
     this.wrong = saved.wrong ?? Array(n).fill(false);

@@ -14,6 +14,7 @@ const PATHS = {
   swap: '<path d="M7 4v16M3.5 7.5L7 4l3.5 3.5M17 20V4M13.5 16.5L17 20l3.5-3.5"/>',
   moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+  star: '<path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>',
   sliders: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
 };
 export const icon = (name) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${PATHS[name]}</svg>`;
@@ -37,13 +38,16 @@ export function toast(msg) {
 
 // Bottom sheet built on <dialog>: focus trap, Escape and backdrop close come for free. Swipe down to dismiss.
 export function openSheet(html, bind) {
+  document.querySelectorAll('dialog.sheet[open]').forEach((d) => d.close()); // one sheet at a time
+  const opened = performance.now();
   const dlg = document.createElement('dialog');
   dlg.className = 'sheet';
   dlg.innerHTML = `<div class="sheet-body"><div class="sheet-grab" aria-hidden="true"></div>${html}</div>`;
   document.getElementById('sheet-root').append(dlg);
   const close = () => dlg.open && dlg.close();
   dlg.addEventListener('close', () => setTimeout(() => dlg.remove(), 400));
-  dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  // Backdrop tap closes, but not the second half of a double tap that opened it.
+  dlg.addEventListener('click', (e) => { if (e.target === dlg && performance.now() - opened > 400) close(); });
   let y0 = null;
   dlg.addEventListener('pointerdown', (e) => {
     if (dlg.scrollTop === 0 && e.clientY - dlg.getBoundingClientRect().top < 44) y0 = e.clientY;
@@ -91,6 +95,7 @@ const TOGGLES = [
   ['autocheck', 'Autocheck', 'Mark wrong letters as you type'],
   ['skipFilled', 'Skip filled squares', 'Jump over letters you already have'],
   ['timer', 'Show timer', 'It keeps counting either way'],
+  ['sound', 'Sounds', 'Soft clicks and chimes, made in the browser'],
   ['haptics', 'Haptics', 'A tiny buzz on key presses, where the phone allows'],
 ];
 

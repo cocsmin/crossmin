@@ -73,3 +73,18 @@ test('check marks only wrong letters; state survives a save', () => {
   assert.equal(again.entries[at(0, 3)], 'A');
   assert.equal(again.wrong[at(0, 3)], true);
 });
+
+test('progress saved for a different grid is ignored, not crashed on', () => {
+  const g = new Game(p, { entries: ['A', 'B'], elapsed: 5000 });
+  assert.equal(g.entries.length, 25);
+  assert.equal(g.elapsed, 0);
+});
+
+test('every puzzle has a frozen star answer and at least three notes', () => {
+  const dir = new URL('../puzzles/', import.meta.url);
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.ipuz'))) {
+    const q = parsePuzzle(JSON.parse(fs.readFileSync(new URL(f, dir))), f);
+    assert.ok(q.slots.some((s) => s.answer === q.featured), `${f} featured answer`);
+    assert.ok(q.slots.filter((s) => s.about).length >= 3, `${f} notes`);
+  }
+});

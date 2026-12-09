@@ -2,26 +2,31 @@
 // The puzzle screen: grid, clue bar, keyboard, hints, timer, and the solve moment.
 import { Game } from './game.js';
 import { settings, loadProgress, saveProgress, usedHints, fmtTime } from './store.js';
-import { celebrate, constellationName, starPoints } from './sky.js';
+import { celebrate, constellationName, starPoints, starChart, tornEdge, rng } from './sky.js';
 import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick } from './ui.js';
+import { sound } from './sound.js';
 
 const ROWS = ['QWERTYUIOP', ' ASDFGHJKL ', '⇄ZXCVBNM⌫'];
 
-export function renderPlay(app, puzzle) {
+export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   const game = new Game(puzzle, loadProgress(puzzle.id) ?? {});
   game.skipFilled = settings.skipFilled;
   // Resume at the first clue that still has an empty square.
   const resume = puzzle.slots.find((s) => s.cells.some((i) => !game.entries[i]));
   if (resume && game.entries.some(Boolean)) game.selectSlot(resume.index, true);
   const wasSolved = game.solved;
-  const d = longDate(puzzle.date);
+  // Collection puzzles have no date: they're named after their series instead.
+  const col = puzzle.collection, d = puzzle.date ? longDate(puzzle.date) : null;
+  const label = col ? col.title : puzzle.theme ? 'Themed puzzle' : d.weekday;
+  const title = col || puzzle.theme ? puzzle.title : `${d.monthDay} Mini`;
+  const tag = col ? `${col.title} No. ${col.n}` : d.short; // on the stamp, the clipping and the share text
 
   app.innerHTML = `
   <section class="play">
     <header class="play-head">
-      <a class="icon-btn" href="#/" aria-label="Back to the front page">${icon('back')}</a>
-      <div class="title"><span class="label">${puzzle.theme ? 'Themed puzzle' : d.weekday}</span><strong>${esc(puzzle.theme ? puzzle.title : `${d.monthDay} Mini`)}</strong></div>
-      <span class="timer" role="timer" aria-label="Time spent"></span>
+      <a class="icon-btn" href="${nav.back}" aria-label="Back">${icon('back')}</a>
+      <div class="title"><span class="label">${esc(label)}<span class="timer" role="timer" aria-label="Time spent"></span></span><strong>${esc(title)}</strong></div>
+      <button class="check-btn" data-act="check" aria-label="Check the puzzle for wrong letters">${icon('check')}<span>Check</span></button>
       <button class="icon-btn" data-act="menu" aria-label="Puzzle options">${icon('more')}</button>
     </header>
     <div class="board-wrap"><div class="grid" role="grid" aria-label="Crossword grid, ${puzzle.w} by ${puzzle.h}" style="--w:${puzzle.w};--h:${puzzle.h}"></div></div>
@@ -37,7 +42,7 @@ export function renderPlay(app, puzzle) {
   </section>`;
 
   const $ = (s) => app.querySelector(s);
-  const gridEl = $('.grid'), timerEl = $('.timer'), clueEl = $('.cb-text'), listsEl = $('.lists'), announce = $('#announce');
+  const gridEl = $('.grid'), timerEl = $('.timer'), clueEl = $('.cb-text'), listsEl = $('.lists'), announce = $('#announce'), checkBtn = $('.check-btn');
   const cells = puzzle.sol.map((s, i) => {
     const el = document.createElement('div');
     el.className = s === null ? 'cell block' : 'cell';
@@ -85,8 +90,17 @@ export function renderPlay(app, puzzle) {
       listsEl.querySelector(`[data-slot="${slot.index}"]`)?.scrollIntoView({ block: 'nearest' });
     }
     save();
+    // A full grid that isn't right doesn't nag: the Check button lights up instead.
+    // Once solved, the Check button becomes Results, which reopens the solved sheet and its notes.
+    const mode = game.solved ? 'results' : 'check';
+    if (checkBtn.dataset.act !== mode) {
+      checkBtn.dataset.act = mode;
+      checkBtn.innerHTML = game.solved ? `${icon('star')}<span>Results</span>` : `${icon('check')}<span>Check</span>`;
+      checkBtn.ariaLabel = game.solved ? 'Show your results and the notes' : 'Check the puzzle for wrong letters';
+    }
+    checkBtn.classList.toggle('ready', game.full && !game.solved);
+    if (game.full && !wasFull && !game.solved) announce.textContent = 'Grid full. Use Check to see which letters are wrong.';
     if (game.solved && !solvedShown) onSolved();
-    else if (game.full && !wasFull && !game.solved) toast('Not quite. Some squares are off.');
     wasFull = game.full;
   }
 
@@ -108,9 +122,10 @@ export function renderPlay(app, puzzle) {
 
   function act(fn) { fn(); paint(); }
   const input = (key) => {
-    if (key === '⌫') act(() => game.backspace());
+    if (game.solved) return;
+    if (key === '⌫') { sound('del'); act(() => game.backspace()); }
     else if (key === '⇄') act(() => game.toggleDir());
-    else if (/^[A-Z]$/.test(key)) act(() => game.type(key));
+    else if (/^[A-Z]$/.test(key)) { sound('key'); act(() => game.type(key)); }
   };
 
   gridEl.addEventListener('pointerdown', (e) => {
@@ -146,6 +161,8 @@ export function renderPlay(app, puzzle) {
     if (a === 'flip') act(() => game.toggleDir());
     if (a === 'hint') hintSheet();
     if (a === 'menu') menuSheet();
+    if (a === 'check') checkPuzzle();
+    if (a === 'results') solvedSheet();
   });
 
   const onKey = (e) => {
@@ -180,7 +197,11 @@ export function renderPlay(app, puzzle) {
         if (!h) return;
         close();
         act(() => ({ nudge: () => game.nudge(), letter: () => game.revealLetter(), word: () => game.revealWord(), check: () => game.check('word') })[h]());
-        if (h === 'check') toast(game.slot.cells.some((i) => game.wrong[i]) ? 'Marked the wrong letters.' : 'Everything there is right.');
+        if (h === 'check') {
+          const bad = game.slot.cells.some((i) => game.wrong[i]);
+          sound(bad ? 'wrong' : 'ok');
+          toast(bad ? 'Marked the wrong letters.' : 'Everything there is right.');
+        } else if (!game.solved) sound('hint');
       });
     });
   }
@@ -204,50 +225,79 @@ export function renderPlay(app, puzzle) {
         const [what, scope] = m.split(':');
         close();
         act(() => game[what](scope));
-        if (what === 'check') toast(game.scopeCells(scope).some((i) => game.wrong[i]) ? 'Marked the wrong letters.' : 'No mistakes there.');
+        if (what === 'check') {
+          const bad = game.scopeCells(scope).some((i) => game.wrong[i]);
+          sound(bad ? 'wrong' : 'ok');
+          toast(bad ? 'Marked the wrong letters.' : 'No mistakes there.');
+        }
       });
     });
   }
 
+  // The Check button: marks every wrong letter in red, says how many.
+  function checkPuzzle() {
+    if (game.solved) return;
+    const filled = game.scopeCells('puzzle').filter((i) => game.entries[i]);
+    if (!filled.length) return toast('Fill in a few squares first.');
+    act(() => game.check('puzzle'));
+    const bad = filled.filter((i) => game.wrong[i]).length;
+    sound(bad ? 'wrong' : 'ok');
+    toast(bad ? `${bad} ${bad === 1 ? 'letter is' : 'letters are'} wrong. Marked in red.` : 'No mistakes so far.');
+  }
+
   let solvedShown = wasSolved;
-  const stamp = (still) => gridEl.insertAdjacentHTML('beforeend', `<div class="stamp${still ? ' still' : ''}" aria-hidden="true">Solved<small>${d.short}</small></div>`);
+  const stamp = (still) => gridEl.insertAdjacentHTML('beforeend', `<div class="stamp${still ? ' still' : ''}" aria-hidden="true">Solved<small>${esc(tag)}</small></div>`);
   function onSolved() {
     solvedShown = true;
     save();
     showTime();
-    const hinted = usedHints(game.toJSON());
-    const name = constellationName(starPoints(puzzle).featured.answer, hinted);
     const night = document.documentElement.dataset.theme === 'night';
-    if (night) celebrate(gridEl, puzzle, name);
+    if (night) celebrate(gridEl, puzzle, constellationName(starPoints(puzzle).featured.answer, usedHints(game.toJSON())));
     else {
       stamp(false);
       gridEl.classList.add('thud');
     }
     buzz();
-    setTimeout(() => solvedSheet(name, hinted), night ? 2600 : 1300);
+    sound('solve');
+    setTimeout(solvedSheet, night ? 2600 : 1300);
   }
 
-  function solvedSheet(name, hinted) {
+  function solvedSheet() {
+    if (document.querySelector('dialog.sheet[open]')) return;
+    const hinted = usedHints(game.toJSON());
+    const name = constellationName(starPoints(puzzle).featured.answer, hinted);
     const h = game.hints;
     const parts = [h.nudges && `${h.nudges} nudge${h.nudges > 1 ? 's' : ''}`, h.letters && `${h.letters} letter${h.letters > 1 ? 's' : ''}`, h.words && `${h.words} word${h.words > 1 ? 's' : ''}`].filter(Boolean);
     const hintText = parts.length ? `with ${parts.join(', ')}` : hinted ? 'with some reveals' : 'no hints';
     const notes = puzzle.slots.filter((s) => s.about);
-    openSheet(`
+    const night = document.documentElement.dataset.theme === 'night';
+    // Paper gets a newspaper clipping with the constellation printed as a star chart; night has it in the sky.
+    const word = name.split(' ')[0], t = fmtTime(game.elapsed);
+    const headlines = [`${word} cracked in ${t}`, `${word} falls in ${t}`, `Grid solved in ${t}`, `${t}, and ${word} is found`];
+    const head = night ? `
       <div class="solved-head">
         <p class="big">Solved.</p>
-        <p class="time">${fmtTime(game.elapsed)} · ${hintText}</p>
+        <p class="time">${t} · ${hintText}</p>
         <p class="const">✦ You found ${esc(name)}</p>
-      </div>
+      </div>` : `
+      <div class="clip-wrap"><figure class="clipping" style="--torn:${tornEdge(puzzle.id)}">
+        <span class="label">The Almanac · ${esc(tag)}</span>
+        <h3>${esc(headlines[Math.floor(rng(puzzle.id)() * headlines.length)])}</h3>
+        <p class="dek">${hintText === 'no hints' ? 'A clean solve, no hints.' : `Solved ${hintText}.`} A new star chart goes in the almanac.</p>
+        ${starChart(puzzle)}
+        <figcaption>${esc(name)}, charted from your grid</figcaption>
+      </figure></div>`;
+    openSheet(`${head}
       <div class="solved-actions">
         <button class="btn" data-s="share">${icon('share')} Share</button>
-        <a class="btn ghost" href="#/" data-s="home">Front page</a>
+        <a class="btn ghost" href="${nav.next ? `#/play/${nav.next}` : nav.back}" data-s="home">${nav.next ? 'Next puzzle' : col ? 'Back to the collection' : 'Front page'}</a>
       </div>
       ${notes.length ? `<div class="notes"><span class="label">Notes from this grid</span>${notes.map((s) => `<p><b>${s.answer}</b>&ensp;${esc(s.about)}</p>`).join('')}</div>` : ''}`, (dlg, close) => {
       dlg.addEventListener('click', async (e) => {
         const a = e.target.closest('[data-s]')?.dataset.s;
         if (a === 'home') close();
         if (a !== 'share') return;
-        const text = `Crossmin, ${d.short}\n✦ Solved in ${fmtTime(game.elapsed)}, ${hintText}\n${name}`;
+        const text = `Crossmin, ${tag}\n✦ Solved in ${fmtTime(game.elapsed)}, ${hintText}\n${name}`;
         const url = location.href.split('#')[0];
         try {
           if (navigator.share) await navigator.share({ text, url });

@@ -74,6 +74,41 @@ export const PATTERNS = [
   ['....#', '....#', '.....', '#....', '#....'],
 ];
 
+// Every run of open squares is at least 3 long (so every square is checked both ways) and all open squares connect.
+export function validPattern(rows) {
+  const h = rows.length, w = rows[0].length;
+  const cols = Array.from({ length: w }, (_, c) => rows.map((r) => r[c]).join(''));
+  if ([...rows, ...cols].some((line) => line.split('#').some((run) => run.length === 1 || run.length === 2))) return false;
+  const open = rows.join('').split('').flatMap((ch, i) => (ch === '#' ? [] : [i]));
+  const seen = new Set([open[0]]), stack = [open[0]];
+  while (stack.length) {
+    const i = stack.pop(), r = Math.floor(i / w), c = i % w;
+    for (const [rr, cc] of [[r - 1, c], [r + 1, c], [r, c - 1], [r, c + 1]]) {
+      const j = rr * w + cc;
+      if (rr >= 0 && cc >= 0 && rr < h && cc < w && rows[rr][cc] !== '#' && !seen.has(j)) { seen.add(j); stack.push(j); }
+    }
+  }
+  return seen.size === open.length;
+}
+
+// A rotationally symmetric block layout of any size. 5x5 picks from the hand-made PATTERNS.
+export function makePattern(size, rng) {
+  if (size === 5) return PATTERNS[Math.floor(rng() * PATTERNS.length)];
+  for (let tries = 0; tries < 200000; tries++) {
+    const g = Array.from({ length: size }, () => Array(size).fill('.'));
+    const target = Math.round(size * size * (0.15 + rng() * 0.07));
+    for (let blocks = 0, guard = 0; blocks < target && guard < 500; guard++) {
+      const r = Math.floor(rng() * size), c = Math.floor(rng() * size);
+      if (g[r][c] === '#') continue;
+      g[r][c] = g[size - 1 - r][size - 1 - c] = '#';
+      blocks += r * 2 === size - 1 && c * 2 === size - 1 ? 1 : 2;
+    }
+    const rows = g.map((r) => r.join(''));
+    if (validPattern(rows)) return rows;
+  }
+  throw new Error(`No valid ${size}x${size} layout found`);
+}
+
 export function slotsOf(rows) {
   const h = rows.length, w = rows[0].length, slots = [];
   for (const dir of ['across', 'down']) {

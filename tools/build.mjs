@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { readClues } from './clues.mjs';
 import { slotsOf } from './generate.mjs';
+import { parsePuzzle } from '../js/game.js';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const DRAFTS = path.join(ROOT, 'tools/drafts');
@@ -50,31 +51,71 @@ export function toIpuz(draft, bank) {
     clues,
   };
   if (draft.theme) puzzle['com.crossmin:theme'] = draft.theme;
-  if (draft.featured) puzzle['com.crossmin:featured'] = draft.featured; // answer the solve constellation is named after
   return { puzzle, missing };
 }
 
+// The answer each constellation is named after. Frozen into the source file on first build, so adding notes later never renames one.
+function featuredOf(draft, puzzle, id) {
+  if (draft.featured) return draft.featured;
+  const slots = parsePuzzle(puzzle, id).slots;
+  return [...slots].sort((a, b) => (b.about ? 1 : 0) - (a.about ? 1 : 0) || b.cells.length - a.cells.length)[0].answer;
+}
+
+const save = (file, data) => fs.writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
+// mask: block layout only (no letters), so lists can draw thumbnails without loading every puzzle.
+const maskOf = (rows) => rows.join('').replace(/[A-Z]/g, '.');
+
 function main() {
   const bank = readClues();
-  const drafts = [DRAFTS, THEMED]
-    .filter((d) => fs.existsSync(d))
-    .flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(d, f)))));
-  fs.mkdirSync(OUT, { recursive: true });
-  const index = [];
   const missing = new Set();
-  for (const draft of drafts.sort((a, b) => a.date.localeCompare(b.date) || (a.theme ? 1 : -1))) {
+  // Builds one puzzle file. Returns the ipuz, or null when clues are missing.
+  const emit = (draft, id, extra = {}) => {
     const { puzzle, missing: m } = toIpuz(draft, bank);
     m.forEach((w) => missing.add(w));
-    if (m.length) continue;
-    const id = draft.theme ? `${draft.date}-${draft.slug}` : draft.date;
+    if (m.length) return null;
     // Self-check: every numbered slot got exactly one clue.
     assert.equal(puzzle.clues.Across.length + puzzle.clues.Down.length, slotsOf(draft.rows).length);
+    draft.featured = featuredOf(draft, puzzle, id);
+    Object.assign(puzzle, { 'com.crossmin:featured': draft.featured }, extra);
     fs.writeFileSync(path.join(OUT, `${id}.ipuz`), JSON.stringify(puzzle) + '\n');
-    // mask: block layout only (no letters), so the front page can draw thumbnails without loading every puzzle.
-    index.push({ id, date: draft.date, title: puzzle.title, w: puzzle.dimensions.width, mask: draft.rows.join('').replace(/[A-Z]/g, '.'), ...(draft.theme && { theme: draft.theme }) });
+    return puzzle;
+  };
+  fs.mkdirSync(OUT, { recursive: true });
+
+  // Dailies and dated themed specials: puzzles/index.json.
+  const drafts = [DRAFTS, THEMED]
+    .filter((d) => fs.existsSync(d))
+    .flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => ({ file: path.join(d, f), data: JSON.parse(fs.readFileSync(path.join(d, f))) })));
+  const index = [];
+  for (const { file, data: draft } of drafts.sort((a, b) => a.data.date.localeCompare(b.data.date) || (a.data.theme ? 1 : -1))) {
+    const id = draft.theme ? `${draft.date}-${draft.slug}` : draft.date;
+    const had = draft.featured;
+    const puzzle = emit(draft, id);
+    if (!puzzle) continue;
+    if (!had) save(file, draft);
+    index.push({ id, date: draft.date, title: puzzle.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows), ...(draft.theme && { theme: draft.theme }) });
   }
-  fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index, null, 1) + '\n');
-  console.log(`Built ${index.length} puzzles.`);
+  save(path.join(OUT, 'index.json'), index);
+
+  // Collections: undated series, any grid size. data/collections/<slug>.json -> puzzles/<slug>-<n>.ipuz + puzzles/collections.json.
+  const collections = [];
+  const colDir = path.join(ROOT, 'data/collections');
+  for (const f of fs.existsSync(colDir) ? fs.readdirSync(colDir).filter((f) => f.endsWith('.json')).sort() : []) {
+    const file = path.join(colDir, f), col = JSON.parse(fs.readFileSync(file));
+    const before = JSON.stringify(col);
+    const puzzles = [];
+    col.puzzles.forEach((draft, k) => {
+      const n = k + 1, id = `${col.slug}-${n}`;
+      draft.title ??= `No. ${n}`;
+      const puzzle = emit(draft, id, { 'com.crossmin:collection': { slug: col.slug, title: col.title, n } });
+      if (puzzle) puzzles.push({ id, n, title: draft.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows) });
+    });
+    if (JSON.stringify(col) !== before) save(file, col);
+    if (puzzles.length) collections.push({ slug: col.slug, title: col.title, blurb: col.blurb ?? '', puzzles });
+  }
+  save(path.join(OUT, 'collections.json'), collections);
+
+  console.log(`Built ${index.length} dated puzzles and ${collections.reduce((n, c) => n + c.puzzles.length, 0)} collection puzzles.`);
   if (missing.size) {
     console.error(`Missing clues for ${missing.size} answers:\n${[...missing].sort().join('\n')}`);
     process.exit(1);
