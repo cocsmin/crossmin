@@ -262,7 +262,8 @@ h1, h2, h3, p { margin: 0; }
   touch-action: manipulation; user-select: none; -webkit-user-select: none;
   box-shadow: var(--shadow);
 }
-[data-theme='night'] .grid { border-color: var(--rule); border-width: 1.5px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), var(--shadow); }
+/* Same border width in both themes, so switching theme never nudges the squares. */
+[data-theme='night'] .grid { border-color: var(--rule); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), var(--shadow); }
 .cell {
   position: relative; overflow: hidden; display: grid; place-items: center;
   background: var(--cell); box-shadow: 0 0 0 0.5px var(--line);

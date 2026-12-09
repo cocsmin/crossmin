@@ -1,21 +1,39 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Sound effects, synthesized live with the Web Audio API: no recordings, nothing to license.
-// Paper sounds like a pencil and a rubber stamp; night sounds like glass and little bells.
+// Paper sounds like a pencil and a rubber stamp; night types with soft, low taps and celebrates with little bells.
 import { settings } from './store.js';
 
-let ctx = null;
+let ctx = null, stale = false, resumedAt = 0;
 const noiseBufs = new Map();
+
+// iPhone: after the screen locks, the old audio can stay silent for good, even while it claims to be running.
+// So once the page has been hidden (or the audio was interrupted, or a wake-up didn't take), the next tap starts fresh audio.
+document.addEventListener('visibilitychange', () => { if (document.hidden) stale = true; });
+addEventListener('pagehide', () => { stale = true; });
 
 function audio() {
   if (!settings.sound) return null;
+  const stuck = ctx && ctx.state !== 'running' && resumedAt && performance.now() - resumedAt > 1000;
+  if (ctx && (stale || stuck || ctx.state === 'interrupted' || ctx.state === 'closed')) {
+    ctx.close().catch(() => {});
+    ctx = null;
+    noiseBufs.clear();
+  }
+  stale = false;
   if (!ctx) {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
     // iPhone: an ambient session follows the silent switch and doesn't stop your music.
     try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch {}
-    ctx = new AC();
+    const c = new AC();
+    c.onstatechange = () => { if (c.state === 'interrupted') stale = true; else if (c.state === 'running') resumedAt = 0; };
+    ctx = c;
+    resumedAt = 0;
   }
-  if (ctx.state !== 'running') ctx.resume().catch(() => {}); // suspended, or 'interrupted' on iPhone after a call
+  if (ctx.state !== 'running') {
+    if (!resumedAt) resumedAt = performance.now();
+    ctx.resume().catch(() => {});
+  }
   return ctx;
 }
 // Phones only let audio start inside a real tap (pointerup or touchend, not pointerdown), so wake it up there.
@@ -54,12 +72,16 @@ const night = () => document.documentElement.dataset.theme === 'night';
 const NOTE = (n) => 440 * 2 ** ((n - 69) / 12); // MIDI note number to Hz
 
 const SOUNDS = {
-  key: (c) => night()
-    ? tone(c, { f: 2100 + Math.random() * 300, f2: 1800, dur: 0.05, vol: 0.022 })
-    : noise(c, { freq: 2800 + Math.random() * 900, dur: 0.022, vol: 0.09 }),
-  del: (c) => night()
-    ? tone(c, { f: 900, f2: 650, dur: 0.06, vol: 0.022 })
-    : noise(c, { freq: 1500, dur: 0.04, vol: 0.08, q: 0.6 }),
+  // Night keys: a soft, low tap (a felt-tipped tock), well below the shrill range the ear is most sensitive to.
+  key: (c) => {
+    if (!night()) return noise(c, { freq: 2800 + Math.random() * 900, dur: 0.022, vol: 0.09 });
+    tone(c, { f: 600 + Math.random() * 50, f2: 470, dur: 0.065, vol: 0.035, attack: 0.003 });
+    noise(c, { freq: 900, dur: 0.014, vol: 0.02, type: 'lowpass', q: 0.7 });
+  },
+  del: (c) => {
+    if (!night()) return noise(c, { freq: 1500, dur: 0.04, vol: 0.08, q: 0.6 });
+    tone(c, { f: 430, f2: 310, dur: 0.075, vol: 0.035, attack: 0.003 });
+  },
   hint: (c) => [76, 80, 83].forEach((n, i) => tone(c, { f: NOTE(n), at: i * 0.06, dur: 0.35, vol: 0.035 })),
   ok: (c) => [79, 86].forEach((n, i) => tone(c, { f: NOTE(n), at: i * 0.08, dur: 0.3, vol: 0.04 })),
   wrong: (c) => [62, 57].forEach((n, i) => tone(c, { f: NOTE(n), at: i * 0.11, dur: 0.22, type: 'triangle', vol: 0.06 })),
