@@ -180,12 +180,13 @@ async function showConstellations(entries) {
     const p = await getPuzzle(e.id).catch(() => null);
     if (!p) return null;
     const { featured, pts, edges } = starPoints(p);
-    return { id: e.id, p, pts, edges, n: p.w, name: constellationName(featured.answer, usedHints(loadProgress(e.id))) };
-  }))).filter(Boolean);
+    const prog = loadProgress(e.id);
+    return { id: e.id, p, pts, edges, n: p.w, at: prog.solvedAt, name: constellationName(featured.answer, usedHints(prog)) };
+  }))).filter(Boolean).sort((a, b) => b.at - a.at); // most recently solved first
   if (!almanac?.isConnected) return; // the player left the front page while the puzzles loaded
   sky.setSaved(list);
   if (!list.length) return;
-  almanac.querySelector('.almanac-list').innerHTML = list.reverse().map((c) => `<li><a href="#/play/${c.id}">${starChart(c.p)}<span>${esc(c.name)}</span><small>${esc(c.p.collection ? `${c.p.collection.title} ${c.p.collection.n}` : longDate(c.p.date).short)}</small></a></li>`).join('');
+  almanac.querySelector('.almanac-list').innerHTML = list.map((c) => `<li><a href="#/play/${c.id}">${starChart(c.p)}<span>${esc(c.name)}</span><small>${esc(c.p.collection ? `${c.p.collection.title} ${c.p.collection.n}` : longDate(c.p.date).short)}</small></a></li>`).join('');
   almanac.hidden = false;
 }
 
@@ -195,7 +196,7 @@ function aboutSheet() {
     <div class="about">
       <p>A tiny daily crossword for me and my friends. No ads, no daily limits, and hints whenever you want them: a nudge, a letter, or the whole word.</p>
       <p><b>How to play.</b> Tap a square to start. Tap it again, or tap the clue, to switch between across and down. The light bulb opens the hints. When the grid is full, Check marks any wrong letters in red.</p>
-      <p><b>Your sky.</b> Every puzzle you solve becomes a constellation named after its star answer: Major if you used no hints, Minor if you did. At night it hangs in the sky. On paper it’s printed as a star chart in the almanac.</p>
+      <p><b>Your sky.</b> Every puzzle you solve becomes a constellation named after its star answer: Major if you used no hints, Minor if you did. Your latest few hang in the night sky, and every one is kept as a star chart in the almanac on the front page.</p>
       <p><b>On your phone.</b> Crossmin can live on your home screen and open like an app, even offline. <button class="link" data-a="install">Show me how</button></p>
       <p><b>Copyright.</b> © 2026 Cosmin Secrier. All rights reserved. The code, puzzles, clues and artwork may not be copied or reused without permission. The <a href="https://github.com/cocsmin/crossmin">source</a> is public to read.</p>
       <p><b>Credits.</b> Grids are built with <a href="https://www.spreadthewordlist.com/">Spread the Wordlist</a> by Brooke Husic and Enrique Henestroza Anguiano (CC BY-NC-SA 4.0), with word frequencies from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0). Neither list is included in the site. Type is Newsreader (© The Newsreader Project Authors) for the nameplate and Libre Franklin (© The Libre Franklin Project Authors) for everything else, both under the SIL Open Font License 1.1. Sounds are made live in your browser, no recordings. <a href="https://github.com/cocsmin/crossmin/blob/main/CREDITS.md">Full credits</a>.</p>

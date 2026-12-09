@@ -81,7 +81,7 @@ export function constellationName(answer, hinted) {
 export function createSky(canvas) {
   const ctx = canvas.getContext('2d');
   let w = 0, h = 0, dpr = 1, stars = [], shooting = null, nextShoot = 0, raf = 0, running = false;
-  let scroll = 0, saved = []; // saved: [{pts, edges, x, y, s}] constellations drawn into the sky
+  let scroll = 0, saved = [], solvedList = []; // saved: [{pts, edges, x, y, s}] constellations drawn into the sky
 
   function resize() {
     dpr = Math.min(devicePixelRatio || 1, 2);
@@ -94,7 +94,32 @@ export function createSky(canvas) {
       tw: 0.4 + r() * 1.6, ph: r() * 6.28, depth: 0.05 + r() * 0.25,
       hue: r() < 0.12 ? '255,214,170' : r() < 0.2 ? '190,210,255' : '245,240,228',
     }));
+    place();
     draw(performance.now());
+  }
+
+  // Patches of sky for constellations, one each so they never overlap, kept clear of the text where there's room.
+  function skySlots() {
+    const cell = 150, out = [];
+    const fill = (x0, x1, y0, y1) => {
+      const cols = Math.floor((x1 - x0) / cell), rows = Math.floor((y1 - y0) / cell);
+      for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) out.push({ x: x0 + ((c + 0.5) * (x1 - x0)) / cols, y: y0 + (r + 0.5) * cell });
+    };
+    const side = (w - 720) / 2; // room beside the 680px front page
+    if (side - 8 >= cell) { fill(8, side, 110, h - 20); fill(w - side, w - 8, 110, h - 20); }
+    else fill(8, w - 8, h * 0.42, h); // phones and small windows: below the masthead
+    out.sort((a, b) => a.y - b.y || a.x - b.x);
+    return out.slice(0, side - 8 >= cell ? 12 : 6);
+  }
+
+  // Your most recently solved constellations hang in the sky; the almanac keeps every one.
+  function place() {
+    const slots = skySlots();
+    saved = solvedList.slice(0, slots.length).map(({ id, pts, edges, name, n }, i) => {
+      const r = rng(id), { x, y } = slots[i];
+      const s = 70 + r() * 40; // up to 110px, leaving room for the name underneath
+      return { pts, edges, name, n, s, x: x + (r() - 0.5) * 16, y: y - 10 + (r() - 0.5) * 12 };
+    });
   }
 
   function draw(t) {
@@ -152,17 +177,10 @@ export function createSky(canvas) {
     start() { if (!running && !document.hidden) { running = !reduce.matches; raf = requestAnimationFrame(loop); } },
     stop() { running = false; cancelAnimationFrame(raf); },
     setScroll(v) { scroll = v; if (!running) draw(performance.now()); },
-    // Place solved constellations around the sky, away from the centre column of text.
+    // list: solved constellations, most recent first.
     setSaved(list) {
-      saved = list.map(({ id, pts, edges, name, n }) => {
-        const r = rng(id);
-        const s = 70 + r() * 50;
-        const left = r() < 0.5;
-        const margin = Math.max(0, w * 0.18 - s / 2);
-        // Phones have no side margins, so keep them below the masthead instead.
-        const y = w < 700 ? h * (0.45 + r() * 0.5) : 120 + r() * (h * 0.85 - 120);
-        return { pts, edges, name, n, s, x: left ? s / 2 + 12 + r() * margin : w - s / 2 - 12 - r() * margin, y };
-      });
+      solvedList = list;
+      place();
       if (!running) draw(performance.now());
     },
   };

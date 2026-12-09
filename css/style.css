@@ -480,8 +480,7 @@ button.link { color: inherit; text-decoration: underline; text-decoration-thickn
 .chart .lines { stroke: currentColor; stroke-width: 0.7; }
 .chart .stars { fill: currentColor; stroke: var(--chart-bg); stroke-width: 1.1; paint-order: stroke; }
 
-/* The almanac: every solved constellation as a small printed chart. Paper only; night has the real sky. */
-[data-theme='night'] .almanac { display: none; }
+/* The almanac: every solved constellation as a small star chart, newest first (the night sky only shows the latest few). */
 .almanac-list { list-style: none; margin: 0 calc(var(--gutter) * -1); padding: 6px var(--gutter) 10px; display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .almanac-list li { flex: none; scroll-snap-align: start; animation: rise 500ms var(--ease) both; }
 .almanac-list a { display: grid; justify-items: center; gap: 2px; width: 92px; text-decoration: none; text-align: center; }
