@@ -66,5 +66,55 @@
     "style": "freeform"
    }
   ]
+ },
+ {
+  "slug": "horror-movies",
+  "category": "Movies & TV",
+  "title": "A Nightmare on Grid Street",
+  "subtitle": "Horror movie crosswords",
+  "blurb": "Criss-cross puzzles for anyone who has watched through their fingers. Every answer comes from horror films: killers and final girls, ghosts and monsters, haunted places and the people who made them.",
+  "notice": "Unofficial fan puzzles. Film titles and characters belong to their studios and rights holders. Crossmin is not affiliated with or endorsed by any of them.",
+  "puzzles": [
+   {
+    "id": "horror-movies-1",
+    "n": 1,
+    "title": "Final Girl",
+    "w": 11,
+    "mask": "#......#.###.#####....#.#.####.#.#......###.#.#.######.#.#.#.##.#.............##.#.##.#..#........#.##.#.##.####.....####",
+    "style": "freeform"
+   },
+   {
+    "id": "horror-movies-2",
+    "n": 2,
+    "title": "Creature Feature",
+    "w": 11,
+    "mask": "#.....####.####.#.....####.#.###.#.##.#.#.#.#.##.#.#.##.........###.####.#.#.#.##.#.#.#........#.#.#.##.##....##....##.##",
+    "style": "freeform"
+   },
+   {
+    "id": "horror-movies-3",
+    "n": 3,
+    "title": "Things That Go Bump",
+    "w": 11,
+    "mask": "....#####.#.##.#.###.#.#..........####.#.#.#.#........######.#.##.#........#.#.#####.##.#.#........#.#####.##.#......###.",
+    "style": "freeform"
+   },
+   {
+    "id": "horror-movies-4",
+    "n": 4,
+    "title": "New Blood",
+    "w": 10,
+    "mask": "####...........####.####.#.##.##.........###.#.###.##.##.##..#.........##.##.##...........######.##..........#",
+    "style": "freeform"
+   },
+   {
+    "id": "horror-movies-5",
+    "n": 5,
+    "title": "Behind the Screams",
+    "w": 11,
+    "mask": "##.......######.####.#.......#....###.####.#.#........#.###.######.#........#.#.#.######.#.#.......##.##.######.........#",
+    "style": "freeform"
+   }
+  ]
  }
 ]
