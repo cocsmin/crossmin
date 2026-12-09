@@ -1,335 +1,1227 @@
 # Crossmin clue bank. Copyright (c) 2026 Cosmin Secrier.
 # All rights reserved. See LICENSE.
 # ANSWER | clue | nudge (easier second clue) | about (optional fact shown after solving)
-ABATE | Let up, as a storm | Die down |
-ABNER | Li'l ___ (old comic strip hillbilly) | Biblical general, or a Dogpatch cartoon guy | Li'l Abner ran in newspapers from 1934 to 1977.
-ABODE | Humble ___ (home, jokingly) | Place where someone lives |
-ABS | Six-pack muscles | Core muscles, for short |
-ACE | Serve that can't be returned | Card that can be high or low |
-ACERS | Maples, to a gardener | Japanese ___ (red-leaved garden trees) | Acer is the botanical name for the maple genus.
-ADLIB | Improvise a line | Say something that isn't in the script | Written with a hyphen: ad-lib, from the Latin "ad libitum," at pleasure.
-AEGIS | Under the ___ of (protected by) | Sponsorship or protection | In Greek myth, the aegis was the shield carried by Zeus and Athena.
-AGE | Get older | Number of candles on a cake |
-AGONY | Extreme pain | "The ___ of defeat" |
-ALAS | "Sadly..." | Poetic sigh of regret |
-ALEXA | Amazon's voice assistant | "___, play some jazz" | Amazon reportedly chose the name Alexa partly because its hard X sound is easy for a computer to pick out.
-ALGA | Single seaweed cell | Pond-scum organism, singular | Alga is the singular of algae.
-ALLEY | Bowling lane | Narrow back street | A bowling lane is also called an alley. A perfect game scores 300.
-ALTHO | Even though, in shorthand | Clipped "although" |
-AMEN | Prayer closer | "So be it!" |
-AMUSE | Tickle, as one's funny bone | Entertain |
-ANNAN | Kofi ___, former U.N. chief | Nobel Peace laureate from Ghana | Kofi Annan led the United Nations from 1997 to 2006.
-APGOV | High school class with a May exam, informally | Advanced Placement civics course (2 wds.) | Short for AP U.S. Government and Politics.
-APIA | Capital of Samoa | Pacific capital on the island of Upolu | Apia is the capital of Samoa, on the island of Upolu.
-ARE | "You ___ here" (map words) | Exist, plurally |
-ARGH | Pirate's grunt of frustration | Cry when the jar won't open |
-ASAHI | Japanese beer brand | Brewery whose name means "morning sun" |
-ASIDE | Stage whisper to the audience | Remark the other characters can't hear |
-ASK | Pose a question | Inquire |
-ATE | Had dinner | Dined |
-AXES | Lumberjacks' tools | Chopping tools, or the lines on a graph | Axes is the plural of both ax and axis, said two different ways.
-AXIS | Line through a spinning globe | The Earth spins on one | Earth's axis is tilted about 23.4 degrees, which is why we have seasons.
-BAH | "___, humbug!" | Scrooge's scoff |
-BALI | Indonesian island famed for its beaches | Tropical island east of Java | Bali is an Indonesian island where most people are Hindu, unlike the rest of mostly Muslim Indonesia.
-BASSO | Deep-voiced opera singer | Lowest male voice, in Italian | Basso is Italian for bass, the lowest male singing voice.
-BEAU | Sweetheart | Boyfriend, old-style | Beau is French for handsome. In English it came to mean a boyfriend.
-BEIGE | Sandy neutral color | Khaki-ish shade | Beige comes from French, where it first meant the natural color of undyed wool.
-BEING | Human ___ | Living creature | Being comes from be, the most irregular verb in English: am, is, are, was, were.
-BERG | Floating chunk of ice | Iceberg, for short | Berg is short for iceberg, from the Dutch ijsberg, "ice mountain".
-BETA | Test version of an app | Second Greek letter | Beta is the second letter of the Greek alphabet. Alpha plus beta gave us the word alphabet.
-BIDET | Bathroom fixture popular in Europe | Low basin for washing up |
-BIRTH | Day one of a life | Delivery room event |
-BLAH | Dull and boring | "Yada yada, ___ ___" |
-BOO | Halloween shout | Sound from a ghost or an unhappy crowd |
-BOXY | Square-shaped, like some old Volvos | Like a cube |
-BRIE | Soft French cheese | Cheese with a white rind | Brie is named after the French region it comes from, just east of Paris.
-BRO | Dude | Brother, informally |
-CALM | Serene | "Keep ___ and carry on" |
-CAN | Soup container | Is able to |
-CANAL | Panama or Suez waterway | Venetian gondola route | The Panama Canal's locks lift ships about 26 meters above sea level and back down again.
-CANOE | Paddled boat | A kayak's open-top cousin | Canoe comes, via Spanish, from canoa, a word of the Taíno people of the Caribbean.
-CCR | "Proud Mary" band, for short | Creedence Clearwater Revival, initially | Creedence Clearwater Revival had hits with "Proud Mary" and "Bad Moon Rising".
-CENA | John ___, wrestler turned actor | "You can't see me" wrestler |
-CHIPS | Salsa scoopers | Snack in a crinkly bag |
-CIARA | Singer of the 2004 hit "Goodies" | R&B star married to Russell Wilson | Ciara's 2004 song "Goodies" went to number one in the US.
-COIN | Penny or quarter | Flip one to decide |
-COINS | Change in a pocket | Quarters and dimes |
-COP | Officer | Police officer, informally |
-COULD | "If I ___ turn back time..." | Was able to |
-CPA | Tax pro, for short | Certified accountant's letters |
-CRAB | Sideways-walking sea creature | Grumpy person, or a pinching crustacean | Most crabs walk sideways because of the way their legs bend.
-CRAWL | What babies do before walking | Move on hands and knees | The front crawl is the fastest swimming stroke, so it's what freestyle swimmers use.
-CRUEL | Heartless | Mean and unkind |
-DLIST | Category for very minor celebs | Below the C-list | Written D-list.
-DOPE | Really cool, in slang | Awesome, informally (or a dummy) |
-DROVE | Took the car | Steered (past tense) | A drove is also a herd being driven along, which is where "in droves" comes from.
-EARL | British noble | Countess's husband |
-EARS | Corn units, or listeners | What you hear with |
-EEK | Cry at the sight of a mouse | Shriek of fright |
-EELS | Slippery swimmers | Unagi, at a sushi bar | European eels hatch in the Sargasso Sea and travel thousands of kilometers to reach Europe's rivers.
-EHS | Canadian interjections, stereotypically | "Huh?" sounds |
-ELGAR | "Pomp and Circumstance" composer | English composer Edward ___ | Edward Elgar's march is played at countless graduations.
-ELSE | "Or ___!" | Otherwise |
-EMCEE | Host of a show | Master of ceremonies | From MC, short for master of ceremonies.
-EMU | Big flightless Australian bird | An ostrich look-alike from Down Under | Emus can't fly, but they can run at about 50 km/h.
-ENERO | January, in Spanish | First month in Madrid |
-ENVY | The green-eyed monster | Jealousy |
-EPCOT | Disney World park with a giant golf-ball dome | Home of Spaceship Earth | EPCOT stands for Experimental Prototype Community of Tomorrow, Walt Disney's idea for a city of the future.
-ERE | Before, poetically | "___ long" (soon, old-style) |
-ERGO | Therefore | "I think, ___ I am" |
-ERROL | Swashbuckling actor Flynn | Flynn who played Robin Hood |
-ERROR | Mistake | A typo, for one |
-ERRS | Makes a mistake | Goofs |
-ESS | Letter shaped like a snake | Curvy letter |
-ESSEN | German city on the Ruhr | Ruhr city that's also German for "to eat" | Essen means "to eat" in German, and it's also a big city in Germany's Ruhr region.
-ETSY | Online marketplace for crafts | Website for handmade goods | Etsy started in Brooklyn in 2005 as a marketplace for handmade things.
-EURO | Currency in Paris and Rome | Money in Madrid | Euro coins and notes first went into circulation on 1 January 2002.
-EXECS | Corner-office folks | Company bigwigs |
-EXIT | Red sign over a door | Way out |
-EYES | Windows to the soul, it's said | Organs of sight |
-FAIRY | Tinker Bell, for one | Tooth ___ | Fairy comes, via French, from the Latin fata: the Fates.
-FEAR | Phobia | Dread |
-FED | Gave dinner to | Nourished |
-FEES | Charges | Bank charges |
-FIN | Shark's dorsal feature | Fish's swimming part |
-FOALS | Baby horses | Young colts and fillies |
-FOP | Overdressed dandy | Vain man about town |
-FOX | Sly animal | It's "quick" and "brown" in a famous pangram |
-FRAU | German wife | Mrs., in Munich | Frau is German for Mrs. or woman, used today for any adult woman, married or not.
-FRUIT | Apple or orange | Produce aisle category |
-GAB | Chat | Gift of ___ |
-GAELS | Celts of Ireland and Scotland | Speakers of Irish or Scottish Gaelic | The Gaels are the Gaelic-speaking peoples of Ireland, Scotland and the Isle of Man.
-GAS | Fill up the tank | Gasoline |
-GASP | Sharp intake of breath | Sound of shock |
-GAY | Merry, in old carols | "Don we now our ___ apparel" |
-GIN | Martini base | Rummy variant |
-GLEAM | Shine | Twinkle in an eye |
-GLUE | Elmer's product | Sticky stuff |
-GNASH | Grind, as teeth | What frustrated teeth might do | Gnash has a silent G, like gnaw, gnome and gnat.
-GOBI | Mongolian desert | Desert spanning Mongolia and northern China | The Gobi is one of Asia's largest deserts and a famous source of dinosaur fossils.
-GOCUP | Take-out drink cup in New Orleans (hyph.) | Cup "for the road" | New Orleans lets you walk the streets with a drink, as long as it's in a go-cup.
-GOD | Zeus or Thor | Deity |
-GOLEM | Clay creature of Jewish folklore | Animated figure from a Prague legend | In Jewish folklore, a golem is a clay figure brought to life. The most famous is the Golem of Prague.
-GRECO | El ___ (Spanish Renaissance painter) | Painter nicknamed "The Greek" | El Greco was born on Crete and worked in Toledo, Spain.
-GRU | "Despicable Me" villain | Boss of the Minions | Gru is the villain-turned-dad of Despicable Me, voiced by Steve Carell.
-GRUB | Food, informally | Chow | Grub means a beetle larva and, in slang, food.
-GUNIT | 50 Cent's rap crew (hyph.) | Hip-hop group with Lloyd Banks | G-Unit is the rap group 50 Cent started in the early 2000s.
-GYMS | Places to work out | Fitness centers |
-HEHE | Little giggle in a text | Typed snicker |
-HER | "___ Majesty" | Not him |
-HOOTS | Owl sounds | Barrels of laughs |
-HOVER | Float in place, like a hummingbird | Stay in the air without moving | Hummingbirds hover in place by beating their wings dozens of times a second.
-HUH | "Come again?" | Confused grunt |
+ABATE | Let up, as a storm | Sounds like "a bait" on a hook
+ABNER | Li'l ___ (old comic strip hillbilly) | ___ Doubleday, once wrongly credited with inventing baseball | Li'l Abner ran in newspapers from 1934 to 1977.
+ABODE | Humble ___ (home, jokingly) | Right of ___ (legal term for being allowed to live somewhere)
+ABS | Six-pack muscles | What planks and crunches build
+ACE | Serve that can't be returned | One on a die, or a pilot with five kills | In tennis an ace is a serve the other player can't even touch.
+ACERS | Maples, to a gardener | Also: students who never miss on a test | Acer is the botanical name for the maple genus.
+ADLIB | Improvise a line | What an actor does after forgetting the line | Written with a hyphen: ad-lib, from the Latin "ad libitum," at pleasure.
+AEGIS | Under the ___ of (protected by) | Shield carried by Zeus and Athena | In Greek myth, the aegis was the shield carried by Zeus and Athena.
+AGE | Get older | Stone ___, Bronze ___, Iron ___ | The Stone, Bronze and Iron Ages are named for what people made their tools from.
+AGONY | Extreme pain | "The ___ and the Ecstasy" (Michelangelo novel)
+ALAS | "Sadly..." | "___, poor Yorick!"
+ALEXA | Amazon's voice assistant | Name you say before asking an Echo for the weather | Amazon reportedly chose the name Alexa partly because its hard X sound is easy for a computer to pick out.
+ALGA | Single seaweed cell | Plural pond scum, minus its final E | Alga is the singular of algae.
+ALLEY | Bowling lane | ___ cat, or ___-oop in basketball | A bowling lane is also called an alley. A perfect game scores 300.
+ALTHO | Even though, in shorthand | A longer word for "even if", with the "ugh" dropped
+AMEN | Prayer closer | "Can I get an ___?" | It comes from Hebrew and means roughly "so be it".
+AMUSE | Tickle, as one's funny bone | "We are not ___d" (Queen Victoria, supposedly)
+ANNAN | Kofi ___, former U.N. chief | Nobel Peace Prize winner from Ghana, 2001 | Kofi Annan led the United Nations from 1997 to 2006.
+APGOV | High school class with a May exam, informally | Senior-year class on the Constitution, for college credit | Short for AP U.S. Government and Politics.
+APIA | Capital of Samoa | Samoan capital that sounds like "ah, pee, ah" | Apia is the capital of Samoa, on the island of Upolu.
+ARE | "You ___ here" (mall-directory words) | Rhymes with "star"; a form of "be"
+ARGH | Pirate's grunt of frustration | A pirate's "arr", spelled with a G-H on the end
+ASAHI | Japanese beer brand | "Super Dry" lager whose name means "morning sun"
+ASIDE | Stage whisper to the audience | "Joking ___..."
+ASK | Pose a question | "Don't ___, don't tell"
+ATE | Had dinner | Sounds like the number between seven and nine | In much of Britain, "ate" is said "et".
+AXES | Lumberjacks' tools | The x and y lines on a graph | Axes is the plural of both ax and axis, said two different ways.
+AXIS | Line through a spinning globe | World War II alliance against the Allies | Earth's axis is tilted about 23.4 degrees, which is why we have seasons.
+BAH | "___, humbug!" | Rhymes with "ha", said by a grump
+BALI | Indonesian island famed for its beaches | Where "Eat Pray Love" ends up | Bali is an Indonesian island where most people are Hindu, unlike the rest of mostly Muslim Indonesia.
+BASSO | Deep-voiced opera singer | ___ profundo (the deepest singing voice) | Basso is Italian for bass, the lowest male singing voice.
+BEAU | Sweetheart | ___ Brummell, famous Regency dandy | Beau is French for handsome. In English it came to mean a boyfriend.
+BEIGE | Sandy neutral color | Color of a classic trench coat | Beige comes from French, where it first meant the natural color of undyed wool.
+BEING | Human ___ | "Well-___" (health and happiness) | Being comes from be, the most irregular verb in English: am, is, are, was, were.
+BERG | Floating chunk of ice | Last four letters of what sank the Titanic | Berg is short for iceberg, from the Dutch ijsberg, "ice mountain".
+BETA | Test version of an app | Comes right after alpha | Beta is the second letter of the Greek alphabet. Alpha plus beta gave us the word alphabet.
+BIDET | Bathroom fixture popular in Europe | Sounds like "bee-day"
+BIRTH | Day one of a life | ___day (yearly party)
+BLAH | Dull and boring | Said three times instead of "yada yada yada"
+BOO | Halloween shout | Peek-a-___!
+BOXY | Square-shaped, like some old Volvos | Like a refrigerator's silhouette
+BRIE | Soft French cheese | Cheese you might bake in pastry | Brie is named after the French region it comes from, just east of Paris.
+BRO | Dude | Rhymes with "go"; what dudes call each other
+CALM | Serene | "The ___ before the storm"
+CAN | Soup container | ___-do attitude | Food cans were patented in 1810, decades before anyone invented a can opener.
+CANAL | Panama or Suez waterway | Root ___ (a dentist's job) | The Panama Canal's locks lift ships about 26 meters above sea level and back down again.
+CANOE | Paddled boat | Summer-camp boat you might tip over | Canoe comes, via Spanish, from canoa, a word of the Taíno people of the Caribbean.
+CCR | "Proud Mary" band, for short | "Bad Moon Rising" band, initially | Creedence Clearwater Revival had hits with "Proud Mary" and "Bad Moon Rising".
+CENA | John ___, wrestler turned actor | Rhymes with "arena", where he fought
+CHIPS | Salsa scoopers | "When the ___ are down..."
+CIARA | Singer of the 2004 hit "Goodies" | One-name singer pronounced "see-ARR-uh" | Ciara's 2004 song "Goodies" went to number one in the US.
+COIN | Penny or quarter | "___ a phrase" (invent one)
+COINS | Change in a pocket | What a piggy bank holds
+COP | Officer | Rhymes with "pop"; might write you a ticket
+COULD | "If I ___ turn back time..." | "Shoulda, woulda, ___a"
+CPA | Tax pro, for short | Not a CEO or a CFO but a ___
+CRAB | Sideways-walking sea creature | The zodiac sign Cancer | Most crabs walk sideways because of the way their legs bend.
+CRAWL | What babies do before walking | Pub ___ (a night of bar-hopping) | The front crawl is the fastest swimming stroke, so it's what freestyle swimmers use.
+CRUEL | Heartless | Rhymes with "fuel"; how a villain treats puppies
+DLIST | Category for very minor celebs | "My Life on the ___" (Kathy Griffin show) | Written D-list.
+DOPE | Really cool, in slang | "That's ___!" (a skater's praise)
+DROVE | Took the car | Also: herds of cattle on the move | A drove is also a herd being driven along, which is where "in droves" comes from.
+EARL | British noble | ___ Grey (tea)
+EARS | Corn units, or listeners | Mickey Mouse's are round and black
+EEK | Cry at the sight of a mouse | Comic-strip shriek: three letters, two of them E
+EELS | Slippery swimmers | Unagi and anago, at the sushi counter | European eels hatch in the Sargasso Sea and travel thousands of kilometers to reach Europe's rivers.
+EHS | Canadian interjections, stereotypically | Sounds you make when you didn't hear, plural
+ELGAR | "Pomp and Circumstance" composer | His march plays at nearly every graduation | Edward Elgar's march is played at countless graduations.
+ELSE | "Or ___!" | "Someone ___'s problem"
+EMCEE | Host of a show | The letters "M.C." spelled out | From MC, short for master of ceremonies.
+EMU | Big flightless Australian bird | Bird on Australia's coat of arms, next to a kangaroo | Emus can't fly, but they can run at about 50 km/h.
+ENERO | January, in Spanish | The month before febrero
+ENVY | The green-eyed monster | The deadly sin that's colored green
+EPCOT | Disney World park with a giant golf-ball dome | Florida park with a World Showcase | EPCOT stands for Experimental Prototype Community of Tomorrow, Walt Disney's idea for a city of the future.
+ERE | Before, poetically | Rhymes with "there", in Shakespeare | Ere is said like "air". It lives on mostly in poems and in the palindrome "Able was I ere I saw Elba."
+ERGO | Therefore | "Cogito, ___ sum"
+ERROL | Swashbuckling actor Flynn | Starts with ERR, like a mistake
+ERROR | Mistake | "404 ___"
+ERRS | Makes a mistake | Slips up (sounds like "airs")
+ESS | Letter shaped like a snake | Last letter of "yes"
+ESSEN | German city on the Ruhr | German for "to eat" | Essen means "to eat" in German, and it's also a big city in Germany's Ruhr region.
+ETSY | Online marketplace for crafts | Where you'd buy a hand-knit cat sweater online | Etsy started in Brooklyn in 2005 as a marketplace for handmade things.
+EURO | Currency in Paris and Rome | Currency with the symbol € | Euro coins and notes first went into circulation on 1 January 2002.
+EXECS | Corner-office folks | People in the C-suite
+EXIT | Red sign over a door | "___ stage left"
+EYES | Windows to the soul, it's said | Potatoes have them, and so do needles
+FAIRY | Tinker Bell, for one | Tooth ___ (pays for teeth) | Fairy comes, via French, from the Latin fata: the Fates.
+FEAR | Phobia | "The only thing we have to ___ is ___ itself"
+FED | Gave dinner to | Also: a government agent, for short
+FEES | Charges | What an ATM might charge you
+FIN | Shark's dorsal feature | French for "the end", on old films
+FOALS | Baby horses | Babies born in a stable
+FOP | Overdressed dandy | Rhymes with "top"; dresses to show off
+FOX | Sly animal | It's "quick" and "brown" in a famous typing sentence
+FRAU | German wife | Sounds like "frow"; Herr's wife | Frau is German for Mrs. or woman, used today for any adult woman, married or not.
+FRUIT | Apple or orange | "Forbidden ___"
+GAB | Chat | Gift of ___
+GAELS | Celts of Ireland and Scotland | Sounds like "gales" | The Gaels are the Gaelic-speaking peoples of Ireland, Scotland and the Isle of Man.
+GAS | Fill up the tank | "Step on the ___!"
+GASP | Sharp intake of breath | What you do at a plot twist
+GAY | Merry, in old carols | "Don we now our ___ apparel"
+GIN | Martini base | ___ and tonic
+GLEAM | Shine | "A ___ in his eye"
+GLUE | Elmer's product | Rhymes with "blue"; a craft-table staple
+GNASH | Grind, as teeth | Silent G, then a word that rhymes with "cash" | Gnash has a silent G, like gnaw, gnome and gnat.
+GOBI | Mongolian desert | Desert that sounds like "go, bee!" | The Gobi is one of Asia's largest deserts and a famous source of dinosaur fossils.
+GOCUP | Take-out drink cup in New Orleans (hyph.) | Lets you take your drink with you in the French Quarter | New Orleans lets you walk the streets with a drink, as long as it's in a go-cup.
+GOD | Zeus or Thor | "Dog" spelled backward
+GOLEM | Clay creature of Jewish folklore | Gollum's name, almost | In Jewish folklore, a golem is a clay figure brought to life. The most famous is the Golem of Prague.
+GRECO | El ___ (Spanish Renaissance painter) | El ___ (painter); means "the Greek" | El Greco was born on Crete and worked in Toledo, Spain.
+GRU | "Despicable Me" villain | Steve Carell voices him | Gru is the villain-turned-dad of Despicable Me, voiced by Steve Carell.
+GRUB | Food, informally | Also: a beetle larva | Grub means a beetle larva and, in slang, food.
+GUNIT | 50 Cent's rap crew (hyph.) | Rap group named like a soldier's squad | G-Unit is the rap group 50 Cent started in the early 2000s.
+GYMS | Places to work out | Planet Fitness locations
+HEHE | Little giggle in a text | Two "he"s, side by side
+HER | "___ Majesty" | Spike Jonze film about falling for an AI
+HOOTS | Owl sounds | "Who gives a ___?"
+HOVER | Float in place, like a hummingbird | What a drone does over one spot | Hummingbirds hover in place by beating their wings dozens of times a second.
+HUH | "Come again?" | Palindrome grunt of confusion
 HULA | Hawaiian dance | ___ hoop | In hula, the dancer's hand movements tell the story of the song.
-HUM | Sing without words | Buzz softly |
-HYPER | Bouncing off the walls | Overly energetic |
-IDEAL | Perfect | Model of perfection |
-IDLE | Not working | Like an engine at a red light |
-IDLY | Lazily | Without purpose |
-IDOL | American ___ | Pop star worshipped by fans |
-IGLOO | Snow-block house | Inuit dome | A well-built igloo stays far warmer inside than out, heated only by the people in it.
-IMAGE | Picture | Mirror reflection |
-INDIE | Not from a major label | Small-studio, like some films |
-INNES | Laura ___ of "ER" | Actress who played Dr. Kerry Weaver |
-INNIT | "Isn't it?" in London slang | British tag question | Innit is short for "isn't it", a tag Londoners add to almost anything.
-INURE | Toughen (to) | Make used to hardship |
-IRIS | Colored part of the eye | Flower named for a Greek goddess | Iris was the Greek goddess of the rainbow, and the colored part of the eye is named after her.
-ISLE | Small island | Man or Wight, for example |
-ISSUE | Magazine edition | Problem |
-ITEM | Couple who are dating | Entry on a list |
-JAIL | Monopoly corner | Lockup |
-JARS | Jam containers | Pickle containers |
-JET | Fast plane | Boeing 747, for one |
-JUICY | Full of gossip | Like a ripe peach |
-KNEES | Leg joints | Where your legs bend |
-KRILL | Tiny crustaceans eaten by whales | Whale food | Blue whales, the largest animals that ever lived, eat mostly krill: tiny shrimp-like creatures.
-LEASH | Dog walker's need | Strap on a pup | In falconry, a leash is also the strap that ties a hawk to its perch.
-LEDE | Opening of a news story | Journalist's first sentence | Spelled "lede" so it isn't confused with "lead," the metal once used for type.
-LEDES | Article openers | News story intros |
-LENTO | Slowly, in music | Tempo slower than andante |
-LEVEE | River embankment | Flood barrier along the Mississippi | A levee is a bank of earth that keeps a river from flooding. The word comes from the French lever, to raise.
-LONER | Solitary type | One who prefers their own company |
-LOSE | Misplace | Not win |
-LOVED | Adored | Cherished |
-LSD | Psychedelic letters | Acid, chemically abbreviated |
-LUAUS | Hawaiian feasts | Pig roasts in Honolulu |
-LYE | Soap-making chemical | Caustic substance |
-LYRE | Harp-like instrument of ancient Greece | Instrument of Apollo | The lyre is an ancient Greek string instrument, linked in myth to Apollo and Orpheus.
-MAMMA | "___ Mia!" | ABBA musical's first word |
-MATE | Chess-ending word | Partner or buddy |
-MEATY | Substantial, like a good argument | Having lots of beef |
-MELT | What ice does in the sun | Grilled sandwich with cheese |
-MET | Ran into | NYC opera house, familiarly |
-MIL | One-thousandth of an inch | A million, in slang |
-MILLI | ___ Vanilli (lip-syncing duo) | Prefix meaning one-thousandth |
-MINE | "You're ___" (Valentine words) | Belonging to me |
-MOP | Kitchen floor cleaner | Shaggy hairdo, or a cleaning tool |
-NADIR | Lowest point | Opposite of zenith |
-NALA | Simba's love in "The Lion King" | Lioness of Pride Rock |
-NAME | "Hello, my ___ is..." | Moniker |
-NAMED | Called | Gave a title to |
-NANA | Grandma | Dog nanny in "Peter Pan" |
-NARY | "___ a word" | Not a single |
-NELLE | Harper Lee's real first name | First name of the "To Kill a Mockingbird" author | Her full name was Nelle Harper Lee. Nelle is Ellen spelled backward, after her grandmother.
-NEON | Glowing sign gas | Gas in bright city signs | Neon glows reddish orange. Other colors in "neon" signs come from different gases or coatings.
-NESS | Loch ___ | Scottish lake with a "monster" |
-NEW | Brand-___ | Not used |
-NICER | Kinder | More pleasant |
-NODS | Gestures of agreement | Silent yeses |
-NUTTY | Bonkers | Like trail mix |
-NYLON | Stocking material | Synthetic fabric | Nylon was invented at DuPont in 1935 and became famous through women's stockings.
-NYT | Paper with a famous crossword, briefly | The Gray Lady, initially |
-OBIS | Kimono sashes | Japanese belts |
-OBIT | Life summary in a newspaper | Death notice, briefly |
-OCEAN | The Pacific, for one | Big blue body of water | The Pacific is the largest ocean, bigger than all of Earth's land put together.
-OILS | Painter's medium | Cooking fats in bottles |
-OLAF | Snowman in "Frozen" | "Some people are worth melting for" snowman | Olaf, the snowman in Frozen, is voiced by Josh Gad.
+HUM | Sing without words | What you do when you forget the lyrics
+HYPER | Bouncing off the walls | ___active (can't sit still)
+IDEAL | Perfect | "An ___ world" (one where everything goes right)
+IDLE | Not working | "___ hands are the devil's workshop"
+IDLY | Lazily | "Stand ___ by"
+IDOL | American ___ | Billy ___ ("Rebel Yell")
+IGLOO | Snow-block house | Starts with IG, ends with two O's | A well-built igloo stays far warmer inside than out, heated only by the people in it.
+IMAGE | Picture | "Spitting ___"
+INDIE | Not from a major label | Like small game studios and their games
+INNES | Laura ___ of "ER" | Sounds like "Ennis", with an I
+INNIT | "Isn't it?" in London slang | "Isn't it", squeezed together | Innit is short for "isn't it", a tag Londoners add to almost anything.
+INURE | Toughen (to) | Sounds like "in your"
+IRIS | Colored part of the eye | Garden flower, also a girl's name | Iris was the Greek goddess of the rainbow, and the colored part of the eye is named after her.
+ISLE | Small island | Man or Wight, for one
+ISSUE | Magazine edition | "What's your ___?"
+ITEM | Couple who are dating | Thing in your inventory, in a video game
+JAIL | Monopoly corner | "Go directly to ___"
+JARS | Pickle containers | Mason ___
+JET | Fast plane | ___ lag
+JUICY | Full of gossip | ___ Couture (velour tracksuit brand)
+KNEES | Leg joints | "The bee's ___" (something excellent)
+KRILL | Tiny crustaceans eaten by whales | Rhymes with "thrill"; tiny shrimpish things | Blue whales, the largest animals that ever lived, eat mostly krill: tiny shrimp-like creatures.
+LEASH | Dog walker's need | "On a short ___" | In falconry, a leash is also the strap that ties a hawk to its perch.
+LEDE | Opening of a news story | "Don't bury the ___" | Spelled "lede" so it isn't confused with "lead," the metal once used for type.
+LEDES | Article openers | Sounds like "leads", spelled the newsroom way
+LENTO | Slowly, in music | Sounds like "Lent", plus an O
+LEVEE | River embankment | Don McLean drove his Chevy to it | A levee is a bank of earth that keeps a river from flooding. The word comes from the French lever, to raise.
+LONER | Solitary type | Someone who'd skip the party for a book
+LOSE | Misplace | "Win some, ___ some"
+LOVED | Adored | Past tense of a heart emoji, as a verb
+LSD | Psychedelic letters | Pounds, shillings and pence, in old British shorthand
+LUAUS | Hawaiian feasts | Parties with leis
+LYE | Soap-making chemical | Sounds like "lie"
+LYRE | Harp-like instrument of ancient Greece | Sounds like "liar" | The lyre is an ancient Greek string instrument, linked in myth to Apollo and Orpheus.
+MAMMA | "___ Mia!" | Italian for "mom"
+MATE | Chess-ending word | "G'day, ___!"
+MEATY | Substantial, like a good argument | Like a role with lots of good lines
+MELT | What ice does in the sun | Patty ___ (diner sandwich)
+MET | Ran into | "Meet", in the past
+MIL | One-thousandth of an inch | One-thousandth of an inch, to a machinist
+MILLI | ___ Vanilli (lip-syncing duo) | ___ Vanilli (lip-syncing duo)
+MINE | "You're ___" (Valentine words) | Gold ___
+MOP | Kitchen floor cleaner | "___ the floor with" (beat badly)
+NADIR | Lowest point | The rock-bottom moment of a bad year
+NALA | Simba's love in "The Lion King" | Beyoncé voiced her in 2019
+NAME | "Hello, my ___ is..." | "What's in a ___?" (Juliet)
+NAMED | Called | "A Boy ___ Sue"
+NANA | Grandma | Peter Pan's Newfoundland nursemaid
+NARY | "___ a word" | Rhymes with "Mary"
+NELLE | Harper Lee's real first name | Sounds like "Nellie", minus the I | Her full name was Nelle Harper Lee. Nelle is Ellen spelled backward, after her grandmother.
+NEON | Glowing sign gas | Element Ne | Neon glows reddish orange. Other colors in "neon" signs come from different gases or coatings.
+NESS | Loch ___ | Eliot ___ of "The Untouchables"
+NEW | Brand-___ | Opposite of old
+NICER | Kinder | "Be ___ to your sister!"
+NODS | Gestures of agreement | Dozes, when one "___ off"
+NUTTY | Bonkers | "The ___ Professor" (Eddie Murphy film)
+NYLON | Stocking material | Legend says its name joins NY and London | Nylon was invented at DuPont in 1935 and became famous through women's stockings.
+NYT | Paper with a famous crossword, briefly | Wordle's owner, initially
+OBIS | Kimono sashes | Sounds like Obi-Wan's first name, plural
+OBIT | Life summary in a newspaper | Newspaper page you hope never to be on
+OCEAN | The Pacific, for one | "___'s Eleven" (heist movie) | The Pacific is the largest ocean, bigger than all of Earth's land put together.
+OILS | Painter's medium | Essential ___ (aromatherapy)
+OLAF | Snowman in "Frozen" | Snowman who likes warm hugs | Olaf, the snowman in Frozen, is voiced by Josh Gad.
 OMAN | Sultanate on the Arabian Peninsula | Country whose capital is Muscat | Oman sits on the southeastern tip of the Arabian Peninsula. Its capital is Muscat.
 OMAR | Poet ___ Khayyam | "The Wire" stickup man | Omar Khayyam was a Persian poet and mathematician, known for the Rubaiyat.
-OMNIS | Old Dodge compacts | Dodge cars of the 1980s |
-ONE | The loneliest number | Single digit before two |
-ONER | Someone unique, in British slang | One of a kind, informally |
-ONES | Singles in a wallet | George Washington bills |
-OPAH | Colorful moonfish | Big round fish popular in Hawaii | The opah is one of the only fish that can warm its whole body.
-OPENS | Unlocks | Debuts, as a show |
-ORCS | Tolkien brutes | Soldiers of Mordor | Tolkien made orcs famous, borrowing the word from Old English.
-OSLO | Capital of Norway | City where the Nobel Peace Prize is awarded | Oslo was called Christiania for about three centuries, until 1925.
-OUCH | "That hurt!" | Stubbed-toe cry |
-OUST | Kick out | Remove from office |
-OWNER | Proprietor | A pet's person |
-PAL | Buddy | Chum |
-PARK | Leave the car | Central ___ | New York's Central Park is bigger than the whole country of Monaco.
-PENAL | ___ code | Relating to punishment |
-PER | Each | "Miles ___ hour" |
-PLAN | Blueprint | Scheme |
-PLUM | Purple fruit | Choice, as a job | Dried plums are prunes, and plums come in yellow, green and red as well as purple.
-PLUME | Showy feather | Column of smoke |
-PLY | Toilet paper layer | Two-___ |
-PRIM | Stiffly proper | Prudish |
-PRO | Expert | Opposite of con |
-PROMO | Ad, for short | Promotional spot |
-PROSY | Dull and ordinary, as writing | Unpoetic |
-PSST | "Hey, over here!" | Whispered attention-getter |
-PURE | Unmixed | Like driven snow |
-PURR | Happy cat sound | An engine's smooth sound | Cats purr when they're content, but also when they're hurt or stressed, possibly to soothe themselves.
-RAGE | Fury | Road ___ |
-RANDO | Some random person, in slang | Stranger in your replies |
-REAM | 500 sheets of paper | Paper quantity |
-RECAP | Quick summary | "Previously on..." segment |
-RELOS | Job moves, in office jargon | Relocations, informally |
-RENO | "The Biggest Little City in the World" | Nevada city near Lake Tahoe | Reno calls itself "The Biggest Little City in the World", and it lies farther west than Los Angeles.
-REP | Gym count | Sales agent, briefly |
-RINK | Hockey surface | Skating venue |
-RINSE | Shampoo step after lathering | Wash out lightly |
-ROCK | Stone | Genre for the Rolling Stones | Rock music grew out of 1950s rock and roll, a name popularized by the DJ Alan Freed.
-ROGUE | Scoundrel | ___ wave (giant ocean swell) | A rogue was originally a wandering beggar. In games it's the sneaky character class.
-ROOF | Where Santa lands | Top of a house |
-ROOMY | Spacious | Having lots of space |
-ROSY | Optimistic | Pinkish |
-ROVED | Wandered | Roamed |
-ROVER | Mars explorer | Land ___ | NASA's Perseverance rover landed on Mars in 2021, carrying a small helicopter called Ingenuity.
-RSS | Blog feed format | News feed letters |
-RURAL | Countrified | Not urban |
-SALTS | Bath ___ | Seasons, in a way |
-SAM | Uncle ___ | Gamgee of Middle-earth |
-SAMSA | Gregor ___, Kafka's bug-man | "The Metamorphosis" protagonist | Gregor Samsa wakes up one morning transformed into a giant insect.
-SAMUS | Metroid heroine ___ Aran | Bounty hunter in Nintendo's Metroid | Samus Aran, hero of Nintendo's Metroid, surprised players in 1986 when her helmet came off.
-SANE | Of sound mind | Rational |
-SANS | Without, in fonts | Comic ___ (much-mocked font) |
-SANTO | Saint, in Spanish | Espiritu ___ |
-SAW | Carpenter's tool | Old saying |
-SEA | Ocean | The Mediterranean, for one |
-SELL | Put on the market | Market |
-SEW | Stitch | Use a needle and thread |
-SHEAR | Clip, as a sheep | Cut wool |
-SHOE | Sneaker | A horse's metal footwear |
-SIN | Transgression | Wrongdoing |
-SISAL | Rope fiber | Twine material from agave | Sisal is a stiff fiber from an agave plant, used for rope and dartboards.
-SLOTS | Casino machines | Openings |
-SNORT | Laugh through the nose | Horse sound | A horse often snorts when it's relaxed and comfortable.
-SOLE | Shoe bottom | Only |
-SON | Junior | Male child |
-SOY | Tofu source | ___ sauce | Soy sauce has been made in China for more than 2,000 years.
-SPA | Place for a massage | Day ___ |
-SPAR | Box for practice | Ship's mast |
-SPECS | Eyeglasses, informally | Technical details | Specs is short for spectacles, from the Latin spectare, to look at.
-STAVE | Ward (off) | Barrel slat |
-STEIN | Beer mug | Oktoberfest mug | Stein is German for stone. The first beer steins were made of stoneware.
-STEP | Stair | Footfall |
-STIES | Pig pens | Messy rooms, figuratively |
-STORY | Tale | Building floor |
-SUIT | Spades or hearts | Business attire |
-SUSS | Figure (out) | Work out, in British slang |
-TAG | "You're it!" game | Price ___ |
-TAIGA | Siberian forest | Subarctic evergreen forest | The taiga is the world's largest land biome.
-TAXI | Yellow cab | What a plane does on the runway |
-TAXIS | Yellow cabs | NYC cabs |
-THERE | "Hi ___!" | Not here |
-TIDY | Neat | Orderly |
-TIMON | Pumbaa's meerkat pal | "Hakuna Matata" singer | Timon is the meerkat in The Lion King who teaches Simba "Hakuna Matata" with Pumbaa.
-TIN | Metal in cans | Element Sn |
-TINE | Fork prong | Antler point |
-TIRES | Goodyear products | Gets weary |
-TITLE | Book name | Championship belt, for one |
-TOES | Piggies, in a nursery rhyme | Foot digits |
-TONG | Chinese secret society | Underworld society in old Chinatown films |
-TOY | Plaything | Lego set, for one |
-TROOP | Scout group | Band of soldiers | A group of monkeys is called a troop.
-TRY | Attempt | Rugby score |
-TSK | Sound of disapproval | "___, ___!" (shame on you) |
-TUBA | Big brass instrument | Oompah maker | The tuba is the lowest brass instrument in a standard orchestra, and it only appeared in the 1830s.
-TWO | It takes this many to tango | A pair |
-TYNE | River through Newcastle | English river (or actress Daly) | The River Tyne runs through Newcastle, under a row of famous bridges.
-TYPE | Keyboard action | Sort or kind |
-UBER | Ride-share app | Super, in German | From the German über, meaning over or above, which is where the slang prefix uber- comes from.
-UGH | "Gross!" | Sound of disgust |
-UNION | Labor group | Marriage | The European Union began in 1951 as a coal and steel community of six countries.
-UNITS | Measurements | Apartments in a building |
-UNTIE | Undo, as laces | Loosen a knot |
-UNTIL | Up to the time of | Till |
-URALS | Mountains dividing Europe and Asia | Russian range | The Ural Mountains are often used as the border between Europe and Asia.
-USAIN | Sprinter Bolt | First name of the world's fastest man | Usain Bolt ran the 100 meters in 9.58 seconds in 2009, a world record that still stands.
-USE | Employ | Utilize |
-USERS | App audience | People with accounts |
-USING | Employing | Utilizing |
-USSR | Former Soviet letters | CCCP, in English | The USSR, or Soviet Union, existed from 1922 until 1991.
-USUAL | Regular order at a diner | Customary |
-UTTER | Say | Total, as in "___ nonsense" |
-WAIVE | Give up, as a right | Forgo |
+OMNIS | Old Dodge compacts | Their name is Latin for "all"
+ONE | Loneliest number, in a song | Hole in ___ (golf dream)
+ONER | Someone unique, in British slang | A one-of-a-kind sort, in British slang
+ONES | Singles in a wallet | Binary digits that aren't zeros
+OPAH | Colorful moonfish | "Oprah" without the R | The opah is one of the only fish that can warm its whole body.
+OPENS | Unlocks | Golf championships like the U.S. ___
+ORCS | Tolkien brutes | Warcraft's green-skinned Horde, many of them | Tolkien made orcs famous, borrowing the word from Old English.
+OSLO | Capital of Norway | Capital where "The Scream" hangs | Oslo was called Christiania for about three centuries, until 1925.
+OUCH | "That hurt!" | Paper-cut word
+OUST | Kick out | Rhymes with "Faust"; boot from office
+OWNER | Proprietor | Person whose name is on the deed
+PAL | Buddy | Rhymes with "gal"; your buddy
+PARK | Leave the car | Jurassic ___ | New York's Central Park is bigger than the whole country of Monaco.
+PENAL | ___ code | ___ colony (how modern Australia began)
+PER | Each | "Miles ___ hour"
+PLAN | Blueprint | "___ B" (the backup)
+PLUM | Purple fruit | Professor ___ in Clue | Dried plums are prunes, and plums come in yellow, green and red as well as purple.
+PLUME | Showy feather | "Plum" plus an E
+PLY | Toilet paper layer | "___ your trade"
+PRIM | Stiffly proper | "___ and proper"
+PRO | Expert | "___ tip"
+PROMO | Ad, for short | "___ code" at checkout
+PROSY | Dull and ordinary, as writing | Like prose, not poetry
+PSST | "Hey, over here!" | Sound of a secret starting
+PURE | Unmixed | "___ gold" or "___ evil"
+PURR | Happy cat sound | What an engine does when idling smoothly | Cats purr when they're content, but also when they're hurt or stressed, possibly to soothe themselves.
+RAGE | Fury | "All the ___" (super trendy)
+RANDO | Some random person, in slang | Unknown commenter on your post
+REAM | 500 sheets of paper | Paper amount that rhymes with "seem"
+RECAP | Quick summary | "Previously on..." segment
+RELOS | Job moves, in office jargon | Relocations, cut short
+RENO | "The Biggest Little City in the World" | City of quickie divorces, once | Reno calls itself "The Biggest Little City in the World", and it lies farther west than Los Angeles.
+REP | Gym count | One push-up, at the gym
+RINK | Hockey surface | Rhymes with "pink"
+RINSE | Shampoo step after lathering | "___ and repeat"
+ROCK | Stone | "___, paper, scissors" | Rock music grew out of 1950s rock and roll, a name popularized by the DJ Alan Freed.
+ROGUE | Scoundrel | "___ One" (Star Wars film) | A rogue was originally a wandering beggar. In games it's the sneaky character class.
+ROOF | Where Santa lands | "Raise the ___"
+ROOMY | Spacious | Also: a roommate, informally
+ROSY | Optimistic | "Ring around the ___"
+ROVED | Wandered | What the Mars rovers did, past tense
+ROVER | Mars explorer | Classic dog name | NASA's Perseverance rover landed on Mars in 2021, carrying a small helicopter called Ingenuity.
+RSS | Blog feed format | The feed behind a podcast app
+RURAL | Countrified | Tongue twister: "___ juror"
+SALTS | Bath ___ | Smelling ___
+SAM | Uncle ___ | "Play it, ___"
+SAMSA | Gregor ___, Kafka's bug-man | Starts with SAM, ends with A | Gregor Samsa wakes up one morning transformed into a giant insect.
+SAMUS | Metroid heroine ___ Aran | Starts like "Sam", ends like "us" | Samus Aran, hero of Nintendo's Metroid, surprised players in 1986 when her helmet came off.
+SANE | Of sound mind | Rhymes with "rain"; of sound mind
+SANS | Without, in fonts | Without, in French
+SANTO | Saint, in Spanish | Rhymes with "canto"
+SAW | Carpenter's tool | "I ___ that!" (caught you)
+SEA | Ocean | Little Mermaid's home | The Dead Sea is so salty that people float in it without trying.
+SELL | Put on the market | "Hard ___"
+SEW | Stitch | Sounds like "so"
+SHEAR | Clip, as a sheep | Sounds like "sheer"
+SHOE | Sneaker | "If the ___ fits..."
+SIN | Transgression | Trig function next to cos and tan
+SISAL | Rope fiber | Starts with SIS | Sisal is a stiff fiber from an agave plant, used for rope and dartboards.
+SLOTS | Casino machines | Time ___ on a calendar
+SNORT | Laugh through the nose | What a pig might do at the trough | A horse often snorts when it's relaxed and comfortable.
+SOLE | Shoe bottom | Dover ___ (fish)
+SON | Junior | "Like father, like ___"
+SOY | Tofu source | ___ latte | Soy sauce has been made in China for more than 2,000 years.
+SPA | Place for a massage | Belgian town whose name came to mean "health resort" | Spa is a town in Belgium whose mineral springs made it so famous that its name became the word for any health resort.
+SPAR | Box for practice | Practice punches in the ring
+SPECS | Eyeglasses, informally | Short for "specifications" | Specs is short for spectacles, from the Latin spectare, to look at.
+STAVE | Ward (off) | "___ off"
+STEIN | Beer mug | Gertrude who wrote "A rose is a rose is a rose" | Stein is German for stone. The first beer steins were made of stoneware.
+STEP | Stair | "One small ___ for man"
+STIES | Pig pens | Sounds like "styes" (eyelid bumps)
+STORY | Tale | "Toy ___"
+SUIT | Spades or hearts | "Follow ___"
+SUSS | Figure (out) | Rhymes with "fuss"; figure out
+TAG | "You're it!" game | Graffiti signature
+TAIGA | Siberian forest | Siberian tigers live in it | The taiga is the world's largest land biome.
+TAXI | Yellow cab | "___ Driver" (De Niro film)
+TAXIS | Yellow cabs | What you hail in Manhattan
+THERE | "Hi ___!" | "___, ___" (comforting words)
+TIDY | Neat | Marie Kondo's goal for your room
+TIMON | Pumbaa's meerkat pal | Shakespeare's misanthrope "of Athens" | Timon is the meerkat in The Lion King who teaches Simba "Hakuna Matata" with Pumbaa.
+TIN | Metal in cans | ___ Man (Oz)
+TINE | Fork prong | Each point of a pitchfork
+TIRES | Goodyear products | "Kick the ___"
+TITLE | Book name | What a champ defends
+TOES | Piggies, in a nursery rhyme | "This little piggy" counts them
+TONG | Chinese secret society | Salad ___s (serving tool), singular
+TOY | Plaything | "___ Story"
+TROOP | Scout group | Sounds like a "troupe" of actors | A group of monkeys is called a troop.
+TRY | Attempt | "Give it a ___!"
+TSK | Sound of disapproval | Vowel-less sound of disapproval
+TUBA | Big brass instrument | Rhymes with "Cuba" | The tuba is the lowest brass instrument in a standard orchestra, and it only appeared in the 1830s.
+TWO | It takes this many to tango | "___ peas in a pod"
+TYNE | River through Newcastle | Sounds like "tine" (fork prong) | The River Tyne runs through Newcastle, under a row of famous bridges.
+TYPE | Keyboard action | "Not my ___" (dating)
+UBER | Ride-share app | German for "over" or "super" | From the German über, meaning over or above, which is where the slang prefix uber- comes from.
+UGH | "Gross!" | A teenager's whole reply to chores
+UNION | Labor group | "State of the ___" | The European Union began in 1951 as a coal and steel community of six countries.
+UNITS | Measurements | Military groups, or apartments
+UNTIE | Undo, as laces | Free a boat from the dock
+UNTIL | Up to the time of | "___ we meet again"
+URALS | Mountains dividing Europe and Asia | Mountains between Europe and Asia | The Ural Mountains are often used as the border between Europe and Asia.
+USAIN | Sprinter Bolt | Sounds like "you sane?" | Usain Bolt ran the 100 meters in 9.58 seconds in 2009, a world record that still stands.
+USE | Employ | "No ___ crying over spilled milk"
+USERS | App audience | People who log in
+USING | Employing | "Are you ___ that?"
+USSR | Former Soviet letters | Pre-1991 superpower, abbreviated | The USSR, or Soviet Union, existed from 1922 until 1991.
+USUAL | Regular order at a diner | "The ___ suspects"
+UTTER | Say | "Don't ___ a word"
+WAIVE | Give up, as a right | Sounds like "wave"
 WELLS | H.G. who wrote "The Time Machine" | Wishing ___ | H. G. Wells wrote The Time Machine and The War of the Worlds in the 1890s.
-WIG | Hairpiece | A toupee's cousin |
-WIGAN | English town famous for rugby league | Town in Orwell's "The Road to ___ Pier" | Wigan is a town near Manchester, England, known for rugby league and its pies.
-XED | Crossed out | Marked with a cross | Written X-ed.
-YELP | Puppy's cry | Review site for restaurants |
+WIG | Hairpiece | "Flip your ___" (lose it)
+WIGAN | English town famous for rugby league | Starts with WIG | Wigan is a town near Manchester, England, known for rugby league and its pies.
+XED | Crossed out | Marked a wrong box, in letters | Written X-ed.
+YELP | Puppy's cry | Website for restaurant reviews
 YEN | Craving | Japanese currency | The yen has been Japan's currency since 1871.
-YES | "Absolutely!" | Opposite of no |
-YOURS | "Sincerely ___" | Belonging to you |
-YUM | "Delicious!" | Sound at a tasty bite |
-ANTE | Poker stake put in before the deal | Chips tossed in to start a hand | Antes make sure every hand of poker has something in the pot.
-AVAST | "Stop!" on a pirate ship | Old sailor's command to halt | It comes from the Dutch "houd vast", meaning hold fast.
-CAFE | Spot for a latte and a croissant | Coffee shop | From the French word for coffee.
-CAPE | Superhero's flowing garment | Sleeveless cloak | Capes are also headlands, like Cape Cod or the Cape of Good Hope.
-COCOA | Hot drink topped with marshmallows | Chocolate powder | Cocoa comes from beans that grow in pods on the cacao tree.
-ELF | Pointy-eared helper in a workshop | Santa's little helper | In Norse myth, elves were powerful beings long before they made toys.
-GOTTA | "I ___ go!" | Have to, casually | Short for "got to".
-HATS | Fedoras and berets | Things worn on heads |
-HENCE | Therefore | For this reason | It can also mean "from now", as in "a week hence".
-HENS | Egg layers in a coop | Female chickens |
-HOPS | Bunny's moves | Small jumps | Hops are also the cone-shaped flowers that make beer bitter.
-HOST | Party thrower | One who welcomes the guests |
-LATTE | Espresso drink with lots of steamed milk | Milky coffee order | Latte means milk in Italian, so ordering one in Italy may get you a glass of milk.
-OFTEN | Many times | Frequently |
-ONION | Vegetable that makes you cry | Layered bulb in a salad | Cutting one releases a gas that stings the eyes.
-ORION | Constellation with a famous belt | The hunter of the winter sky | Orion's belt is three bright stars in a row, easy to spot on winter nights.
-OVAL | Egg shape | Shape of a racetrack |
-PARTS | Pieces | Roles in a play |
-PROPS | Stage swords and teacups | Credit, in slang |
-SCARF | Winter neck wrap | Knitted neck warmer |
-SCONE | Crumbly pastry served with jam and cream | British bake, often with raisins |
-SCOPE | Range or extent | Telescope, for short |
-SEEN | Spotted | Noticed |
-SHH | "Quiet, please!" | Librarian's sound |
-SLOT | Coin opening | Narrow opening in a vending machine |
-TEA | Earl Grey or chamomile | Drink steeped in hot water |
-TERRA | ___ firma (solid ground) | Earth, in Latin | Terra is Latin for earth, which is where terrain and territory come from.
-TOSH | Nonsense, to a Brit | Rubbish talk |
+YES | "Absolutely!" | "___, chef!"
+YOURS | "Sincerely ___" | "Mine, not ___"
+YUM | "Delicious!" | Rhymes with "gum"
+ANTE | Poker stake put in before the deal | "Up the ___" | Antes make sure every hand of poker has something in the pot.
+AVAST | "Stop!" on a pirate ship | "___, ye mateys!" | It comes from the Dutch "houd vast", meaning hold fast.
+CAFE | Spot for a latte and a croissant | "___ au lait" | From the French word for coffee.
+CAPE | Superhero's flowing garment | ___ Cod or ___ Town | Capes are also headlands, like Cape Cod or the Cape of Good Hope.
+COCOA | Hot drink topped with marshmallows | ___ butter (in chocolate and lotion) | Cocoa comes from beans that grow in pods on the cacao tree.
+ELF | Pointy-eared helper in a workshop | Will Ferrell Christmas movie | In Norse myth, elves were powerful beings long before they made toys.
+GOTTA | "I ___ go!" | "___ catch 'em all!" | Short for "got to".
+HATS | Fedoras and berets | The Mad Hatter's stock
+HENCE | Therefore | Sounds like "hens" | It can also mean "from now", as in "a week hence".
+HENS | Egg layers in a coop | ___ night (British bachelorette party)
+HOPS | Bunny's moves | Beer ingredient | Hops are also the cone-shaped flowers that make beer bitter.
+HOST | Party thrower | Also: a big crowd, as in "a ___ of angels"
+LATTE | Espresso drink with lots of steamed milk | "Pumpkin spice ___" | Latte means milk in Italian, so ordering one in Italy may get you a glass of milk.
+OFTEN | Many times | The word where the T may or may not be silent
+ONION | Vegetable that makes you cry | "The ___" (satirical news site) | Cutting one releases a gas that stings the eyes.
+ORION | Constellation with a famous belt | Greek hunter turned into stars | Orion's belt is three bright stars in a row, easy to spot on winter nights.
+OVAL | Egg shape | ___ Office
+PARTS | Pieces | "Spare ___"
+PROPS | Stage swords and teacups | "Give ___" (give credit)
+SCARF | Winter neck wrap | "___ down" (eat fast)
+SCONE | Crumbly pastry served with jam and cream | Rhymes with "gone" or "cone", depending who you ask
+SCOPE | Range or extent | Mouthwash brand
+SEEN | Spotted | "Be ___, not heard"
+SHH | "Quiet, please!" | Finger on lips, as a sound
+SLOT | Coin opening | "Time ___"
+TEA | Earl Grey or chamomile | "Spill the ___" (gossip) | After water, tea is the most widely drunk drink in the world.
+TERRA | ___ firma (solid ground) | ___ cotta | Terra is Latin for earth, which is where terrain and territory come from.
+TOSH | Nonsense, to a Brit | Rhymes with "gosh"
+AAH | Sound in a dentist's chair | Sigh after sinking into a hot bath
+ACEHIGH | Like a poker hand topped by its best card (hyph.) | The top card in the deck, then the opposite of low
+ACIDITY | Tartness in coffee or wine | What a pH strip measures
+ACTRESS | Meryl Streep or Viola Davis | Oscar category: "Best ___"
+ADAPTED | Turned from a book into a film | What Darwin's finches did to their islands
+ADD | Plus | "___ insult to injury"
+ADS | Commercials | What a premium subscription takes away | The first TV commercial in the U.S. aired in 1941, for Bulova watches, and lasted about ten seconds.
+AGO | Back in time | "A long time ___ in a galaxy far, far away" | Ago comes from "agone", an old way of saying "gone by".
+AGONIES | Torments | Plural of the word paired with "ecstasy" in a Michelangelo novel title
+AHA | "Eureka!" | Norwegian band behind "Take On Me" (with a hyphen) | The video for a-ha's "Take On Me" mixes pencil-sketch animation with live action.
+AID | Help | First ___ kit
+AIM | Point at a target | "Ready, ___, fire!"
+AIR | What we breathe | ___ guitar (played with no guitar at all) | The air we breathe is about 78% nitrogen and only about 21% oxygen.
+ALE | Pub pint | Ginger ___
+ALL | Every single one | "___ You Need Is Love"
+ALTERED | Changed, as a hemline | What a tailor did to your trousers
+AND | Ampersand's word | Rock ___ roll
+ANNOYED | Bugged | How a sibling makes you feel on a long road trip
+ANT | Picnic pest | Marvel hero who shrinks: ___-Man
+ANY | "___ questions?" | "Is there ___ more coffee?"
+APE | Gorilla or chimp | "Go ___" (lose it completely) | Apes have no tails, which is the quickest way to tell them from monkeys.
+ARIGATO | "Thank you", in Japanese | "Domo ___, Mr. Roboto"
+ARM | Limb with an elbow | "Cost an ___ and a leg"
+ART | Paintings or sculpture | "State of the ___" | Some cave paintings in Indonesia are more than 40,000 years old.
+ASH | Volcano's fallout | Pokémon trainer Ketchum | Ash wood is strong and springy, which is why it has long been used for baseball bats and tool handles.
+ATEDIRT | Wiped out face-first (2 wds.) | Fell off the bike and got a mouthful of the trail
+ATHLETE | Olympian, for one | ___'s foot (itchy fungus)
+ATTEMPT | Try | Make an ___ on the world record
+AVERTED | Prevented, as a disaster | Turned away, as eyes at a scary scene
+AWARDED | Gave as a prize | What happens after "And the Oscar goes to..."
+AWW | Sound at a puppy video | Reaction to a baby's first steps
+AYE | Pirate's yes | "The ___s have it" (a vote) | In Britain's House of Commons, members vote by calling out "aye" or "no".
+BAG | Tote | "It's in the ___" (sure thing)
+BAMBINO | Italian baby | "The Great ___" (Babe Ruth's nickname) | Babe Ruth's nickname, the Bambino, gave its name to the "curse" Red Sox fans blamed for 86 years without a title.
+BANDITS | Robbers | "Time ___" (Terry Gilliam film)
+BAR | Pub | Chocolate ___
+BAT | Cave flyer | What Babe Ruth swung
+BAY | Water partly ringed by land | Horse with a reddish-brown coat
+BEACONS | Signal fires | Gondor lights them to call for help
+BED | Where you sleep | Flower ___ in a garden
+BEDSIDE | Where a nightstand goes | "___ manner" (how a doctor treats you)
+BEE | Hive dweller | Spelling ___
+BEG | Plead | What a dog does for a treat
+BESEECH | Implore, old-style | Rhymes with "speech", with BE- in front
+BET | Wager | "You ___!" (sure thing)
+BID | Auction offer | "___ farewell"
+BIG | Large | Tom Hanks film with a giant floor piano
+BIGTIPS | Generous gratuities (2 wds.) | What a waiter hopes a happy table leaves
+BIOLOGY | Life science | Class where you might dissect a frog
+BRA | Lingerie piece | Sports ___
+BROMIDE | Trite saying | Also a sedative of old, which is how the dull-remark meaning began
+BUS | School ___ | Its wheels go round and round, in a kids' song
+CANTINA | Spanish-style bar | Mos Eisley ___ (Star Wars)
+CAP | Baseball hat | Bottle top
+CAR | Toyota or Honda | Bumper ___s (fairground ride)
+CAT | Purring companion | "Curiosity killed the ___"
+CHI | Greek letter that looks like X | Tai ___ | The X in "Xmas" is the Greek letter chi, the first letter of Christ in Greek.
+CON | Swindle | Pro's opposite
+COW | Barnyard mooer | "Holy ___!"
+CRY | Weep | "Don't ___ over spilled milk"
+CUE | Pool stick | An actor's signal to come in
+CUP | Mug | World ___
+CUT | Slice | "And... ___!" (director's call)
+CYANIDE | Poison that smells of bitter almonds | Classic poison in mystery novels
+DAD | Father, informally | "Who's your ___?"
+DAY | 24 hours | "Seize the ___" | A day on Venus lasts longer than its whole year.
+DEADSET | Utterly determined (2 wds.) | "___ on winning"
+DEB | Young woman at a cotillion | Rhymes with "web"; she "comes out" at a ball
+DEL | Keyboard key, for short | Taco ___ (fast-food chain)
+DEN | Fox's home | Room with a TV and a recliner
+DENYING | Saying it isn't so | What a toddler with chocolate on their face is doing
+DESPITE | In spite of | "___ the rain, the game went on"
+DID | Performed | "I ___ it!"
+DIE | Cube with pips | "To ___ for" (amazing)
+DIP | Chips' partner | Quick swim
+DISTURB | Bother | Hotel door hanger: "Please don't ___"
+DOC | "What's up, ___?" | "Back to the Future" inventor Emmett Brown's nickname
+DOE | Female deer | John ___ (unnamed man) | For most deer, the female is a doe, the male a buck and the baby a fawn.
+DOG | Man's best friend | Hot ___
+DOITALL | Handle every task (3 wds.) | What a jack-of-all-trades tries to
+DON | Put on | Mafia boss
+DOT | Period | Polka ___
+DRAWERS | Dresser parts | Also: people who sketch
+DREAMED | Had visions in sleep | "I ___ a Dream" (Les Misérables song)
+DROWNED | Sank under water | "___ out" (made inaudible by noise)
+DRUMMER | Ringo Starr, in the Beatles | "The Little ___ Boy"
+DRY | Not wet | Like British humor, often | Chile's Atacama Desert is so dry that some of its weather stations have never recorded rain.
+DUCHESS | Duke's wife | Title Kate Middleton held before Princess of Wales
+DYNASTY | Line of rulers | Ming or Tang, in China
+EAR | Hearing organ | Corn unit | The three smallest bones in your body sit in your middle ear: the hammer, the anvil and the stirrup.
+EAT | Dine | "Let them ___ cake"
+EGG | Omelet need | Easter ___ hunt | One ostrich egg holds about as much as two dozen chicken eggs.
+EGO | Self-esteem | "Alter ___" | Ego is simply Latin for "I".
+ELITIST | Snob | Like someone who flies first class and makes sure you know
+EMPEROR | Napoleon, for one | Biggest of all penguins
+END | Finish | Fairy-tale finale: "The ___"
+EPITAPH | Words on a tombstone | "Here lies..." usually starts one
+ERA | Period of time | Pitcher's stat | ERA is also baseball shorthand for earned run average: the runs a pitcher gives up per nine innings.
+ETERNAL | Everlasting | "___ Sunshine of the Spotless Mind"
+EVE | Night before | Adam's partner | Eve, the night before, is short for "even", an old word for evening.
+EVIDENT | Obvious | "Self-___" (needs no proof)
+EYE | Sight organ | Private ___ (detective) | Each eye has a blind spot where the optic nerve leaves it. Your brain quietly fills in the gap.
+FAR | Distant | "So ___, so good"
+FAT | Not thin | "My Big ___ Greek Wedding"
+FEE | Service charge | Rhymes with "free", but it costs you
+FEW | Not many | "A ___ Good Men"
+FOR | In favor of | "Thanks ___ nothing"
+FRONTAL | Facing forward | "Full-___ assault"
+FRY | Cook in oil | Small ___ (unimportant folks)
+FUN | Enjoyment | "Just for ___"
+GAG | Joke | Choke, as on food
+GAL | Woman, informally | "___ pal"
+GEE | "Golly!" | Letter after F | "Gee" and "haw" are old calls telling a horse or an ox to turn right or left.
+GENTLER | Softer | Comparative of how you handle a newborn
+GHASTLY | Horrible | Pale as a ghost
+GLANCES | Quick looks | Hits at an angle, as a ball off a post
+GUN | Pistol | "Top ___"
+HAD | Owned | "You ___ me at hello"
+HAH | "Gotcha!" | A single laugh, typed out
+HAM | Over-the-top actor | Easter dinner roast
+HARMING | Hurting | "First, do no ___," turned into an -ING word
+HAS | Owns | "___-been" (faded star)
+HAT | Fedora or beret | "Hold on to your ___!"
+HEATHER | Purple moorland plant | Girl's name, three of them in a 1989 cult film
+HELMETS | Bike riders' protection | Football players wear them on the field
+HEN | Female chicken | ___ party (British bachelorette) | A hen lays eggs with or without a rooster around. They just won't hatch without one.
+HEROINE | Female lead | Wonder Woman, for one
+HEY | "Yo!" | "___ Jude"
+HIS | Belonging to him | "___ and Hers" towels
+HIT | Smash song | Strike
+HOG | Pig | Take more than your share
+HOP | Bunny's move | "___ on board!"
+HOW | In what way | "___ I Met Your Mother"
+HUG | Embrace | "Free ___s" sign
+ICE | Frozen water | "Break the ___" | Ice floats because water expands by about 9% when it freezes.
+IGNORED | Paid no attention to | Left on read
+ILL | Sick | "___ Communication" (Beastie Boys album)
+INK | Pen fluid | Tattoo, slangily
+INN | Small hotel | "No room at the ___" | The Inns of Court are four old London societies; every barrister in England and Wales belongs to one.
+ITS | Belonging to that thing | Word that never takes the apostrophe people keep giving it
+IVY | Climbing vine | ___ League | The Ivy League began as an athletic conference of eight universities.
+JAR | Pickle holder | Startle, as a sudden noise
+JAW | Chin's bone | Bone that drops when you're shocked
+JAY | Blue ___ | How the tenth letter sounds
+JITTERY | Nervous | How too much coffee leaves you
+JOE | Coffee, slangily | "Average ___"
+KEY | Lock opener | ___ lime pie
+KID | Child | Young goat
+KIN | Family | Next of ___
+KIT | First aid ___ | Drum ___
+LAB | Science room | Retriever, for short
+LAD | Young fellow | Boy, in Britain
+LAM | "On the ___" (fleeing) | Rhymes with "ham"; a fugitive is on it
+LAW | Statute | Murphy's ___
+LECTURE | College class talk | Scolding from a parent
+LED | Guided | ___ Zeppelin | LED stands for light-emitting diode.
+LEG | Limb | "Break a ___!"
+LET | Allow | "___ It Go" (Frozen)
+LID | Pot cover | Eye___ (blinker)
+LIE | Fib | Every fib made Pinocchio's nose grow
+LIP | Mouth edge | "Read my ___s"
+LIT | Illuminated | "That party was ___" (slang)
+LOG | Tree trunk piece | Captain's ___ | Sailors once measured speed with a wooden "log" on a knotted rope, which is why ship speeds are given in knots.
+LONGDAY | Exhausting stretch (2 wds.) | "It's been a ___" (said with a sigh)
+LOS | ___ Angeles | ___ Lobos ("La Bamba" band)
+LOT | Parking area | "Thanks a ___!"
+MADNESS | Insanity | March ___ (college basketball)
+MAKEUPS | Exams taken late | Retests after you missed one, or patching things up after a fight
+MAMMOTH | Huge | Woolly Ice Age elephant
+MAN | Guy | Iron ___
+MAP | Atlas page | Treasure ___
+MARTIAL | Warlike | ___ arts (karate, judo)
+MAT | Yoga need | Welcome ___
+MEASURE | Gauge | "___ twice, cut once"
+MEISTER | Expert, in combos like "quiz___" | German for "master"
+MENTION | Bring up | Honorable ___
+MERCURY | Closest planet to the sun | Freddie of Queen
+MERMAID | Ariel, for one | Half-fish of legend
+MOANING | Groaning | ___ Myrtle (Hogwarts bathroom ghost)
+MOUNTED | Got on a horse | Hung, as a picture
+MUM | Mom, in Britain | "Keep ___" (stay silent)
+NAH | Casual no | Rhymes with "blah"
+NAILING | Getting perfectly | Hammering
+NAP | Short sleep | Cat ___
+NARROWS | Strait | Tightens, as suspicious eyes
+NEAREST | Closest | "___ and dearest"
+NEEDING | Requiring | "___ a hug" (feeling low)
+NET | Tennis court divider | Fishing gear
+NETWORK | TV channel group | Make contacts at a conference
+NOD | Head bob | Land of ___ (sleep) | The "land of Nod" comes from Genesis, where Cain went to live. The sleepy meaning began as a pun.
+NOISILY | Loudly | How a toddler bangs pots
+NOODLES | Ramen strands | "Use your ___!" (think!)
+NOR | Neither's partner | "Neither here ___ there"
+NOT | Negative word | "___ bad!" (pretty good)
+NUN | Sister in a convent | Whoopi's disguise in "Sister Act"
+NUT | Acorn or almond | Bolt's partner
+ODD | Strange | Like 1, 3 or 5
+OFF | Switched down, as a light | "Hands ___!"
+OHH | "Now I get it!" | Sound of the penny dropping
+OIL | Olive ___ | What a car needs changed every few thousand miles
+OLD | Aged | "Good ___ days"
+ORIFICE | Opening | Mouth or nostril, clinically
+ORIGINS | Beginnings | A superhero's backstory | Darwin's famous book is "On the Origin of Species", singular, published in 1859.
+OTTOMAN | Footstool | Empire based in Istanbul
+OUI | Paris affirmative | "Mais ___!" | Medieval northern France said "oïl" for yes and the south said "oc", which is why the southern region is still called Languedoc.
+OUR | Belonging to us | "___ Town" (Thornton Wilder play)
+OUT | Away from home | "You're ___!" (umpire)
+OWE | Be in debt | What the O in IOU stands for, sort of
+OWL | Night bird | Hedwig's species | An owl can't move its eyes in their sockets, so it turns its whole head instead, as far as about 270 degrees.
+OWN | Possess | "On your ___"
+PAN | Frying ___ | Peter ___
+PAT | Gentle tap | Butter portion
+PEASANT | Medieval farm worker | ___ blouse
+PEG | Coat hook | "Square ___ in a round hole"
+PELLETS | Small balls | Hamster food
+PEN | Writing tool | Pig enclosure
+PHARAOH | King of ancient Egypt | Tutankhamun, for one
+PHONING | Calling | "___ it in" (doing a lazy job)
+PIE | Apple ___ | "Easy as ___" | Pi Day, March 14, is often celebrated with pie, because the date can be written 3.14.
+PIG | Oinker | Greedy eater
+PIT | Peach stone | Orchestra ___
+PLAYING | Having fun | "Now ___" (cinema sign)
+POD | Pea holder | Group of whales
+POINTED | Sharp | Like a witch's hat
+POOREST | Most needy | "Richest", flipped
+POP | Soda, in the Midwest | Music genre of the charts
+POPDIVA | Mariah Carey, for one (2 wds.) | Chart star with a big voice and bigger demands
+PREWRAP | Foam tape worn under athletic tape | Stretchy headband soccer players wear
+PUT | Placed | "Stay ___!"
+RAG | Cleaning cloth | ___time music
+RAM | Male sheep | Computer memory
+RAN | Sprinted | "___ for office" (campaigned)
+RAP | Eminem's genre | Knock on a door
+RAT | Rodent | Remy in "Ratatouille"
+RAW | Uncooked | Like the fish in sashimi
+REAPING | Harvesting | What District 12 dreads in "The Hunger Games"
+RED | Color of a stop sign | Taylor Swift album with "All Too Well" | Bulls can't tell red from green. It's the movement of the cape that makes them charge.
+REUNION | Gathering after years apart | Class ___
+RIB | Chest bone | Tease
+RID | Free (of) | "Good ___dance!"
+RIG | Oil platform | Fix, as a game
+ROB | Steal from | Short for Robert
+ROD | Fishing pole | Hot ___
+ROT | Decay | Learn by ___
+ROW | Line of seats | Pull the oars
+RUB | Massage | "There's the ___" (Hamlet)
+RUE | Regret | Street in Paris | Rue is also a bitter herb. Ophelia hands some out in "Hamlet", calling it the herb of grace.
+RUG | Floor covering | "Pull the ___ out from under"
+RUM | Pirate's drink | Mojito base
+RUN | Jog | Home ___
+SADDENS | Makes unhappy | Rhymes with "maddens"
+SAT | Was seated | College entrance test
+SAY | Speak | "Simon ___s"
+SCANNER | Document copier | Supermarket checkout gadget
+SCARLET | Bright red | ___ O'Hara
+SCATTER | Disperse | ___ plot (a graph of dots)
+SEALEGS | Balance on a rolling ship (2 wds.) | What a new sailor has to find
+SEE | Notice | "___ you later!" | A bishop's "see" is the seat of their diocese, from the Latin sedes, "seat".
+SEEPAST | Overlook (2 wds.) | Look beyond someone's flaws
+SET | Group | Tennis unit
+SHADOWS | Dark shapes | Follows closely, like a detective
+SHE | Her | "___-Ra" (cartoon princess)
+SHY | Bashful | Coconut ___
+SINGLED | Picked (out) | Hit safely to first base
+SIP | Small drink | What you do with a too-hot latte
+SIR | Knight's title | "Yes, ___!"
+SIS | Sister | Bro's counterpart
+SIT | Dog command | "___ tight"
+SKATERS | Rink users | Tony Hawk and friends
+SKI | Slope glider | Jet ___
+SKY | Blue overhead | "The ___'s the limit"
+SLAMMED | Shut loudly | Criticized harshly, or swamped at work
+SLY | Cunning | Stallone's nickname
+SOL | Daytime star, to a Spaniard | Note after fa | Sol is also the word for a day on Mars, which lasts about 24 hours and 40 minutes.
+SPIDERS | Web spinners | Charlotte, for one
+SPIRITS | Ghosts | Liquor
+SPURNED | Rejected | Like a jilted lover
+SPY | Secret agent | James Bond's job
+STATURE | Height | Standing or reputation
+STIPEND | Small salary | Intern's pay
+STYLISH | Fashionable | Like a runway look
+SUE | Take to court | "A Boy Named ___"
+SUM | Total | "Cogito, ergo ___"
+SUN | Our star | "Here Comes the ___"
+TAB | Bar bill | Browser window
+TAD | Bit | Rhymes with "dad"
+TAINTED | Spoiled | "___ Love" (Soft Cell hit)
+TAN | Beach color | Sunbather's goal
+TAP | Faucet | ___ dance
+TARNISH | Dull, as silver | Spoil, as a reputation
+TAX | IRS levy | Income ___
+TEENAGE | Adolescent | "___ Mutant Ninja Turtles"
+TEETIME | Golf booking (2 wds.) | When your first drive is due
+TELLING | Revealing | Fortune-___
+TEN | Perfect score | Number of fingers
+TERRACE | Patio | Rice ___
+TERRAIN | Landscape | All-___ vehicle
+THE | Most common English word | Definite article
+THEATRE | Stage, British spelling | Broadway's world
+THERAPY | Counseling | Retail ___ (shopping)
+THIRSTY | Wanting a drink | Desperate for attention (slang)
+THREATS | Warnings | Intimidation tactics
+THUNDER | Sound after lightning | Rumble from the sky
+THY | Your, old-style | "Hallowed be ___ name"
+TIE | Necktie | Draw in a game
+TIP | Gratuity | Pencil point, or a hot stock suggestion
+TOE | Foot digit | Tip-___ (sneak quietly)
+TON | 2,000 pounds | "Weighs a ___"
+TOO | Also | "Me ___!"
+TOP | Summit | Tank ___ (sleeveless shirt)
+TOPSIDE | On the upper deck | Up on deck, to a sailor
+TWOTONE | Having two colors (hyph.) | Like a saddle shoe
+TYRANNY | Oppressive rule | Despotism
+VIA | By way of | ___ Dolorosa
+VON | German nobility particle | ___ Trapp (Sound of Music family)
+WAH | Baby's cry | Guitar pedal, doubled
+WAITING | Biding time | "___ for Godot"
+WAN | Pale | Obi-___ Kenobi
+WAR | Conflict | "___ and Peace"
+WAS | Existed | "Once upon a time there ___..."
+WAY | Path | "No ___!"
+WEAPONS | Arms | Swords and guns
+WEE | Tiny | ___ hours (late at night)
+WET | Damp | ___ suit
+WHATCHA | "What are you", casually | "___ doin'?"
+WHATIFS | Hypotheticals (hyph.) | Worried questions that start with "maybe"
+WHIPPED | Beaten, as cream | ___ cream
+WHISTLE | Referee's tool | Sound a kettle makes
+WHO | "___ goes there?" | Doctor ___
+WHOSAYS | "Says who?", flipped (2 wds.) | Challenging retort
+WIN | Victory | Opposite of lose
+WITNESS | Observer | Court testifier
+WOLFEEL | Big-jawed Pacific fish (2 wds.) | Fish that is neither a wolf nor an eel
+WOO | Court | "___-hoo!"
+WRECKED | Destroyed | Exhausted, slangily
+YAPPING | Barking shrilly | Chattering on and on
+YEA | Affirmative vote | "___ or nay"
+YELLING | Shouting | What a coach does from the sideline
+YELPING | Crying out | Like a hurt puppy
+YEP | Yes | Rhymes with "pep"
+YET | Still | "Is it Friday ___?"
+YIELDED | Gave way | Produced, as a crop
+YOUNGER | Less old | Like a kid sister, compared to you
+YUP | Yes | Rhymes with "cup"
+HEH | Smug little chuckle | Laugh of a cartoon villain whose plan is working
+ABOLITION | Ending slavery, historically | Frederick Douglass's great cause
+ACES | Nails, as a test | Four of a kind you'd love to hold
+ACT | Perform | "Get your ___ together"
+AGED | Matured, like cheese | "___ like fine wine"
+AIMED | Pointed | Lined up, like an archer
+ALIBI | "I was at the movies all night", e.g. | What every whodunit suspect claims to have
+ALOE | Sunburn soother | ___ vera | Aloe vera is a succulent; the soothing gel sits inside its thick leaves.
+ALOHA | Hawaiian hello | Also a Hawaiian goodbye
+ALONG | "Sing ___" | "Get ___" (be friendly)
+APART | Separated | "Fall ___"
+AREA | Region | ___ code
+ATOP | On the summit of | Where the cherry sits on a sundae
+ATTIC | Space under the roof | Where old trunks gather dust
+AXE | Lumberjack's tool | Body spray brand for teens
+BENE | Good, in Italian | "Nota ___"
+BETS | Wagers | "All ___ are off"
+BLATANTLY | Without any attempt to hide it | How a cat knocks your cup off the table while staring at you
+BLUE | Sky color | Feeling down
+BOLDPRINT | Heavy lettering (2 wds.) | Thick text that shouts at you
+CHICA | Girl, in Spanish | "Mi ___" (my girl)
+CLAW | Cat's nail | Arcade machine that never quite grabs the prize
+CORNSALSA | Chunky dip with kernels (2 wds.) | Chipotle topping that's sweet and yellow
+COVER | Lid | Song another artist re-records
+DARED | Challenged | Truth or ___, in the past tense
+DENY | Refuse to admit | What a publicist does to a rumor
+DULY | Properly | "___ noted"
+EDIT | Revise | Menu next to File
+ENDED | Finished | What a cliffhanger never really did
+ENGINE | Car's heart | Thomas the Tank ___
+ERAS | Historical periods | Taylor Swift tour named for them
+ESTA | This, in Spanish | "¿Cómo ___ usted?"
+ESTER | Fruity-smelling compound | Sounds like the name Esther
+ETAIL | Online selling | Shopping with a cart you never push, e-style
+FAN | Cooling device | Supporter in the stands
+FEEL | Touch | "I ___ you" (I get it)
+FISHERMAN | One with a rod and reel | Hemingway's Santiago, by trade
+FOG | Mist | San Francisco's "Karl", by nickname
+FONT | Typeface | Comic Sans, for one
+FREE | Costing nothing | "Get out of jail ___"
+FULFILLED | Satisfied | Like a promise that was kept
+GET | Obtain | "___ Out" (Jordan Peele film)
+GLEN | Scottish valley | First name of actor Powell
+GOT | Obtained | "___ milk?"
+HAPPENING | Event | Lively, as a party scene
+HERO | Champion | Sandwich also called a sub
+HESITATE | Pause before acting | "He who ___s is lost"
+HIDE | Conceal | Animal skin
+HIGHNOTES | Soprano's specialty (2 wds.) | What Mariah reaches and most of us can't
+HIP | Trendy | Joint near the waist
+HITTER | Batter | Power ___ (slugger)
+HOBO | Rail-riding wanderer | Kind of slouchy shoulder bag
+HOOD | Car's bonnet | Little Red Riding ___
+HORS | ___ d'oeuvres | French for "outside"
+INERT | Motionless | Like argon and neon, chemically
+INSTANTLY | Right away | In a heartbeat
+JEANS | Denim pants | Levi's product
+JOB | Employment | "Good ___!"
+JOLLYGOOD | "Splendid!", in old British slang (2 wds.) | "For he's a ___ fellow"
+LATE | Tardy | "Better ___ than never"
+LATESTAGE | Advanced, as an illness (hyph.) | "___ capitalism" (an online catchphrase)
+LEGENDARY | Famous | Pokémon class with Mewtwo and Lugia
+LEGIT | Genuine, in slang | "Too ___ to quit"
+LESS | Fewer | "___ is more"
+LOW | Not high | What cattle do, poetically
+MAD | Angry | "___ Max"
+MELON | Cantaloupe | Honeydew, for one
+MESSY | Untidy | Like a toddler eating spaghetti
+NAY | No vote | Horse's sound, if you spell it oddly
+NEST | Bird's home | Empty ___ (when the kids move out)
+NOEL | Christmas carol | "The First ___"
+OBSESSION | Fixation | Calvin Klein fragrance
+ODORS | Smells | What a deodorant fights
+ONCEAYEAR | Annually (3 wds.) | How often your birthday comes
+ONEDOLLAR | George Washington's bill (2 wds.) | Traditional price of everything at a famous discount store
+ONEPLY | Thin, like cheap toilet paper (hyph.) | The opposite of quilted double layers
+ONTO | On top of | "I'm ___ you!"
+OOF | "That hurt to watch!" | Roblox's old death sound
+OPEN | Not closed | "___ sesame!"
+ORGAN | Heart or liver | Church instrument
+OVER | Finished | "Game ___"
+PACE | Speed | "___ yourself"
+PAD | Notebook | Launch ___
+PARASITE | Freeloader | Bong Joon-ho's Best Picture winner
+PERO | But, in Spanish | Rhymes with "zero"
+PETIT | Small, in French | ___ four (bite-size cake)
+PINTO | Spotted horse | ___ beans
+PLEAD | Beg | "___ the Fifth"
+POW | Comic-book punch sound | Prisoner of war, briefly
+POWERYOGA | Vigorous fitness flow (2 wds.) | Workout that puts sweat into downward dog
+PROXY | Stand-in | Server that hides your IP address
+PYLON | Traffic cone | Power-line tower, in Britain
+RACE | Contest of speed | Tortoise vs. hare event
+RAMP | Incline | Skate park feature
+RARE | Uncommon | How a steak lover might order
+RATE | Price per hour | "First-___"
+RAY | Beam of light | Sting___ (flat swimmer with a barbed tail)
+RAYS | Beams | Tampa Bay baseball team
+REDHANDED | Caught in the act (hyph.) | With cookie crumbs still on your fingers
+REDS | Cincinnati team | Some wines
+RELEASING | Letting go | Putting out, as an album
+REST | Relax | "___ in peace"
+RESTSTOPS | Highway breaks (2 wds.) | Where road-trippers find vending machines
+ROBIN | Red-breasted bird | Batman's sidekick
+RODS | Poles | Hot ___
+ROLEPLAYS | Acts out parts | What D&D players do every session
+SAD | Unhappy | Rhymes with "glad", but isn't
+SAIDGRACE | Gave thanks before a meal (2 wds.) | Bowed heads at Thanksgiving and did this
+SAIL | Boat's canvas | Set ___
+SALVE | Ointment | Soothe, as a bruised ego
+SAMPLES | Free tastes | What Costco hands out on weekends
+SATELLITE | The Moon, for one | A rooftop dish listens to one
+SEED | Plant starter | Tournament ranking
+SEER | Prophet | Sounds like "sear", as a steak
+SEMESTERS | School terms | Fall and spring, at college
+SHIP | Vessel | Pair two characters as a couple, in fandom
+SHOPS | Stores | Edits, as a photo
+SNIP | Cut | Sound of scissors
+SPARETIME | Leisure (2 wds.) | Hours left over after chores
+SPOIL | Ruin | Reveal the ending
+SPOT | Notice | Dalmatian's mark
+STAY | Remain | "___!" (to a dog that wants to follow)
+STOPAHEAD | Road sign warning (2 wds.) | Yellow sign before a red octagon
+SWEPT | Cleaned with a broom | Won every game, as a series
+TAICHI | Slow-motion martial practice (2 wds.) | Practiced in parks at dawn in China
+TALE | Story | "A ___ of Two Cities"
+TALLER | Higher up | Like a giraffe, next to a horse
+TATA | "Bye-bye!" | "___ for now!" (Tigger's goodbye)
+TEAMLEADS | Supervisors of small groups (2 wds.) | Office bosses one rung below managers
+TELLY | TV, in Britain | Brit's box
+TIFF | Spat | Toronto's film festival, by its initials
+TILE | Bathroom wall square | Scrabble piece
+TOADS | Warty hoppers | Mr. ___'s Wild Ride (old Disneyland ride), almost
+TONE | Sound quality | "Watch your ___!"
+TOW | Pull | What a truck does to a parked car
+TREE | Oak or elm | Family ___
+TRES | Three, in Spanish | Very, in French
+TRIMESTER | Third of a pregnancy | School term in some places
+TWIRL | Spin | What a ballerina does en pointe
+ULNA | Forearm bone | The funny bone runs along it
+VALLEY | Low land | Silicon ___
+VAN | Moving vehicle | Scooby-Doo's Mystery Machine
+VOICE | Sound of speech | "The ___" (singing show)
+WARY | Cautious | Rhymes with "scary"
+WASP | Stinging insect | Marvel heroine who partners with Ant-Man
+WAWA | Convenience store chain | Pennsylvania's beloved hoagie stop
+WEDGE | Golf club | Doorstop shape
+WEDGEHEEL | Platform-like shoe (2 wds.) | Summer sandal with a sloped sole
+WINS | Victories | Gets the gold
+ADIEU | French farewell | Five letters with four vowels, a famous Wordle opener
+AIRED | Broadcast | Hung out to freshen, as laundry
+ALERT | Wide awake | Notification ping on your phone
+ANGST | Teen dread | German word for fear that moved into English
+APTLY | Fittingly | "___ named" (like a fast dog called Rocket)
+ARCADE | Room full of game cabinets | Covered walkway lined with shops
+ARGON | Inert gas in light bulbs | Element 18, from the Greek for "lazy"
+ARISE | Get up | "___, Sir Knight"
+ARK | Noah's boat | "Raiders of the Lost ___"
+AROMA | Scent | What fresh coffee fills the kitchen with
+ARUGULA | Peppery salad green | What Brits call rocket
+ASTEROIDS | Space rocks | Classic Atari game with a tiny triangle ship
+ATOM | Tiny building block of matter | Split one and out comes a lot of energy
+BARB | Cutting remark | Fishhook point
+BARMAGNET | Classic red-and-silver science prop (2 wds.) | Rectangle with a north and a south pole
+BIN | Trash can, in Britain | Recycling ___
+BOGEY | A stroke over par | Military pilot slang for an unknown aircraft
+BON | Good, in French | ___ voyage!
+BYE | "See ya!" | A free pass to the next round
+CAGE | Birdcage, e.g. | Nicolas who starred in "Face/Off"
+CATTREATS | Rewards for a kitty (2 wds.) | What rattles in a bag and summons every feline
+CLASS | School period | Style and good manners
+CONTACT | Get in touch with | Lens you wear right on your eyeball
+DAM | Beaver's project | Hoover ___
+DANGERS | Hazards | "Stranger ___" (talk kids get)
+DATING | Going out | Figuring out how old a fossil is
+DEEM | Judge to be | Rhymes with "seem"
+DONUT | Glazed treat | Homer Simpson's favorite food
+DOTMATRIX | Old printer type (2 wds.) | Pixelated grid of tiny dots
+DROID | R2-D2, for one | "These aren't the ___s you're looking for"
+DUG | Excavated | Liked, in 1960s slang
+EATS | Diner food, slangily | Has dinner
+EERIE | Spooky | Sounds like the Great Lake that borders Ohio
+ENLIST | Sign up for the army | Get someone to help
+ERRANT | Wandering off course | Knight-___ (questing hero)
+EXAM | Test | Doctor's checkup
+EZINE | Online magazine | Web-only publication, 1990s style
+GATED | Like an exclusive community | Fenced off, with a code to get in
+GEEK | Tech enthusiast | "___ Squad" (Best Buy repair team)
+GEM | Precious stone | "You're a ___!" (you're the best)
+GINFIZZ | Bubbly cocktail with lemon (2 wds.) | Sour, sweet and sparkling drink from the bar
+GODLINESS | Holiness | It's next to cleanliness, they say
+GOESVIRAL | Spreads like wildfire online (2 wds.) | What a cat video hopes to do
+GOONADATE | Have an evening out with someone (4 wds.) | What two people do after swiping right and texting for a week
+GUT | Belly | Instinct, as in "trust your ___"
+GUY | Fellow | Fawkes of November 5
+HARSH | Severe | "Don't be so ___!"
+HAVEABITE | Sample some food (3 wds.) | "Come on, just ___!"
+HEAT | Warmth | Miami NBA team
+HIPPIEVAN | Flower-painted VW bus (2 wds.) | Woodstock ride with peace signs on the doors
+HMM | "Let me think..." | Sound of pondering
+HONOR | Respect | Scout's ___
+HUGE | Enormous | "Big mistake. ___." ("Pretty Woman")
+IDEA | Notion | Light bulb over a cartoon head
+INTERN | Trainee | Summer office worker who fetches coffee
+IRON | Element Fe | What you press shirts with
+IRONY | Alanis Morissette sang about it (and got it wrong, say pedants) | A fire station burning down, for example
+ISOLATE | Cut off | Separate, as a sick patient
+LAME | Uncool | Weak, as an excuse
+LOIN | Cut of pork | Tender___ (steak)
+LUTE | Medieval guitar | Instrument a bard might strum
+MARINATED | Soaked in sauce | Left overnight in oil, garlic, herbs
+MATH | Algebra or geometry | "Do the ___!"
+METRO | Paris subway | Newspaper section for city news
+METRONOME | Ticking tempo keeper | What a music teacher sets ticking
+MOB | Crowd | The Mafia, informally
+MODE | Most common value | Way, as in "beast ___"
+MORTGAGED | Borrowed against, as a house | Like a home with a bank loan on it
+MOSS | Green growth on rocks | "A rolling stone gathers no ___"
+MUG | Coffee cup | Make silly faces for the camera
+OAK | Acorn tree | "Mighty ___s from little acorns grow"
+ONEANDALL | Everybody (3 wds.) | "Merry Christmas to ___!"
+ONEMORE | Another (2 wds.) | "___ time!" (encore cry)
+PAST | Bygone | History, in grammar
+PAVEDOVER | Covered in asphalt (2 wds.) | What happened to paradise in a Joni Mitchell song
+PAY | Salary | "___ it forward"
+PAYS | Settles up | "Crime doesn't ___"
+PET | Dog or hamster | Stroke gently
+PINNED | Fastened | Stuck to the top of a feed
+PLANERIDE | Flight (2 wds.) | Trip with peanuts and a window seat
+POPTAB | Ring on a soda can (2 wds.) | What you pull to open a fizzy drink
+PROXIMITY | Nearness | How close something is
+PUB | Bar | British local
+PUMA | Mountain lion | Sneaker brand with a leaping cat
+RABBI | Synagogue leader | Spiritual teacher in Judaism
+RANAMOK | Went wild (2 wds.) | Like kids at a sugar-fueled party
+REFER | Direct (to) | "Please ___ to the manual"
+REIN | Horse strap | Hold back, as in "___ it in"
+RIVERCARD | Final card in Texas hold 'em (2 wds.) | The fifth community card, after the turn
+ROAM | Wander | Phone charges abroad, informally
+ROAR | Lion's sound | Katy Perry hit
+ROOMRATES | Hotel prices (2 wds.) | What a booking site lists per night
+ROPEADOPE | Ali's boxing tactic (hyph.) | Lean on the ropes and let the other guy tire out
+SARDINES | Packed fish | Hide-and-seek game where everyone squeezes into one spot
+SNARE | Trap | Drum with a buzzing rattle
+SNOB | Elitist | Wine ___ or coffee ___
+STRAY | Lost pet | Wander off
+SUGGESTED | Proposed | Recommended, as a video
+TABLE | Furniture with legs | Postpone, in a meeting
+TABLET | iPad, for one | Pill
+TEATASTER | Professional who samples brews (2 wds.) | Job sipping Darjeeling all day
+TERMINATE | Bring to a close | Fire from a job, formally
+TEST | Exam | "Put to the ___"
+THAN | Comparison word | "Better late ___ never"
+TIMBERS | Wooden beams | "Shiver me ___!"
+TODAY | This day | "The ___ Show" (NBC)
+TOTEM | Carved pole figure | Spinning top that tells dreams from reality in "Inception"
+TRADEWIND | Steady tropical breeze (2 wds.) | What sailing ships rode across the Atlantic
+TRANS | Prefix meaning "across" | ___-Siberian Railway
+TREES | Forest | "Money doesn't grow on ___"
+TSAR | Russian ruler | Czar, spelled the other way
+UMM | "Well..." | Sound of a stalling answer
+URGE | Strong desire | Itch to do something
+WERE | Existed | "If I ___ a rich man"
+WIT | Cleverness | Quick ___
+YADA | Repeated "and so on" word | Thrice in a "Seinfeld" catchphrase
+YANG | Yin's partner | Andrew who ran for U.S. president in 2020
+YARD | Three feet | Back___ (lawn)
+YEASAYERS | Agreeable people (hyph.) | Folks who never say no
+ZEST | Citrus peel | Enthusiasm
+ACED | Got a perfect score on | Served one past the opponent, in tennis
+ADDED | Tacked on | Summed up, in math class
+ADOPT | Take in, as a shelter pet | "___ a highway" (litter-pickup program)
+AGENT | Secret ___ | Hollywood ten-percenter
+AGITATION | Unrest | What a washing machine's spin does to clothes
+AGUA | Water, in Spanish | What H2O is called in Mexico
+AHH | Sigh of relief | Sound after a cold drink in July
+ALMAMATER | One's old school (2 wds.) | Latin for "nourishing mother"
+ALSO | Too | "___ known as..."
+ANECDOTES | Short personal stories | Dinner-party tales that start "This one time..."
+ANEW | Afresh | "Begin ___" (start over)
+ANIMATION | Cartoon-making | What Pixar and Ghibli do
+ANONYMITY | Namelessness | What an online username can give you
+APES | Copies | Gorillas and chimps
+ATTA | "___ girl!" | Start of a cheer for a good dog
+AWAIT | Wait for | Keyword in JavaScript before a promise
+BAD | Not good | Michael Jackson album and title track
+BAN | Prohibit | What a moderator can do to a troll
+BLOG | Online journal | Web log, squeezed
+BLOODLINE | Ancestry | Royal family tree, essentially
+BLUESTATE | Democratic stronghold (2 wds.) | Election-map color code for California
+BOSSLEVEL | Video-game finale stage (2 wds.) | Where the biggest enemy waits
+BUM | Freeloader | Behind, in Britain
+BUN | Bread roll | Hair twisted into a knot
+BUT | However | "No ifs, ands or ___s"
+CAB | Taxi | Short for cabernet
+CHIA | Seed in pudding | ___ Pet (terracotta figure that sprouts)
+CLAM | Shellfish | "___ up" (stop talking)
+CLAN | Extended family | Wu-Tang ___
+CLAY | Potter's material | Play-Doh's cousin
+CLUE | Hint | Board game with Colonel Mustard
+COMPETENT | Capable | "Highly ___" (reference-letter praise)
+DATA | Information | Android on "Star Trek: The Next Generation"
+DELEGATES | Convention voters | Hands off tasks
+DEMO | Sample recording | Knock down, as a house (short)
+DINAR | Currency of Kuwait | Money in Jordan and Iraq
+DINED | Ate | Wined and ___
+DOGYEAR | Seven human years, they say (2 wds.) | Chinese zodiac year for loyal people | The seven-years rule is a myth: vets reckon a dog's first year is closer to 15 human years.
+DRACONIAN | Excessively harsh | Named for Draco, a famously strict Athenian lawgiver
+DUES | Membership fees | "Pay your ___" (earn your place)
+DYED | Colored, as hair | Sounds like "died"
+EATEN | Consumed | "Have you ___ yet?"
+EDUCATION | Schooling | What a diploma proves
+ENCOURAGE | Cheer on | Opposite of "discourage"
+ENTER | Go in | Key that submits a form
+EONS | Ages | Geologists' longest spans
+EPIC | Long heroic poem | Awesome, in slang
+ERASE | Rub out | What a pencil's pink end does
+ERRAND | Quick trip to the store | Chore run
+ESTRANGED | No longer close | Like a family member you don't speak to
+ETTU | Caesar's last words, before "Brute?" (2 wds.) | Latin for "and you?"
+FENCE | Yard border | Sport with foils and épées
+FERVENT | Passionate | Ardent, like a superfan
+FLORA | Plant life | Fauna's partner
+FLU | Seasonal illness | It "goes around" every winter
+FROG | Kermit, for one | Prince-in-waiting in a fairy tale
+FUEGO | Fire, in Spanish | "¡Está en ___!" (it's on fire!)
+FUR | Animal coat | Cat hair on your sweater
+GAP | Opening | Clothing store with khakis
+GIG | Musician's job | Short work, as in "___ economy"
+GLOVE | Baseball mitt | Hand covering for winter
+GOTINLATE | Arrived after hours (3 wds.) | What a red-eye flight usually did
+GYM | Workout place | High school phys ed room
+HAND | Palm and fingers | Applause, as in "Give them a big ___"
+HASHMARKS | Football field lines (2 wds.) | The # sign, by another name
+HERR | Mister, in German | Frau's husband
+HIM | That man | "Oh no, ___ again!"
+HOLLA | "Call me!", slangily | Shout-out, slangily
+HOMIE | Good friend, slangily | Close pal from the neighborhood
+HORA | Jewish circle dance | Dance where the bride gets lifted on a chair
+HOVERS | Floats in place | What a hummingbird does
+ICEDMOCHA | Chilled chocolate coffee (2 wds.) | Summer café order with chocolate
+IDEAS | Notions | Brainstorm results
+IDES | Mid-month day on the Roman calendar | "Beware the ___ of March" | The Ides fell on the 15th of March, May, July and October, and on the 13th of the other months.
+ILLEGALLY | In breach of the rules | How a car might be parked in a fire lane
+IMITATING | Copying | What a parrot does with your words
+IMMENSELY | Hugely | How much a whale outweighs a mouse
+JOY | Happiness | Marie Kondo's "sparks ___" test
+LADS | Boys | "The ___" (blokes at the pub)
+LAIDASIDE | Saved for later (2 wds.) | Put by, as money
+LAMA | Tibetan monk | Dalai ___
+LANE | Highway division | Bowling alley strip
+LAP | Circuit of a track | What a cat curls up in
+LEAK | Drip | Unauthorized disclosure
+LIEGE | Feudal lord | "My ___" (knight's address)
+LOGOFF | End a session online (2 wds.) | What you do when you're done with the computer
+MALE | Masculine | Kind of animal, not female
+MANO | Hand, in Spanish | ___ a ___ (one-on-one)
+MEDIA | News outlets | Plural of medium
+MEETS | Track contests | Encounters
+MMM | "Delicious!" | Sound of a tasty bite
+MOM | Mother | Mother's Day honoree
+MONEY | Cash | "___ can't buy happiness"
+NECESSARY | Required | Needed to get the job done
+NEEDED | Had to have | "All I ___ was a nap"
+NERD | Geek | Crunchy candy bits in a box, singular
+NERDY | Geeky | Like a Comic-Con enthusiast
+NERVE | Courage | "Of all the ___!"
+NERVOUS | Anxious | Like a first-time flyer
+NETINCOME | Profit after expenses (2 wds.) | Bottom line on a financial report
+NEWDO | Fresh haircut (2 wds., informally) | What you show off after the salon
+NEWLY | Recently | "___weds"
+NICE | Kind | French city on the Riviera
+NONE | Not any | "___ of your business!"
+NOW | At once | "___ or never"
+OBEDIENCE | Following orders | School for dogs
+OFFER | Proposal | Job ___
+ONEMINUTE | Sixty seconds (2 wds.) | "Just ___!" (hold on)
+ONESTROKE | Golf penalty, often (2 wds.) | Winning margin by a single shot
+OOH | Sound of amazement | "___ la la!"
+OWES | Is in debt | Has an IOU out
+PENS | Writing tools | Pig enclosures
+RAFT | Floating platform | White-water ride
+RAID | Sudden attack | Bug spray brand
+RATS | "Darn!" | Rodents
+REASON | Logic | Age of ___ (the Enlightenment)
+RENTED | Leased | Like a tux for prom
+REOPENING | Opening again | Grand ___ (after renovation)
+RIFLE | Search through | Hunter's long gun
+RIOT | Uproar | Something hilarious ("You're a ___!")
+SEDAN | Four-door car | Car with a trunk
+SERVE | Start a tennis point | Wait on, as at a restaurant
+SITE | Location | Web page address, loosely
+SLAW | Cabbage side | Coleslaw, shortened
+SLUG | Snail without a shell | Hit hard
+SOLO | Alone | Han in Star Wars
+SPEND | Use up, as money | "___ the night"
+STEAMBATH | Sauna-like room (2 wds.) | Hot, misty room at a spa
+TACO | Folded tortilla | Tuesday's food, alliteratively
+TEENAGERS | Adolescents | Kids aged 13 to 19
+TENORSOLO | Aria for a high male voice (2 wds.) | Pavarotti's moment alone on stage
+THOU | You, old-style | "Wherefore art ___ Romeo?"
+TILL | Cash register | Until
+TOILETBAG | Bag for a toothbrush and soap (2 wds.) | Travel kit, as Brits call it
+TOLD | Informed | "I ___ you so!"
+TUNE | Melody | Adjust, as a guitar
+UPON | On | "Once ___ a time"
+VAMOS | "Let's go!", in Spanish | Rallying cry at a soccer match
+VEIL | Bride's covering | Thin curtain of mystery
+VOW | Solemn promise | Wedding words
+WEED | Garden pest plant | What you pull out of a flower bed
+WELLBEING | Health and happiness (hyph.) | What a spa day is for
+WON | Came first | Korean currency
+WRAP | Tortilla sandwich | "That's a ___!" (end of filming)
+YAY | Cheer | Rhymes with "hey"
+YELL | Shout | What fans do at the referee
+YELLOWTEA | Rare lightly fermented Chinese brew (2 wds.) | Tea that's neither green nor black
+YETI | Abominable snowman | Himalayan legend, or a cooler brand
+YOGA | Downward dog practice | Workout with mats and namaste
+YOU | Second person | "I love ___"
+AIDES | Assistants | Staffers on Capitol Hill
+ALIVE | Living | "Staying ___" (Bee Gees hit)
+ALLY | Supporter | McBeal of TV law
+ALONETIME | Solo hours to recharge (2 wds.) | What an introvert craves after a party
+ALONGSIDE | Next to | How a tugboat pulls up to a ship
+ANGELEYES | Clint Eastwood foe in "The Good, the Bad and the Ugly" (2 wds.) | Abba song with a heavenly gaze
+ANIMEEYES | Huge sparkly cartoon pupils (2 wds.) | Big, shiny look in Japanese cartoons
+ARRAY | Display | Programmer's indexed list
+ARTMAJORS | Painting students, e.g. (2 wds.) | Campus crowd with paint on their jeans
+ASIDEFROM | Except for (2 wds.) | "___ that, everything's fine"
+AUDIO | Sound | Video's partner
+AUDIT | Tax checkup | Sit in on, as a class without credit
+BADHABITS | Vices like nail-biting (2 wds.) | They're hard to break
+BAM | "Pow!" | Emeril's catchphrase
+BLEU | Blue, in Paris | Cheese with a moldy vein, in French
+BODHI | ___ tree, where Buddha found enlightenment | Patrick Swayze's surfer in "Point Break"
+BORDERING | Next to | Like Canada and the U.S.
+BRUTALITY | Savage cruelty | Police ___
+BUD | Flower-to-be | Pal
+DEBUT | First appearance | A rookie's first game, or a band's first album
+DEKE | Hockey fake-out | Rhymes with "geek"; done on ice
+DEPARTURE | Leaving | Board at the airport listing gates
+DERRINGDO | Daring feats (hyph.) | Swashbuckling heroics
+DIAL | Clock face | What you once did to call someone
+EDITORIAL | Opinion piece | Newspaper page that takes a side
+ELEMENTAL | Basic | Like air, earth, fire or water
+ERADICATE | Wipe out | What vaccines did to smallpox
+FORAY | Brief venture | Raid into enemy land
+GAIN | Profit | "No pain, no ___"
+GAMER | Console enthusiast | Twitch streamer, often
+GONNA | Going to, informally | "Never ___ give you up"
+GOODS | Merchandise | "Deliver the ___"
+HAREM | Sultan's household | Group of female seals guarded by a single bull
+HID | Kept out of sight | What a cat did during a thunderstorm
+HOT | Scorching | Popular, as a new trend
+HUTCH | Rabbit's home | China cabinet
+HYPOCRITE | Do-as-I-say type | Smoker who lectures you about smoking
+ILLUSIONS | Magic tricks | Mirages, say
+IMITATION | Copy | "The sincerest form of flattery"
+IMMENSE | Huge | Like a blue whale, next to a mouse
+JAM | Fruit spread | Traffic ___
+KNEAD | Work, as dough | What a cat does on a blanket
+LAY | Put down | Hen's job
+LINEN | Sheets and pillowcases | Fabric from flax
+LOATHSOME | Disgusting | Like the Grinch, before his heart grew
+MAILORDER | Like catalog shopping (hyph.) | ___ bride
+MALL | Shopping center | Food court's home
+MEDAL | Olympic prize | Gold, silver or bronze disc
+MEDIC | Army doctor | First-aid person in a war zone
+MOCK | Ridicule | ___ trial
+MOUSSE | Chocolate dessert | Hair-styling foam
+MURAL | Wall painting | Diego Rivera's specialty
+OBSERVANT | Perceptive | Quick to notice details
+OBSTINATE | Stubborn | Like a mule that won't budge
+OPERATED | Ran, as a machine | Did surgery
+ORTHODOXY | Traditional belief | Accepted doctrine
+PERIMETER | Boundary | Distance around a shape
+POLO | Sport on horseback | Marco who traveled to China
+POTS | Cooking vessels | Poker kitties
+RENDERED | Made, as a verdict | Melted down, as fat
+RESCUE | Save | Kind of dog from a shelter
+RIP | Tear | Gravestone letters
+RITE | Ceremony | ___ of passage
+SARIS | Indian wraps | Colorful garments in Mumbai
+SHIRTS | Tops | Tees, polos and button-downs
+SIX | Half a dozen | Number of strings on a standard guitar
+SPEW | Gush out | Volcano's action
+STATETREE | Official arbor emblem of Iowa or Ohio (2 wds.) | The oak, in Iowa, for one
+STEALS | Bargains | Base runners' daring moves
+TACOSOUP | Spicy Tex-Mex bowl (2 wds.) | Taco Tuesday in a bowl
+TAROT | Fortune-telling cards | Deck with a Death card and a Fool
+TERRIFIED | Scared stiff | Like a horror-movie heroine
+TIGHT | Snug | Close, as friends
+TIMES | Multiplied by | New York ___
+TRIO | Threesome | Musical group of three
+UPSETTING | Distressing | Toppling, as a favorite
+UROLOGIST | Kidney doctor | Bladder specialist
+WHATABORE | "So dull!" (3 wds.) | Yawning complaint about a party
+WHEREFORE | For what reason, in old English | "___ art thou Romeo?"
+WHY | Kid's favorite question | Sounds like a letter after X
+WOW | "Amazing!" | Palindromic exclamation
+WRITLARGE | Obvious, as a feeling (2 wds.) | In big, clear letters
+YIELDSIGN | Triangle at a merge (2 wds.) | Red-and-white road warning to give way
+ZEBRA | Striped animal | Referee, in slang
+ZOO | Animal park | Chaotic place
+ARENA | Stadium | Gladiators' battleground
+BROWN | Chocolate color | Like toast, or a UPS truck
+CROW | Black bird | Gloat, like a rooster at dawn
+DUDES | Guys | "The Big Lebowski" character, singular
+GOLDSMITH | Jewelry maker | Craftsman who works with 24 karats
+GRIM | Bleak | ___ Reaper
+HAY | Barn bale | "Hit the ___" (turn in for the night)
+HEIR | Inheritor | Prince George, to the throne eventually
+HITPARADE | Top-40 chart (2 wds.) | Old radio countdown of the biggest songs
+ICEARENAS | Hockey venues (2 wds.) | Rinks with seats around them
+MARAUDERS | Raiders | Harry Potter's map of Hogwarts, named for them
+MICA | Shimmery mineral | Glittery flecks in granite
+MOODRINGS | '70s jewelry that changes color (2 wds.) | They claim to read your feelings on your finger
+PHEW | "That was close!" | Sound of wiping your brow
+REITERATE | Say again | What a teacher does with the test date, all week
+TERRITORY | Domain | Guam, for the U.S.
+ATLAS | Book of maps | Titan who holds up the sky
+DECADENCE | Self-indulgent luxury | Chocolate lava cake, in a word
+KEEPONICE | Hold in reserve (3 wds.) | What you do with champagne, or a plan on hold
+LURE | Fishing bait | Tempt
+POISONING | Food ___ | Snow White's apple did it
+SEAL | Envelope closer | Circus animal balancing a ball
+SIDED | Took a position, with "with" | Many-___ (like a polygon)
+AGES | Eons | "It's been ___!" (long time no see)
+BEDS | Bunks | Garden plots for flowers
+BLACKGOLD | Oil, by a nickname (2 wds.) | What Jed Clampett struck, in a sitcom theme
+EAST | Where the sun rises | Direction on a compass's right side
+EBOY | Online-styled teen with dyed hair and chains (hyph.) | TikTok look that pairs with "e-girl"
+HEADLINES | Front-page news | Big type above a story
+HERB | Basil or thyme | Alpert of the Tijuana Brass
+KNEEL | Get down on one knee | What a proposer does
+OBOE | Double-reed woodwind | Duck's instrument in "Peter and the Wolf" | The oboe plays the A that the whole orchestra tunes to.
+PAIR | Couple | Two of a kind, in poker
+RENT | Monthly payment | Broadway musical about bohemians
+ROLE | Part in a play | "___ model"
+SCAR | Lasting mark | Simba's uncle in "The Lion King"
+SNOT | Mucus | Brat, informally
+STAG | Male deer | ___ party (bachelor do)
+TECH | Gadgetry, briefly | Big ___ (Silicon Valley giants)
+THUS | Therefore | "___ Spake Zarathustra" (Nietzsche)
+TUB | Bath | Container of ice cream
+UGLY | Unattractive | Duckling who became a swan
+UNDO | Reverse | Ctrl+Z, in words
+YUAN | Chinese money | Dynasty founded by Kublai Khan | The yuan is the unit; renminbi is the official name of China's currency.

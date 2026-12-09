@@ -5,7 +5,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parsePuzzle, Game } from '../js/game.js';
 
-const ipuz = JSON.parse(fs.readFileSync(new URL('../puzzles/2026-12-01.ipuz', import.meta.url)));
+// A frozen 5x5 (the first daily ever printed), so these tests don't change when the dailies do.
+const ipuz = JSON.parse(fs.readFileSync(new URL('./fixtures/mini-5x5.ipuz', import.meta.url)));
 const p = parsePuzzle(ipuz, '2026-12-01');
 // ##YUM / #GOBI / CRUEL / PURR# / ABS##
 const at = (r, c) => r * 5 + c;

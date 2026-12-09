@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-14",
+ "kind": "stella",
+ "rows": [
+  "ROW###RIB",
+  "APE#VOICE",
+  "REDHANDED",
+  "ENGINE###",
+  "#SET#PAL#",
+  "###TALLER",
+  "POWERYOGA",
+  "INERT#HIT",
+  "GET###ATE"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "ROW"
+  },
+  {
+   "dir": "across",
+   "answer": "RIB"
+  },
+  {
+   "dir": "across",
+   "answer": "APE"
+  },
+  {
+   "dir": "across",
+   "answer": "VOICE"
+  },
+  {
+   "dir": "across",
+   "answer": "REDHANDED"
+  },
+  {
+   "dir": "across",
+   "answer": "ENGINE"
+  },
+  {
+   "dir": "across",
+   "answer": "SET"
+  },
+  {
+   "dir": "across",
+   "answer": "PAL"
+  },
+  {
+   "dir": "across",
+   "answer": "TALLER"
+  },
+  {
+   "dir": "across",
+   "answer": "POWERYOGA"
+  },
+  {
+   "dir": "across",
+   "answer": "INERT"
+  },
+  {
+   "dir": "across",
+   "answer": "HIT"
+  },
+  {
+   "dir": "across",
+   "answer": "GET"
+  },
+  {
+   "dir": "across",
+   "answer": "ATE"
+  },
+  {
+   "dir": "down",
+   "answer": "RARE"
+  },
+  {
+   "dir": "down",
+   "answer": "OPENS"
+  },
+  {
+   "dir": "down",
+   "answer": "WEDGE"
+  },
+  {
+   "dir": "down",
+   "answer": "RID"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "VAN"
+  },
+  {
+   "dir": "down",
+   "answer": "ONEPLY"
+  },
+  {
+   "dir": "down",
+   "answer": "HITTER"
+  },
+  {
+   "dir": "down",
+   "answer": "ALOHA"
+  },
+  {
+   "dir": "down",
+   "answer": "LEGIT"
+  },
+  {
+   "dir": "down",
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "RATE"
+  },
+  {
+   "dir": "down",
+   "answer": "PIG"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "WET"
+  }
+ ],
+ "featured": "APE"
+}

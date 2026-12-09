@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-08",
+ "kind": "stella",
+ "rows": [
+  "WHY##OUT#",
+  "OUI#FORAY",
+  "WHEREFORE",
+  "##LIE#LOS",
+  "#ADD#NOT#",
+  "BUS#LOG##",
+  "EDITORIAL",
+  "TIGHT#SHE",
+  "#ONE##TAG"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "WHY"
+  },
+  {
+   "dir": "across",
+   "answer": "OUT"
+  },
+  {
+   "dir": "across",
+   "answer": "OUI"
+  },
+  {
+   "dir": "across",
+   "answer": "FORAY"
+  },
+  {
+   "dir": "across",
+   "answer": "WHEREFORE"
+  },
+  {
+   "dir": "across",
+   "answer": "LIE"
+  },
+  {
+   "dir": "across",
+   "answer": "LOS"
+  },
+  {
+   "dir": "across",
+   "answer": "ADD"
+  },
+  {
+   "dir": "across",
+   "answer": "NOT"
+  },
+  {
+   "dir": "across",
+   "answer": "BUS"
+  },
+  {
+   "dir": "across",
+   "answer": "LOG"
+  },
+  {
+   "dir": "across",
+   "answer": "EDITORIAL"
+  },
+  {
+   "dir": "across",
+   "answer": "TIGHT"
+  },
+  {
+   "dir": "across",
+   "answer": "SHE"
+  },
+  {
+   "dir": "across",
+   "answer": "ONE"
+  },
+  {
+   "dir": "across",
+   "answer": "TAG"
+  },
+  {
+   "dir": "down",
+   "answer": "WOW"
+  },
+  {
+   "dir": "down",
+   "answer": "HUH"
+  },
+  {
+   "dir": "down",
+   "answer": "YIELDSIGN"
+  },
+  {
+   "dir": "down",
+   "answer": "OOF"
+  },
+  {
+   "dir": "down",
+   "answer": "UROLOGIST"
+  },
+  {
+   "dir": "down",
+   "answer": "TAROT"
+  },
+  {
+   "dir": "down",
+   "answer": "FEE"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "RID"
+  },
+  {
+   "dir": "down",
+   "answer": "AUDIO"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "BET"
+  },
+  {
+   "dir": "down",
+   "answer": "LOT"
+  },
+  {
+   "dir": "down",
+   "answer": "THE"
+  },
+  {
+   "dir": "down",
+   "answer": "AHA"
+  },
+  {
+   "dir": "down",
+   "answer": "LEG"
+  }
+ ],
+ "featured": "OUI"
+}

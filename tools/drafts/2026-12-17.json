@@ -1,53 +1,103 @@
 {
  "date": "2026-12-17",
  "rows": [
-  "#TIDY",
-  "#IDLE",
-  "STEIN",
-  "ALAS#",
-  "MELT#"
+  "SIT#LOS",
+  "EVE#OWL",
+  "TYRANNY",
+  "##RIG##",
+  "AWARDED",
+  "DOC#AYE",
+  "DOE#YEN"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TIDY"
+   "answer": "SIT"
   },
   {
    "dir": "across",
-   "answer": "IDLE"
+   "answer": "LOS"
   },
   {
    "dir": "across",
-   "answer": "STEIN"
+   "answer": "EVE"
   },
   {
    "dir": "across",
-   "answer": "ALAS"
+   "answer": "OWL"
   },
   {
    "dir": "across",
-   "answer": "MELT"
+   "answer": "TYRANNY"
   },
   {
-   "dir": "down",
-   "answer": "TITLE"
+   "dir": "across",
+   "answer": "RIG"
   },
   {
-   "dir": "down",
-   "answer": "IDEAL"
+   "dir": "across",
+   "answer": "AWARDED"
   },
   {
-   "dir": "down",
-   "answer": "DLIST"
+   "dir": "across",
+   "answer": "DOC"
   },
   {
-   "dir": "down",
+   "dir": "across",
+   "answer": "AYE"
+  },
+  {
+   "dir": "across",
+   "answer": "DOE"
+  },
+  {
+   "dir": "across",
    "answer": "YEN"
   },
   {
    "dir": "down",
-   "answer": "SAM"
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "IVY"
+  },
+  {
+   "dir": "down",
+   "answer": "TERRACE"
+  },
+  {
+   "dir": "down",
+   "answer": "LONGDAY"
+  },
+  {
+   "dir": "down",
+   "answer": "OWN"
+  },
+  {
+   "dir": "down",
+   "answer": "SLY"
+  },
+  {
+   "dir": "down",
+   "answer": "AIR"
+  },
+  {
+   "dir": "down",
+   "answer": "ADD"
+  },
+  {
+   "dir": "down",
+   "answer": "WOO"
+  },
+  {
+   "dir": "down",
+   "answer": "EYE"
+  },
+  {
+   "dir": "down",
+   "answer": "DEN"
   }
  ],
- "featured": "DLIST"
+ "featured": "YEN"
 }

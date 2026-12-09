@@ -1,53 +1,103 @@
 {
  "date": "2026-12-18",
  "rows": [
-  "OUCH#",
-  "UNION",
-  "STAVE",
-  "TIRES",
-  "#EARS"
+  "SUM#SOY",
+  "AGE#CUE",
+  "THREATS",
+  "##CAN##",
+  "SPURNED",
+  "PER#ERE",
+  "ANY#RAN"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "OUCH"
+   "answer": "SUM"
   },
   {
    "dir": "across",
-   "answer": "UNION"
+   "answer": "SOY"
   },
   {
    "dir": "across",
-   "answer": "STAVE"
+   "answer": "AGE"
   },
   {
    "dir": "across",
-   "answer": "TIRES"
+   "answer": "CUE"
   },
   {
    "dir": "across",
-   "answer": "EARS"
+   "answer": "THREATS"
+  },
+  {
+   "dir": "across",
+   "answer": "CAN"
+  },
+  {
+   "dir": "across",
+   "answer": "SPURNED"
+  },
+  {
+   "dir": "across",
+   "answer": "PER"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "ANY"
+  },
+  {
+   "dir": "across",
+   "answer": "RAN"
   },
   {
    "dir": "down",
-   "answer": "OUST"
+   "answer": "SAT"
   },
   {
    "dir": "down",
-   "answer": "UNTIE"
+   "answer": "UGH"
   },
   {
    "dir": "down",
-   "answer": "CIARA"
+   "answer": "MERCURY"
   },
   {
    "dir": "down",
-   "answer": "HOVER"
+   "answer": "SCANNER"
   },
   {
    "dir": "down",
-   "answer": "NESS"
+   "answer": "OUT"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "EAR"
+  },
+  {
+   "dir": "down",
+   "answer": "SPA"
+  },
+  {
+   "dir": "down",
+   "answer": "PEN"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "DEN"
   }
  ],
- "featured": "UNION"
+ "featured": "SOY"
 }

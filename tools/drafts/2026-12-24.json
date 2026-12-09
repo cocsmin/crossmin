@@ -1,53 +1,103 @@
 {
  "date": "2026-12-24",
  "rows": [
-  "PURE#",
-  "SNORT",
-  "STORY",
-  "TIMON",
-  "#LYRE"
+  "CRY#EGG",
+  "OUI#VIA",
+  "NEEDING",
+  "##LID##",
+  "SADDENS",
+  "PIE#NAP",
+  "ADD#THY"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "PURE"
+   "answer": "CRY"
   },
   {
    "dir": "across",
-   "answer": "SNORT"
+   "answer": "EGG"
   },
   {
    "dir": "across",
-   "answer": "STORY"
+   "answer": "OUI"
   },
   {
    "dir": "across",
-   "answer": "TIMON"
+   "answer": "VIA"
   },
   {
    "dir": "across",
-   "answer": "LYRE"
+   "answer": "NEEDING"
+  },
+  {
+   "dir": "across",
+   "answer": "LID"
+  },
+  {
+   "dir": "across",
+   "answer": "SADDENS"
+  },
+  {
+   "dir": "across",
+   "answer": "PIE"
+  },
+  {
+   "dir": "across",
+   "answer": "NAP"
+  },
+  {
+   "dir": "across",
+   "answer": "ADD"
+  },
+  {
+   "dir": "across",
+   "answer": "THY"
   },
   {
    "dir": "down",
-   "answer": "PSST"
+   "answer": "CON"
   },
   {
    "dir": "down",
-   "answer": "UNTIL"
+   "answer": "RUE"
   },
   {
    "dir": "down",
-   "answer": "ROOMY"
+   "answer": "YIELDED"
   },
   {
    "dir": "down",
-   "answer": "ERROR"
+   "answer": "EVIDENT"
   },
   {
    "dir": "down",
-   "answer": "TYNE"
+   "answer": "GIN"
+  },
+  {
+   "dir": "down",
+   "answer": "GAG"
+  },
+  {
+   "dir": "down",
+   "answer": "DID"
+  },
+  {
+   "dir": "down",
+   "answer": "SPA"
+  },
+  {
+   "dir": "down",
+   "answer": "AID"
+  },
+  {
+   "dir": "down",
+   "answer": "NAH"
+  },
+  {
+   "dir": "down",
+   "answer": "SPY"
   }
  ],
- "featured": "SNORT"
+ "featured": "NEEDING"
 }

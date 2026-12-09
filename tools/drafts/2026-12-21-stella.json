@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-21",
+ "kind": "stella",
+ "rows": [
+  "##GUY#AAH",
+  "AROMA#SPA",
+  "ROOMRATES",
+  "TAN#DIE##",
+  "#MAT#DRY#",
+  "##DEB#OAK",
+  "PLANERIDE",
+  "RAT#TODAY",
+  "OWE#ADS##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "GUY"
+  },
+  {
+   "dir": "across",
+   "answer": "AAH"
+  },
+  {
+   "dir": "across",
+   "answer": "AROMA"
+  },
+  {
+   "dir": "across",
+   "answer": "SPA"
+  },
+  {
+   "dir": "across",
+   "answer": "ROOMRATES"
+  },
+  {
+   "dir": "across",
+   "answer": "TAN"
+  },
+  {
+   "dir": "across",
+   "answer": "DIE"
+  },
+  {
+   "dir": "across",
+   "answer": "MAT"
+  },
+  {
+   "dir": "across",
+   "answer": "DRY"
+  },
+  {
+   "dir": "across",
+   "answer": "DEB"
+  },
+  {
+   "dir": "across",
+   "answer": "OAK"
+  },
+  {
+   "dir": "across",
+   "answer": "PLANERIDE"
+  },
+  {
+   "dir": "across",
+   "answer": "RAT"
+  },
+  {
+   "dir": "across",
+   "answer": "TODAY"
+  },
+  {
+   "dir": "across",
+   "answer": "OWE"
+  },
+  {
+   "dir": "across",
+   "answer": "ADS"
+  },
+  {
+   "dir": "down",
+   "answer": "GOONADATE"
+  },
+  {
+   "dir": "down",
+   "answer": "UMM"
+  },
+  {
+   "dir": "down",
+   "answer": "YARD"
+  },
+  {
+   "dir": "down",
+   "answer": "ASTEROIDS"
+  },
+  {
+   "dir": "down",
+   "answer": "APE"
+  },
+  {
+   "dir": "down",
+   "answer": "HAS"
+  },
+  {
+   "dir": "down",
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "ROAM"
+  },
+  {
+   "dir": "down",
+   "answer": "AID"
+  },
+  {
+   "dir": "down",
+   "answer": "TEN"
+  },
+  {
+   "dir": "down",
+   "answer": "YADA"
+  },
+  {
+   "dir": "down",
+   "answer": "BETA"
+  },
+  {
+   "dir": "down",
+   "answer": "KEY"
+  },
+  {
+   "dir": "down",
+   "answer": "PRO"
+  },
+  {
+   "dir": "down",
+   "answer": "LAW"
+  },
+  {
+   "dir": "down",
+   "answer": "ROD"
+  }
+ ],
+ "featured": "BETA"
+}

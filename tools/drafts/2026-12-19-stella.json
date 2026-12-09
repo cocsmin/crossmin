@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-19",
+ "kind": "stella",
+ "rows": [
+  "##FAN#SHY",
+  "##ICE#TOE",
+  "RESTSTOPS",
+  "AAH#TOP##",
+  "TRES#WAWA",
+  "##REP#HAD",
+  "SEMESTERS",
+  "ERA#SEA##",
+  "TEN#TAD##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "FAN"
+  },
+  {
+   "dir": "across",
+   "answer": "SHY"
+  },
+  {
+   "dir": "across",
+   "answer": "ICE"
+  },
+  {
+   "dir": "across",
+   "answer": "TOE"
+  },
+  {
+   "dir": "across",
+   "answer": "RESTSTOPS"
+  },
+  {
+   "dir": "across",
+   "answer": "AAH"
+  },
+  {
+   "dir": "across",
+   "answer": "TOP"
+  },
+  {
+   "dir": "across",
+   "answer": "TRES"
+  },
+  {
+   "dir": "across",
+   "answer": "WAWA"
+  },
+  {
+   "dir": "across",
+   "answer": "REP"
+  },
+  {
+   "dir": "across",
+   "answer": "HAD"
+  },
+  {
+   "dir": "across",
+   "answer": "SEMESTERS"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "SEA"
+  },
+  {
+   "dir": "across",
+   "answer": "TEN"
+  },
+  {
+   "dir": "across",
+   "answer": "TAD"
+  },
+  {
+   "dir": "down",
+   "answer": "FISHERMAN"
+  },
+  {
+   "dir": "down",
+   "answer": "ACT"
+  },
+  {
+   "dir": "down",
+   "answer": "NEST"
+  },
+  {
+   "dir": "down",
+   "answer": "STOPAHEAD"
+  },
+  {
+   "dir": "down",
+   "answer": "HOP"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "RAT"
+  },
+  {
+   "dir": "down",
+   "answer": "EAR"
+  },
+  {
+   "dir": "down",
+   "answer": "TOW"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
+  },
+  {
+   "dir": "down",
+   "answer": "WAR"
+  },
+  {
+   "dir": "down",
+   "answer": "ADS"
+  },
+  {
+   "dir": "down",
+   "answer": "PSST"
+  },
+  {
+   "dir": "down",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  },
+  {
+   "dir": "down",
+   "answer": "TEA"
+  }
+ ],
+ "featured": "ICE"
+}

@@ -4,36 +4,36 @@
  "title": "Coffee Break",
  "theme": "Coffee",
  "rows": [
-  "#SLOT",
-  "#CAFE",
-  "GOTTA",
-  "ANTE#",
-  "SEEN#"
+  "#L#####",
+  "SAUCER#",
+  "#T#H###",
+  "#TEA###",
+  "#E#ICED",
+  "##P#U##",
+  "#DOPPIO",
+  "##U###A",
+  "##ROAST"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SLOT"
+   "answer": "SAUCER"
   },
   {
    "dir": "across",
-   "answer": "CAFE"
+   "answer": "TEA"
   },
   {
    "dir": "across",
-   "answer": "GOTTA"
+   "answer": "ICED"
   },
   {
    "dir": "across",
-   "answer": "ANTE"
+   "answer": "DOPPIO"
   },
   {
    "dir": "across",
-   "answer": "SEEN"
-  },
-  {
-   "dir": "down",
-   "answer": "SCONE"
+   "answer": "ROAST"
   },
   {
    "dir": "down",
@@ -41,36 +41,66 @@
   },
   {
    "dir": "down",
-   "answer": "OFTEN"
+   "answer": "CHAI"
   },
   {
    "dir": "down",
-   "answer": "TEA"
+   "answer": "CUP"
   },
   {
    "dir": "down",
-   "answer": "GAS"
+   "answer": "POUR"
+  },
+  {
+   "dir": "down",
+   "answer": "OAT"
   }
  ],
  "clues": {
-  "CAFE": {
-   "clue": "Where the baristas work",
-   "nudge": "Coffee shop",
-   "about": "From the French word for coffee, which came from the Turkish kahve."
+  "CHAI": {
+   "clue": "Spiced milky drink from India",
+   "nudge": "Rhymes with 'pie'; often spiced with cardamom",
+   "about": "Chai simply means \"tea\" in Hindi, so \"chai tea\" is really \"tea tea\"."
+  },
+  "CUP": {
+   "clue": "What a barista fills, small to large",
+   "nudge": "World ___ (football tournament)"
+  },
+  "DOPPIO": {
+   "clue": "Double espresso, in Italian",
+   "nudge": "Starts like 'dope' and ends like 'trio'",
+   "about": "Doppio is Italian for \"double\"."
+  },
+  "ICED": {
+   "clue": "Like a summer coffee, served with cubes",
+   "nudge": "Frosted, like a birthday cake"
   },
   "LATTE": {
-   "clue": "Order with a leaf drawn in the foam",
-   "nudge": "Espresso plus lots of steamed milk",
-   "about": "Latte means milk in Italian, so ordering one in Italy may get you a glass of milk."
+   "clue": "Espresso with lots of steamed milk",
+   "nudge": "Pumpkin spice ___ (an autumn order)",
+   "about": "In Italy, order one and you may just get a glass of milk: it's the Italian word for it."
   },
-  "SCONE": {
-   "clue": "Pastry to go with your morning cup",
-   "nudge": "Crumbly British bake"
+  "OAT": {
+   "clue": "Milk alternative made from a grain",
+   "nudge": "Rolled ___s (porridge base)"
+  },
+  "POUR": {
+   "clue": "___-over (slow, hand-made coffee)",
+   "nudge": "What rain does, heavily"
+  },
+  "ROAST": {
+   "clue": "Light, medium or dark ___",
+   "nudge": "Comedy night where friends mock the guest of honour"
+  },
+  "SAUCER": {
+   "clue": "Little plate under the coffee",
+   "nudge": "Flying ___ (UFO)"
   },
   "TEA": {
-   "clue": "What the coffee-hater orders instead",
-   "nudge": "Earl Grey, for one"
+   "clue": "Coffee's leafy rival",
+   "nudge": "Spill the ___ (share the gossip)"
   }
  },
- "featured": "LATTE"
+ "featured": "LATTE",
+ "style": "freeform"
 }

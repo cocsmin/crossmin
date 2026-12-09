@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-23",
+ "kind": "stella",
+ "rows": [
+  "PAY##ACT#",
+  "EYE##BARB",
+  "TEATASTER",
+  "##SIR#TEA",
+  "#DANGERS#",
+  "TOY#ONE##",
+  "ONEANDALL",
+  "PURR##TIE",
+  "#TSK##SET"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PAY"
+  },
+  {
+   "dir": "across",
+   "answer": "ACT"
+  },
+  {
+   "dir": "across",
+   "answer": "EYE"
+  },
+  {
+   "dir": "across",
+   "answer": "BARB"
+  },
+  {
+   "dir": "across",
+   "answer": "TEATASTER"
+  },
+  {
+   "dir": "across",
+   "answer": "SIR"
+  },
+  {
+   "dir": "across",
+   "answer": "TEA"
+  },
+  {
+   "dir": "across",
+   "answer": "DANGERS"
+  },
+  {
+   "dir": "across",
+   "answer": "TOY"
+  },
+  {
+   "dir": "across",
+   "answer": "ONE"
+  },
+  {
+   "dir": "across",
+   "answer": "ONEANDALL"
+  },
+  {
+   "dir": "across",
+   "answer": "PURR"
+  },
+  {
+   "dir": "across",
+   "answer": "TIE"
+  },
+  {
+   "dir": "across",
+   "answer": "TSK"
+  },
+  {
+   "dir": "across",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "PET"
+  },
+  {
+   "dir": "down",
+   "answer": "AYE"
+  },
+  {
+   "dir": "down",
+   "answer": "YEASAYERS"
+  },
+  {
+   "dir": "down",
+   "answer": "ABS"
+  },
+  {
+   "dir": "down",
+   "answer": "CATTREATS"
+  },
+  {
+   "dir": "down",
+   "answer": "TREES"
+  },
+  {
+   "dir": "down",
+   "answer": "BRA"
+  },
+  {
+   "dir": "down",
+   "answer": "TIN"
+  },
+  {
+   "dir": "down",
+   "answer": "ARGON"
+  },
+  {
+   "dir": "down",
+   "answer": "DONUT"
+  },
+  {
+   "dir": "down",
+   "answer": "END"
+  },
+  {
+   "dir": "down",
+   "answer": "TOP"
+  },
+  {
+   "dir": "down",
+   "answer": "ARK"
+  },
+  {
+   "dir": "down",
+   "answer": "LIE"
+  },
+  {
+   "dir": "down",
+   "answer": "LET"
+  }
+ ],
+ "featured": "PURR"
+}

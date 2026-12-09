@@ -1,53 +1,103 @@
 {
  "date": "2026-12-23",
  "rows": [
-  "#TWO#",
-  "CRAWL",
-  "COINS",
-  "ROVED",
-  "#PER#"
+  "RAW#SHE",
+  "UGH#PEG",
+  "MOANING",
+  "##TAD##",
+  "DUCHESS",
+  "ASH#REP",
+  "YEA#SEA"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TWO"
+   "answer": "RAW"
   },
   {
    "dir": "across",
-   "answer": "CRAWL"
+   "answer": "SHE"
   },
   {
    "dir": "across",
-   "answer": "COINS"
+   "answer": "UGH"
   },
   {
    "dir": "across",
-   "answer": "ROVED"
+   "answer": "PEG"
   },
   {
    "dir": "across",
-   "answer": "PER"
+   "answer": "MOANING"
+  },
+  {
+   "dir": "across",
+   "answer": "TAD"
+  },
+  {
+   "dir": "across",
+   "answer": "DUCHESS"
+  },
+  {
+   "dir": "across",
+   "answer": "ASH"
+  },
+  {
+   "dir": "across",
+   "answer": "REP"
+  },
+  {
+   "dir": "across",
+   "answer": "YEA"
+  },
+  {
+   "dir": "across",
+   "answer": "SEA"
   },
   {
    "dir": "down",
-   "answer": "TROOP"
+   "answer": "RUM"
   },
   {
    "dir": "down",
-   "answer": "WAIVE"
+   "answer": "AGO"
   },
   {
    "dir": "down",
-   "answer": "OWNER"
+   "answer": "WHATCHA"
   },
   {
    "dir": "down",
-   "answer": "CCR"
+   "answer": "SPIDERS"
   },
   {
    "dir": "down",
-   "answer": "LSD"
+   "answer": "HEN"
+  },
+  {
+   "dir": "down",
+   "answer": "EGG"
+  },
+  {
+   "dir": "down",
+   "answer": "NAH"
+  },
+  {
+   "dir": "down",
+   "answer": "DAY"
+  },
+  {
+   "dir": "down",
+   "answer": "USE"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SPA"
   }
  ],
- "featured": "CRAWL"
+ "featured": "MOANING"
 }

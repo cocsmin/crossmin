@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-22",
+ "kind": "stella",
+ "rows": [
+  "#MOB##AHA",
+  "RURAL#LED",
+  "ARTMAJORS",
+  "WAH#YEN##",
+  "#LOT#TEA#",
+  "##DIE#TIP",
+  "ALONGSIDE",
+  "SIX#GAMER",
+  "KEY##YES#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "MOB"
+  },
+  {
+   "dir": "across",
+   "answer": "AHA"
+  },
+  {
+   "dir": "across",
+   "answer": "RURAL"
+  },
+  {
+   "dir": "across",
+   "answer": "LED"
+  },
+  {
+   "dir": "across",
+   "answer": "ARTMAJORS"
+  },
+  {
+   "dir": "across",
+   "answer": "WAH"
+  },
+  {
+   "dir": "across",
+   "answer": "YEN"
+  },
+  {
+   "dir": "across",
+   "answer": "LOT"
+  },
+  {
+   "dir": "across",
+   "answer": "TEA"
+  },
+  {
+   "dir": "across",
+   "answer": "DIE"
+  },
+  {
+   "dir": "across",
+   "answer": "TIP"
+  },
+  {
+   "dir": "across",
+   "answer": "ALONGSIDE"
+  },
+  {
+   "dir": "across",
+   "answer": "SIX"
+  },
+  {
+   "dir": "across",
+   "answer": "GAMER"
+  },
+  {
+   "dir": "across",
+   "answer": "KEY"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "MURAL"
+  },
+  {
+   "dir": "down",
+   "answer": "ORTHODOXY"
+  },
+  {
+   "dir": "down",
+   "answer": "BAM"
+  },
+  {
+   "dir": "down",
+   "answer": "ALONETIME"
+  },
+  {
+   "dir": "down",
+   "answer": "HER"
+  },
+  {
+   "dir": "down",
+   "answer": "ADS"
+  },
+  {
+   "dir": "down",
+   "answer": "RAW"
+  },
+  {
+   "dir": "down",
+   "answer": "LAY"
+  },
+  {
+   "dir": "down",
+   "answer": "JET"
+  },
+  {
+   "dir": "down",
+   "answer": "TIN"
+  },
+  {
+   "dir": "down",
+   "answer": "AIDES"
+  },
+  {
+   "dir": "down",
+   "answer": "EGG"
+  },
+  {
+   "dir": "down",
+   "answer": "PER"
+  },
+  {
+   "dir": "down",
+   "answer": "ASK"
+  },
+  {
+   "dir": "down",
+   "answer": "LIE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAY"
+  }
+ ],
+ "featured": "AHA"
+}

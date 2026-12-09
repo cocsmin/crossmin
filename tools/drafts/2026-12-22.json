@@ -1,53 +1,103 @@
 {
  "date": "2026-12-22",
  "rows": [
-  "TUBA#",
-  "IRIS#",
-  "NADIR",
-  "#LEDE",
-  "#STEP"
+  "HUG#DOG",
+  "ASH#RUE",
+  "MEASURE",
+  "##SUM##",
+  "ATTEMPT",
+  "SOL#ERA",
+  "KEY#ROB"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TUBA"
+   "answer": "HUG"
   },
   {
    "dir": "across",
-   "answer": "IRIS"
+   "answer": "DOG"
   },
   {
    "dir": "across",
-   "answer": "NADIR"
+   "answer": "ASH"
   },
   {
    "dir": "across",
-   "answer": "LEDE"
+   "answer": "RUE"
   },
   {
    "dir": "across",
-   "answer": "STEP"
+   "answer": "MEASURE"
+  },
+  {
+   "dir": "across",
+   "answer": "SUM"
+  },
+  {
+   "dir": "across",
+   "answer": "ATTEMPT"
+  },
+  {
+   "dir": "across",
+   "answer": "SOL"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "KEY"
+  },
+  {
+   "dir": "across",
+   "answer": "ROB"
   },
   {
    "dir": "down",
-   "answer": "TIN"
+   "answer": "HAM"
   },
   {
    "dir": "down",
-   "answer": "URALS"
+   "answer": "USE"
   },
   {
    "dir": "down",
-   "answer": "BIDET"
+   "answer": "GHASTLY"
   },
   {
    "dir": "down",
-   "answer": "ASIDE"
+   "answer": "DRUMMER"
   },
   {
    "dir": "down",
-   "answer": "REP"
+   "answer": "OUR"
+  },
+  {
+   "dir": "down",
+   "answer": "GEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SUE"
+  },
+  {
+   "dir": "down",
+   "answer": "ASK"
+  },
+  {
+   "dir": "down",
+   "answer": "TOE"
+  },
+  {
+   "dir": "down",
+   "answer": "PRO"
+  },
+  {
+   "dir": "down",
+   "answer": "TAB"
   }
  ],
- "featured": "LEDE"
+ "featured": "MEASURE"
 }

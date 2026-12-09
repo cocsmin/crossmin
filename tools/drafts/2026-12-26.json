@@ -1,53 +1,103 @@
 {
  "date": "2026-12-26",
  "rows": [
-  "#SUIT",
-  "BASSO",
-  "AMUSE",
-  "LUAUS",
-  "ISLE#"
+  "RAT#SIS",
+  "ONE#INK",
+  "TYRANNY",
+  "##RIG##",
+  "SCARLET",
+  "OUI#ERA",
+  "YEN#DEN"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SUIT"
+   "answer": "RAT"
   },
   {
    "dir": "across",
-   "answer": "BASSO"
+   "answer": "SIS"
   },
   {
    "dir": "across",
-   "answer": "AMUSE"
+   "answer": "ONE"
   },
   {
    "dir": "across",
-   "answer": "LUAUS"
+   "answer": "INK"
   },
   {
    "dir": "across",
-   "answer": "ISLE"
+   "answer": "TYRANNY"
+  },
+  {
+   "dir": "across",
+   "answer": "RIG"
+  },
+  {
+   "dir": "across",
+   "answer": "SCARLET"
+  },
+  {
+   "dir": "across",
+   "answer": "OUI"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "YEN"
+  },
+  {
+   "dir": "across",
+   "answer": "DEN"
   },
   {
    "dir": "down",
-   "answer": "SAMUS"
+   "answer": "ROT"
   },
   {
    "dir": "down",
-   "answer": "USUAL"
+   "answer": "ANY"
   },
   {
    "dir": "down",
-   "answer": "ISSUE"
+   "answer": "TERRAIN"
   },
   {
    "dir": "down",
-   "answer": "TOES"
+   "answer": "SINGLED"
   },
   {
    "dir": "down",
-   "answer": "BALI"
+   "answer": "INN"
+  },
+  {
+   "dir": "down",
+   "answer": "SKY"
+  },
+  {
+   "dir": "down",
+   "answer": "AIR"
+  },
+  {
+   "dir": "down",
+   "answer": "SOY"
+  },
+  {
+   "dir": "down",
+   "answer": "CUE"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  },
+  {
+   "dir": "down",
+   "answer": "TAN"
   }
  ],
- "featured": "BASSO"
+ "featured": "YEN"
 }

@@ -40,7 +40,7 @@ export function toIpuz(draft, bank) {
   const puzzle = {
     version: 'http://ipuz.org/v2',
     kind: ['http://ipuz.org/crossword#1'],
-    title: draft.title ?? 'The Daily Mini',
+    title: draft.title ?? (draft.kind === 'stella' ? 'Stella' : 'The Daily Mini'),
     author: 'Cosmin Secrier',
     publisher: 'Crossmin',
     copyright: '© 2026 Cosmin Secrier. All rights reserved.',
@@ -51,6 +51,7 @@ export function toIpuz(draft, bank) {
     clues,
   };
   if (draft.theme) puzzle['com.crossmin:theme'] = draft.theme;
+  if (draft.kind) puzzle['com.crossmin:kind'] = draft.kind; // stella: the bigger 9x9 daily
   return { puzzle, missing };
 }
 
@@ -87,13 +88,14 @@ function main() {
     .filter((d) => fs.existsSync(d))
     .flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => ({ file: path.join(d, f), data: JSON.parse(fs.readFileSync(path.join(d, f))) })));
   const index = [];
-  for (const { file, data: draft } of drafts.sort((a, b) => a.data.date.localeCompare(b.data.date) || (a.data.theme ? 1 : -1))) {
-    const id = draft.theme ? `${draft.date}-${draft.slug}` : draft.date;
+  const rank = (d) => (d.theme ? 2 : d.kind ? 1 : 0); // per day: mini, then Stella, then any special
+  for (const { file, data: draft } of drafts.sort((a, b) => a.data.date.localeCompare(b.data.date) || rank(a.data) - rank(b.data))) {
+    const id = draft.theme ? `${draft.date}-${draft.slug}` : draft.kind ? `${draft.date}-${draft.kind}` : draft.date;
     const had = draft.featured;
-    const puzzle = emit(draft, id);
+    const puzzle = emit(draft, id, draft.style ? { 'com.crossmin:style': draft.style } : {});
     if (!puzzle) continue;
     if (!had) save(file, draft);
-    index.push({ id, date: draft.date, title: puzzle.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows), ...(draft.theme && { theme: draft.theme }) });
+    index.push({ id, date: draft.date, title: puzzle.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows), ...(draft.theme && { theme: draft.theme }), ...(draft.kind && { kind: draft.kind }), ...(draft.style && { style: draft.style }) });
   }
   save(path.join(OUT, 'index.json'), index);
 
@@ -113,7 +115,8 @@ function main() {
     });
     if (JSON.stringify(col) !== before) save(file, col);
     // category: the shelf on the Collections tab. subtitle: says plainly what a pun title is about. notice: trademark line.
-    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: col.title, subtitle: col.subtitle, blurb: col.blurb, notice: col.notice, puzzles });
+    // skin: an optional look the series wears on its pages (see js/kawaii.js).
+    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: col.title, subtitle: col.subtitle, blurb: col.blurb, notice: col.notice, ...(col.skin && { skin: col.skin }), puzzles });
   }
   save(path.join(OUT, 'collections.json'), collections);
 

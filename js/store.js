@@ -28,20 +28,21 @@ function cleanProgress(p) {
     elapsed: num(p.elapsed), solvedAt: Number.isFinite(p.solvedAt) && p.solvedAt > 0 ? p.solvedAt : null,
   };
 }
-export const loadProgress = (id) => cleanProgress(read(`p:${id}`, null));
+// cells: the grid's square count. Progress saved for a different grid (a puzzle that was since rebuilt) doesn't count.
+export const loadProgress = (id, cells) => {
+  const p = cleanProgress(read(`p:${id}`, null));
+  return p && (!cells || p.entries.length === cells) ? p : null;
+};
 export const saveProgress = (id, state) => write(`p:${id}`, state);
-
-export function allProgress(ids) {
-  return Object.fromEntries(ids.map((id) => [id, loadProgress(id)]).filter(([, v]) => v));
-}
 
 const hintCount = (h) => (h ? h.nudges + h.letters + h.words : 0);
 export const usedHints = (state) => hintCount(state?.hints) > 0 || state?.revealed?.some(Boolean);
 
-// Stats from real saved games only: solved count, current daily streak, best time.
+// Stats from real saved games only: solved count (minis and Stellas), current daily streak and best time (minis).
 export function stats(index, today) {
-  const daily = index.filter((e) => !e.theme && e.date <= today);
-  const prog = allProgress(daily.map((e) => e.id));
+  const dated = index.filter((e) => !e.theme && e.date <= today);
+  const prog = Object.fromEntries(dated.map((e) => [e.id, loadProgress(e.id, e.mask.length)]));
+  const daily = dated.filter((e) => !e.kind);
   const solved = daily.filter((e) => prog[e.id]?.solvedAt);
   let streak = 0;
   for (let i = daily.length - 1; i >= 0; i--) {
@@ -50,7 +51,7 @@ export function stats(index, today) {
     else if (e.date !== today) break; // today unsolved doesn't break yesterday's streak
   }
   const times = solved.map((e) => prog[e.id].elapsed).filter((t) => t > 0);
-  return { solved: solved.length, streak, best: times.length ? Math.min(...times) : null };
+  return { solved: dated.filter((e) => prog[e.id]?.solvedAt).length, streak, best: times.length ? Math.min(...times) : null };
 }
 
 export const fmtTime = (ms) => {

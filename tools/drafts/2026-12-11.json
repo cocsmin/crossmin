@@ -1,53 +1,103 @@
 {
  "date": "2026-12-11",
  "rows": [
-  "#USE#",
-  "GNASH",
-  "RINSE",
-  "UTTER",
-  "#SON#"
+  "BIG#BET",
+  "EVE#EAR",
+  "DYNASTY",
+  "##TIE##",
+  "HELMETS",
+  "AYE#COP",
+  "HER#HEY"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "USE"
+   "answer": "BIG"
   },
   {
    "dir": "across",
-   "answer": "GNASH"
+   "answer": "BET"
   },
   {
    "dir": "across",
-   "answer": "RINSE"
+   "answer": "EVE"
   },
   {
    "dir": "across",
-   "answer": "UTTER"
+   "answer": "EAR"
   },
   {
    "dir": "across",
-   "answer": "SON"
+   "answer": "DYNASTY"
   },
   {
-   "dir": "down",
-   "answer": "UNITS"
+   "dir": "across",
+   "answer": "TIE"
   },
   {
-   "dir": "down",
-   "answer": "SANTO"
+   "dir": "across",
+   "answer": "HELMETS"
   },
   {
-   "dir": "down",
-   "answer": "ESSEN"
+   "dir": "across",
+   "answer": "AYE"
   },
   {
-   "dir": "down",
-   "answer": "GRU"
+   "dir": "across",
+   "answer": "COP"
   },
   {
-   "dir": "down",
+   "dir": "across",
    "answer": "HER"
+  },
+  {
+   "dir": "across",
+   "answer": "HEY"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "IVY"
+  },
+  {
+   "dir": "down",
+   "answer": "GENTLER"
+  },
+  {
+   "dir": "down",
+   "answer": "BESEECH"
+  },
+  {
+   "dir": "down",
+   "answer": "EAT"
+  },
+  {
+   "dir": "down",
+   "answer": "TRY"
+  },
+  {
+   "dir": "down",
+   "answer": "AIM"
+  },
+  {
+   "dir": "down",
+   "answer": "HAH"
+  },
+  {
+   "dir": "down",
+   "answer": "EYE"
+  },
+  {
+   "dir": "down",
+   "answer": "TOE"
+  },
+  {
+   "dir": "down",
+   "answer": "SPY"
   }
  ],
- "featured": "GNASH"
+ "featured": "DYNASTY"
 }

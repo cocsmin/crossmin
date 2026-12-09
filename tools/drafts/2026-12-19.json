@@ -1,53 +1,103 @@
 {
  "date": "2026-12-19",
  "rows": [
-  "#GLUE",
-  "PROSY",
-  "LEVEE",
-  "ACERS",
-  "NODS#"
+  "FUN#TSK",
+  "EGO#OUI",
+  "WHIPPED",
+  "##SIS##",
+  "WAITING",
+  "ALL#DOE",
+  "HEY#ERE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "GLUE"
+   "answer": "FUN"
   },
   {
    "dir": "across",
-   "answer": "PROSY"
+   "answer": "TSK"
   },
   {
    "dir": "across",
-   "answer": "LEVEE"
+   "answer": "EGO"
   },
   {
    "dir": "across",
-   "answer": "ACERS"
+   "answer": "OUI"
   },
   {
    "dir": "across",
-   "answer": "NODS"
+   "answer": "WHIPPED"
+  },
+  {
+   "dir": "across",
+   "answer": "SIS"
+  },
+  {
+   "dir": "across",
+   "answer": "WAITING"
+  },
+  {
+   "dir": "across",
+   "answer": "ALL"
+  },
+  {
+   "dir": "across",
+   "answer": "DOE"
+  },
+  {
+   "dir": "across",
+   "answer": "HEY"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
   },
   {
    "dir": "down",
-   "answer": "GRECO"
+   "answer": "FEW"
   },
   {
    "dir": "down",
-   "answer": "LOVED"
+   "answer": "UGH"
   },
   {
    "dir": "down",
-   "answer": "USERS"
+   "answer": "NOISILY"
   },
   {
    "dir": "down",
-   "answer": "EYES"
+   "answer": "TOPSIDE"
   },
   {
    "dir": "down",
-   "answer": "PLAN"
+   "answer": "SUE"
+  },
+  {
+   "dir": "down",
+   "answer": "KID"
+  },
+  {
+   "dir": "down",
+   "answer": "PIT"
+  },
+  {
+   "dir": "down",
+   "answer": "WAH"
+  },
+  {
+   "dir": "down",
+   "answer": "ALE"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "GEE"
   }
  ],
- "featured": "ACERS"
+ "featured": "WHIPPED"
 }

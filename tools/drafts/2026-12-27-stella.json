@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-27",
+ "kind": "stella",
+ "rows": [
+  "#BYE##RAW",
+  "ARENA#ERA",
+  "GOLDSMITH",
+  "OWL#KIT##",
+  "#NOT#LED#",
+  "##WIG#RUB",
+  "HITPARADE",
+  "ACE#GATED",
+  "YEA##YES#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "BYE"
+  },
+  {
+   "dir": "across",
+   "answer": "RAW"
+  },
+  {
+   "dir": "across",
+   "answer": "ARENA"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "GOLDSMITH"
+  },
+  {
+   "dir": "across",
+   "answer": "OWL"
+  },
+  {
+   "dir": "across",
+   "answer": "KIT"
+  },
+  {
+   "dir": "across",
+   "answer": "NOT"
+  },
+  {
+   "dir": "across",
+   "answer": "LED"
+  },
+  {
+   "dir": "across",
+   "answer": "WIG"
+  },
+  {
+   "dir": "across",
+   "answer": "RUB"
+  },
+  {
+   "dir": "across",
+   "answer": "HITPARADE"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "GATED"
+  },
+  {
+   "dir": "across",
+   "answer": "YEA"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "BROWN"
+  },
+  {
+   "dir": "down",
+   "answer": "YELLOWTEA"
+  },
+  {
+   "dir": "down",
+   "answer": "END"
+  },
+  {
+   "dir": "down",
+   "answer": "REITERATE"
+  },
+  {
+   "dir": "down",
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "WAH"
+  },
+  {
+   "dir": "down",
+   "answer": "AGO"
+  },
+  {
+   "dir": "down",
+   "answer": "ASK"
+  },
+  {
+   "dir": "down",
+   "answer": "MIL"
+  },
+  {
+   "dir": "down",
+   "answer": "TIP"
+  },
+  {
+   "dir": "down",
+   "answer": "DUDES"
+  },
+  {
+   "dir": "down",
+   "answer": "GAG"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "HAY"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "RAY"
+  }
+ ],
+ "featured": "ERA"
+}

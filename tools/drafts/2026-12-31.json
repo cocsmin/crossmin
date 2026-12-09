@@ -1,53 +1,103 @@
 {
  "date": "2026-12-31",
  "rows": [
-  "RINK#",
-  "ENERO",
-  "ADLIB",
-  "MILLI",
-  "#EELS"
+  "JET#MAN",
+  "AAH#AGO",
+  "WRECKED",
+  "##RUE##",
+  "STATURE",
+  "HOP#PER",
+  "HEY#SPA"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "RINK"
+   "answer": "JET"
   },
   {
    "dir": "across",
-   "answer": "ENERO"
+   "answer": "MAN"
   },
   {
    "dir": "across",
-   "answer": "ADLIB"
+   "answer": "AAH"
   },
   {
    "dir": "across",
-   "answer": "MILLI"
+   "answer": "AGO"
   },
   {
    "dir": "across",
-   "answer": "EELS"
+   "answer": "WRECKED"
+  },
+  {
+   "dir": "across",
+   "answer": "RUE"
+  },
+  {
+   "dir": "across",
+   "answer": "STATURE"
+  },
+  {
+   "dir": "across",
+   "answer": "HOP"
+  },
+  {
+   "dir": "across",
+   "answer": "PER"
+  },
+  {
+   "dir": "across",
+   "answer": "HEY"
+  },
+  {
+   "dir": "across",
+   "answer": "SPA"
   },
   {
    "dir": "down",
-   "answer": "REAM"
+   "answer": "JAW"
   },
   {
    "dir": "down",
-   "answer": "INDIE"
+   "answer": "EAR"
   },
   {
    "dir": "down",
-   "answer": "NELLE"
+   "answer": "THERAPY"
   },
   {
    "dir": "down",
-   "answer": "KRILL"
+   "answer": "MAKEUPS"
   },
   {
    "dir": "down",
-   "answer": "OBIS"
+   "answer": "AGE"
+  },
+  {
+   "dir": "down",
+   "answer": "NOD"
+  },
+  {
+   "dir": "down",
+   "answer": "CUT"
+  },
+  {
+   "dir": "down",
+   "answer": "SHH"
+  },
+  {
+   "dir": "down",
+   "answer": "TOE"
+  },
+  {
+   "dir": "down",
+   "answer": "REP"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
   }
  ],
- "featured": "ADLIB"
+ "featured": "WRECKED"
 }

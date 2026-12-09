@@ -1,53 +1,103 @@
 {
  "date": "2026-12-15",
  "rows": [
-  "#PLUM",
-  "#LOSE",
-  "GUNIT",
-  "AMEN#",
-  "BERG#"
+  "COW#EVE",
+  "OWE#LOG",
+  "PLAYING",
+  "##PUT##",
+  "BROMIDE",
+  "RUN#SIR",
+  "ABS#TEA"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "PLUM"
+   "answer": "COW"
   },
   {
    "dir": "across",
-   "answer": "LOSE"
+   "answer": "EVE"
   },
   {
    "dir": "across",
-   "answer": "GUNIT"
+   "answer": "OWE"
   },
   {
    "dir": "across",
-   "answer": "AMEN"
+   "answer": "LOG"
   },
   {
    "dir": "across",
-   "answer": "BERG"
+   "answer": "PLAYING"
+  },
+  {
+   "dir": "across",
+   "answer": "PUT"
+  },
+  {
+   "dir": "across",
+   "answer": "BROMIDE"
+  },
+  {
+   "dir": "across",
+   "answer": "RUN"
+  },
+  {
+   "dir": "across",
+   "answer": "SIR"
+  },
+  {
+   "dir": "across",
+   "answer": "ABS"
+  },
+  {
+   "dir": "across",
+   "answer": "TEA"
   },
   {
    "dir": "down",
-   "answer": "PLUME"
+   "answer": "COP"
   },
   {
    "dir": "down",
-   "answer": "LONER"
+   "answer": "OWL"
   },
   {
    "dir": "down",
-   "answer": "USING"
+   "answer": "WEAPONS"
   },
   {
    "dir": "down",
-   "answer": "MET"
+   "answer": "ELITIST"
   },
   {
    "dir": "down",
-   "answer": "GAB"
+   "answer": "VON"
+  },
+  {
+   "dir": "down",
+   "answer": "EGG"
+  },
+  {
+   "dir": "down",
+   "answer": "YUM"
+  },
+  {
+   "dir": "down",
+   "answer": "BRA"
+  },
+  {
+   "dir": "down",
+   "answer": "RUB"
+  },
+  {
+   "dir": "down",
+   "answer": "DIE"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
   }
  ],
- "featured": "GUNIT"
+ "featured": "PLAYING"
 }

@@ -1,53 +1,103 @@
 {
  "date": "2026-12-25",
  "rows": [
-  "#ARGH",
-  "#BEAU",
-  "GOLEM",
-  "IDOL#",
-  "NESS#"
+  "RAM#POP",
+  "ICE#OWE",
+  "DENYING",
+  "##TEN##",
+  "MEISTER",
+  "AGO#ERE",
+  "TON#DAD"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "ARGH"
+   "answer": "RAM"
   },
   {
    "dir": "across",
-   "answer": "BEAU"
+   "answer": "POP"
   },
   {
    "dir": "across",
-   "answer": "GOLEM"
+   "answer": "ICE"
   },
   {
    "dir": "across",
-   "answer": "IDOL"
+   "answer": "OWE"
   },
   {
    "dir": "across",
-   "answer": "NESS"
+   "answer": "DENYING"
+  },
+  {
+   "dir": "across",
+   "answer": "TEN"
+  },
+  {
+   "dir": "across",
+   "answer": "MEISTER"
+  },
+  {
+   "dir": "across",
+   "answer": "AGO"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "TON"
+  },
+  {
+   "dir": "across",
+   "answer": "DAD"
   },
   {
    "dir": "down",
-   "answer": "ABODE"
+   "answer": "RID"
   },
   {
    "dir": "down",
-   "answer": "RELOS"
+   "answer": "ACE"
   },
   {
    "dir": "down",
-   "answer": "GAELS"
+   "answer": "MENTION"
   },
   {
    "dir": "down",
-   "answer": "HUM"
+   "answer": "POINTED"
   },
   {
    "dir": "down",
-   "answer": "GIN"
+   "answer": "OWN"
+  },
+  {
+   "dir": "down",
+   "answer": "PEG"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "MAT"
+  },
+  {
+   "dir": "down",
+   "answer": "EGO"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "RED"
   }
  ],
- "featured": "GOLEM"
+ "featured": "DENYING"
 }

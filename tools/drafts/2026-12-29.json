@@ -1,53 +1,103 @@
 {
  "date": "2026-12-29",
  "rows": [
-  "JARS#",
-  "ABATE",
-  "INNIT",
-  "LEDES",
-  "#ROSY"
+  "WET#APE",
+  "AYE#RAG",
+  "YELLING",
+  "##LEG##",
+  "DOITALL",
+  "INN#TEA",
+  "PEG#ODD"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "JARS"
+   "answer": "WET"
   },
   {
    "dir": "across",
-   "answer": "ABATE"
+   "answer": "APE"
   },
   {
    "dir": "across",
-   "answer": "INNIT"
+   "answer": "AYE"
   },
   {
    "dir": "across",
-   "answer": "LEDES"
+   "answer": "RAG"
   },
   {
    "dir": "across",
-   "answer": "ROSY"
+   "answer": "YELLING"
+  },
+  {
+   "dir": "across",
+   "answer": "LEG"
+  },
+  {
+   "dir": "across",
+   "answer": "DOITALL"
+  },
+  {
+   "dir": "across",
+   "answer": "INN"
+  },
+  {
+   "dir": "across",
+   "answer": "TEA"
+  },
+  {
+   "dir": "across",
+   "answer": "PEG"
+  },
+  {
+   "dir": "across",
+   "answer": "ODD"
   },
   {
    "dir": "down",
-   "answer": "JAIL"
+   "answer": "WAY"
   },
   {
    "dir": "down",
-   "answer": "ABNER"
+   "answer": "EYE"
   },
   {
    "dir": "down",
-   "answer": "RANDO"
+   "answer": "TELLING"
   },
   {
    "dir": "down",
-   "answer": "STIES"
+   "answer": "ARIGATO"
   },
   {
    "dir": "down",
-   "answer": "ETSY"
+   "answer": "PAN"
+  },
+  {
+   "dir": "down",
+   "answer": "EGG"
+  },
+  {
+   "dir": "down",
+   "answer": "LET"
+  },
+  {
+   "dir": "down",
+   "answer": "DIP"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "LED"
+  },
+  {
+   "dir": "down",
+   "answer": "LAD"
   }
  ],
- "featured": "ABNER"
+ "featured": "YELLING"
 }

@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-26",
+ "kind": "stella",
+ "rows": [
+  "HID##SIP#",
+  "EVE#AIMED",
+  "HYPOCRITE",
+  "##ANT#TIN",
+  "#ARE#PAT#",
+  "ART#HAT##",
+  "BRUTALITY",
+  "SARIS#OWE",
+  "#YEP##NOT"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HID"
+  },
+  {
+   "dir": "across",
+   "answer": "SIP"
+  },
+  {
+   "dir": "across",
+   "answer": "EVE"
+  },
+  {
+   "dir": "across",
+   "answer": "AIMED"
+  },
+  {
+   "dir": "across",
+   "answer": "HYPOCRITE"
+  },
+  {
+   "dir": "across",
+   "answer": "ANT"
+  },
+  {
+   "dir": "across",
+   "answer": "TIN"
+  },
+  {
+   "dir": "across",
+   "answer": "ARE"
+  },
+  {
+   "dir": "across",
+   "answer": "PAT"
+  },
+  {
+   "dir": "across",
+   "answer": "ART"
+  },
+  {
+   "dir": "across",
+   "answer": "HAT"
+  },
+  {
+   "dir": "across",
+   "answer": "BRUTALITY"
+  },
+  {
+   "dir": "across",
+   "answer": "SARIS"
+  },
+  {
+   "dir": "across",
+   "answer": "OWE"
+  },
+  {
+   "dir": "across",
+   "answer": "YEP"
+  },
+  {
+   "dir": "across",
+   "answer": "NOT"
+  },
+  {
+   "dir": "down",
+   "answer": "HEH"
+  },
+  {
+   "dir": "down",
+   "answer": "IVY"
+  },
+  {
+   "dir": "down",
+   "answer": "DEPARTURE"
+  },
+  {
+   "dir": "down",
+   "answer": "SIR"
+  },
+  {
+   "dir": "down",
+   "answer": "IMITATION"
+  },
+  {
+   "dir": "down",
+   "answer": "PETIT"
+  },
+  {
+   "dir": "down",
+   "answer": "ACT"
+  },
+  {
+   "dir": "down",
+   "answer": "DEN"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "ARRAY"
+  },
+  {
+   "dir": "down",
+   "answer": "PAL"
+  },
+  {
+   "dir": "down",
+   "answer": "ABS"
+  },
+  {
+   "dir": "down",
+   "answer": "HAS"
+  },
+  {
+   "dir": "down",
+   "answer": "TIP"
+  },
+  {
+   "dir": "down",
+   "answer": "TWO"
+  },
+  {
+   "dir": "down",
+   "answer": "YET"
+  }
+ ],
+ "featured": "EVE"
+}

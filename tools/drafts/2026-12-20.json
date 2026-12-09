@@ -1,53 +1,103 @@
 {
  "date": "2026-12-20",
  "rows": [
-  "#TONG",
-  "#APIA",
-  "EXECS",
-  "MINE#",
-  "USSR#"
+  "BID#LAW",
+  "ALE#ERA",
+  "GLANCES",
+  "##DOT##",
+  "DISTURB",
+  "ACE#RUE",
+  "YET#EGG"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TONG"
+   "answer": "BID"
   },
   {
    "dir": "across",
-   "answer": "APIA"
+   "answer": "LAW"
   },
   {
    "dir": "across",
-   "answer": "EXECS"
+   "answer": "ALE"
   },
   {
    "dir": "across",
-   "answer": "MINE"
+   "answer": "ERA"
   },
   {
    "dir": "across",
-   "answer": "USSR"
+   "answer": "GLANCES"
+  },
+  {
+   "dir": "across",
+   "answer": "DOT"
+  },
+  {
+   "dir": "across",
+   "answer": "DISTURB"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "RUE"
+  },
+  {
+   "dir": "across",
+   "answer": "YET"
+  },
+  {
+   "dir": "across",
+   "answer": "EGG"
   },
   {
    "dir": "down",
-   "answer": "TAXIS"
+   "answer": "BAG"
   },
   {
    "dir": "down",
-   "answer": "OPENS"
+   "answer": "ILL"
   },
   {
    "dir": "down",
-   "answer": "NICER"
+   "answer": "DEADSET"
   },
   {
    "dir": "down",
-   "answer": "GAS"
+   "answer": "LECTURE"
   },
   {
    "dir": "down",
-   "answer": "EMU"
+   "answer": "ARE"
+  },
+  {
+   "dir": "down",
+   "answer": "WAS"
+  },
+  {
+   "dir": "down",
+   "answer": "NOT"
+  },
+  {
+   "dir": "down",
+   "answer": "DAY"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "RUG"
+  },
+  {
+   "dir": "down",
+   "answer": "BEG"
   }
  ],
- "featured": "EXECS"
+ "featured": "GLANCES"
 }

@@ -1,53 +1,103 @@
 {
  "date": "2026-12-08",
  "rows": [
-  "#OBIT",
-  "#CENA",
-  "BEING",
-  "RAGE#",
-  "ONES#"
+  "BUS#OFF",
+  "AGE#TOE",
+  "THEATRE",
+  "##PRO##",
+  "SLAMMED",
+  "HIS#AGO",
+  "YET#NOT"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "OBIT"
+   "answer": "BUS"
   },
   {
    "dir": "across",
-   "answer": "CENA"
+   "answer": "OFF"
   },
   {
    "dir": "across",
-   "answer": "BEING"
+   "answer": "AGE"
   },
   {
    "dir": "across",
-   "answer": "RAGE"
+   "answer": "TOE"
   },
   {
    "dir": "across",
-   "answer": "ONES"
+   "answer": "THEATRE"
+  },
+  {
+   "dir": "across",
+   "answer": "PRO"
+  },
+  {
+   "dir": "across",
+   "answer": "SLAMMED"
+  },
+  {
+   "dir": "across",
+   "answer": "HIS"
+  },
+  {
+   "dir": "across",
+   "answer": "AGO"
+  },
+  {
+   "dir": "across",
+   "answer": "YET"
+  },
+  {
+   "dir": "across",
+   "answer": "NOT"
   },
   {
    "dir": "down",
-   "answer": "OCEAN"
+   "answer": "BAT"
   },
   {
    "dir": "down",
-   "answer": "BEIGE"
+   "answer": "UGH"
   },
   {
    "dir": "down",
-   "answer": "INNES"
+   "answer": "SEEPAST"
   },
   {
    "dir": "down",
-   "answer": "TAG"
+   "answer": "OTTOMAN"
   },
   {
    "dir": "down",
-   "answer": "BRO"
+   "answer": "FOR"
+  },
+  {
+   "dir": "down",
+   "answer": "FEE"
+  },
+  {
+   "dir": "down",
+   "answer": "ARM"
+  },
+  {
+   "dir": "down",
+   "answer": "SHY"
+  },
+  {
+   "dir": "down",
+   "answer": "LIE"
+  },
+  {
+   "dir": "down",
+   "answer": "EGO"
+  },
+  {
+   "dir": "down",
+   "answer": "DOT"
   }
  ],
- "featured": "BEING"
+ "featured": "THEATRE"
 }

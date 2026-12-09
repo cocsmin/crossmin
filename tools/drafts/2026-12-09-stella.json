@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-09",
+ "kind": "stella",
+ "rows": [
+  "BUN##ODD#",
+  "APE##WRAP",
+  "GOTINLATE",
+  "#NICE#CAT",
+  "##NEWDO##",
+  "DOC#LANE#",
+  "ANONYMITY",
+  "DEMO##ATE",
+  "#SEW##NUT"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "BUN"
+  },
+  {
+   "dir": "across",
+   "answer": "ODD"
+  },
+  {
+   "dir": "across",
+   "answer": "APE"
+  },
+  {
+   "dir": "across",
+   "answer": "WRAP"
+  },
+  {
+   "dir": "across",
+   "answer": "GOTINLATE"
+  },
+  {
+   "dir": "across",
+   "answer": "NICE"
+  },
+  {
+   "dir": "across",
+   "answer": "CAT"
+  },
+  {
+   "dir": "across",
+   "answer": "NEWDO"
+  },
+  {
+   "dir": "across",
+   "answer": "DOC"
+  },
+  {
+   "dir": "across",
+   "answer": "LANE"
+  },
+  {
+   "dir": "across",
+   "answer": "ANONYMITY"
+  },
+  {
+   "dir": "across",
+   "answer": "DEMO"
+  },
+  {
+   "dir": "across",
+   "answer": "ATE"
+  },
+  {
+   "dir": "across",
+   "answer": "SEW"
+  },
+  {
+   "dir": "across",
+   "answer": "NUT"
+  },
+  {
+   "dir": "down",
+   "answer": "BAG"
+  },
+  {
+   "dir": "down",
+   "answer": "UPON"
+  },
+  {
+   "dir": "down",
+   "answer": "NETINCOME"
+  },
+  {
+   "dir": "down",
+   "answer": "OWL"
+  },
+  {
+   "dir": "down",
+   "answer": "DRACONIAN"
+  },
+  {
+   "dir": "down",
+   "answer": "DATA"
+  },
+  {
+   "dir": "down",
+   "answer": "PET"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "NEWLY"
+  },
+  {
+   "dir": "down",
+   "answer": "DAM"
+  },
+  {
+   "dir": "down",
+   "answer": "DAD"
+  },
+  {
+   "dir": "down",
+   "answer": "ONES"
+  },
+  {
+   "dir": "down",
+   "answer": "ETTU"
+  },
+  {
+   "dir": "down",
+   "answer": "NOW"
+  },
+  {
+   "dir": "down",
+   "answer": "YET"
+  }
+ ],
+ "featured": "APE"
+}

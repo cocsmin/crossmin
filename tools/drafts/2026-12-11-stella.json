@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-11",
+ "kind": "stella",
+ "rows": [
+  "##BAT#BRA",
+  "PROXY#LAD",
+  "ROLEPLAYS",
+  "ODD#EAT##",
+  "#SPY#MAN#",
+  "##RUB#NOD",
+  "TRIMESTER",
+  "RUN#TELLY",
+  "YET#SAY##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "BAT"
+  },
+  {
+   "dir": "across",
+   "answer": "BRA"
+  },
+  {
+   "dir": "across",
+   "answer": "PROXY"
+  },
+  {
+   "dir": "across",
+   "answer": "LAD"
+  },
+  {
+   "dir": "across",
+   "answer": "ROLEPLAYS"
+  },
+  {
+   "dir": "across",
+   "answer": "ODD"
+  },
+  {
+   "dir": "across",
+   "answer": "EAT"
+  },
+  {
+   "dir": "across",
+   "answer": "SPY"
+  },
+  {
+   "dir": "across",
+   "answer": "MAN"
+  },
+  {
+   "dir": "across",
+   "answer": "RUB"
+  },
+  {
+   "dir": "across",
+   "answer": "NOD"
+  },
+  {
+   "dir": "across",
+   "answer": "TRIMESTER"
+  },
+  {
+   "dir": "across",
+   "answer": "RUN"
+  },
+  {
+   "dir": "across",
+   "answer": "TELLY"
+  },
+  {
+   "dir": "across",
+   "answer": "YET"
+  },
+  {
+   "dir": "across",
+   "answer": "SAY"
+  },
+  {
+   "dir": "down",
+   "answer": "BOLDPRINT"
+  },
+  {
+   "dir": "down",
+   "answer": "AXE"
+  },
+  {
+   "dir": "down",
+   "answer": "TYPE"
+  },
+  {
+   "dir": "down",
+   "answer": "BLATANTLY"
+  },
+  {
+   "dir": "down",
+   "answer": "RAY"
+  },
+  {
+   "dir": "down",
+   "answer": "ADS"
+  },
+  {
+   "dir": "down",
+   "answer": "PRO"
+  },
+  {
+   "dir": "down",
+   "answer": "RODS"
+  },
+  {
+   "dir": "down",
+   "answer": "LAM"
+  },
+  {
+   "dir": "down",
+   "answer": "YUM"
+  },
+  {
+   "dir": "down",
+   "answer": "NOEL"
+  },
+  {
+   "dir": "down",
+   "answer": "BETS"
+  },
+  {
+   "dir": "down",
+   "answer": "DRY"
+  },
+  {
+   "dir": "down",
+   "answer": "TRY"
+  },
+  {
+   "dir": "down",
+   "answer": "RUE"
+  },
+  {
+   "dir": "down",
+   "answer": "SEA"
+  }
+ ],
+ "featured": "NOD"
+}

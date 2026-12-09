@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-04",
+ "kind": "stella",
+ "rows": [
+  "#ZOO##WHO",
+  "DEBUT#HOW",
+  "OBSTINATE",
+  "ERE#EAT##",
+  "#ARK#PAT#",
+  "##VIA#BIG",
+  "LOATHSOME",
+  "INN#HAREM",
+  "PET##YES#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "ZOO"
+  },
+  {
+   "dir": "across",
+   "answer": "WHO"
+  },
+  {
+   "dir": "across",
+   "answer": "DEBUT"
+  },
+  {
+   "dir": "across",
+   "answer": "HOW"
+  },
+  {
+   "dir": "across",
+   "answer": "OBSTINATE"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "EAT"
+  },
+  {
+   "dir": "across",
+   "answer": "ARK"
+  },
+  {
+   "dir": "across",
+   "answer": "PAT"
+  },
+  {
+   "dir": "across",
+   "answer": "VIA"
+  },
+  {
+   "dir": "across",
+   "answer": "BIG"
+  },
+  {
+   "dir": "across",
+   "answer": "LOATHSOME"
+  },
+  {
+   "dir": "across",
+   "answer": "INN"
+  },
+  {
+   "dir": "across",
+   "answer": "HAREM"
+  },
+  {
+   "dir": "across",
+   "answer": "PET"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "ZEBRA"
+  },
+  {
+   "dir": "down",
+   "answer": "OBSERVANT"
+  },
+  {
+   "dir": "down",
+   "answer": "OUT"
+  },
+  {
+   "dir": "down",
+   "answer": "WHATABORE"
+  },
+  {
+   "dir": "down",
+   "answer": "HOT"
+  },
+  {
+   "dir": "down",
+   "answer": "OWE"
+  },
+  {
+   "dir": "down",
+   "answer": "DOE"
+  },
+  {
+   "dir": "down",
+   "answer": "TIE"
+  },
+  {
+   "dir": "down",
+   "answer": "NAP"
+  },
+  {
+   "dir": "down",
+   "answer": "KIT"
+  },
+  {
+   "dir": "down",
+   "answer": "TIMES"
+  },
+  {
+   "dir": "down",
+   "answer": "AHH"
+  },
+  {
+   "dir": "down",
+   "answer": "GEM"
+  },
+  {
+   "dir": "down",
+   "answer": "LIP"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAY"
+  }
+ ],
+ "featured": "ERE"
+}

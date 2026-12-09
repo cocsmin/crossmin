@@ -1,53 +1,103 @@
 {
  "date": "2026-12-16",
  "rows": [
-  "#PRIM",
-  "#RENO",
-  "GOCUP",
-  "OMAR#",
-  "DOPE#"
+  "JAR#BAH",
+  "AGE#ICE",
+  "YOUNGER",
+  "##NOT##",
+  "ACIDITY",
+  "WHO#PIE",
+  "WIN#SPA"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "PRIM"
+   "answer": "JAR"
   },
   {
    "dir": "across",
-   "answer": "RENO"
+   "answer": "BAH"
   },
   {
    "dir": "across",
-   "answer": "GOCUP"
+   "answer": "AGE"
   },
   {
    "dir": "across",
-   "answer": "OMAR"
+   "answer": "ICE"
   },
   {
    "dir": "across",
-   "answer": "DOPE"
+   "answer": "YOUNGER"
+  },
+  {
+   "dir": "across",
+   "answer": "NOT"
+  },
+  {
+   "dir": "across",
+   "answer": "ACIDITY"
+  },
+  {
+   "dir": "across",
+   "answer": "WHO"
+  },
+  {
+   "dir": "across",
+   "answer": "PIE"
+  },
+  {
+   "dir": "across",
+   "answer": "WIN"
+  },
+  {
+   "dir": "across",
+   "answer": "SPA"
   },
   {
    "dir": "down",
-   "answer": "PROMO"
+   "answer": "JAY"
   },
   {
    "dir": "down",
-   "answer": "RECAP"
+   "answer": "AGO"
   },
   {
    "dir": "down",
-   "answer": "INURE"
+   "answer": "REUNION"
   },
   {
    "dir": "down",
-   "answer": "MOP"
+   "answer": "BIGTIPS"
   },
   {
    "dir": "down",
-   "answer": "GOD"
+   "answer": "ACE"
+  },
+  {
+   "dir": "down",
+   "answer": "HER"
+  },
+  {
+   "dir": "down",
+   "answer": "NOD"
+  },
+  {
+   "dir": "down",
+   "answer": "AWW"
+  },
+  {
+   "dir": "down",
+   "answer": "CHI"
+  },
+  {
+   "dir": "down",
+   "answer": "TIP"
+  },
+  {
+   "dir": "down",
+   "answer": "YEA"
   }
  ],
- "featured": "GOCUP"
+ "featured": "YOUNGER"
 }

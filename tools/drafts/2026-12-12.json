@@ -1,53 +1,103 @@
 {
  "date": "2026-12-12",
  "rows": [
-  "##TRY",
-  "#SHOE",
-  "SPECS",
-  "PARK#",
-  "ARE##"
+  "LAM#ADS",
+  "EYE#DOE",
+  "TERRACE",
+  "##MOP##",
+  "SCATTER",
+  "OUI#ERE",
+  "LED#DAD"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TRY"
+   "answer": "LAM"
   },
   {
    "dir": "across",
-   "answer": "SHOE"
+   "answer": "ADS"
   },
   {
    "dir": "across",
-   "answer": "SPECS"
+   "answer": "EYE"
   },
   {
    "dir": "across",
-   "answer": "PARK"
+   "answer": "DOE"
   },
   {
    "dir": "across",
-   "answer": "ARE"
+   "answer": "TERRACE"
+  },
+  {
+   "dir": "across",
+   "answer": "MOP"
+  },
+  {
+   "dir": "across",
+   "answer": "SCATTER"
+  },
+  {
+   "dir": "across",
+   "answer": "OUI"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "LED"
+  },
+  {
+   "dir": "across",
+   "answer": "DAD"
   },
   {
    "dir": "down",
-   "answer": "THERE"
+   "answer": "LET"
   },
   {
    "dir": "down",
-   "answer": "ROCK"
+   "answer": "AYE"
   },
   {
    "dir": "down",
-   "answer": "YES"
+   "answer": "MERMAID"
   },
   {
    "dir": "down",
-   "answer": "SPAR"
+   "answer": "ADAPTED"
   },
   {
    "dir": "down",
-   "answer": "SPA"
+   "answer": "DOC"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
+  },
+  {
+   "dir": "down",
+   "answer": "ROT"
+  },
+  {
+   "dir": "down",
+   "answer": "SOL"
+  },
+  {
+   "dir": "down",
+   "answer": "CUE"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "RED"
   }
  ],
- "featured": "SPECS"
+ "featured": "TERRACE"
 }

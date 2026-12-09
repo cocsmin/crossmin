@@ -1,53 +1,103 @@
 {
  "date": "2026-12-14",
  "rows": [
-  "ALGA#",
-  "SELL#",
-  "KNEES",
-  "#TAXI",
-  "#OMAN"
+  "ROB#CAN",
+  "OUI#AGO",
+  "DROWNED",
+  "##LIT##",
+  "AGONIES",
+  "HUG#NAH",
+  "ANY#ATE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "ALGA"
+   "answer": "ROB"
   },
   {
    "dir": "across",
-   "answer": "SELL"
+   "answer": "CAN"
   },
   {
    "dir": "across",
-   "answer": "KNEES"
+   "answer": "OUI"
   },
   {
    "dir": "across",
-   "answer": "TAXI"
+   "answer": "AGO"
   },
   {
    "dir": "across",
-   "answer": "OMAN"
+   "answer": "DROWNED"
+  },
+  {
+   "dir": "across",
+   "answer": "LIT"
+  },
+  {
+   "dir": "across",
+   "answer": "AGONIES"
+  },
+  {
+   "dir": "across",
+   "answer": "HUG"
+  },
+  {
+   "dir": "across",
+   "answer": "NAH"
+  },
+  {
+   "dir": "across",
+   "answer": "ANY"
+  },
+  {
+   "dir": "across",
+   "answer": "ATE"
   },
   {
    "dir": "down",
-   "answer": "ASK"
+   "answer": "ROD"
   },
   {
    "dir": "down",
-   "answer": "LENTO"
+   "answer": "OUR"
   },
   {
    "dir": "down",
-   "answer": "GLEAM"
+   "answer": "BIOLOGY"
   },
   {
    "dir": "down",
-   "answer": "ALEXA"
+   "answer": "CANTINA"
   },
   {
    "dir": "down",
-   "answer": "SIN"
+   "answer": "AGE"
+  },
+  {
+   "dir": "down",
+   "answer": "NOD"
+  },
+  {
+   "dir": "down",
+   "answer": "WIN"
+  },
+  {
+   "dir": "down",
+   "answer": "AHA"
+  },
+  {
+   "dir": "down",
+   "answer": "GUN"
+  },
+  {
+   "dir": "down",
+   "answer": "EAT"
+  },
+  {
+   "dir": "down",
+   "answer": "SHE"
   }
  ],
- "featured": "ALGA"
+ "featured": "DROWNED"
 }

@@ -1,53 +1,103 @@
 {
  "date": "2026-12-02",
  "rows": [
-  "#CRAB",
-  "#HULA",
-  "BIRTH",
-  "OPAH#",
-  "OSLO#"
+  "SAY#ASH",
+  "ICE#TEA",
+  "PELLETS",
+  "##LED##",
+  "ORIGINS",
+  "WAN#RAP",
+  "EGG#THY"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "CRAB"
+   "answer": "SAY"
   },
   {
    "dir": "across",
-   "answer": "HULA"
+   "answer": "ASH"
   },
   {
    "dir": "across",
-   "answer": "BIRTH"
+   "answer": "ICE"
   },
   {
    "dir": "across",
-   "answer": "OPAH"
+   "answer": "TEA"
   },
   {
    "dir": "across",
-   "answer": "OSLO"
+   "answer": "PELLETS"
+  },
+  {
+   "dir": "across",
+   "answer": "LED"
+  },
+  {
+   "dir": "across",
+   "answer": "ORIGINS"
+  },
+  {
+   "dir": "across",
+   "answer": "WAN"
+  },
+  {
+   "dir": "across",
+   "answer": "RAP"
+  },
+  {
+   "dir": "across",
+   "answer": "EGG"
+  },
+  {
+   "dir": "across",
+   "answer": "THY"
   },
   {
    "dir": "down",
-   "answer": "CHIPS"
+   "answer": "SIP"
   },
   {
    "dir": "down",
-   "answer": "RURAL"
+   "answer": "ACE"
   },
   {
    "dir": "down",
-   "answer": "ALTHO"
+   "answer": "YELLING"
   },
   {
    "dir": "down",
-   "answer": "BAH"
+   "answer": "ATEDIRT"
   },
   {
    "dir": "down",
-   "answer": "BOO"
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "HAS"
+  },
+  {
+   "dir": "down",
+   "answer": "LEG"
+  },
+  {
+   "dir": "down",
+   "answer": "OWE"
+  },
+  {
+   "dir": "down",
+   "answer": "RAG"
+  },
+  {
+   "dir": "down",
+   "answer": "NAH"
+  },
+  {
+   "dir": "down",
+   "answer": "SPY"
   }
  ],
- "featured": "OPAH"
+ "featured": "PELLETS"
 }

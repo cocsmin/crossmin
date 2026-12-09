@@ -3,7 +3,8 @@
 import { parsePuzzle } from './game.js';
 import { settings, saveSettings, stats, loadProgress, usedHints, fmtTime } from './store.js';
 import { createSky, starPoints, constellationName, starChart } from './sky.js';
-import { icon, openSheet, toast, longDate, applyTheme, esc, settingsHtml, settingsClick } from './ui.js';
+import { icon, openSheet, toast, longDate, applyTheme, setSkin, esc, settingsHtml, settingsClick } from './ui.js';
+import { kawaii, mochi } from './kawaii.js';
 import { renderPlay } from './play.js';
 
 const LAUNCH = '2026-12-01';
@@ -38,7 +39,7 @@ function thumb(entry, filled = []) {
 }
 
 function status(entry) {
-  const p = loadProgress(entry.id);
+  const p = loadProgress(entry.id, entry.mask.length);
   if (p?.solvedAt) return { cls: 'solved', text: `Solved · ${fmtTime(p.elapsed)}`, action: 'See your grid', p };
   if (p?.entries?.some(Boolean)) return { cls: '', text: `In progress · ${fmtTime(p.elapsed)}`, action: 'Continue', p };
   return { cls: '', text: 'Not started', action: 'Play', p };
@@ -48,7 +49,7 @@ const row = (e, i, name, sub) => {
   const st = status(e);
   return `<li style="--i:${i}"><a href="#/play/${e.id}">${thumb(e, st.p?.entries)}<span class="day">${esc(name)}<small>${esc(sub)}</small></span><span class="leader"></span><span class="status ${st.cls}">${st.text}</span></a></li>`;
 };
-const solvedIn = (c) => c.puzzles.filter((e) => loadProgress(e.id)?.solvedAt).length;
+const solvedIn = (c) => c.puzzles.filter((e) => loadProgress(e.id, e.mask.length)?.solvedAt).length;
 
 function topbar(back) {
   const night = document.documentElement.dataset.theme === 'night';
@@ -91,7 +92,7 @@ function collectionsHtml() {
     return `<div class="section-head"><h2>${esc(cat)}</h2><span class="label">${list.length} series</span></div>
     <ol class="collections">${list.map((c, i) => {
       const done = solvedIn(c), total = c.puzzles.length, sizes = [...new Set(c.puzzles.map((e) => `${e.w}×${e.mask.length / e.w}`))].join(', ');
-      return `<li style="--i:${i}"><a href="#/c/${c.slug}"><span class="label">${total} ${total === 1 ? 'puzzle' : 'puzzles'} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
+      return `<li style="--i:${i}"${c.skin ? ` data-skin="${esc(c.skin)}"` : ''}><a href="#/c/${c.slug}">${c.skin === 'kawaii' ? mochi('mini') : ''}<span class="label">${total} ${total === 1 ? 'puzzle' : 'puzzles'} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
     }).join('')}</ol>`;
   }).join('');
 }
@@ -102,6 +103,7 @@ function renderCollection(c) {
   <div class="home">
     ${topbar('#/collections')}
     <header class="col-head">
+      ${c.skin === 'kawaii' ? `<div class="mascot">${mochi()}<span class="bubble">:3</span></div>` : ''}
       <span class="label">${esc(c.category ?? 'Collection')}</span>
       <h1>${esc(c.title)}</h1>
       ${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}
@@ -121,15 +123,30 @@ function renderCollection(c) {
 
 function renderHome(tab = 'today') {
   const d = longDate(today);
-  const daily = index.filter((e) => !e.theme && e.date <= today);
+  const daily = index.filter((e) => !e.theme && !e.kind && e.date <= today);
   const todays = daily[daily.length - 1];
-  const past = daily.slice(0, -1).reverse();
+  const stella = index.filter((e) => e.kind === 'stella' && e.date <= today).at(-1);
+  // The archive: every earlier mini and Stella, newest first.
+  const past = index.filter((e) => !e.theme && e.date <= today && e !== todays && e !== stella).reverse();
   const themed = index.filter((e) => e.theme && e.date <= today).reverse();
   const st = stats(index, today);
   const issue = Math.round((new Date(`${today}T12:00`) - new Date(`${LAUNCH}T12:00`)) / 864e5) + 1;
-  const s = todays && status(todays);
-  const isToday = todays?.date === today;
-  const dated = (e, i) => { const dd = longDate(e.date); return row(e, i, e.theme ? e.title : dd.monthDay, e.theme ? `Themed · ${dd.short}` : dd.weekday); };
+  const dated = (e, i) => { const dd = longDate(e.date); return row(e, i, e.theme ? e.title : dd.monthDay, e.theme ? `Themed · ${dd.short}` : e.kind === 'stella' ? `Stella · ${dd.weekday}` : dd.weekday); };
+  const lead = (e, label, heading, cls = '') => {
+    const s = status(e);
+    return `
+    <section class="lead${cls}" aria-labelledby="lead-${e.id}">
+      <a class="lead-link" href="#/play/${e.id}">
+        <div>
+          <span class="label">${label}</span>
+          <h2 id="lead-${e.id}">${heading}</h2>
+          <p class="meta">${e.w}×${e.mask.length / e.w}${s.p ? ` · ${s.text}` : ` · ${[...e.mask].filter((c) => c !== '#').length} squares`}</p>
+          <span class="btn">${s.action}</span>
+        </div>
+        ${thumb(e, s.p?.entries)}
+      </a>
+    </section>`;
+  };
 
   app.innerHTML = `
   <div class="home">
@@ -144,18 +161,8 @@ function renderHome(tab = 'today') {
       <a href="#/collections" ${tab === 'collections' ? 'aria-current="page"' : ''}>Collections</a>
     </nav>
     ${tab === 'collections' ? collectionsHtml() : `
-    ${todays ? `
-    <section class="lead" aria-labelledby="lead-title">
-      <a class="lead-link" href="#/play/${todays.id}">
-        <div>
-          <span class="label">${isToday ? 'Today’s mini' : 'Latest mini'}</span>
-          <h2 id="lead-title">${longDate(todays.date).weekday}’s puzzle</h2>
-          <p class="meta">${todays.w}×${todays.mask.length / todays.w}${s.p ? ` · ${s.text}` : ` · ${[...todays.mask].filter((c) => c !== '#').length} squares`}</p>
-          <span class="btn">${s.action}</span>
-        </div>
-        ${thumb(todays, s.p?.entries)}
-      </a>
-    </section>` : `<p class="empty-note">Today’s edition hasn’t been printed yet.</p>`}
+    ${todays ? lead(todays, todays.date === today ? 'Today’s mini' : 'Latest mini', `${longDate(todays.date).weekday}’s puzzle`) : `<p class="empty-note">Today’s edition hasn’t been printed yet.</p>`}
+    ${stella ? lead(stella, stella.date === today ? 'Today’s Stella · the big one' : 'Latest Stella · the big one', 'Stella', ' stella') : ''}
     <section class="record" aria-label="Your record">
       <div><span class="label">Solved</span><b>${st.solved}</b></div>
       <div><span class="label">Streak</span><b>${st.streak} ${st.streak === 1 ? 'day' : 'days'}</b></div>
@@ -175,12 +182,12 @@ function renderHome(tab = 'today') {
 // Every solved puzzle hangs its constellation in the night sky, and in paper mode it's printed in the almanac.
 async function showConstellations(entries) {
   const almanac = app.querySelector('.almanac');
-  const solved = entries.filter((e) => loadProgress(e.id)?.solvedAt);
+  const solved = entries.filter((e) => loadProgress(e.id, e.mask.length)?.solvedAt);
   const list = (await Promise.all(solved.map(async (e) => {
     const p = await getPuzzle(e.id).catch(() => null);
     if (!p) return null;
     const { featured, pts, edges } = starPoints(p);
-    const prog = loadProgress(e.id);
+    const prog = loadProgress(e.id, e.mask.length);
     return { id: e.id, p, pts, edges, n: p.w, at: prog.solvedAt, name: constellationName(featured.answer, usedHints(prog)) };
   }))).filter(Boolean).sort((a, b) => b.at - a.at); // most recently solved first
   if (!almanac?.isConnected) return; // the player left the front page while the puzzles loaded
@@ -264,6 +271,10 @@ async function route() {
     cleanup = null;
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
     sky.setSaved([]); // constellations belong to the front page; renderHome puts them back
+    // A series with its own look (Gilmore Grids) wears it on its page and on its puzzles.
+    const skin = (toPlay ? collections.find((x) => x.slug === puzzle.collection?.slug) : col)?.skin;
+    setSkin(skin);
+    kawaii(skin === 'kawaii');
     if (toPlay) cleanup = renderPlay(app, puzzle, nav);
     else if (col) renderCollection(col);
     else renderHome(hash === '#/collections' ? 'collections' : 'today');

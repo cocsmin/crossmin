@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-20",
+ "kind": "stella",
+ "rows": [
+  "SIT##BAM#",
+  "ACE#LINEN",
+  "DERRINGDO",
+  "##RIP#EAR",
+  "#GIG#ALL#",
+  "OOF#BYE##",
+  "ANIMEEYES",
+  "KNEAD#ERA",
+  "#ADD##SET"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "SIT"
+  },
+  {
+   "dir": "across",
+   "answer": "BAM"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "LINEN"
+  },
+  {
+   "dir": "across",
+   "answer": "DERRINGDO"
+  },
+  {
+   "dir": "across",
+   "answer": "RIP"
+  },
+  {
+   "dir": "across",
+   "answer": "EAR"
+  },
+  {
+   "dir": "across",
+   "answer": "GIG"
+  },
+  {
+   "dir": "across",
+   "answer": "ALL"
+  },
+  {
+   "dir": "across",
+   "answer": "OOF"
+  },
+  {
+   "dir": "across",
+   "answer": "BYE"
+  },
+  {
+   "dir": "across",
+   "answer": "ANIMEEYES"
+  },
+  {
+   "dir": "across",
+   "answer": "KNEAD"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "ADD"
+  },
+  {
+   "dir": "across",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "SAD"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "TERRIFIED"
+  },
+  {
+   "dir": "down",
+   "answer": "BIN"
+  },
+  {
+   "dir": "down",
+   "answer": "ANGELEYES"
+  },
+  {
+   "dir": "down",
+   "answer": "MEDAL"
+  },
+  {
+   "dir": "down",
+   "answer": "LIP"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "RIG"
+  },
+  {
+   "dir": "down",
+   "answer": "GONNA"
+  },
+  {
+   "dir": "down",
+   "answer": "AYE"
+  },
+  {
+   "dir": "down",
+   "answer": "OAK"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "MAD"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAT"
+  }
+ ],
+ "featured": "ACE"
+}

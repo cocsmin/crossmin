@@ -1,53 +1,103 @@
 {
  "date": "2026-12-27",
  "rows": [
-  "##JET",
-  "#EURO",
-  "FAIRY",
-  "ORCS#",
-  "PLY##"
+  "YUP#EVE",
+  "EGO#LOG",
+  "PHONING",
+  "##RAT##",
+  "ACEHIGH",
+  "HAS#SEE",
+  "ANT#TEN"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "JET"
+   "answer": "YUP"
   },
   {
    "dir": "across",
-   "answer": "EURO"
+   "answer": "EVE"
   },
   {
    "dir": "across",
-   "answer": "FAIRY"
+   "answer": "EGO"
   },
   {
    "dir": "across",
-   "answer": "ORCS"
+   "answer": "LOG"
   },
   {
    "dir": "across",
-   "answer": "PLY"
+   "answer": "PHONING"
+  },
+  {
+   "dir": "across",
+   "answer": "RAT"
+  },
+  {
+   "dir": "across",
+   "answer": "ACEHIGH"
+  },
+  {
+   "dir": "across",
+   "answer": "HAS"
+  },
+  {
+   "dir": "across",
+   "answer": "SEE"
+  },
+  {
+   "dir": "across",
+   "answer": "ANT"
+  },
+  {
+   "dir": "across",
+   "answer": "TEN"
   },
   {
    "dir": "down",
-   "answer": "JUICY"
+   "answer": "YEP"
   },
   {
    "dir": "down",
-   "answer": "ERRS"
+   "answer": "UGH"
   },
   {
    "dir": "down",
-   "answer": "TOY"
+   "answer": "POOREST"
   },
   {
    "dir": "down",
-   "answer": "EARL"
+   "answer": "ELITIST"
   },
   {
    "dir": "down",
-   "answer": "FOP"
+   "answer": "VON"
+  },
+  {
+   "dir": "down",
+   "answer": "EGG"
+  },
+  {
+   "dir": "down",
+   "answer": "NAH"
+  },
+  {
+   "dir": "down",
+   "answer": "AHA"
+  },
+  {
+   "dir": "down",
+   "answer": "CAN"
+  },
+  {
+   "dir": "down",
+   "answer": "GEE"
+  },
+  {
+   "dir": "down",
+   "answer": "HEN"
   }
  ],
- "featured": "FAIRY"
+ "featured": "PHONING"
 }

@@ -95,7 +95,18 @@ export function openSheet(html, bind) {
   return close;
 }
 
-const resolveTheme = () => (settings.theme === 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'night') : settings.theme);
+// A series can wear its own look (data-skin). Skins are light, so they always sit on the paper theme.
+const resolveTheme = () => (document.documentElement.dataset.skin ? 'paper'
+  : settings.theme === 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'night') : settings.theme);
+const themeColor = () => (document.documentElement.dataset.skin ? '#fff0f6' : document.documentElement.dataset.theme === 'paper' ? '#ece7dc' : '#0a1024');
+
+export function setSkin(skin) {
+  const root = document.documentElement;
+  if ((root.dataset.skin ?? '') === (skin ?? '')) return;
+  if (skin) root.dataset.skin = skin; else delete root.dataset.skin;
+  applyTheme();
+  document.querySelectorAll('meta[name=theme-color]').forEach((m) => (m.content = themeColor()));
+}
 
 // Theme switch sweeps across the screen from the button you pressed, like a flashlight.
 export function applyTheme(origin) {
@@ -104,7 +115,7 @@ export function applyTheme(origin) {
   if (root.dataset.theme === next) return;
   const set = () => {
     root.dataset.theme = next;
-    document.querySelectorAll('meta[name=theme-color]').forEach((m) => (m.content = next === 'paper' ? '#ece7dc' : '#0a1024'));
+    document.querySelectorAll('meta[name=theme-color]').forEach((m) => (m.content = themeColor()));
     dispatchEvent(new Event('themechange'));
   };
   if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches || !origin || document.hidden) return set();

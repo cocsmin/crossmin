@@ -12,8 +12,8 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 
 ## What it does
 
-- **A new 5×5 every day**, an archive of past days, and themed specials.
-- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, Clued by Daylight for Dead by Daylight, A Nightmare on Grid Street for horror films, more to come), grouped into shelves like Gaming, Movies & TV and Music. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme.
+- **A new 7×7 every day**, plus **Stella**, a bigger 9×9 daily for when one isn't enough. An archive of past days, and themed specials.
+- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, Clued by Daylight for Dead by Daylight, A Nightmare on Grid Street for horror films, Gilmore Grids for Gilmore Girls, more to come), grouped into shelves like Gaming, Movies & TV and Music. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme, packed so each word gets letters from the words crossing it. A series can wear its own look: Gilmore Grids is pink, with a cat.
 - **A hint ladder on every clue.** First an easier second clue, then one letter, then the whole word. Unlimited, no shame.
 - **A Check button** that marks wrong letters in red once you want to know. It lights up when the grid is full. Reveal a square, a word or the whole grid from the menu, plus optional autocheck, a timer, streaks and best times.
 - **Notes after every solve**: a short fact about some of the answers.
@@ -26,7 +26,7 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 
 - Plain HTML, CSS and JavaScript modules. No framework, no build step, hosted on GitHub Pages.
 - Grids are made ahead of time by `tools/generate.mjs`: a backtracking filler (most-constrained slot first, weighted shuffle, seeded per date) over Spread the Wordlist, weighted towards everyday words so the fill isn't crosswordese.
-- Clues and notes were written with Claude (in Claude Code) into `data/clues.txt`. Each answer has a clue, an easier nudge and a short note shown after you solve. `tools/build.mjs` turns grids and clues into [ipuz](http://ipuz.org/) files and refuses to build if a clue gives its answer away.
+- Clues and notes were written with Claude (in Claude Code) into `data/clues.txt`. Each answer has a clue, a nudge and a short note shown after you solve. The nudge never repeats the clue in other words: it comes at the answer from another side (a phrase it completes, a second meaning, a sound-alike). `tools/build.mjs` turns grids and clues into [ipuz](http://ipuz.org/) files and refuses to build if a clue gives its answer away.
 - No AI runs on the site and there are no API keys anywhere in it.
 
 ```
@@ -50,7 +50,8 @@ Open http://localhost:8000. Add `?today=2026-12-20` to the URL to see the front 
 ## Making more puzzles
 
 ```
-node tools/generate.mjs --from 2027-01-01 --count 31   # makes grids in tools/drafts/, lists answers with no clue yet
+node tools/generate.mjs --from 2027-01-01 --count 31   # 7x7 dailies in tools/drafts/, lists answers with no clue yet
+node tools/generate.mjs --from 2027-01-01 --count 31 --size 9 --kind stella   # the 9x9 Stellas
 # add the missing answers to data/clues.txt:  ANSWER | clue | nudge | note
 node tools/build.mjs                                     # writes puzzles/*.ipuz and puzzles/index.json
 npm test
@@ -59,8 +60,9 @@ npm test
 ### Collections
 
 ```
-# criss-cross: every answer is a theme word, crossing on shared letters (fits an 11x11 box by default)
-node tools/crisscross.mjs --slug genshin-impact --title "Domain Clear" --words "MELT,BLOOM,SWIRL,..."
+# criss-cross: every answer is a theme word, crossing on shared letters (fits a 9x9 box by default).
+# --extra lists looser on-theme linking words it may use sparingly to tie the grid together.
+node tools/crisscross.mjs --slug genshin-impact --title "Domain Clear" --words "MELT,BLOOM,SWIRL,..." --extra "ORE,BOW,..."
 # or a classic square grid of any size, with theme words planted among everyday fill
 node tools/collection.mjs --slug video-games --size 9 --count 3 --words "MARIO,ZELDA,SONIC,..."
 # add clues for the answers it lists (per puzzle under "clues", or in data/clues.txt)

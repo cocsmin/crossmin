@@ -1,53 +1,103 @@
 {
  "date": "2026-12-10",
  "rows": [
-  "##UGH",
-  "#FRAU",
-  "LEASH",
-  "YELP#",
-  "ESS##"
+  "MUM#MAN",
+  "EGO#AGO",
+  "THUNDER",
+  "##NUN##",
+  "JITTERY",
+  "ONE#SUE",
+  "END#SEA"
  ],
  "answers": [
   {
    "dir": "across",
+   "answer": "MUM"
+  },
+  {
+   "dir": "across",
+   "answer": "MAN"
+  },
+  {
+   "dir": "across",
+   "answer": "EGO"
+  },
+  {
+   "dir": "across",
+   "answer": "AGO"
+  },
+  {
+   "dir": "across",
+   "answer": "THUNDER"
+  },
+  {
+   "dir": "across",
+   "answer": "NUN"
+  },
+  {
+   "dir": "across",
+   "answer": "JITTERY"
+  },
+  {
+   "dir": "across",
+   "answer": "ONE"
+  },
+  {
+   "dir": "across",
+   "answer": "SUE"
+  },
+  {
+   "dir": "across",
+   "answer": "END"
+  },
+  {
+   "dir": "across",
+   "answer": "SEA"
+  },
+  {
+   "dir": "down",
+   "answer": "MET"
+  },
+  {
+   "dir": "down",
    "answer": "UGH"
   },
   {
-   "dir": "across",
-   "answer": "FRAU"
-  },
-  {
-   "dir": "across",
-   "answer": "LEASH"
-  },
-  {
-   "dir": "across",
-   "answer": "YELP"
-  },
-  {
-   "dir": "across",
-   "answer": "ESS"
+   "dir": "down",
+   "answer": "MOUNTED"
   },
   {
    "dir": "down",
-   "answer": "URALS"
+   "answer": "MADNESS"
   },
   {
    "dir": "down",
-   "answer": "GASP"
+   "answer": "AGE"
   },
   {
    "dir": "down",
-   "answer": "HUH"
+   "answer": "NOR"
   },
   {
    "dir": "down",
-   "answer": "FEES"
+   "answer": "NUT"
   },
   {
    "dir": "down",
-   "answer": "LYE"
+   "answer": "JOE"
+  },
+  {
+   "dir": "down",
+   "answer": "INN"
+  },
+  {
+   "dir": "down",
+   "answer": "RUE"
+  },
+  {
+   "dir": "down",
+   "answer": "YEA"
   }
  ],
- "featured": "LEASH"
+ "featured": "THUNDER"
 }

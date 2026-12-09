@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-02",
+ "kind": "stella",
+ "rows": [
+  "##HUH#PRO",
+  "ARISE#RAW",
+  "ROPEADOPE",
+  "MAP#TAX##",
+  "#RIB#MIL#",
+  "##EYE#MUG",
+  "HAVEABITE",
+  "ERA#TOTEM",
+  "HEN#SOY##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HUH"
+  },
+  {
+   "dir": "across",
+   "answer": "PRO"
+  },
+  {
+   "dir": "across",
+   "answer": "ARISE"
+  },
+  {
+   "dir": "across",
+   "answer": "RAW"
+  },
+  {
+   "dir": "across",
+   "answer": "ROPEADOPE"
+  },
+  {
+   "dir": "across",
+   "answer": "MAP"
+  },
+  {
+   "dir": "across",
+   "answer": "TAX"
+  },
+  {
+   "dir": "across",
+   "answer": "RIB"
+  },
+  {
+   "dir": "across",
+   "answer": "MIL"
+  },
+  {
+   "dir": "across",
+   "answer": "EYE"
+  },
+  {
+   "dir": "across",
+   "answer": "MUG"
+  },
+  {
+   "dir": "across",
+   "answer": "HAVEABITE"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "TOTEM"
+  },
+  {
+   "dir": "across",
+   "answer": "HEN"
+  },
+  {
+   "dir": "across",
+   "answer": "SOY"
+  },
+  {
+   "dir": "down",
+   "answer": "HIPPIEVAN"
+  },
+  {
+   "dir": "down",
+   "answer": "USE"
+  },
+  {
+   "dir": "down",
+   "answer": "HEAT"
+  },
+  {
+   "dir": "down",
+   "answer": "PROXIMITY"
+  },
+  {
+   "dir": "down",
+   "answer": "RAP"
+  },
+  {
+   "dir": "down",
+   "answer": "OWE"
+  },
+  {
+   "dir": "down",
+   "answer": "ARM"
+  },
+  {
+   "dir": "down",
+   "answer": "ROAR"
+  },
+  {
+   "dir": "down",
+   "answer": "DAM"
+  },
+  {
+   "dir": "down",
+   "answer": "BYE"
+  },
+  {
+   "dir": "down",
+   "answer": "LUTE"
+  },
+  {
+   "dir": "down",
+   "answer": "EATS"
+  },
+  {
+   "dir": "down",
+   "answer": "GEM"
+  },
+  {
+   "dir": "down",
+   "answer": "HEH"
+  },
+  {
+   "dir": "down",
+   "answer": "ARE"
+  },
+  {
+   "dir": "down",
+   "answer": "BOO"
+  }
+ ],
+ "featured": "EYE"
+}

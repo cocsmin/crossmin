@@ -68,6 +68,57 @@
   ]
  },
  {
+  "slug": "gilmore-girls",
+  "category": "Movies & TV",
+  "title": "Gilmore Grids",
+  "subtitle": "Gilmore Girls crosswords",
+  "blurb": "Five cosy criss-crosses for anyone who orders coffee by the bucket. Every answer comes from Stars Hollow, Hartford or Yale :3",
+  "notice": "Unofficial fan puzzles. Gilmore Girls and its characters belong to their rights holders. Crossmin is not affiliated with or endorsed by any of them. The cat is our own.",
+  "skin": "kawaii",
+  "puzzles": [
+   {
+    "id": "gilmore-girls-1",
+    "n": 1,
+    "title": "Coffee at Luke's",
+    "w": 7,
+    "mask": "#.##.###....###.##......##.###....###.#.####....###.#.##",
+    "style": "freeform"
+   },
+   {
+    "id": "gilmore-girls-2",
+    "n": 2,
+    "title": "Stars Hollow",
+    "w": 9,
+    "mask": "########.####.....####.#.#.####..........##.#.##.#..........#.####.#.#.#####....#",
+    "style": "freeform"
+   },
+   {
+    "id": "gilmore-girls-3",
+    "n": 3,
+    "title": "Friday Night Dinner",
+    "w": 8,
+    "mask": "#.#.........##.##.#.#.......###.#####...###.#.#.##....#####.#.#####....#",
+    "style": "freeform"
+   },
+   {
+    "id": "gilmore-girls-4",
+    "n": 4,
+    "title": "Chilton & Yale",
+    "w": 7,
+    "mask": "#....###.#.##.....##.#.#....####.#.##.....##.#.####.#.####....#",
+    "style": "freeform"
+   },
+   {
+    "id": "gilmore-girls-5",
+    "n": 5,
+    "title": "Oy with the Poodles",
+    "w": 8,
+    "mask": ".....#####.#....#....#.###.###.##....#.##.##...##....###",
+    "style": "freeform"
+   }
+  ]
+ },
+ {
   "slug": "horror-movies",
   "category": "Movies & TV",
   "title": "A Nightmare on Grid Street",
@@ -79,40 +130,40 @@
     "id": "horror-movies-1",
     "n": 1,
     "title": "Final Girl",
-    "w": 11,
-    "mask": "#......#.###.#####....#.#.####.#.#......###.#.#.######.#.#.#.##.#.............##.#.##.#..#........#.##.#.##.####.....####",
+    "w": 9,
+    "mask": "####.....####.##.#####.#..........####.###.####...#...##.#.#.#.##.#.....##.###.##",
     "style": "freeform"
    },
    {
     "id": "horror-movies-2",
     "n": 2,
     "title": "Creature Feature",
-    "w": 11,
-    "mask": "#.....####.####.#.....####.#.###.#.##.#.#.#.#.##.#.#.##.........###.####.#.#.#.##.#.#.#........#.#.#.##.##....##....##.##",
+    "w": 9,
+    "mask": "####.....####.#.#..#.#..........#.#..#.#.#.#.....####.#.#.####.#........###.####.",
     "style": "freeform"
    },
    {
     "id": "horror-movies-3",
     "n": 3,
     "title": "Things That Go Bump",
-    "w": 11,
-    "mask": "....#####.#.##.#.###.#.#..........####.#.#.#.#........######.#.##.#........#.#.#####.##.#.#........#.#####.##.#......###.",
+    "w": 9,
+    "mask": "####.###.####..........###..#.#.#.#..#.##.......#.#.#..#......#####.#.####.....##",
     "style": "freeform"
    },
    {
     "id": "horror-movies-4",
     "n": 4,
     "title": "New Blood",
-    "w": 10,
-    "mask": "####...........####.####.#.##.##.........###.#.###.##.##.##..#.........##.##.##...........######.##..........#",
+    "w": 9,
+    "mask": "........####.#.#.###....#.###.#.#...##.#.#.#......#.#.#####....",
     "style": "freeform"
    },
    {
     "id": "horror-movies-5",
     "n": 5,
     "title": "Behind the Screams",
-    "w": 11,
-    "mask": "##.......######.####.#.......#....###.####.#.#........#.###.######.#........#.#.#.######.#.#.......##.##.######.........#",
+    "w": 9,
+    "mask": "#######.##.......##.###.#.##.#...#.##.##.#........#.#.#.###....######.#.######.#.",
     "style": "freeform"
    }
   ]

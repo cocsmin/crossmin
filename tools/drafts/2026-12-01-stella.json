@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-01",
+ "kind": "stella",
+ "rows": [
+  "POW##ATE#",
+  "EVE##REST",
+  "REDS#TATA",
+  "ORGAN#MAD",
+  "##ETAIL##",
+  "OHH#PLEAD",
+  "FEEL#LATE",
+  "FREE##DON",
+  "#OLD##SPY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "POW"
+  },
+  {
+   "dir": "across",
+   "answer": "ATE"
+  },
+  {
+   "dir": "across",
+   "answer": "EVE"
+  },
+  {
+   "dir": "across",
+   "answer": "REST"
+  },
+  {
+   "dir": "across",
+   "answer": "REDS"
+  },
+  {
+   "dir": "across",
+   "answer": "TATA"
+  },
+  {
+   "dir": "across",
+   "answer": "ORGAN"
+  },
+  {
+   "dir": "across",
+   "answer": "MAD"
+  },
+  {
+   "dir": "across",
+   "answer": "ETAIL"
+  },
+  {
+   "dir": "across",
+   "answer": "OHH"
+  },
+  {
+   "dir": "across",
+   "answer": "PLEAD"
+  },
+  {
+   "dir": "across",
+   "answer": "FEEL"
+  },
+  {
+   "dir": "across",
+   "answer": "LATE"
+  },
+  {
+   "dir": "across",
+   "answer": "FREE"
+  },
+  {
+   "dir": "across",
+   "answer": "DON"
+  },
+  {
+   "dir": "across",
+   "answer": "OLD"
+  },
+  {
+   "dir": "across",
+   "answer": "SPY"
+  },
+  {
+   "dir": "down",
+   "answer": "PERO"
+  },
+  {
+   "dir": "down",
+   "answer": "OVER"
+  },
+  {
+   "dir": "down",
+   "answer": "WEDGEHEEL"
+  },
+  {
+   "dir": "down",
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "TEAMLEADS"
+  },
+  {
+   "dir": "down",
+   "answer": "ESTA"
+  },
+  {
+   "dir": "down",
+   "answer": "TAD"
+  },
+  {
+   "dir": "down",
+   "answer": "SAT"
+  },
+  {
+   "dir": "down",
+   "answer": "NAP"
+  },
+  {
+   "dir": "down",
+   "answer": "ILL"
+  },
+  {
+   "dir": "down",
+   "answer": "OFF"
+  },
+  {
+   "dir": "down",
+   "answer": "HERO"
+  },
+  {
+   "dir": "down",
+   "answer": "ATOP"
+  },
+  {
+   "dir": "down",
+   "answer": "DENY"
+  },
+  {
+   "dir": "down",
+   "answer": "LED"
+  }
+ ],
+ "featured": "ATE"
+}

@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-07",
+ "kind": "stella",
+ "rows": [
+  "HOW###ALE",
+  "ONE#ERROR",
+  "LID#LIEGE",
+  "LOGOFF###",
+  "ANEW#LAMA",
+  "###NEEDED",
+  "OFFER#ODD",
+  "FLORA#PIE",
+  "FUR###TAD"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HOW"
+  },
+  {
+   "dir": "across",
+   "answer": "ALE"
+  },
+  {
+   "dir": "across",
+   "answer": "ONE"
+  },
+  {
+   "dir": "across",
+   "answer": "ERROR"
+  },
+  {
+   "dir": "across",
+   "answer": "LID"
+  },
+  {
+   "dir": "across",
+   "answer": "LIEGE"
+  },
+  {
+   "dir": "across",
+   "answer": "LOGOFF"
+  },
+  {
+   "dir": "across",
+   "answer": "ANEW"
+  },
+  {
+   "dir": "across",
+   "answer": "LAMA"
+  },
+  {
+   "dir": "across",
+   "answer": "NEEDED"
+  },
+  {
+   "dir": "across",
+   "answer": "OFFER"
+  },
+  {
+   "dir": "across",
+   "answer": "ODD"
+  },
+  {
+   "dir": "across",
+   "answer": "FLORA"
+  },
+  {
+   "dir": "across",
+   "answer": "PIE"
+  },
+  {
+   "dir": "across",
+   "answer": "FUR"
+  },
+  {
+   "dir": "across",
+   "answer": "TAD"
+  },
+  {
+   "dir": "down",
+   "answer": "HOLLA"
+  },
+  {
+   "dir": "down",
+   "answer": "ONION"
+  },
+  {
+   "dir": "down",
+   "answer": "WEDGE"
+  },
+  {
+   "dir": "down",
+   "answer": "ARE"
+  },
+  {
+   "dir": "down",
+   "answer": "LOG"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  },
+  {
+   "dir": "down",
+   "answer": "ELF"
+  },
+  {
+   "dir": "down",
+   "answer": "RIFLE"
+  },
+  {
+   "dir": "down",
+   "answer": "OWNER"
+  },
+  {
+   "dir": "down",
+   "answer": "ADOPT"
+  },
+  {
+   "dir": "down",
+   "answer": "MEDIA"
+  },
+  {
+   "dir": "down",
+   "answer": "ADDED"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "OFF"
+  },
+  {
+   "dir": "down",
+   "answer": "FLU"
+  },
+  {
+   "dir": "down",
+   "answer": "FOR"
+  }
+ ],
+ "featured": "ONION"
+}

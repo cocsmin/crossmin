@@ -1,53 +1,103 @@
 {
  "date": "2026-12-01",
  "rows": [
-  "##YUM",
-  "#GOBI",
-  "CRUEL",
-  "PURR#",
-  "ABS##"
+  "TIN#FRY",
+  "ACE#RUE",
+  "BEACONS",
+  "##RAN##",
+  "AVERTED",
+  "SIS#ARE",
+  "HAT#LAB"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "YUM"
+   "answer": "TIN"
   },
   {
    "dir": "across",
-   "answer": "GOBI"
+   "answer": "FRY"
   },
   {
    "dir": "across",
-   "answer": "CRUEL"
+   "answer": "ACE"
   },
   {
    "dir": "across",
-   "answer": "PURR"
+   "answer": "RUE"
   },
   {
    "dir": "across",
-   "answer": "ABS"
+   "answer": "BEACONS"
+  },
+  {
+   "dir": "across",
+   "answer": "RAN"
+  },
+  {
+   "dir": "across",
+   "answer": "AVERTED"
+  },
+  {
+   "dir": "across",
+   "answer": "SIS"
+  },
+  {
+   "dir": "across",
+   "answer": "ARE"
+  },
+  {
+   "dir": "across",
+   "answer": "HAT"
+  },
+  {
+   "dir": "across",
+   "answer": "LAB"
   },
   {
    "dir": "down",
-   "answer": "YOURS"
+   "answer": "TAB"
   },
   {
    "dir": "down",
-   "answer": "UBER"
+   "answer": "ICE"
   },
   {
    "dir": "down",
-   "answer": "MIL"
+   "answer": "NEAREST"
   },
   {
    "dir": "down",
-   "answer": "GRUB"
+   "answer": "FRONTAL"
   },
   {
    "dir": "down",
-   "answer": "CPA"
+   "answer": "RUN"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "CAR"
+  },
+  {
+   "dir": "down",
+   "answer": "ASH"
+  },
+  {
+   "dir": "down",
+   "answer": "VIA"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "DEB"
   }
  ],
- "featured": "GOBI"
+ "featured": "BEACONS"
 }

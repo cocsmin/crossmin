@@ -1,53 +1,103 @@
 {
  "date": "2026-12-03",
  "rows": [
-  "#COIN",
-  "MAMMA",
-  "ANNAN",
-  "TAIGA",
-  "ELSE#"
+  "SUN#CHI",
+  "EGO#YET",
+  "WHOSAYS",
+  "##DON##",
+  "TELLING",
+  "ARE#DOE",
+  "GAS#ERE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "COIN"
+   "answer": "SUN"
   },
   {
    "dir": "across",
-   "answer": "MAMMA"
+   "answer": "CHI"
   },
   {
    "dir": "across",
-   "answer": "ANNAN"
+   "answer": "EGO"
   },
   {
    "dir": "across",
-   "answer": "TAIGA"
+   "answer": "YET"
   },
   {
    "dir": "across",
-   "answer": "ELSE"
+   "answer": "WHOSAYS"
+  },
+  {
+   "dir": "across",
+   "answer": "DON"
+  },
+  {
+   "dir": "across",
+   "answer": "TELLING"
+  },
+  {
+   "dir": "across",
+   "answer": "ARE"
+  },
+  {
+   "dir": "across",
+   "answer": "DOE"
+  },
+  {
+   "dir": "across",
+   "answer": "GAS"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
   },
   {
    "dir": "down",
-   "answer": "CANAL"
+   "answer": "SEW"
   },
   {
    "dir": "down",
-   "answer": "OMNIS"
+   "answer": "UGH"
   },
   {
    "dir": "down",
-   "answer": "IMAGE"
+   "answer": "NOODLES"
   },
   {
    "dir": "down",
-   "answer": "NANA"
+   "answer": "CYANIDE"
   },
   {
    "dir": "down",
-   "answer": "MATE"
+   "answer": "HEY"
+  },
+  {
+   "dir": "down",
+   "answer": "ITS"
+  },
+  {
+   "dir": "down",
+   "answer": "SOL"
+  },
+  {
+   "dir": "down",
+   "answer": "TAG"
+  },
+  {
+   "dir": "down",
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "GEE"
   }
  ],
- "featured": "ANNAN"
+ "featured": "WHOSAYS"
 }

@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-30",
+ "kind": "stella",
+ "rows": [
+  "TUB##HERB",
+  "AGES#OBOE",
+  "BLACKGOLD",
+  "#YUAN#YES",
+  "###REP###",
+  "TRY#EAST#",
+  "HEADLINES",
+  "UNDO#ROCK",
+  "STAG##THY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TUB"
+  },
+  {
+   "dir": "across",
+   "answer": "HERB"
+  },
+  {
+   "dir": "across",
+   "answer": "AGES"
+  },
+  {
+   "dir": "across",
+   "answer": "OBOE"
+  },
+  {
+   "dir": "across",
+   "answer": "BLACKGOLD"
+  },
+  {
+   "dir": "across",
+   "answer": "YUAN"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "across",
+   "answer": "REP"
+  },
+  {
+   "dir": "across",
+   "answer": "TRY"
+  },
+  {
+   "dir": "across",
+   "answer": "EAST"
+  },
+  {
+   "dir": "across",
+   "answer": "HEADLINES"
+  },
+  {
+   "dir": "across",
+   "answer": "UNDO"
+  },
+  {
+   "dir": "across",
+   "answer": "ROCK"
+  },
+  {
+   "dir": "across",
+   "answer": "STAG"
+  },
+  {
+   "dir": "across",
+   "answer": "THY"
+  },
+  {
+   "dir": "down",
+   "answer": "TAB"
+  },
+  {
+   "dir": "down",
+   "answer": "UGLY"
+  },
+  {
+   "dir": "down",
+   "answer": "BEAU"
+  },
+  {
+   "dir": "down",
+   "answer": "HOG"
+  },
+  {
+   "dir": "down",
+   "answer": "EBOY"
+  },
+  {
+   "dir": "down",
+   "answer": "ROLE"
+  },
+  {
+   "dir": "down",
+   "answer": "BEDS"
+  },
+  {
+   "dir": "down",
+   "answer": "SCAR"
+  },
+  {
+   "dir": "down",
+   "answer": "KNEEL"
+  },
+  {
+   "dir": "down",
+   "answer": "PAIR"
+  },
+  {
+   "dir": "down",
+   "answer": "THUS"
+  },
+  {
+   "dir": "down",
+   "answer": "RENT"
+  },
+  {
+   "dir": "down",
+   "answer": "YADA"
+  },
+  {
+   "dir": "down",
+   "answer": "SNOT"
+  },
+  {
+   "dir": "down",
+   "answer": "TECH"
+  },
+  {
+   "dir": "down",
+   "answer": "DOG"
+  },
+  {
+   "dir": "down",
+   "answer": "SKY"
+  }
+ ],
+ "featured": "OBOE"
+}

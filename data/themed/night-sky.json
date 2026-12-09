@@ -4,68 +4,120 @@
  "title": "Night Sky",
  "theme": "Night sky",
  "rows": [
-  "#HOPS",
-  "TERRA",
-  "ONION",
-  "SCOPE",
-  "HENS#"
+  "###DUSK#",
+  "###A#O#N",
+  "###W#LEO",
+  "MOON#A#V",
+  "#R##URSA",
+  "#B#L##P#",
+  "#I#Y##A#",
+  "STAR##C#",
+  "###ARIES"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "HOPS"
+   "answer": "DUSK"
   },
   {
    "dir": "across",
-   "answer": "TERRA"
+   "answer": "LEO"
   },
   {
    "dir": "across",
-   "answer": "ONION"
+   "answer": "MOON"
   },
   {
    "dir": "across",
-   "answer": "SCOPE"
+   "answer": "URSA"
   },
   {
    "dir": "across",
-   "answer": "HENS"
+   "answer": "STAR"
+  },
+  {
+   "dir": "across",
+   "answer": "ARIES"
   },
   {
    "dir": "down",
-   "answer": "HENCE"
+   "answer": "DAWN"
   },
   {
    "dir": "down",
-   "answer": "ORION"
+   "answer": "SOLAR"
   },
   {
    "dir": "down",
-   "answer": "PROPS"
+   "answer": "NOVA"
   },
   {
    "dir": "down",
-   "answer": "SANE"
+   "answer": "ORBIT"
   },
   {
    "dir": "down",
-   "answer": "TOSH"
+   "answer": "SPACE"
+  },
+  {
+   "dir": "down",
+   "answer": "LYRA"
   }
  ],
  "clues": {
-  "ORION": {
-   "clue": "Hunter in the winter sky",
-   "nudge": "Constellation with a three-star belt",
-   "about": "Orion's belt is three bright stars in a row. Follow it down and to the left and you reach Sirius, the brightest star at night."
+  "ARIES": {
+   "clue": "Ram of the zodiac",
+   "nudge": "Sign of anyone born on April Fools' Day"
   },
-  "SCOPE": {
-   "clue": "Stargazer's tube, for short",
-   "nudge": "Range, or a short telescope"
+  "DAWN": {
+   "clue": "When the last stars fade",
+   "nudge": "Dish soap brand, or a woman's name"
   },
-  "TERRA": {
-   "clue": "Our planet, to a Roman stargazer",
-   "nudge": "___ firma (solid ground)"
+  "DUSK": {
+   "clue": "When the first stars come out",
+   "nudge": "Twilight, roughly; rhymes with 'tusk'"
+  },
+  "LEO": {
+   "clue": "Lion of the zodiac",
+   "nudge": "DiCaprio, to his friends"
+  },
+  "LYRA": {
+   "clue": "Small harp-shaped constellation, home of Vega",
+   "nudge": "Heroine of His Dark Materials",
+   "about": "Vega, its brightest star, will be our North Star in about 12,000 years."
+  },
+  "MOON": {
+   "clue": "It has phases, but no light of its own",
+   "nudge": "Honey___ (the trip after a wedding)",
+   "about": "We always see the same face of it, because it spins once per orbit."
+  },
+  "NOVA": {
+   "clue": "Sudden, brief flare-up in the night sky",
+   "nudge": "Bossa ___ (Brazilian music)"
+  },
+  "ORBIT": {
+   "clue": "Earth's yearly loop around the Sun",
+   "nudge": "Brand of sugar-free chewing gum"
+  },
+  "SOLAR": {
+   "clue": "___ system",
+   "nudge": "Kind of panel on a sunny roof"
+  },
+  "SPACE": {
+   "clue": "Where the stars live, overhead",
+   "nudge": "The longest key on a keyboard"
+  },
+  "STAR": {
+   "clue": "Twinkler in the night",
+   "nudge": "Honoree on Hollywood's Walk of Fame",
+   "about": "Twinkling is our air wobbling the light; in space, stars shine steady."
+  },
+  "URSA": {
+   "clue": "___ Major, the Great Bear",
+   "nudge": "Starts like 'Ursula'",
+   "about": "The Big Dipper is just part of it."
   }
  },
- "featured": "ORION"
+ "featured": "ORBIT",
+ "style": "freeform"
 }

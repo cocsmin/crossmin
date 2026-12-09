@@ -1,0 +1,583 @@
+{
+ "slug": "gilmore-girls",
+ "category": "Movies & TV",
+ "skin": "kawaii",
+ "title": "Gilmore Grids",
+ "subtitle": "Gilmore Girls crosswords",
+ "blurb": "Five cosy criss-crosses for anyone who orders coffee by the bucket. Every answer comes from Stars Hollow, Hartford or Yale :3",
+ "notice": "Unofficial fan puzzles. Gilmore Girls and its characters belong to their rights holders. Crossmin is not affiliated with or endorsed by any of them. The cat is our own.",
+ "puzzles": [
+  {
+   "title": "Coffee at Luke's",
+   "style": "freeform",
+   "rows": [
+    "#J##C##",
+    "#ANNA##",
+    "#V##PIE",
+    "HAT##N#",
+    "##OPEN#",
+    "##A#G##",
+    "##SIGN#",
+    "##T#S##"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "ANNA"
+    },
+    {
+     "dir": "across",
+     "answer": "PIE"
+    },
+    {
+     "dir": "across",
+     "answer": "HAT"
+    },
+    {
+     "dir": "across",
+     "answer": "OPEN"
+    },
+    {
+     "dir": "across",
+     "answer": "SIGN"
+    },
+    {
+     "dir": "down",
+     "answer": "JAVA"
+    },
+    {
+     "dir": "down",
+     "answer": "CAP"
+    },
+    {
+     "dir": "down",
+     "answer": "INN"
+    },
+    {
+     "dir": "down",
+     "answer": "TOAST"
+    },
+    {
+     "dir": "down",
+     "answer": "EGGS"
+    }
+   ],
+   "featured": "JAVA",
+   "clues": {
+    "ANNA": {
+     "clue": "April's mother, from Luke's past",
+     "nudge": "Palindrome name: same forwards and backwards",
+     "about": "Luke only learns he has a daughter when April turns up at the diner, aged 12."
+    },
+    "CAP": {
+     "clue": "Luke's backwards headwear",
+     "nudge": "Bottle top, or a limit on spending",
+     "about": "Scott Patterson played Luke, and the cap became his trademark."
+    },
+    "EGGS": {
+     "clue": "Breakfast order at Luke's, over easy or scrambled",
+     "nudge": "What the Easter bunny hides"
+    },
+    "HAT": {
+     "clue": "Luke's is always on backwards",
+     "nudge": "Fedora or beanie"
+    },
+    "INN": {
+     "clue": "The Dragonfly, for one",
+     "nudge": "Holiday ___ (hotel chain)"
+    },
+    "JAVA": {
+     "clue": "Coffee, in slang",
+     "nudge": "Indonesian island, or a programming language"
+    },
+    "OPEN": {
+     "clue": "What Luke's door says once the coffee's on",
+     "nudge": "\"___ sesame!\""
+    },
+    "PIE": {
+     "clue": "Slice Lorelai orders after insisting she's not hungry",
+     "nudge": "Easy as ___"
+    },
+    "SIGN": {
+     "clue": "Luke's no-cell-phones notice, for one",
+     "nudge": "Zodiac ___ (Scorpio, Leo...)",
+     "about": "Luke's diner was once his father's hardware store, and the old Williams Hardware sign still hangs outside."
+    },
+    "TOAST": {
+     "clue": "Breakfast side at Luke's, buttered",
+     "nudge": "Glasses-raised speech at a wedding"
+    }
+   }
+  },
+  {
+   "title": "Stars Hollow",
+   "style": "freeform",
+   "rows": [
+    "########K",
+    "####LOGAN",
+    "####A#I#I",
+    "####NIGHT",
+    "DANCE##O#",
+    "O##H#TALK",
+    "GAZEBO#L#",
+    "###F#W#O#",
+    "####SNOW#"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "LOGAN"
+    },
+    {
+     "dir": "across",
+     "answer": "NIGHT"
+    },
+    {
+     "dir": "across",
+     "answer": "DANCE"
+    },
+    {
+     "dir": "across",
+     "answer": "TALK"
+    },
+    {
+     "dir": "across",
+     "answer": "GAZEBO"
+    },
+    {
+     "dir": "across",
+     "answer": "SNOW"
+    },
+    {
+     "dir": "down",
+     "answer": "KNIT"
+    },
+    {
+     "dir": "down",
+     "answer": "LANE"
+    },
+    {
+     "dir": "down",
+     "answer": "GIG"
+    },
+    {
+     "dir": "down",
+     "answer": "HOLLOW"
+    },
+    {
+     "dir": "down",
+     "answer": "DOG"
+    },
+    {
+     "dir": "down",
+     "answer": "CHEF"
+    },
+    {
+     "dir": "down",
+     "answer": "TOWN"
+    }
+   ],
+   "featured": "GAZEBO",
+   "clues": {
+    "CHEF": {
+     "clue": "Sookie's job at the inn",
+     "nudge": "Gordon Ramsay, by trade"
+    },
+    "DANCE": {
+     "clue": "24-hour marathon Lorelai is determined to win",
+     "nudge": "Footloose activity",
+     "about": "The dance marathon episode is \"They Shoot Gilmores, Don't They?\""
+    },
+    "DOG": {
+     "clue": "What Paul Anka is, in Lorelai's house",
+     "nudge": "Hot ___"
+    },
+    "GAZEBO": {
+     "clue": "Centerpiece of the square, where every festival seems to happen",
+     "nudge": "Garden structure with a roof and open sides"
+    },
+    "GIG": {
+     "clue": "A Hep Alien show, in band slang",
+     "nudge": "Short job, as for a freelancer"
+    },
+    "HOLLOW": {
+     "clue": "Stars ___",
+     "nudge": "Empty inside, like a chocolate bunny"
+    },
+    "KNIT": {
+     "clue": "Do needlework, as at a local ___-a-thon",
+     "nudge": "Close-___ (very tight)"
+    },
+    "LANE": {
+     "clue": "Rory's drummer best friend",
+     "nudge": "Bowling alley strip, or one on a motorway",
+     "about": "Keiko Agena played her."
+    },
+    "LOGAN": {
+     "clue": "Huntzberger heir Rory dates at Yale",
+     "nudge": "Wolverine's real first name",
+     "about": "Matt Czuchry played Logan."
+    },
+    "NIGHT": {
+     "clue": "Movie ___, a Lorelai-and-Rory ritual with way too much junk food",
+     "nudge": "\"Good ___, and good luck\""
+    },
+    "SNOW": {
+     "clue": "Weather Lorelai says she can smell coming, and loves",
+     "nudge": "___ White and the Seven Dwarfs",
+     "about": "Lorelai treats the first snow of the year like a holiday."
+    },
+    "TALK": {
+     "clue": "What Gilmores do at famous speed",
+     "nudge": "Small ___ (chit-chat)",
+     "about": "Gilmore Girls scripts ran far longer than usual for an hour of TV, because everyone speaks so fast."
+    },
+    "TOWN": {
+     "clue": "Taylor chairs its meetings, gavel in hand",
+     "nudge": "___ hall, or ___ crier",
+     "about": "Taylor's town meetings are a running joke."
+    }
+   }
+  },
+  {
+   "title": "Friday Night Dinner",
+   "style": "freeform",
+   "rows": [
+    "#W#BERTA",
+    "GIGI##E#",
+    "#N#L#DAR",
+    "DEAL###O",
+    "#####CAR",
+    "###B#H#Y",
+    "##YALE##",
+    "###L#C##",
+    "###LUKE#"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "BERTA"
+    },
+    {
+     "dir": "across",
+     "answer": "GIGI"
+    },
+    {
+     "dir": "across",
+     "answer": "DAR"
+    },
+    {
+     "dir": "across",
+     "answer": "DEAL"
+    },
+    {
+     "dir": "across",
+     "answer": "CAR"
+    },
+    {
+     "dir": "across",
+     "answer": "YALE"
+    },
+    {
+     "dir": "across",
+     "answer": "LUKE"
+    },
+    {
+     "dir": "down",
+     "answer": "WINE"
+    },
+    {
+     "dir": "down",
+     "answer": "BILL"
+    },
+    {
+     "dir": "down",
+     "answer": "TEA"
+    },
+    {
+     "dir": "down",
+     "answer": "RORY"
+    },
+    {
+     "dir": "down",
+     "answer": "CHECK"
+    },
+    {
+     "dir": "down",
+     "answer": "BALL"
+    }
+   ],
+   "featured": "BERTA",
+   "clues": {
+    "BALL": {
+     "clue": "Debutante ___, arranged by Emily for her granddaughter",
+     "nudge": "What Cinderella goes to"
+    },
+    "BERTA": {
+     "clue": "The Gilmores' later maid, who speaks a language nobody can place",
+     "nudge": "Bertha, minus the H",
+     "about": "Rose Abdoo played Berta, and also Gypsy the mechanic."
+    },
+    "BILL": {
+     "clue": "What comes at the end of a fancy club dinner",
+     "nudge": "Duck's beak"
+    },
+    "CAR": {
+     "clue": "What Dean builds for his girlfriend, and Jess crashes",
+     "nudge": "Bumper ___s (fairground ride)"
+    },
+    "CHECK": {
+     "clue": "What a waiter brings at the end of a fancy dinner",
+     "nudge": "Chess move that threatens the king"
+    },
+    "DAR": {
+     "clue": "Emily's patriotic society, by initials",
+     "nudge": "Starts like 'darling'",
+     "about": "It stands for Daughters of the American Revolution."
+    },
+    "DEAL": {
+     "clue": "Lorelai's arrangement: Chilton tuition in exchange for Friday dinners",
+     "nudge": "\"Big ___!\" (so what?)",
+     "about": "The weekly dinners started because Lorelai needed money for Rory's school."
+    },
+    "GIGI": {
+     "clue": "Christopher's younger daughter",
+     "nudge": "1958 musical about a Parisian girl"
+    },
+    "LUKE": {
+     "clue": "Diner owner Emily never quite thinks is good enough",
+     "nudge": "Skywalker's first name"
+    },
+    "RORY": {
+     "clue": "Nickname of the younger Gilmore girl",
+     "nudge": "Irish name said to mean 'red king'"
+    },
+    "TEA": {
+     "clue": "Drink Emily serves her society ladies",
+     "nudge": "\"Spill the ___\" (gossip)"
+    },
+    "WINE": {
+     "clue": "Dinner pour at the Gilmore mansion",
+     "nudge": "Red or white, with dinner"
+    },
+    "YALE": {
+     "clue": "Richard's alma mater, later his granddaughter's",
+     "nudge": "Brand of door locks",
+     "about": "Rory got into Harvard too, and chose this one."
+    }
+   }
+  },
+  {
+   "title": "Chilton & Yale",
+   "style": "freeform",
+   "rows": [
+    "#PUFF##",
+    "#R#I##E",
+    "DEAN##S",
+    "#P#NEWS",
+    "####D#A",
+    "##DAILY",
+    "##O#T##",
+    "##R#O##",
+    "##MARY#"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "PUFF"
+    },
+    {
+     "dir": "across",
+     "answer": "DEAN"
+    },
+    {
+     "dir": "across",
+     "answer": "NEWS"
+    },
+    {
+     "dir": "across",
+     "answer": "DAILY"
+    },
+    {
+     "dir": "across",
+     "answer": "MARY"
+    },
+    {
+     "dir": "down",
+     "answer": "PREP"
+    },
+    {
+     "dir": "down",
+     "answer": "FINN"
+    },
+    {
+     "dir": "down",
+     "answer": "ESSAY"
+    },
+    {
+     "dir": "down",
+     "answer": "EDITOR"
+    },
+    {
+     "dir": "down",
+     "answer": "DORM"
+    }
+   ],
+   "featured": "EDITOR",
+   "clues": {
+    "DAILY": {
+     "clue": "Like Rory's Yale paper, by its publishing schedule",
+     "nudge": "Every single day"
+    },
+    "DEAN": {
+     "clue": "Rory's first boyfriend, Forester",
+     "nudge": "College official, or James of Rebel Without a Cause",
+     "about": "Jared Padalecki played him."
+    },
+    "DORM": {
+     "clue": "Rory's freshman home at Yale",
+     "nudge": "Starts like 'dormant'"
+    },
+    "EDITOR": {
+     "clue": "Rory's top job at Yale's student paper",
+     "nudge": "Person with a red pen"
+    },
+    "ESSAY": {
+     "clue": "What a college application needs from Rory",
+     "nudge": "Montaigne named it from the French for \"attempt\""
+    },
+    "FINN": {
+     "clue": "Logan's Australian sidekick",
+     "nudge": "Huckleberry ___"
+    },
+    "MARY": {
+     "clue": "Tristan's mocking nickname for Rory",
+     "nudge": "Bloody ___ (brunch cocktail)",
+     "about": "Tristan's nickname was a dig at Rory for being so proper, as in the Virgin Mary."
+    },
+    "NEWS": {
+     "clue": "What Rory dreams of reporting, Christiane Amanpour-style",
+     "nudge": "\"Good ___ and bad ___\""
+    },
+    "PREP": {
+     "clue": "Kind of school Chilton is",
+     "nudge": "Meal ___ (Sunday cooking)"
+    },
+    "PUFF": {
+     "clue": "One of Chilton's secret-society girls, the ___s",
+     "nudge": "Cream ___ (pastry)",
+     "about": "The Puffs, a secret Chilton sorority, ask Rory to join; Paris had been dying to get in for years."
+    }
+   }
+  },
+  {
+   "title": "Oy with the Poodles",
+   "style": "freeform",
+   "rows": [
+    "STARS###",
+    "##G#ANKA",
+    "#TEAM#E#",
+    "##N###L#",
+    "#MAID#L#",
+    "#U##AMY#",
+    "#GUNN###"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "STARS"
+    },
+    {
+     "dir": "across",
+     "answer": "ANKA"
+    },
+    {
+     "dir": "across",
+     "answer": "TEAM"
+    },
+    {
+     "dir": "across",
+     "answer": "MAID"
+    },
+    {
+     "dir": "across",
+     "answer": "AMY"
+    },
+    {
+     "dir": "across",
+     "answer": "GUNN"
+    },
+    {
+     "dir": "down",
+     "answer": "AGENA"
+    },
+    {
+     "dir": "down",
+     "answer": "SAM"
+    },
+    {
+     "dir": "down",
+     "answer": "KELLY"
+    },
+    {
+     "dir": "down",
+     "answer": "MUG"
+    },
+    {
+     "dir": "down",
+     "answer": "DAN"
+    }
+   ],
+   "featured": "STARS",
+   "clues": {
+    "AGENA": {
+     "clue": "Keiko who played Lane",
+     "nudge": "Rhymes with \"arena\""
+    },
+    "AMY": {
+     "clue": "Sherman-Palladino who created the show",
+     "nudge": "Winehouse or Poehler",
+     "about": "She also created \"The Marvelous Mrs. Maisel\"."
+    },
+    "ANKA": {
+     "clue": "Paul ___, Lorelai's dog, named after a singer",
+     "nudge": "Singer of Put Your Head on My Shoulder"
+    },
+    "DAN": {
+     "clue": "Palladino, writer and producer married to the creator",
+     "nudge": "Rhymes with \"can\""
+    },
+    "GUNN": {
+     "clue": "Sean who played Kirk",
+     "nudge": "James, his brother, directed Guardians of the Galaxy"
+    },
+    "KELLY": {
+     "clue": "Bishop who played Emily",
+     "nudge": "Grace of Monaco"
+    },
+    "MAID": {
+     "clue": "Staff Emily goes through at a dizzying rate",
+     "nudge": "Bride's helper, as ___ of honour"
+    },
+    "MUG": {
+     "clue": "Coffee holder Lorelai never seems to put down",
+     "nudge": "A face, in slang; also what a thief does"
+    },
+    "SAM": {
+     "clue": "Phillips who wrote the show's \"la la la\" music",
+     "nudge": "Uncle ___",
+     "about": "Sam Phillips scored the series, and her wordless \"la la\" became its signature."
+    },
+    "STARS": {
+     "clue": "___ Hollow",
+     "nudge": "What a hotel rating counts"
+    },
+    "TEAM": {
+     "clue": "Fans pick one: ___ Dean, ___ Jess or ___ Logan",
+     "nudge": "Sports squad",
+     "about": "Fans still argue over Dean, Jess and Logan years after the finale."
+    }
+   }
+  }
+ ]
+}

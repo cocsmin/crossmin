@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-18",
+ "kind": "stella",
+ "rows": [
+  "WIT##PAST",
+  "ERA#HONOR",
+  "ROB#APTLY",
+  "ENLIST###",
+  "#YEN#ACE#",
+  "###TABLET",
+  "GATED#ARE",
+  "USERS#SIS",
+  "THAN##SET"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "WIT"
+  },
+  {
+   "dir": "across",
+   "answer": "PAST"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "HONOR"
+  },
+  {
+   "dir": "across",
+   "answer": "ROB"
+  },
+  {
+   "dir": "across",
+   "answer": "APTLY"
+  },
+  {
+   "dir": "across",
+   "answer": "ENLIST"
+  },
+  {
+   "dir": "across",
+   "answer": "YEN"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "TABLET"
+  },
+  {
+   "dir": "across",
+   "answer": "GATED"
+  },
+  {
+   "dir": "across",
+   "answer": "ARE"
+  },
+  {
+   "dir": "across",
+   "answer": "USERS"
+  },
+  {
+   "dir": "across",
+   "answer": "SIS"
+  },
+  {
+   "dir": "across",
+   "answer": "THAN"
+  },
+  {
+   "dir": "across",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "WERE"
+  },
+  {
+   "dir": "down",
+   "answer": "IRONY"
+  },
+  {
+   "dir": "down",
+   "answer": "TABLE"
+  },
+  {
+   "dir": "down",
+   "answer": "POPTAB"
+  },
+  {
+   "dir": "down",
+   "answer": "ANT"
+  },
+  {
+   "dir": "down",
+   "answer": "SOL"
+  },
+  {
+   "dir": "down",
+   "answer": "TRY"
+  },
+  {
+   "dir": "down",
+   "answer": "HAS"
+  },
+  {
+   "dir": "down",
+   "answer": "INTERN"
+  },
+  {
+   "dir": "down",
+   "answer": "CLASS"
+  },
+  {
+   "dir": "down",
+   "answer": "EERIE"
+  },
+  {
+   "dir": "down",
+   "answer": "ADS"
+  },
+  {
+   "dir": "down",
+   "answer": "TEST"
+  },
+  {
+   "dir": "down",
+   "answer": "GUT"
+  },
+  {
+   "dir": "down",
+   "answer": "ASH"
+  },
+  {
+   "dir": "down",
+   "answer": "TEA"
+  }
+ ],
+ "featured": "ERA"
+}

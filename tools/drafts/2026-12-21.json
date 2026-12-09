@@ -1,53 +1,103 @@
 {
  "date": "2026-12-21",
  "rows": [
-  "SANS#",
-  "USAIN",
-  "SAMSA",
-  "SHEAR",
-  "#IDLY"
+  "CON#DAD",
+  "AHA#ERA",
+  "THIRSTY",
+  "##LIP##",
+  "ORIGINS",
+  "NUN#TOE",
+  "EGG#ERE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SANS"
+   "answer": "CON"
   },
   {
    "dir": "across",
-   "answer": "USAIN"
+   "answer": "DAD"
   },
   {
    "dir": "across",
-   "answer": "SAMSA"
+   "answer": "AHA"
   },
   {
    "dir": "across",
-   "answer": "SHEAR"
+   "answer": "ERA"
   },
   {
    "dir": "across",
-   "answer": "IDLY"
+   "answer": "THIRSTY"
+  },
+  {
+   "dir": "across",
+   "answer": "LIP"
+  },
+  {
+   "dir": "across",
+   "answer": "ORIGINS"
+  },
+  {
+   "dir": "across",
+   "answer": "NUN"
+  },
+  {
+   "dir": "across",
+   "answer": "TOE"
+  },
+  {
+   "dir": "across",
+   "answer": "EGG"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
   },
   {
    "dir": "down",
-   "answer": "SUSS"
+   "answer": "CAT"
   },
   {
    "dir": "down",
-   "answer": "ASAHI"
+   "answer": "OHH"
   },
   {
    "dir": "down",
-   "answer": "NAMED"
+   "answer": "NAILING"
   },
   {
    "dir": "down",
-   "answer": "SISAL"
+   "answer": "DESPITE"
   },
   {
    "dir": "down",
-   "answer": "NARY"
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "DAY"
+  },
+  {
+   "dir": "down",
+   "answer": "RIG"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "RUG"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
   }
  ],
- "featured": "SAMSA"
+ "featured": "THIRSTY"
 }

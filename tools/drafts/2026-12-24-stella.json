@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-24",
+ "kind": "stella",
+ "rows": [
+  "YEP##LIE#",
+  "ARE##ALLY",
+  "YARD#BLEU",
+  "#DIAL#UMM",
+  "#IMMENSE#",
+  "ICE#GAIN#",
+  "TATA#POTS",
+  "STEP##NAH",
+  "#ERE##SLY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "YEP"
+  },
+  {
+   "dir": "across",
+   "answer": "LIE"
+  },
+  {
+   "dir": "across",
+   "answer": "ARE"
+  },
+  {
+   "dir": "across",
+   "answer": "ALLY"
+  },
+  {
+   "dir": "across",
+   "answer": "YARD"
+  },
+  {
+   "dir": "across",
+   "answer": "BLEU"
+  },
+  {
+   "dir": "across",
+   "answer": "DIAL"
+  },
+  {
+   "dir": "across",
+   "answer": "UMM"
+  },
+  {
+   "dir": "across",
+   "answer": "IMMENSE"
+  },
+  {
+   "dir": "across",
+   "answer": "ICE"
+  },
+  {
+   "dir": "across",
+   "answer": "GAIN"
+  },
+  {
+   "dir": "across",
+   "answer": "TATA"
+  },
+  {
+   "dir": "across",
+   "answer": "POTS"
+  },
+  {
+   "dir": "across",
+   "answer": "STEP"
+  },
+  {
+   "dir": "across",
+   "answer": "NAH"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "SLY"
+  },
+  {
+   "dir": "down",
+   "answer": "YAY"
+  },
+  {
+   "dir": "down",
+   "answer": "ERADICATE"
+  },
+  {
+   "dir": "down",
+   "answer": "PERIMETER"
+  },
+  {
+   "dir": "down",
+   "answer": "LAB"
+  },
+  {
+   "dir": "down",
+   "answer": "ILLUSIONS"
+  },
+  {
+   "dir": "down",
+   "answer": "ELEMENTAL"
+  },
+  {
+   "dir": "down",
+   "answer": "YUM"
+  },
+  {
+   "dir": "down",
+   "answer": "DAM"
+  },
+  {
+   "dir": "down",
+   "answer": "LEG"
+  },
+  {
+   "dir": "down",
+   "answer": "NAP"
+  },
+  {
+   "dir": "down",
+   "answer": "ITS"
+  },
+  {
+   "dir": "down",
+   "answer": "APE"
+  },
+  {
+   "dir": "down",
+   "answer": "SHY"
+  }
+ ],
+ "featured": "ICE"
+}

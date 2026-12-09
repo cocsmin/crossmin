@@ -1,53 +1,103 @@
 {
  "date": "2026-12-13",
  "rows": [
-  "SEA##",
-  "AXES#",
-  "WIGAN",
-  "#TINE",
-  "##SEW"
+  "AIR#AWW",
+  "ACE#TEA",
+  "HEATHER",
+  "##PAL##",
+  "STIPEND",
+  "OWN#TOO",
+  "LOG#ERE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SEA"
+   "answer": "AIR"
   },
   {
    "dir": "across",
-   "answer": "AXES"
+   "answer": "AWW"
   },
   {
    "dir": "across",
-   "answer": "WIGAN"
+   "answer": "ACE"
   },
   {
    "dir": "across",
-   "answer": "TINE"
+   "answer": "TEA"
   },
   {
    "dir": "across",
-   "answer": "SEW"
+   "answer": "HEATHER"
+  },
+  {
+   "dir": "across",
+   "answer": "PAL"
+  },
+  {
+   "dir": "across",
+   "answer": "STIPEND"
+  },
+  {
+   "dir": "across",
+   "answer": "OWN"
+  },
+  {
+   "dir": "across",
+   "answer": "TOO"
+  },
+  {
+   "dir": "across",
+   "answer": "LOG"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
   },
   {
    "dir": "down",
-   "answer": "SAW"
+   "answer": "AAH"
   },
   {
    "dir": "down",
-   "answer": "EXIT"
+   "answer": "ICE"
   },
   {
    "dir": "down",
-   "answer": "AEGIS"
+   "answer": "REAPING"
   },
   {
    "dir": "down",
-   "answer": "SANE"
+   "answer": "ATHLETE"
   },
   {
    "dir": "down",
-   "answer": "NEW"
+   "answer": "WEE"
+  },
+  {
+   "dir": "down",
+   "answer": "WAR"
+  },
+  {
+   "dir": "down",
+   "answer": "TAP"
+  },
+  {
+   "dir": "down",
+   "answer": "SOL"
+  },
+  {
+   "dir": "down",
+   "answer": "TWO"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "DOE"
   }
  ],
- "featured": "AEGIS"
+ "featured": "HEATHER"
 }

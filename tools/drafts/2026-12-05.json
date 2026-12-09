@@ -1,53 +1,103 @@
 {
  "date": "2026-12-05",
  "rows": [
-  "#HEHE",
-  "NYLON",
-  "APGOV",
-  "MEATY",
-  "ERRS#"
+  "TOY#HER",
+  "OUI#ARE",
+  "PREWRAP",
+  "##LAM##",
+  "BEDSIDE",
+  "AYE#NOR",
+  "RED#GEE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "HEHE"
+   "answer": "TOY"
   },
   {
    "dir": "across",
-   "answer": "NYLON"
+   "answer": "HER"
   },
   {
    "dir": "across",
-   "answer": "APGOV"
+   "answer": "OUI"
   },
   {
    "dir": "across",
-   "answer": "MEATY"
+   "answer": "ARE"
   },
   {
    "dir": "across",
-   "answer": "ERRS"
+   "answer": "PREWRAP"
+  },
+  {
+   "dir": "across",
+   "answer": "LAM"
+  },
+  {
+   "dir": "across",
+   "answer": "BEDSIDE"
+  },
+  {
+   "dir": "across",
+   "answer": "AYE"
+  },
+  {
+   "dir": "across",
+   "answer": "NOR"
+  },
+  {
+   "dir": "across",
+   "answer": "RED"
+  },
+  {
+   "dir": "across",
+   "answer": "GEE"
   },
   {
    "dir": "down",
-   "answer": "HYPER"
+   "answer": "TOP"
   },
   {
    "dir": "down",
-   "answer": "ELGAR"
+   "answer": "OUR"
   },
   {
    "dir": "down",
-   "answer": "HOOTS"
+   "answer": "YIELDED"
   },
   {
    "dir": "down",
-   "answer": "ENVY"
+   "answer": "HARMING"
   },
   {
    "dir": "down",
-   "answer": "NAME"
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "REP"
+  },
+  {
+   "dir": "down",
+   "answer": "WAS"
+  },
+  {
+   "dir": "down",
+   "answer": "BAR"
+  },
+  {
+   "dir": "down",
+   "answer": "EYE"
+  },
+  {
+   "dir": "down",
+   "answer": "DOE"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
   }
  ],
- "featured": "APGOV"
+ "featured": "PREWRAP"
 }

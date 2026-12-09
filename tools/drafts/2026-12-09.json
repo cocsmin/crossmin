@@ -1,53 +1,103 @@
 {
  "date": "2026-12-09",
  "rows": [
-  "ATE##",
-  "GYMS#",
-  "EPCOT",
-  "#EELS",
-  "##EEK"
+  "SPA#TOO",
+  "KIN#AND",
+  "IGNORED",
+  "##OWN##",
+  "STYLISH",
+  "OWE#SEA",
+  "NOD#HEH"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "ATE"
+   "answer": "SPA"
   },
   {
    "dir": "across",
-   "answer": "GYMS"
+   "answer": "TOO"
   },
   {
    "dir": "across",
-   "answer": "EPCOT"
+   "answer": "KIN"
   },
   {
    "dir": "across",
-   "answer": "EELS"
+   "answer": "AND"
   },
   {
    "dir": "across",
-   "answer": "EEK"
+   "answer": "IGNORED"
+  },
+  {
+   "dir": "across",
+   "answer": "OWN"
+  },
+  {
+   "dir": "across",
+   "answer": "STYLISH"
+  },
+  {
+   "dir": "across",
+   "answer": "OWE"
+  },
+  {
+   "dir": "across",
+   "answer": "SEA"
+  },
+  {
+   "dir": "across",
+   "answer": "NOD"
+  },
+  {
+   "dir": "across",
+   "answer": "HEH"
   },
   {
    "dir": "down",
-   "answer": "AGE"
+   "answer": "SKI"
   },
   {
    "dir": "down",
-   "answer": "TYPE"
+   "answer": "PIG"
   },
   {
    "dir": "down",
-   "answer": "EMCEE"
+   "answer": "ANNOYED"
   },
   {
    "dir": "down",
-   "answer": "SOLE"
+   "answer": "TARNISH"
   },
   {
    "dir": "down",
-   "answer": "TSK"
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "ODD"
+  },
+  {
+   "dir": "down",
+   "answer": "OWL"
+  },
+  {
+   "dir": "down",
+   "answer": "SON"
+  },
+  {
+   "dir": "down",
+   "answer": "TWO"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
+  },
+  {
+   "dir": "down",
+   "answer": "HAH"
   }
  ],
- "featured": "EMCEE"
+ "featured": "IGNORED"
 }

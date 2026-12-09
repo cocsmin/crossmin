@@ -1,53 +1,103 @@
 {
  "date": "2026-12-06",
  "rows": [
-  "#FIN#",
-  "ROGUE",
-  "SALTS",
-  "SLOTS",
-  "#SOY#"
+  "CAP#SPA",
+  "USE#ERA",
+  "PHARAOH",
+  "##SOL##",
+  "DRAWERS",
+  "RUN#GAL",
+  "YET#SPY"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "FIN"
+   "answer": "CAP"
   },
   {
    "dir": "across",
-   "answer": "ROGUE"
+   "answer": "SPA"
   },
   {
    "dir": "across",
-   "answer": "SALTS"
+   "answer": "USE"
   },
   {
    "dir": "across",
-   "answer": "SLOTS"
+   "answer": "ERA"
   },
   {
    "dir": "across",
-   "answer": "SOY"
+   "answer": "PHARAOH"
+  },
+  {
+   "dir": "across",
+   "answer": "SOL"
+  },
+  {
+   "dir": "across",
+   "answer": "DRAWERS"
+  },
+  {
+   "dir": "across",
+   "answer": "RUN"
+  },
+  {
+   "dir": "across",
+   "answer": "GAL"
+  },
+  {
+   "dir": "across",
+   "answer": "YET"
+  },
+  {
+   "dir": "across",
+   "answer": "SPY"
   },
   {
    "dir": "down",
-   "answer": "FOALS"
+   "answer": "CUP"
   },
   {
    "dir": "down",
-   "answer": "IGLOO"
+   "answer": "ASH"
   },
   {
    "dir": "down",
-   "answer": "NUTTY"
+   "answer": "PEASANT"
   },
   {
    "dir": "down",
-   "answer": "RSS"
+   "answer": "SEALEGS"
   },
   {
    "dir": "down",
-   "answer": "ESS"
+   "answer": "PRO"
+  },
+  {
+   "dir": "down",
+   "answer": "AAH"
+  },
+  {
+   "dir": "down",
+   "answer": "ROW"
+  },
+  {
+   "dir": "down",
+   "answer": "DRY"
+  },
+  {
+   "dir": "down",
+   "answer": "RUE"
+  },
+  {
+   "dir": "down",
+   "answer": "RAP"
+  },
+  {
+   "dir": "down",
+   "answer": "SLY"
   }
  ],
- "featured": "ROGUE"
+ "featured": "PHARAOH"
 }

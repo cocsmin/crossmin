@@ -22,8 +22,9 @@ test('9x9 layouts are valid and rotationally symmetric', () => {
 });
 
 test('criss-cross: only the chosen words appear, all connected, inside the box', () => {
-  const words = ['MELT', 'BLOOM', 'SWIRL', 'FREEZE', 'QUICKEN', 'SHATTER', 'BURGEON', 'CATALYST', 'POLEARM', 'BOW'];
-  const best = crisscross(words, { maxW: 9, maxH: 9, tries: 200, rng: mulberry32(1) });
+  // The packer drops words it can't cross well, so give it a pool to choose from.
+  const words = ['MELT', 'BLOOM', 'SWIRL', 'FREEZE', 'QUICKEN', 'SHATTER', 'BURGEON', 'CATALYST', 'POLEARM', 'BOW', 'ORE', 'MORA', 'PITY', 'SLIME', 'AMBER', 'VENTI', 'KLEE', 'RESIN'];
+  const best = crisscross(words, { maxW: 9, maxH: 9, min: 6, tries: 200, rng: mulberry32(1) });
   assert.ok(best.answers.length >= 6);
   assert.ok(best.rows.length <= 9 && best.rows[0].length <= 9);
   const found = slotsOf(best.rows).map((s) => s.cells.map(([r, c]) => best.rows[r][c]).join(''));

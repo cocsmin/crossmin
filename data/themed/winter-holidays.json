@@ -4,72 +4,102 @@
  "title": "Winter Holidays",
  "theme": "Winter holidays",
  "rows": [
-  "#CAPE",
-  "#OVAL",
-  "SCARF",
-  "HOST#",
-  "HATS#"
+  "###BELLS",
+  "###O###C",
+  "SNOW###A",
+  "K###STAR",
+  "ANGEL##F",
+  "T#I#E###",
+  "ELF#D###",
+  "##T#####"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "CAPE"
+   "answer": "BELLS"
   },
   {
    "dir": "across",
-   "answer": "OVAL"
+   "answer": "SNOW"
   },
   {
    "dir": "across",
-   "answer": "SCARF"
+   "answer": "STAR"
   },
   {
    "dir": "across",
-   "answer": "HOST"
+   "answer": "ANGEL"
   },
   {
    "dir": "across",
-   "answer": "HATS"
-  },
-  {
-   "dir": "down",
-   "answer": "COCOA"
-  },
-  {
-   "dir": "down",
-   "answer": "AVAST"
-  },
-  {
-   "dir": "down",
-   "answer": "PARTS"
-  },
-  {
-   "dir": "down",
    "answer": "ELF"
   },
   {
    "dir": "down",
-   "answer": "SHH"
+   "answer": "BOW"
+  },
+  {
+   "dir": "down",
+   "answer": "SCARF"
+  },
+  {
+   "dir": "down",
+   "answer": "SKATE"
+  },
+  {
+   "dir": "down",
+   "answer": "SLED"
+  },
+  {
+   "dir": "down",
+   "answer": "GIFT"
   }
  ],
  "clues": {
-  "SCARF": {
-   "clue": "Wrap for a snowy walk",
-   "nudge": "Knitted neck warmer"
+  "ANGEL": {
+   "clue": "Tree-topper with wings",
+   "nudge": "___ food cake"
   },
-  "HATS": {
-   "clue": "Beanies and bobble toppers",
-   "nudge": "Headwear"
+  "BELLS": {
+   "clue": "Jingle ___",
+   "nudge": "Taco ___ (fast-food chain)"
   },
-  "COCOA": {
-   "clue": "Mug of it by the fire",
-   "nudge": "Hot chocolate",
-   "about": "Cocoa comes from beans that grow in pods on the cacao tree. The Aztecs drank it bitter and spiced."
+  "BOW": {
+   "clue": "Ribbon loop on top of a present",
+   "nudge": "What a cellist draws across the strings"
   },
   "ELF": {
-   "clue": "Worker at the North Pole",
-   "nudge": "Santa's little helper"
+   "clue": "Santa's workshop helper",
+   "nudge": "2003 Will Ferrell Christmas comedy"
+  },
+  "GIFT": {
+   "clue": "Present under the tree",
+   "nudge": "A natural talent",
+   "about": "In German, \"Gift\" means poison."
+  },
+  "SCARF": {
+   "clue": "Woolly neck-warmer",
+   "nudge": "Eat greedily, in slang"
+  },
+  "SKATE": {
+   "clue": "Glide on the frozen pond",
+   "nudge": "Flat fish related to the ray"
+  },
+  "SLED": {
+   "clue": "Downhill ride on a snowy slope",
+   "nudge": "Rosebud, in Citizen Kane"
+  },
+  "SNOW": {
+   "clue": "White stuff for a white Christmas",
+   "nudge": "Jon of Game of Thrones",
+   "about": "Almost every snowflake has six sides, thanks to the way water molecules lock together as ice."
+  },
+  "STAR": {
+   "clue": "It shone over Bethlehem",
+   "nudge": "Five-pointed shape on many flags",
+   "about": "The star on top of a Christmas tree stands for the Star of Bethlehem."
   }
  },
- "featured": "COCOA"
+ "featured": "SNOW",
+ "style": "freeform"
 }

@@ -1,7 +1,7 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
-// Fills mini crossword grids from the Spread the Wordlist dictionary.
-// Usage: node tools/generate.mjs --from 2026-12-01 --count 46
-// Writes tools/drafts/<date>.json (solution grids only) and prints answers that still need clues.
+// Fills daily crossword grids from the Spread the Wordlist dictionary.
+// Usage: node tools/generate.mjs --from 2026-12-01 --count 31 [--size 7] [--kind stella --size 9]
+// Writes tools/drafts/<date>[-<kind>].json (solution grids only) and prints answers that still need clues.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -35,6 +35,8 @@ const PARTIAL = new Set('i my we you a an the to of in on at by for so as or and
 // Allowed in the list but not what anyone wants in a friendly mini.
 // Second line: legal but joyless fill found while reviewing generated grids.
 const BLOCK = new Set(['ANUS', 'ARSE', 'ASS', 'ASSES', 'BOOBS', 'BUTT', 'CRAP', 'DAMN', 'NAZI', 'NAZIS', 'NEGRA', 'PENIS', 'PORN', 'RAPE', 'SEXY', 'SLUT', 'TITS', 'TURDS', 'ISIS', 'KKK',
+  'HEE', 'HON', 'LES', 'NAE', 'NAW', 'EEP', 'ELS', 'OPS', 'ACIDTAB', 'EMEET', 'METH', 'BONG', 'GHB', 'LSD', 'COKE', 'HIGHON', 'STONED',
+  'ACESPEC', 'ADUNITS', 'EGOSURF', 'EMSPACE', 'EROTICA', 'HEHHEHS', 'NERDRAP', 'SPOTADS', 'STEPUPS', 'THA', 'UHH', 'EELPIES', 'EELROLL', 'SHEGOAT', 'YOTEAMO', 'JOINNOW', 'PEE', 'GEISHAS', 'TOETAGS', 'ATELATE', 'KEPTMEN', 'LIETEST', 'MOREPAY', 'RYEBEER', 'RYESEED', 'XYPLANE', 'EROGENOUS', 'GOESSOLAR', 'OCEANTIDE', 'OLDPERSON', 'ONEHITTER', 'SHEDATEAR', 'ARTPOSTER', 'TEAMGAMES', 'ACTEDMAD', 'WERESET', 'HARDAGREE', 'ADSLOGANS', 'ATEALONE', 'NARROWGAP', 'USAGENOTE', 'DOESSHOTS', 'STEEPHILL', 'FLEWAKITE', 'LABORSONG', 'WAVYARROW', 'BWANA', 'WOAH', 'OPERAFANS', 'MAINENTRY', 'RURALAREA', 'CENSORBAR',
   'ARFED', 'HIALL', 'OCTAD', 'SACRA', 'XAXES', 'LDOPA', 'SDSU', 'HSU', 'SSR', 'ATS', 'AAVE', 'GSA', 'LYES', 'XES', 'NANAS', 'IOTAS', 'LIRAS', 'ERM', 'SLO', 'MDT', 'TSO', 'LOA', 'DIS', 'XEM', 'SEX', 'YEE', 'TEM', 'OKING', 'MES', 'ELL', 'SKAI']);
 
 export async function loadWords(maxLen) {
@@ -198,36 +200,48 @@ export function entryInfo(byLen) {
 async function main() {
   const from = arg('from', new Date().toISOString().slice(0, 10));
   const count = Number(arg('count', 30));
-  const byLen = await loadWords(5);
+  const size = Number(arg('size', 7)), kind = arg('kind');
+  const byLen = await loadWords(size);
+  // Words that already have a clue count double: friendlier fill we know works, and fewer new clues to write.
+  const bank = readClues();
+  for (const list of Object.values(byLen)) for (const e of list) if (bank.has(e.word)) e.weight *= 2;
+  // Bigger grids: everyday words and phrases only (drops rare names, abbreviations and crossword-only fill).
+  // Three-letter answers must be really common words: that's where crossword-only fill hides.
+  if (size > 5) for (const l in byLen) byLen[l] = byLen[l].filter((e) => e.weight >= (l === '3' ? 49 : Number(arg('min-weight', 4))));
   const info = entryInfo(byLen);
   const fill = makeFiller(byLen);
   fs.mkdirSync(DRAFTS, { recursive: true });
 
   // Count words already used by existing drafts so new puzzles favour fresh ones.
   const used = new Map();
-  for (const f of fs.readdirSync(DRAFTS)) {
+  for (const f of fs.readdirSync(DRAFTS).filter((f) => f.endsWith('.json'))) {
     for (const s of JSON.parse(fs.readFileSync(path.join(DRAFTS, f))).answers) used.set(s.answer, (used.get(s.answer) ?? 0) + 1);
   }
 
   const day = new Date(`${from}T12:00:00Z`);
   for (let n = 0; n < count; n++, day.setUTCDate(day.getUTCDate() + 1)) {
     const date = day.toISOString().slice(0, 10);
-    const file = path.join(DRAFTS, `${date}.json`);
+    const file = path.join(DRAFTS, `${date}${kind ? `-${kind}` : ''}.json`);
     if (fs.existsSync(file)) continue;
-    const rng = mulberry32(hash(date));
-    let rows = null;
-    for (let attempt = 0; !rows && attempt < 200; attempt++) {
-      const layout = PATTERNS[Math.floor(rng() * PATTERNS.length)];
-      rows = fill(layout, rng, used);
-      if (!rows) continue;
-      const words = slotsOf(rows).map((s) => s.cells.map(([r, c]) => rows[r][c]).join(''));
-      // A friendly mini: no repeated answers, at most two names/abbreviations.
-      if (new Set(words).size !== words.length || words.filter((w) => info.get(w).kind === 'proper').length > 2) rows = null;
+    const rng = mulberry32(hash(date + (kind ?? '')));
+    const maxProper = size <= 5 ? 2 : size <= 7 ? 3 : 5;
+    // Several good fills per day; keep the one made of the most everyday words.
+    let rows = null, bestScore = -Infinity;
+    for (let attempt = 0, found = 0; found < (size <= 5 ? 1 : size <= 7 ? 8 : 4) && attempt < 400; attempt++) {
+      const layout = size === 5 ? PATTERNS[Math.floor(rng() * PATTERNS.length)] : makePattern(size, rng);
+      const got = fill(layout, rng, used, { budget: size <= 7 ? 20000 : 60000 });
+      if (!got) continue;
+      const words = slotsOf(got).map((s) => s.cells.map(([r, c]) => got[r][c]).join(''));
+      // Friendly fill: no repeated answers, only a few names/abbreviations.
+      if (new Set(words).size !== words.length || words.filter((w) => info.get(w).kind === 'proper').length > maxProper) continue;
+      found++;
+      const score = words.reduce((n, w) => n + Math.min(Math.sqrt(info.get(w).weight), 10), 0) / words.length;
+      if (score > bestScore) { rows = got; bestScore = score; }
     }
     if (!rows) throw new Error(`Could not fill a grid for ${date}`);
     const answers = slotsOf(rows).map((s) => ({ dir: s.dir, answer: s.cells.map(([r, c]) => rows[r][c]).join('') }));
     answers.forEach((a) => used.set(a.answer, (used.get(a.answer) ?? 0) + 1));
-    fs.writeFileSync(file, JSON.stringify({ date, rows, answers }, null, 1) + '\n');
+    fs.writeFileSync(file, JSON.stringify({ date, ...(kind && { kind }), rows, answers }, null, 1) + '\n');
     console.log(date, rows.join(' '));
   }
 

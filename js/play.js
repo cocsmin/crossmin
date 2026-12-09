@@ -5,6 +5,7 @@ import { settings, loadProgress, saveProgress, usedHints, fmtTime } from './stor
 import { celebrate, constellationName, starPoints, starChart, tornEdge, rng } from './sky.js';
 import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick } from './ui.js';
 import { sound } from './sound.js';
+import { burst, mochi } from './kawaii.js';
 
 const ROWS = ['QWERTYUIOP', ' ASDFGHJKL ', '⇄ZXCVBNM⌫'];
 
@@ -18,7 +19,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   // Collection puzzles have no date: they're named after their series instead.
   const col = puzzle.collection, d = puzzle.date ? longDate(puzzle.date) : null;
   const label = col ? col.title : puzzle.theme ? 'Themed puzzle' : d.weekday;
-  const title = col || puzzle.theme ? puzzle.title : `${d.monthDay} Mini`;
+  const title = col || puzzle.theme ? puzzle.title : `${d.monthDay} ${puzzle.kind === 'stella' ? 'Stella' : 'Mini'}`;
   const tag = col ? `${col.title} No. ${col.n}` : d.short; // on the stamp, the clipping and the share text
 
   app.innerHTML = `
@@ -247,7 +248,8 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   }
 
   let solvedShown = wasSolved, solvedTimer = 0;
-  const stamp = (still) => gridEl.insertAdjacentHTML('beforeend', `<div class="stamp${still ? ' still' : ''}" aria-hidden="true">Solved<small>${esc(tag)}</small></div>`);
+  const kawaiiSkin = () => document.documentElement.dataset.skin === 'kawaii';
+  const stamp = (still) => gridEl.insertAdjacentHTML('beforeend', `<div class="stamp${still ? ' still' : ''}" aria-hidden="true">${kawaiiSkin() ? 'Purr-fect' : 'Solved'}<small>${kawaiiSkin() ? ':3' : esc(tag)}</small></div>`);
   function onSolved() {
     solvedShown = true;
     save();
@@ -257,6 +259,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     else {
       stamp(false);
       gridEl.classList.add('thud');
+      if (kawaiiSkin()) burst(gridEl);
     }
     buzz();
     sound('solve');
@@ -275,7 +278,13 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     // Paper gets a newspaper clipping with the constellation printed as a star chart; night has it in the sky.
     const word = name.split(' ')[0], t = fmtTime(game.elapsed);
     const headlines = [`${word} cracked in ${t}`, `${word} falls in ${t}`, `Grid solved in ${t}`, `${t}, and ${word} is found`];
-    const head = night ? `
+    const head = kawaiiSkin() ? `
+      <div class="solved-head kawaii-head">
+        ${mochi('hero')}
+        <p class="big">Purr-fect! :3</p>
+        <p class="time">${t} · ${hintText}</p>
+        <p class="const">✦ ${esc(name)} joins your sky</p>
+      </div>` : night ? `
       <div class="solved-head">
         <p class="big">Solved.</p>
         <p class="time">${t} · ${hintText}</p>

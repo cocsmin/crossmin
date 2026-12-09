@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-03",
+ "kind": "stella",
+ "rows": [
+  "LAME##DUG",
+  "ALERT#ONE",
+  "METRO#TIE",
+  "##RANAMOK",
+  "#BON#RAN#",
+  "CONTACT##",
+  "AGO#HARSH",
+  "GEM#ADIEU",
+  "EYE##EXAM"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "LAME"
+  },
+  {
+   "dir": "across",
+   "answer": "DUG"
+  },
+  {
+   "dir": "across",
+   "answer": "ALERT"
+  },
+  {
+   "dir": "across",
+   "answer": "ONE"
+  },
+  {
+   "dir": "across",
+   "answer": "METRO"
+  },
+  {
+   "dir": "across",
+   "answer": "TIE"
+  },
+  {
+   "dir": "across",
+   "answer": "RANAMOK"
+  },
+  {
+   "dir": "across",
+   "answer": "BON"
+  },
+  {
+   "dir": "across",
+   "answer": "RAN"
+  },
+  {
+   "dir": "across",
+   "answer": "CONTACT"
+  },
+  {
+   "dir": "across",
+   "answer": "AGO"
+  },
+  {
+   "dir": "across",
+   "answer": "HARSH"
+  },
+  {
+   "dir": "across",
+   "answer": "GEM"
+  },
+  {
+   "dir": "across",
+   "answer": "ADIEU"
+  },
+  {
+   "dir": "across",
+   "answer": "EYE"
+  },
+  {
+   "dir": "across",
+   "answer": "EXAM"
+  },
+  {
+   "dir": "down",
+   "answer": "LAM"
+  },
+  {
+   "dir": "down",
+   "answer": "ALE"
+  },
+  {
+   "dir": "down",
+   "answer": "METRONOME"
+  },
+  {
+   "dir": "down",
+   "answer": "ERRANT"
+  },
+  {
+   "dir": "down",
+   "answer": "DOTMATRIX"
+  },
+  {
+   "dir": "down",
+   "answer": "UNION"
+  },
+  {
+   "dir": "down",
+   "answer": "GEEK"
+  },
+  {
+   "dir": "down",
+   "answer": "TON"
+  },
+  {
+   "dir": "down",
+   "answer": "ARCADE"
+  },
+  {
+   "dir": "down",
+   "answer": "BOGEY"
+  },
+  {
+   "dir": "down",
+   "answer": "CAGE"
+  },
+  {
+   "dir": "down",
+   "answer": "AHA"
+  },
+  {
+   "dir": "down",
+   "answer": "SEA"
+  },
+  {
+   "dir": "down",
+   "answer": "HUM"
+  }
+ ],
+ "featured": "UNION"
+}

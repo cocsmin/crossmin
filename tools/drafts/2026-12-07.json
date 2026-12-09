@@ -1,53 +1,103 @@
 {
  "date": "2026-12-07",
  "rows": [
-  "FEAR#",
-  "ERGO#",
-  "DROVE",
-  "#ONER",
-  "#LYRE"
+  "SON#NAP",
+  "PIE#AGO",
+  "ALTERED",
+  "##WAR##",
+  "TWOTONE",
+  "EAR#WAY",
+  "ASK#SHE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "FEAR"
+   "answer": "SON"
   },
   {
    "dir": "across",
-   "answer": "ERGO"
+   "answer": "NAP"
   },
   {
    "dir": "across",
-   "answer": "DROVE"
+   "answer": "PIE"
   },
   {
    "dir": "across",
-   "answer": "ONER"
+   "answer": "AGO"
   },
   {
    "dir": "across",
-   "answer": "LYRE"
+   "answer": "ALTERED"
+  },
+  {
+   "dir": "across",
+   "answer": "WAR"
+  },
+  {
+   "dir": "across",
+   "answer": "TWOTONE"
+  },
+  {
+   "dir": "across",
+   "answer": "EAR"
+  },
+  {
+   "dir": "across",
+   "answer": "WAY"
+  },
+  {
+   "dir": "across",
+   "answer": "ASK"
+  },
+  {
+   "dir": "across",
+   "answer": "SHE"
   },
   {
    "dir": "down",
-   "answer": "FED"
+   "answer": "SPA"
   },
   {
    "dir": "down",
-   "answer": "ERROL"
+   "answer": "OIL"
   },
   {
    "dir": "down",
-   "answer": "AGONY"
+   "answer": "NETWORK"
   },
   {
    "dir": "down",
-   "answer": "ROVER"
+   "answer": "NARROWS"
   },
   {
    "dir": "down",
-   "answer": "ERE"
+   "answer": "AGE"
+  },
+  {
+   "dir": "down",
+   "answer": "POD"
+  },
+  {
+   "dir": "down",
+   "answer": "EAT"
+  },
+  {
+   "dir": "down",
+   "answer": "TEA"
+  },
+  {
+   "dir": "down",
+   "answer": "WAS"
+  },
+  {
+   "dir": "down",
+   "answer": "NAH"
+  },
+  {
+   "dir": "down",
+   "answer": "EYE"
   }
  ],
- "featured": "DROVE"
+ "featured": "ALTERED"
 }

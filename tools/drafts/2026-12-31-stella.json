@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-31",
+ "kind": "stella",
+ "rows": [
+  "CAB##BID#",
+  "ALL#HOMIE",
+  "REOPENING",
+  "##OOH#TAG",
+  "#ADD#BAR#",
+  "OWL#BUT##",
+  "LAIDASIDE",
+  "DINED#NOR",
+  "#TEN##GEE"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "CAB"
+  },
+  {
+   "dir": "across",
+   "answer": "BID"
+  },
+  {
+   "dir": "across",
+   "answer": "ALL"
+  },
+  {
+   "dir": "across",
+   "answer": "HOMIE"
+  },
+  {
+   "dir": "across",
+   "answer": "REOPENING"
+  },
+  {
+   "dir": "across",
+   "answer": "OOH"
+  },
+  {
+   "dir": "across",
+   "answer": "TAG"
+  },
+  {
+   "dir": "across",
+   "answer": "ADD"
+  },
+  {
+   "dir": "across",
+   "answer": "BAR"
+  },
+  {
+   "dir": "across",
+   "answer": "OWL"
+  },
+  {
+   "dir": "across",
+   "answer": "BUT"
+  },
+  {
+   "dir": "across",
+   "answer": "LAIDASIDE"
+  },
+  {
+   "dir": "across",
+   "answer": "DINED"
+  },
+  {
+   "dir": "across",
+   "answer": "NOR"
+  },
+  {
+   "dir": "across",
+   "answer": "TEN"
+  },
+  {
+   "dir": "across",
+   "answer": "GEE"
+  },
+  {
+   "dir": "down",
+   "answer": "CAR"
+  },
+  {
+   "dir": "down",
+   "answer": "ALE"
+  },
+  {
+   "dir": "down",
+   "answer": "BLOODLINE"
+  },
+  {
+   "dir": "down",
+   "answer": "BON"
+  },
+  {
+   "dir": "down",
+   "answer": "IMITATING"
+  },
+  {
+   "dir": "down",
+   "answer": "DINAR"
+  },
+  {
+   "dir": "down",
+   "answer": "HEH"
+  },
+  {
+   "dir": "down",
+   "answer": "EGG"
+  },
+  {
+   "dir": "down",
+   "answer": "POD"
+  },
+  {
+   "dir": "down",
+   "answer": "AWAIT"
+  },
+  {
+   "dir": "down",
+   "answer": "BUS"
+  },
+  {
+   "dir": "down",
+   "answer": "OLD"
+  },
+  {
+   "dir": "down",
+   "answer": "BAD"
+  },
+  {
+   "dir": "down",
+   "answer": "DEN"
+  },
+  {
+   "dir": "down",
+   "answer": "DOE"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  }
+ ],
+ "featured": "OWL"
+}

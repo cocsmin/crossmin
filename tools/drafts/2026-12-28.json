@@ -1,53 +1,103 @@
 {
  "date": "2026-12-28",
  "rows": [
-  "##FOX",
-  "#BRIE",
-  "COULD",
-  "AXIS#",
-  "NYT##"
+  "FED#BED",
+  "EAR#ARE",
+  "ETERNAL",
+  "##AID##",
+  "BAMBINO",
+  "AGE#TAN",
+  "GOD#SHE"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "FOX"
+   "answer": "FED"
   },
   {
    "dir": "across",
-   "answer": "BRIE"
+   "answer": "BED"
   },
   {
    "dir": "across",
-   "answer": "COULD"
+   "answer": "EAR"
   },
   {
    "dir": "across",
-   "answer": "AXIS"
+   "answer": "ARE"
   },
   {
    "dir": "across",
-   "answer": "NYT"
+   "answer": "ETERNAL"
+  },
+  {
+   "dir": "across",
+   "answer": "AID"
+  },
+  {
+   "dir": "across",
+   "answer": "BAMBINO"
+  },
+  {
+   "dir": "across",
+   "answer": "AGE"
+  },
+  {
+   "dir": "across",
+   "answer": "TAN"
+  },
+  {
+   "dir": "across",
+   "answer": "GOD"
+  },
+  {
+   "dir": "across",
+   "answer": "SHE"
   },
   {
    "dir": "down",
-   "answer": "FRUIT"
+   "answer": "FEE"
   },
   {
    "dir": "down",
-   "answer": "OILS"
+   "answer": "EAT"
   },
   {
    "dir": "down",
-   "answer": "XED"
+   "answer": "DREAMED"
   },
   {
    "dir": "down",
-   "answer": "BOXY"
+   "answer": "BANDITS"
   },
   {
    "dir": "down",
-   "answer": "CAN"
+   "answer": "ERA"
+  },
+  {
+   "dir": "down",
+   "answer": "DEL"
+  },
+  {
+   "dir": "down",
+   "answer": "RIB"
+  },
+  {
+   "dir": "down",
+   "answer": "BAG"
+  },
+  {
+   "dir": "down",
+   "answer": "AGO"
+  },
+  {
+   "dir": "down",
+   "answer": "NAH"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
   }
  ],
- "featured": "XED"
+ "featured": "BAMBINO"
 }

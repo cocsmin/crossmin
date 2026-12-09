@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-12",
+ "kind": "stella",
+ "rows": [
+  "PUB###GOT",
+  "SNARE#OUI",
+  "STRAY#ERE",
+  "TIMBERS##",
+  "#LAB#EVE#",
+  "##GINFIZZ",
+  "OWN#EERIE",
+  "DOE#TRANS",
+  "DOT###LET"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PUB"
+  },
+  {
+   "dir": "across",
+   "answer": "GOT"
+  },
+  {
+   "dir": "across",
+   "answer": "SNARE"
+  },
+  {
+   "dir": "across",
+   "answer": "OUI"
+  },
+  {
+   "dir": "across",
+   "answer": "STRAY"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "TIMBERS"
+  },
+  {
+   "dir": "across",
+   "answer": "LAB"
+  },
+  {
+   "dir": "across",
+   "answer": "EVE"
+  },
+  {
+   "dir": "across",
+   "answer": "GINFIZZ"
+  },
+  {
+   "dir": "across",
+   "answer": "OWN"
+  },
+  {
+   "dir": "across",
+   "answer": "EERIE"
+  },
+  {
+   "dir": "across",
+   "answer": "DOE"
+  },
+  {
+   "dir": "across",
+   "answer": "TRANS"
+  },
+  {
+   "dir": "across",
+   "answer": "DOT"
+  },
+  {
+   "dir": "across",
+   "answer": "LET"
+  },
+  {
+   "dir": "down",
+   "answer": "PSST"
+  },
+  {
+   "dir": "down",
+   "answer": "UNTIL"
+  },
+  {
+   "dir": "down",
+   "answer": "BARMAGNET"
+  },
+  {
+   "dir": "down",
+   "answer": "GOESVIRAL"
+  },
+  {
+   "dir": "down",
+   "answer": "OUR"
+  },
+  {
+   "dir": "down",
+   "answer": "TIE"
+  },
+  {
+   "dir": "down",
+   "answer": "RABBI"
+  },
+  {
+   "dir": "down",
+   "answer": "EYE"
+  },
+  {
+   "dir": "down",
+   "answer": "REFER"
+  },
+  {
+   "dir": "down",
+   "answer": "EZINE"
+  },
+  {
+   "dir": "down",
+   "answer": "NET"
+  },
+  {
+   "dir": "down",
+   "answer": "ZEST"
+  },
+  {
+   "dir": "down",
+   "answer": "ODD"
+  },
+  {
+   "dir": "down",
+   "answer": "WOO"
+  }
+ ],
+ "featured": "OUI"
+}

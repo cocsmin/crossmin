@@ -162,6 +162,10 @@ h1, h2, h3, p { margin: 0; }
 .lead h2 { font-weight: 800; font-size: clamp(30px, 8.4vw, 42px); line-height: 1; letter-spacing: -0.03em; margin: 8px 0 10px; text-wrap: balance; }
 .lead .meta { font-size: 16px; color: var(--ink-soft); margin-bottom: 18px; }
 .lead .thumb { width: clamp(108px, 30vw, 168px); }
+/* Stella: the bigger daily, a quieter second card under the mini. */
+.lead.stella { padding: 20px 0 22px; }
+.lead.stella h2 { font-size: clamp(26px, 7vw, 34px); }
+.lead.stella .thumb { width: clamp(96px, 26vw, 140px); }
 .thumb { display: block; aspect-ratio: 1; }
 .thumb rect.b { fill: var(--ink); }
 [data-theme='night'] .thumb rect.b { fill: var(--block); }
@@ -535,3 +539,126 @@ html.back::view-transition-new(root) { animation-name: page-back; transform-orig
   *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+
+/* ---------- Kawaii skin (data-skin="kawaii"): Gilmore Grids wears it on its page and its puzzles ----------
+   Light pink and white, rounded type already on the device, our cat Mochi, polka-dot paper and soft sparkles.
+   Skins always sit on the paper theme (see setSkin in ui.js), so these override paper's tokens. */
+html[data-skin='kawaii'] {
+  color-scheme: light;
+  --display: ui-rounded, 'Hiragino Maru Gothic ProN', 'Arial Rounded MT Bold', 'Varela Round', 'Nunito', 'Libre Franklin', system-ui, sans-serif;
+  --sans: ui-rounded, 'Hiragino Maru Gothic ProN', 'Arial Rounded MT Bold', 'Varela Round', 'Nunito', 'Libre Franklin', system-ui, sans-serif;
+  --canvas: #fff4f8;
+  --canvas-deep: #ffe8f1;
+  --ink: #5a2a47;
+  --ink-soft: #8f5276;
+  --ink-faint: #a46b8b;
+  --rule: #f2a9c8;
+  --hair: rgba(214, 104, 156, 0.24);
+  --cell: #ffffff;
+  --line: #eda3c4;
+  --hl-word: #ffe4ef;
+  --hl-cell: #ffb9d5;
+  --hl-ink: #4a1d38;
+  --accent: #ec5f9b;
+  --accent-ink: #ffffff;
+  --bad: #d22f5d;
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-edge: rgba(236, 95, 155, 0.26);
+  --glass-shine: rgba(255, 255, 255, 0.95);
+  --key: #ffffff;
+  --key-press: #ffe0ec;
+  --key-shadow: 0 1px 0 rgba(214, 104, 156, 0.4), 0 3px 9px -3px rgba(214, 104, 156, 0.4);
+  --shadow: 0 14px 30px -16px rgba(214, 104, 156, 0.6);
+  --scrim: rgba(120, 40, 80, 0.2);
+}
+html[data-skin='kawaii'] body {
+  background:
+    radial-gradient(circle, rgba(255, 170, 205, 0.34) 0 2.4px, transparent 3px) 0 0 / 28px 28px,
+    radial-gradient(circle, rgba(255, 170, 205, 0.34) 0 2.4px, transparent 3px) 14px 14px / 28px 28px,
+    radial-gradient(120% 60% at 50% -8%, #ffd6e7, transparent 62%),
+    linear-gradient(180deg, #fff4f8, #ffeef5);
+  background-attachment: fixed;
+}
+html[data-skin='kawaii'] .grain, html[data-skin='kawaii'] #sky, html[data-skin='kawaii'] [data-h='theme'] { display: none; }
+html[data-skin='kawaii'] .label { letter-spacing: 0.1em; }
+html[data-skin='kawaii'] .btn { box-shadow: 0 6px 16px -8px rgba(90, 42, 71, 0.6); }
+html[data-skin='kawaii'] .col-head { position: relative; border-bottom: 2px dashed var(--rule); padding-right: 118px; }
+html[data-skin='kawaii'] .col-head h1 { color: var(--accent); letter-spacing: -0.02em; text-shadow: 0 2px 0 #fff, 0 4px 14px rgba(236, 95, 155, 0.25); }
+html[data-skin='kawaii'] .archive a, html[data-skin='kawaii'] .notice { color: var(--ink); }
+html[data-skin='kawaii'] .notice { color: var(--ink-soft); }
+html[data-skin='kawaii'] .archive .day { font-weight: 700; }
+html[data-skin='kawaii'] .progress span { background: linear-gradient(90deg, #ffa6c9, var(--accent)); }
+html[data-skin='kawaii'] .cb-nudge { color: #b8326f; }
+
+/* Mochi: blinks, swishes her tail, and her coffee steams a little heart. */
+.mochi { display: block; overflow: visible; }
+.mochi .eyes { transform-box: fill-box; transform-origin: center; animation: blink 5.5s infinite; }
+.mochi .tail { transform-origin: 112px 100px; animation: swish 2.8s var(--ease-io) infinite alternate; }
+.mochi .steam { animation: steam 2.6s var(--ease-io) infinite; }
+.mochi .charm { transform-box: fill-box; transform-origin: center; animation: twinkle 2.2s var(--ease-io) infinite; }
+@keyframes blink { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 0.12; } }
+@keyframes swish { from { rotate: -7deg; } to { rotate: 9deg; } }
+@keyframes steam { 0% { translate: 0 2px; opacity: 0; } 30% { opacity: 1; } 100% { translate: 0 -8px; opacity: 0; } }
+@keyframes twinkle { 50% { scale: 0.7; opacity: 0.7; } }
+.col-head .mascot { position: absolute; right: -4px; top: 4px; width: 112px; animation: bob 3.2s var(--ease-io) infinite alternate; }
+.col-head .bubble {
+  position: absolute; left: -16px; top: -4px; padding: 3px 9px; border-radius: 999px; background: #fff;
+  font: 800 15px/1.2 var(--sans); color: var(--accent); box-shadow: 0 0 0 2px var(--rule), 0 6px 14px -8px rgba(214, 104, 156, 0.7);
+}
+@keyframes bob { from { translate: 0 0; } to { translate: 0 -6px; } }
+
+/* The series card on the Collections shelf is pink in every theme, so you can spot it. */
+.collections li[data-skin='kawaii'] a {
+  position: relative; padding: 20px 112px 20px 18px; margin: 10px 0; border: 0; border-radius: 22px;
+  background: radial-gradient(circle, rgba(255, 170, 205, 0.35) 0 2px, transparent 2.6px) 0 0 / 22px 22px, linear-gradient(160deg, #fff6fa, #ffe3ee);
+  box-shadow: 0 0 0 2px #f6b8d1, 0 14px 30px -18px rgba(214, 104, 156, 0.8);
+  --ink: #5a2a47; --ink-soft: #8f5276; --rule: #f2a9c8; --hair: rgba(214, 104, 156, 0.24); --accent: #ec5f9b;
+  color: #5a2a47; font-family: ui-rounded, 'Hiragino Maru Gothic ProN', 'Arial Rounded MT Bold', var(--sans);
+}
+.collections li[data-skin='kawaii'] h2 { color: #ec5f9b; }
+.collections li[data-skin='kawaii'] .label { color: #8f5276; }
+.collections li[data-skin='kawaii'] .progress { background: rgba(214, 104, 156, 0.2); }
+.collections li[data-skin='kawaii'] .progress span { background: #ec5f9b; }
+.collections .mochi.mini { position: absolute; right: 12px; bottom: 12px; width: 88px; }
+
+/* Puzzle page: rounded tiles, and the clue bar grows two little cat ears. */
+html[data-skin='kawaii'] .grid.freeform > .cell:not(.block) { border-radius: 26%; box-shadow: 0 0 0 1.5px var(--line), 0 3px 0 -1px rgba(236, 95, 155, 0.18); }
+html[data-skin='kawaii'] .cell .ltr { font-weight: 800; }
+html[data-skin='kawaii'] .cell.active { box-shadow: 0 0 0 2px var(--accent); }
+html[data-skin='kawaii'] .cluebar::after {
+  content: ''; position: absolute; left: 22px; right: 22px; bottom: 100%; height: 11px; pointer-events: none;
+  background:
+    linear-gradient(to top left, transparent 50%, #ffd0e2 50%) 0 100% / 14px 11px no-repeat,
+    linear-gradient(to top right, transparent 50%, #ffd0e2 50%) 14px 100% / 14px 11px no-repeat,
+    linear-gradient(to top left, transparent 50%, #ffd0e2 50%) calc(100% - 14px) 100% / 14px 11px no-repeat,
+    linear-gradient(to top right, transparent 50%, #ffd0e2 50%) 100% 100% / 14px 11px no-repeat;
+}
+html[data-skin='kawaii'] .stamp {
+  border: 0; border-radius: 999px; padding: 0.35em 0.75em; background: #fff; color: var(--accent);
+  mix-blend-mode: normal; filter: none; opacity: 1; text-transform: none; letter-spacing: 0; rotate: -6deg;
+  box-shadow: 0 0 0 0.06em var(--rule), 0 0.12em 0.4em -0.1em rgba(214, 104, 156, 0.7);
+}
+html[data-skin='kawaii'] .stamp small { letter-spacing: 0; font-size: 0.6em; font-weight: 900; }
+html[data-skin='kawaii'] dialog.sheet { background: rgba(255, 246, 250, 0.96); box-shadow: 0 -1px 0 #f6c1d7, 0 -20px 40px -20px rgba(214, 104, 156, 0.45); }
+.kawaii-head { text-align: center; }
+.kawaii-head .mochi.hero { width: 132px; margin: 0 auto 4px; animation: hop 700ms cubic-bezier(0.2, 0.9, 0.3, 1.4) both; }
+.kawaii-head .big { color: var(--accent); }
+@keyframes hop { from { translate: 0 18px; scale: 0.8; opacity: 0; } }
+
+/* Ambient sparkles (behind the page) and the bursts and trails (in front). */
+.kawaii-fx, .kawaii-bg { position: fixed; inset: 0; z-index: 50; pointer-events: none; overflow: hidden; }
+.kawaii-bg { z-index: 1; }
+.kawaii-bg i {
+  position: absolute; left: var(--x); bottom: -30px; font-style: normal; font-size: calc(16px * var(--s)); color: #ff9cc4; opacity: 0;
+  animation: drift var(--d) linear var(--delay) infinite;
+}
+@keyframes drift { 10% { opacity: 0.55; } 85% { opacity: 0.35; } to { translate: 20px -110vh; rotate: 40deg; opacity: 0; } }
+.kawaii-fx b { position: absolute; translate: -50% -50%; color: #ff7fb2; font-weight: 400; line-height: 1; }
+.kawaii-fx b svg { width: 18px; height: 18px; fill: #ffa1c6; display: block; }
+.kawaii-fx .spark { font-size: 13px; animation: spark 700ms var(--ease) forwards; }
+.kawaii-fx .burst { font-size: 22px; animation: pop-out 1300ms var(--ease) forwards; }
+@keyframes spark { to { translate: calc(-50% + var(--dx) * 0.3) calc(-50% + 18px); scale: 0.2; opacity: 0; } }
+@keyframes pop-out { 0% { scale: 0.2; opacity: 0; } 20% { scale: 1.15; opacity: 1; } to { translate: calc(-50% + var(--dx)) calc(-50% + var(--dy)); rotate: var(--r); scale: 0.8; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .kawaii-fx, .kawaii-bg { display: none; } }
+html[data-skin='kawaii'] .thumb rect.c { stroke: #e889b3; stroke-width: 0.07; }
+html[data-skin='kawaii'] .thumb rect.done { fill: #ffc4dc; }

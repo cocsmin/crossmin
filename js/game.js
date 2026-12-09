@@ -27,7 +27,7 @@ export function parsePuzzle(ipuz, id) {
       slots.push(slot);
     }
   }
-  return { id, w, h, sol, numbers, slots, cellSlots, title: ipuz.title, date: ipuz.date, theme: ipuz['com.crossmin:theme'], featured: ipuz['com.crossmin:featured'], collection: ipuz['com.crossmin:collection'] ?? null, style: ipuz['com.crossmin:style'] ?? null };
+  return { id, w, h, sol, numbers, slots, cellSlots, title: ipuz.title, date: ipuz.date, theme: ipuz['com.crossmin:theme'], kind: ipuz['com.crossmin:kind'] ?? null, featured: ipuz['com.crossmin:featured'], collection: ipuz['com.crossmin:collection'] ?? null, style: ipuz['com.crossmin:style'] ?? null };
 }
 
 export class Game {

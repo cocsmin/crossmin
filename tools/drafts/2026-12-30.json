@@ -1,53 +1,103 @@
 {
  "date": "2026-12-30",
  "rows": [
-  "##PRO",
-  "#NEON",
-  "CANOE",
-  "OLAF#",
-  "PAL##"
+  "LOT#APE",
+  "AHA#CAR",
+  "WHISTLE",
+  "##NOR##",
+  "WITNESS",
+  "ACE#SEE",
+  "RED#SAW"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "PRO"
+   "answer": "LOT"
   },
   {
    "dir": "across",
-   "answer": "NEON"
+   "answer": "APE"
   },
   {
    "dir": "across",
-   "answer": "CANOE"
+   "answer": "AHA"
   },
   {
    "dir": "across",
-   "answer": "OLAF"
+   "answer": "CAR"
   },
   {
    "dir": "across",
+   "answer": "WHISTLE"
+  },
+  {
+   "dir": "across",
+   "answer": "NOR"
+  },
+  {
+   "dir": "across",
+   "answer": "WITNESS"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "SEE"
+  },
+  {
+   "dir": "across",
+   "answer": "RED"
+  },
+  {
+   "dir": "across",
+   "answer": "SAW"
+  },
+  {
+   "dir": "down",
+   "answer": "LAW"
+  },
+  {
+   "dir": "down",
+   "answer": "OHH"
+  },
+  {
+   "dir": "down",
+   "answer": "TAINTED"
+  },
+  {
+   "dir": "down",
+   "answer": "ACTRESS"
+  },
+  {
+   "dir": "down",
    "answer": "PAL"
   },
   {
    "dir": "down",
-   "answer": "PENAL"
+   "answer": "ERE"
   },
   {
    "dir": "down",
-   "answer": "ROOF"
+   "answer": "SON"
   },
   {
    "dir": "down",
-   "answer": "ONE"
+   "answer": "WAR"
   },
   {
    "dir": "down",
-   "answer": "NALA"
+   "answer": "ICE"
   },
   {
    "dir": "down",
-   "answer": "COP"
+   "answer": "SEA"
+  },
+  {
+   "dir": "down",
+   "answer": "SEW"
   }
  ],
- "featured": "CANOE"
+ "featured": "WHISTLE"
 }

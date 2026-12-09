@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-29",
+ "kind": "stella",
+ "rows": [
+  "JAY##WET#",
+  "ONES#IDES",
+  "YELL#TUNE",
+  "#CLUE#COW",
+  "#DOGYEAR#",
+  "LOW#EATS#",
+  "ATTA#RIOT",
+  "WEED#SOLO",
+  "#SAD##NOW"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "JAY"
+  },
+  {
+   "dir": "across",
+   "answer": "WET"
+  },
+  {
+   "dir": "across",
+   "answer": "ONES"
+  },
+  {
+   "dir": "across",
+   "answer": "IDES"
+  },
+  {
+   "dir": "across",
+   "answer": "YELL"
+  },
+  {
+   "dir": "across",
+   "answer": "TUNE"
+  },
+  {
+   "dir": "across",
+   "answer": "CLUE"
+  },
+  {
+   "dir": "across",
+   "answer": "COW"
+  },
+  {
+   "dir": "across",
+   "answer": "DOGYEAR"
+  },
+  {
+   "dir": "across",
+   "answer": "LOW"
+  },
+  {
+   "dir": "across",
+   "answer": "EATS"
+  },
+  {
+   "dir": "across",
+   "answer": "ATTA"
+  },
+  {
+   "dir": "across",
+   "answer": "RIOT"
+  },
+  {
+   "dir": "across",
+   "answer": "WEED"
+  },
+  {
+   "dir": "across",
+   "answer": "SOLO"
+  },
+  {
+   "dir": "across",
+   "answer": "SAD"
+  },
+  {
+   "dir": "across",
+   "answer": "NOW"
+  },
+  {
+   "dir": "down",
+   "answer": "JOY"
+  },
+  {
+   "dir": "down",
+   "answer": "ANECDOTES"
+  },
+  {
+   "dir": "down",
+   "answer": "YELLOWTEA"
+  },
+  {
+   "dir": "down",
+   "answer": "WIT"
+  },
+  {
+   "dir": "down",
+   "answer": "EDUCATION"
+  },
+  {
+   "dir": "down",
+   "answer": "TENORSOLO"
+  },
+  {
+   "dir": "down",
+   "answer": "SLUG"
+  },
+  {
+   "dir": "down",
+   "answer": "SEW"
+  },
+  {
+   "dir": "down",
+   "answer": "EYE"
+  },
+  {
+   "dir": "down",
+   "answer": "EARS"
+  },
+  {
+   "dir": "down",
+   "answer": "LAW"
+  },
+  {
+   "dir": "down",
+   "answer": "ADD"
+  },
+  {
+   "dir": "down",
+   "answer": "TOW"
+  }
+ ],
+ "featured": "DOGYEAR"
+}

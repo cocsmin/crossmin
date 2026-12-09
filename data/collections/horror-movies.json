@@ -1,686 +1,615 @@
 {
-  "slug": "horror-movies",
-  "category": "Movies & TV",
-  "title": "A Nightmare on Grid Street",
-  "subtitle": "Horror movie crosswords",
-  "blurb": "Criss-cross puzzles for anyone who has watched through their fingers. Every answer comes from horror films: killers and final girls, ghosts and monsters, haunted places and the people who made them.",
-  "notice": "Unofficial fan puzzles. Film titles and characters belong to their studios and rights holders. Crossmin is not affiliated with or endorsed by any of them.",
-  "puzzles": [
+ "slug": "horror-movies",
+ "category": "Movies & TV",
+ "title": "A Nightmare on Grid Street",
+ "subtitle": "Horror movie crosswords",
+ "blurb": "Criss-cross puzzles for anyone who has watched through their fingers. Every answer comes from horror films: killers and final girls, ghosts and monsters, haunted places and the people who made them.",
+ "notice": "Unofficial fan puzzles. Film titles and characters belong to their studios and rights holders. Crossmin is not affiliated with or endorsed by any of them.",
+ "puzzles": [
+  {
+   "title": "Final Girl",
+   "style": "freeform",
+   "rows": [
+    "####TEXAS",
+    "####I##R#",
+    "####N#STU",
+    "MICHAEL##",
+    "##R###A##",
+    "##AXE#SAW",
+    "##V#L#H#E",
+    "##E#MYERS",
+    "##N###R##"
+   ],
+   "answers": [
     {
-      "title": "Final Girl",
-      "style": "freeform",
-      "rows": [
-        "#SIDNEY#S##",
-        "#L#####MASK",
-        "#A#W####W#R",
-        "#SHOWER###U",
-        "#H#O######E",
-        "#E#D#L##B#G",
-        "CRYSTALLAKE",
-        "A##B#U##T#R",
-        "M#VOORHEES#",
-        "P##R#I##S##",
-        "##MOTEL####"
-      ],
-      "answers": [
-        {
-          "dir": "across",
-          "answer": "SIDNEY"
-        },
-        {
-          "dir": "across",
-          "answer": "MASK"
-        },
-        {
-          "dir": "across",
-          "answer": "SHOWER"
-        },
-        {
-          "dir": "across",
-          "answer": "CRYSTALLAKE"
-        },
-        {
-          "dir": "across",
-          "answer": "VOORHEES"
-        },
-        {
-          "dir": "across",
-          "answer": "MOTEL"
-        },
-        {
-          "dir": "down",
-          "answer": "SLASHER"
-        },
-        {
-          "dir": "down",
-          "answer": "SAW"
-        },
-        {
-          "dir": "down",
-          "answer": "KRUEGER"
-        },
-        {
-          "dir": "down",
-          "answer": "WOODSBORO"
-        },
-        {
-          "dir": "down",
-          "answer": "LAURIE"
-        },
-        {
-          "dir": "down",
-          "answer": "BATES"
-        },
-        {
-          "dir": "down",
-          "answer": "CAMP"
-        }
-      ],
-      "clues": {
-        "LAURIE": {
-          "clue": "Babysitter who survives Halloween night, 1978",
-          "nudge": "Jamie Lee Curtis role, ___ Strode",
-          "about": "Jamie Lee Curtis played her across 44 years, from the 1978 original to Halloween Ends (2022)."
-        },
-        "SIDNEY": {
-          "clue": "Scream heroine with the surname Prescott",
-          "nudge": "Neve Campbell's Scream role",
-          "about": "Her mother's murder, a year before the first film, sets the whole Ghostface story in motion."
-        },
-        "KRUEGER": {
-          "clue": "Freddy who stalks teenagers in their dreams",
-          "nudge": "Surname of the bladed-glove killer",
-          "about": "Robert Englund played him in eight films, from 1984 to Freddy vs. Jason (2003)."
-        },
-        "VOORHEES": {
-          "clue": "Jason's family name",
-          "nudge": "Friday the 13th killer's surname",
-          "about": "In the first film the killer is Jason's mother, Pamela. Jason only takes over in Part 2."
-        },
-        "CRYSTALLAKE": {
-          "clue": "Friday the 13th's ill-fated summer spot (2 words)",
-          "nudge": "Water where young Jason drowned",
-          "about": "The 1980 original was filmed at a real Boy Scout site in New Jersey."
-        },
-        "CAMP": {
-          "clue": "Sleepaway ___ (1983 cult horror with a shocking last shot)",
-          "nudge": "Summer place with cabins and canoes",
-          "about": "Sleepaway Camp's final shot is still one of the most talked-about twists in slasher history."
-        },
-        "MASK": {
-          "clue": "Michael Myers's face, bought as a Captain Kirk one",
-          "nudge": "What Ghostface and Jason hide behind",
-          "about": "The Halloween crew bought a William Shatner mask for under $2 and painted it white."
-        },
-        "SLASHER": {
-          "clue": "Genre of masked killers and rising body counts",
-          "nudge": "Horror subgenre built on stalk-and-stab",
-          "about": "Halloween (1978) set the template, and Friday the 13th turned it into a franchise machine."
-        },
-        "SAW": {
-          "clue": "2004 film that started the Jigsaw franchise",
-          "nudge": "Toothed tool for cutting wood",
-          "about": "James Wan and Leigh Whannell shot the first film in about 18 days on a tiny budget."
-        },
-        "WOODSBORO": {
-          "clue": "Scream's small California town",
-          "nudge": "Where Ghostface first strikes",
-          "about": "The first film's town scenes were shot in Healdsburg and Santa Rosa, in Sonoma County."
-        },
-        "BATES": {
-          "clue": "Norman who runs a quiet roadside inn",
-          "nudge": "Psycho's Norman",
-          "about": "Anthony Perkins played him in Psycho and all three of its sequels."
-        },
-        "MOTEL": {
-          "clue": "Where Marion Crane checks in for the night",
-          "nudge": "Roadside lodging with numbered rooms",
-          "about": "Its set still stands on the Universal Studios backlot, below the house on the hill."
-        },
-        "SHOWER": {
-          "clue": "Setting of Psycho's most famous scene",
-          "nudge": "Bathroom stall with a curtain",
-          "about": "The blood in that black-and-white scene was chocolate syrup."
-        }
-      },
-      "featured": "LAURIE"
+     "dir": "across",
+     "answer": "TEXAS"
     },
     {
-      "title": "Creature Feature",
-      "style": "freeform",
-      "rows": [
-        "#DERRY####H",
-        "####I#GIZMO",
-        "####P#O###W",
-        "#T##L#D#P#L",
-        "#R##E#Z#R##",
-        "PENNYWISE##",
-        "#M####L#D#F",
-        "#O##C#L#A#A",
-        "DRACULA#T#N",
-        "#S##J##KONG",
-        "##BLOB##R##"
-      ],
-      "answers": [
-        {
-          "dir": "across",
-          "answer": "DERRY"
-        },
-        {
-          "dir": "across",
-          "answer": "GIZMO"
-        },
-        {
-          "dir": "across",
-          "answer": "PENNYWISE"
-        },
-        {
-          "dir": "across",
-          "answer": "DRACULA"
-        },
-        {
-          "dir": "across",
-          "answer": "KONG"
-        },
-        {
-          "dir": "across",
-          "answer": "BLOB"
-        },
-        {
-          "dir": "down",
-          "answer": "RIPLEY"
-        },
-        {
-          "dir": "down",
-          "answer": "HOWL"
-        },
-        {
-          "dir": "down",
-          "answer": "GODZILLA"
-        },
-        {
-          "dir": "down",
-          "answer": "TREMORS"
-        },
-        {
-          "dir": "down",
-          "answer": "PREDATOR"
-        },
-        {
-          "dir": "down",
-          "answer": "FANG"
-        },
-        {
-          "dir": "down",
-          "answer": "CUJO"
-        }
-      ],
-      "clues": {
-        "GODZILLA": {
-          "clue": "Toho's King of the Monsters",
-          "nudge": "Giant lizard that flattens Tokyo",
-          "about": "Minus One (2023) won the franchise its first Oscar, for visual effects."
-        },
-        "KONG": {
-          "clue": "Giant ape who climbs the Empire State Building",
-          "nudge": "King ___",
-          "about": "The 1933 original used stop-motion models only about 18 inches tall."
-        },
-        "RIPLEY": {
-          "clue": "Alien's sole human survivor aboard the Nostromo",
-          "nudge": "Sigourney Weaver's Alien hero",
-          "about": "The script noted that every crew part could be played by a man or a woman."
-        },
-        "PREDATOR": {
-          "clue": "Invisible alien who hunts Arnold through a jungle",
-          "nudge": "Dreadlocked trophy-hunting alien",
-          "about": "Prey (2022) took the hunt to the Comanche Nation in 1719."
-        },
-        "DRACULA": {
-          "clue": "Bram Stoker's Transylvanian count",
-          "nudge": "Bela Lugosi's most famous role",
-          "about": "Lugosi had already played him on Broadway before the 1931 film."
-        },
-        "PENNYWISE": {
-          "clue": "Dancing clown who lives in the sewers",
-          "nudge": "Red-balloon villain of It",
-          "about": "Bill Skarsgård can make his eyes drift apart on his own, no effects needed."
-        },
-        "DERRY": {
-          "clue": "Maine town where It wakes every 27 years",
-          "nudge": "Home of the Losers' Club",
-          "about": "HBO gave the town its own prequel series in 2025."
-        },
-        "CUJO": {
-          "clue": "Stephen King's rabid St. Bernard",
-          "nudge": "1983 film about a killer dog",
-          "about": "King has said he barely remembers writing the novel."
-        },
-        "GIZMO": {
-          "clue": "Mogwai you must never feed after midnight",
-          "nudge": "Gremlins' fuzzy hero",
-          "about": "Howie Mandel provided his voice."
-        },
-        "TREMORS": {
-          "clue": "1990 film with Graboids under the Nevada desert",
-          "nudge": "Kevin Bacon creature feature",
-          "about": "Michael Gross's survivalist Burt Gummer is the one face in every sequel."
-        },
-        "BLOB": {
-          "clue": "Oozing 1958 menace that met Steve McQueen",
-          "nudge": "The ___ (shapeless jelly monster)",
-          "about": "Its theme song was co-written by a young Burt Bacharach."
-        },
-        "FANG": {
-          "clue": "Vampire's pointed tooth",
-          "nudge": "Snake's venom tooth",
-          "about": "Bela Lugosi never wore them. Hammer's Christopher Lee made them standard."
-        },
-        "HOWL": {
-          "clue": "Werewolf's call to the full moon",
-          "nudge": "Long wolf cry",
-          "about": "Joe Dante's 1981 werewolf film is named after it."
-        }
-      },
-      "featured": "GODZILLA"
+     "dir": "across",
+     "answer": "STU"
     },
     {
-      "title": "Things That Go Bump",
-      "style": "freeform",
-      "rows": [
-        "OMEN#####V#",
-        "U##U#S###A#",
-        "I#ANNABELLE",
-        "J####M#X#A#",
-        "A#BABADOOK#",
-        "#####R#R##R",
-        "#TORRANCE#E",
-        "#W#####I##D",
-        "#I#SINISTER",
-        "#N#####T##U",
-        "#SEANCE###M"
-      ],
-      "answers": [
-        {
-          "dir": "across",
-          "answer": "OMEN"
-        },
-        {
-          "dir": "across",
-          "answer": "ANNABELLE"
-        },
-        {
-          "dir": "across",
-          "answer": "BABADOOK"
-        },
-        {
-          "dir": "across",
-          "answer": "TORRANCE"
-        },
-        {
-          "dir": "across",
-          "answer": "SINISTER"
-        },
-        {
-          "dir": "across",
-          "answer": "SEANCE"
-        },
-        {
-          "dir": "down",
-          "answer": "OUIJA"
-        },
-        {
-          "dir": "down",
-          "answer": "NUN"
-        },
-        {
-          "dir": "down",
-          "answer": "VALAK"
-        },
-        {
-          "dir": "down",
-          "answer": "SAMARA"
-        },
-        {
-          "dir": "down",
-          "answer": "EXORCIST"
-        },
-        {
-          "dir": "down",
-          "answer": "REDRUM"
-        },
-        {
-          "dir": "down",
-          "answer": "TWINS"
-        }
-      ],
-      "clues": {
-        "EXORCIST": {
-          "clue": "1973 shocker about a possessed 12-year-old",
-          "nudge": "Priest who drives out demons",
-          "about": "Its theme is the opening of Mike Oldfield's Tubular Bells."
-        },
-        "OMEN": {
-          "clue": "The ___ (1976), about a boy born on June 6 at 6 a.m.",
-          "nudge": "Sign of things to come",
-          "about": "A 2024 prequel told the story of how that boy came to be born."
-        },
-        "NUN": {
-          "clue": "Habit-wearing title villain of a 2018 spin-off",
-          "nudge": "Sister in a convent",
-          "about": "The first film is set in a Romanian abbey in 1952."
-        },
-        "VALAK": {
-          "clue": "Demon whose name Lorraine Warren writes in her Bible",
-          "nudge": "Demon of The Conjuring 2",
-          "about": "The name comes from an old grimoire, the Lesser Key of Solomon."
-        },
-        "ANNABELLE": {
-          "clue": "Doll the Warrens keep locked behind glass",
-          "nudge": "Conjuring doll with films of her own",
-          "about": "The real doll is a soft Raggedy Ann, far less creepy than the film's porcelain one."
-        },
-        "SAMARA": {
-          "clue": "The Ring's girl who crawls out of the TV",
-          "nudge": "Ghost of the 2002 cursed-tape film",
-          "about": "She is the American take on Sadako from Japan's Ringu (1998)."
-        },
-        "REDRUM": {
-          "clue": "Word on a door that reads right in a mirror",
-          "nudge": "Danny's backwards warning",
-          "about": "Danny writes it in his mother's lipstick."
-        },
-        "TORRANCE": {
-          "clue": "Jack who takes an axe to a bathroom door",
-          "nudge": "Family name in The Shining",
-          "about": "Jack Nicholson's \"Here's Johnny!\" came from Johnny Carson's TV intro."
-        },
-        "TWINS": {
-          "clue": "Grady girls who ask Danny to come and play",
-          "nudge": "A matched pair of siblings",
-          "about": "Kubrick cast real identical twins, Lisa and Louise Burns."
-        },
-        "OUIJA": {
-          "clue": "Talking board sold as a party game",
-          "nudge": "Board with YES, NO and GOODBYE",
-          "about": "Mike Flanagan directed the 2016 prequel, Origin of Evil."
-        },
-        "SEANCE": {
-          "clue": "Candlelit sitting to contact the dead",
-          "nudge": "Medium's gathering"
-        },
-        "SINISTER": {
-          "clue": "2012 Ethan Hawke film built on found Super 8 reels",
-          "nudge": "Evil-looking, ominous",
-          "about": "A study that tracked viewers' heart rates once named it the scariest film ever made."
-        },
-        "BABADOOK": {
-          "clue": "Top-hatted figure from a pop-up book",
-          "nudge": "Jennifer Kent's 2014 boogeyman",
-          "about": "Years later, fans adopted him as an unlikely queer icon."
-        }
-      },
-      "featured": "EXORCIST"
+     "dir": "across",
+     "answer": "MICHAEL"
     },
     {
-      "title": "New Blood",
-      "style": "freeform",
-      "rows": [
-        "####PAIMON",
-        "SMILE####O",
-        "####E#I##P",
-        "##TALKTOME",
-        "P###E#F###",
-        "E##G##O##A",
-        "A#LONGLEGS",
-        "R##T##L##T",
-        "LIGHTHOUSE",
-        "######W##R",
-        "KRASINSKI#"
-      ],
-      "answers": [
-        {
-          "dir": "across",
-          "answer": "PAIMON"
-        },
-        {
-          "dir": "across",
-          "answer": "SMILE"
-        },
-        {
-          "dir": "across",
-          "answer": "TALKTOME"
-        },
-        {
-          "dir": "across",
-          "answer": "LONGLEGS"
-        },
-        {
-          "dir": "across",
-          "answer": "LIGHTHOUSE"
-        },
-        {
-          "dir": "across",
-          "answer": "KRASINSKI"
-        },
-        {
-          "dir": "down",
-          "answer": "PEELE"
-        },
-        {
-          "dir": "down",
-          "answer": "NOPE"
-        },
-        {
-          "dir": "down",
-          "answer": "ITFOLLOWS"
-        },
-        {
-          "dir": "down",
-          "answer": "PEARL"
-        },
-        {
-          "dir": "down",
-          "answer": "GOTH"
-        },
-        {
-          "dir": "down",
-          "answer": "ASTER"
-        }
-      ],
-      "clues": {
-        "PEELE": {
-          "clue": "Jordan who made Get Out and Us",
-          "nudge": "Key's comedy partner",
-          "about": "Get Out won him the Oscar for Best Original Screenplay."
-        },
-        "NOPE": {
-          "clue": "2022 UFO horror set on a California horse ranch",
-          "nudge": "Emphatic \"no\"",
-          "about": "The thing in the sky gets the nickname Jean Jacket."
-        },
-        "ASTER": {
-          "clue": "Ari who directed Hereditary and Midsommar",
-          "nudge": "Daisy-like flower",
-          "about": "Midsommar, his folk horror, plays out almost entirely in daylight."
-        },
-        "PAIMON": {
-          "clue": "King of Hell worshipped by Hereditary's cult",
-          "nudge": "Hereditary's demon king",
-          "about": "His name comes from the Lesser Key of Solomon, a 17th-century grimoire."
-        },
-        "LIGHTHOUSE": {
-          "clue": "Robert Eggers's black-and-white 2019 two-hander",
-          "nudge": "Coastal tower with a lamp",
-          "about": "Robert Pattinson and Willem Dafoe are almost the only people on screen."
-        },
-        "ITFOLLOWS": {
-          "clue": "2014 film about a curse passed on by sex (2 words)",
-          "nudge": "Something slow is always walking toward you",
-          "about": "Its synth score is by Disasterpeace, a video game composer."
-        },
-        "LONGLEGS": {
-          "clue": "2024 Osgood Perkins chiller with Nicolas Cage as a killer",
-          "nudge": "Daddy ___ (spider)",
-          "about": "Osgood Perkins is the son of Psycho star Anthony Perkins."
-        },
-        "SMILE": {
-          "clue": "2022 hit where the curse shows up as a grin",
-          "nudge": "Happy face",
-          "about": "Its marketing planted grinning actors behind home plate at baseball games."
-        },
-        "PEARL": {
-          "clue": "Ti West's 2022 prequel about a farm girl who dreams of stardom",
-          "nudge": "Gem from an oyster",
-          "about": "It was written while X was shooting and filmed straight afterwards."
-        },
-        "GOTH": {
-          "clue": "Mia who plays both the final girl and the killer in X",
-          "nudge": "Black-clad subculture",
-          "about": "She co-wrote the X prequel with Ti West."
-        },
-        "KRASINSKI": {
-          "clue": "John who directed and starred in A Quiet Place",
-          "nudge": "The Office's Jim, behind the camera",
-          "about": "His co-star, Emily Blunt, is also his wife."
-        },
-        "TALKTOME": {
-          "clue": "2023 Aussie hit where an embalmed hand opens the door (3 words)",
-          "nudge": "Request to start a conversation",
-          "about": "Twin YouTubers Danny and Michael Philippou directed it."
-        }
-      },
-      "featured": "LIGHTHOUSE"
+     "dir": "across",
+     "answer": "AXE"
     },
     {
-      "title": "Behind the Screams",
-      "style": "freeform",
-      "rows": [
-        "##KUBRICK##",
-        "####O####B#",
-        "DELTORO#WAN",
-        "E###M####V#",
-        "A#SUSPIRIA#",
-        "D###T######",
-        "I#FRIEDKIN#",
-        "T#U#C######",
-        "E#L#KARLOFF",
-        "##C##S#####",
-        "#HITCHCOCK#"
-      ],
-      "answers": [
-        {
-          "dir": "across",
-          "answer": "KUBRICK"
-        },
-        {
-          "dir": "across",
-          "answer": "DELTORO"
-        },
-        {
-          "dir": "across",
-          "answer": "WAN"
-        },
-        {
-          "dir": "across",
-          "answer": "SUSPIRIA"
-        },
-        {
-          "dir": "across",
-          "answer": "FRIEDKIN"
-        },
-        {
-          "dir": "across",
-          "answer": "KARLOFF"
-        },
-        {
-          "dir": "across",
-          "answer": "HITCHCOCK"
-        },
-        {
-          "dir": "down",
-          "answer": "BOOMSTICK"
-        },
-        {
-          "dir": "down",
-          "answer": "BAVA"
-        },
-        {
-          "dir": "down",
-          "answer": "DEADITE"
-        },
-        {
-          "dir": "down",
-          "answer": "FULCI"
-        },
-        {
-          "dir": "down",
-          "answer": "ASH"
-        }
-      ],
-      "clues": {
-        "HITCHCOCK": {
-          "clue": "Master of Suspense behind The Birds",
-          "nudge": "Psycho's director",
-          "about": "He was nominated for Best Director five times and never won."
-        },
-        "KUBRICK": {
-          "clue": "Stanley who sent the Torrances to the Overlook",
-          "nudge": "Director of 2001: A Space Odyssey",
-          "about": "Stephen King has never warmed to his version of the novel."
-        },
-        "FRIEDKIN": {
-          "clue": "William who directed The Exorcist",
-          "nudge": "The French Connection director",
-          "about": "He reportedly fired a gun on set to get real startled reactions."
-        },
-        "WAN": {
-          "clue": "James behind Saw, Insidious and The Conjuring",
-          "nudge": "Pale and sickly-looking",
-          "about": "He also directed Furious 7 and Aquaman, both billion-dollar hits."
-        },
-        "DELTORO": {
-          "clue": "Guillermo who made Pan's Labyrinth and Crimson Peak (2 words)",
-          "nudge": "Director of a 2025 Frankenstein",
-          "about": "The Shape of Water won him Best Picture and Best Director."
-        },
-        "KARLOFF": {
-          "clue": "Boris who played the Monster in Frankenstein (1931)",
-          "nudge": "The Mummy's Boris",
-          "about": "He was born William Henry Pratt, in London."
-        },
-        "BAVA": {
-          "clue": "Mario, Italian maestro of Black Sunday",
-          "nudge": "Italian director Mario",
-          "about": "Blood and Black Lace (1964) set the template for the masked giallo killer."
-        },
-        "FULCI": {
-          "clue": "Lucio, the godfather of gore, who pitted a zombie against a shark",
-          "nudge": "Italian director of Zombi 2",
-          "about": "That underwater fight used a real tiger shark."
-        },
-        "SUSPIRIA": {
-          "clue": "Dario Argento's 1977 nightmare at a German dance academy",
-          "nudge": "Argento's witchy ballet film, remade in 2018",
-          "about": "It was one of the last films printed with Technicolor's dye-transfer process, hence its candy colours."
-        },
-        "ASH": {
-          "clue": "Bruce Campbell's chainsaw-handed hero",
-          "nudge": "Fireplace residue",
-          "about": "Bruce Campbell played him again in a 2015 to 2018 TV series."
-        },
-        "BOOMSTICK": {
-          "clue": "Army of Darkness hero's name for his shotgun",
-          "nudge": "Slang for a shotgun",
-          "about": "His sales pitch for it is one of horror's most quoted speeches."
-        },
-        "DEADITE": {
-          "clue": "Possessed corpse of the Evil Dead films",
-          "nudge": "Evil Dead ghoul",
-          "about": "Evil Dead Rise (2023) moved them into a Los Angeles apartment block."
-        }
-      },
-      "featured": "HITCHCOCK"
+     "dir": "across",
+     "answer": "SAW"
+    },
+    {
+     "dir": "across",
+     "answer": "MYERS"
+    },
+    {
+     "dir": "down",
+     "answer": "TINA"
+    },
+    {
+     "dir": "down",
+     "answer": "ART"
+    },
+    {
+     "dir": "down",
+     "answer": "SLASHER"
+    },
+    {
+     "dir": "down",
+     "answer": "CRAVEN"
+    },
+    {
+     "dir": "down",
+     "answer": "ELM"
+    },
+    {
+     "dir": "down",
+     "answer": "WES"
     }
-  ]
+   ],
+   "featured": "SLASHER",
+   "clues": {
+    "ART": {
+     "clue": "Terrifier's silent clown, ___ the Clown",
+     "nudge": "Painting, sculpture, music...",
+     "about": "David Howard Thornton plays him without saying a single word."
+    },
+    "AXE": {
+     "clue": "Hatchet's bigger cousin, a horror-film staple",
+     "nudge": "Get the ___ (be fired)"
+    },
+    "CRAVEN": {
+     "clue": "Director of Scream and The Last House on the Left",
+     "nudge": "Cowardly, in an old-fashioned word"
+    },
+    "ELM": {
+     "clue": "Freddy's street",
+     "nudge": "Shade tree hit by a 'Dutch' disease",
+     "about": "The house in the film is real: it's on North Genesee Avenue in Los Angeles."
+    },
+    "MICHAEL": {
+     "clue": "First name of Halloween's masked killer",
+     "nudge": "The archangel, or the King of Pop",
+     "about": "The credits of the 1978 film call him The Shape."
+    },
+    "MYERS": {
+     "clue": "The Shape's family name",
+     "nudge": "Mike who voiced Shrek",
+     "about": "John Carpenter borrowed the name from a European film distributor he knew."
+    },
+    "SAW": {
+     "clue": "2004 shocker that launched Jigsaw's games",
+     "nudge": "Past tense of 'see'",
+     "about": "James Wan and Leigh Whannell shot the first film in about 18 days."
+    },
+    "SLASHER": {
+     "clue": "Masked-killer subgenre",
+     "nudge": "Someone who cuts prices to the bone",
+     "about": "Halloween (1978) set the template; Friday the 13th turned it into a franchise machine."
+    },
+    "STU": {
+     "clue": "Scream's Macher, Billy's partner in crime",
+     "nudge": "Stewart, for short",
+     "about": "Matthew Lillard's manic performance made him a fan favourite."
+    },
+    "TEXAS": {
+     "clue": "Leatherface's home state, in a 1974 title",
+     "nudge": "The Lone Star State",
+     "about": "Despite its true-story marketing, it's fiction, loosely inspired by Ed Gein."
+    },
+    "TINA": {
+     "clue": "Freddy's first victim in the 1984 original, ___ Gray",
+     "nudge": "Turner who sang The Best",
+     "about": "Amanda Wyss played her."
+    },
+    "WES": {
+     "clue": "First name of Scream's director",
+     "nudge": "Anderson who made The Grand Budapest Hotel",
+     "about": "Before films, he taught humanities at a college in New York."
+    }
+   }
+  },
+  {
+   "title": "Creature Feature",
+   "style": "freeform",
+   "rows": [
+    "####SWAMP",
+    "####T#M#E",
+    "M#C#ALIEN",
+    "ORLOK#T#N",
+    "O#A#E#Y#Y",
+    "NEWT####W",
+    "#G#H####I",
+    "#GREMLINS",
+    "###M####E"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "SWAMP"
+    },
+    {
+     "dir": "across",
+     "answer": "ALIEN"
+    },
+    {
+     "dir": "across",
+     "answer": "ORLOK"
+    },
+    {
+     "dir": "across",
+     "answer": "NEWT"
+    },
+    {
+     "dir": "across",
+     "answer": "GREMLINS"
+    },
+    {
+     "dir": "down",
+     "answer": "STAKE"
+    },
+    {
+     "dir": "down",
+     "answer": "AMITY"
+    },
+    {
+     "dir": "down",
+     "answer": "PENNYWISE"
+    },
+    {
+     "dir": "down",
+     "answer": "MOON"
+    },
+    {
+     "dir": "down",
+     "answer": "CLAW"
+    },
+    {
+     "dir": "down",
+     "answer": "EGG"
+    },
+    {
+     "dir": "down",
+     "answer": "THEM"
+    }
+   ],
+   "featured": "GREMLINS",
+   "clues": {
+    "ALIEN": {
+     "clue": "1979 Ridley Scott film aboard the Nostromo",
+     "nudge": "Not from around here, to say the least",
+     "about": "Swiss artist H. R. Giger designed its creature."
+    },
+    "AMITY": {
+     "clue": "Island town where a shark ruins the Fourth of July",
+     "nudge": "Friendly relations between nations",
+     "about": "Martha's Vineyard stood in for it."
+    },
+    "CLAW": {
+     "clue": "A werewolf's slashing weapon",
+     "nudge": "Arcade machine that never quite grabs the toy"
+    },
+    "EGG": {
+     "clue": "A facehugger hatches from one",
+     "nudge": "Benedict or Fabergé, say"
+    },
+    "GREMLINS": {
+     "clue": "1984 film whose cute pet spawns monsters",
+     "nudge": "Imaginary pests blamed when machines break",
+     "about": "The rules: no bright light, no water, and never feed them after midnight."
+    },
+    "MOON": {
+     "clue": "A full one brings out the werewolf",
+     "nudge": "Man in the ___",
+     "about": "An American Werewolf in London's soundtrack is packed with songs that have it in the title."
+    },
+    "NEWT": {
+     "clue": "Girl Ripley rescues in the 1986 sequel",
+     "nudge": "Small salamander",
+     "about": "Carrie Henn played her, and it was her only film role."
+    },
+    "ORLOK": {
+     "clue": "Count in Nosferatu (1922)",
+     "nudge": "Bill Skarsgård played him in 2024",
+     "about": "The 1922 film renamed Dracula to dodge Bram Stoker's estate, which sued anyway."
+    },
+    "PENNYWISE": {
+     "clue": "Dancing clown who lives in Derry's sewers",
+     "nudge": "___ and pound foolish",
+     "about": "Bill Skarsgård can make his eyes drift apart on his own, no effects needed."
+    },
+    "STAKE": {
+     "clue": "Wooden vampire-killer",
+     "nudge": "What you hold in a company, or a bet"
+    },
+    "SWAMP": {
+     "clue": "Bayou home of Wes Craven's 1982 green giant, ___ Thing",
+     "nudge": "Overwhelm with work, as in '___ed'"
+    },
+    "THEM": {
+     "clue": "1954 film about giant radioactive ants, with an exclamation point",
+     "nudge": "Those people, as an object",
+     "about": "It kicked off the 1950s craze for giant-bug movies."
+    }
+   }
+  },
+  {
+   "title": "Things That Go Bump",
+   "style": "freeform",
+   "rows": [
+    "####C###K",
+    "####OUIJA",
+    "HOTEL###Y",
+    "A#W#E#D#A",
+    "U#I##JACK",
+    "NUN#R#M#O",
+    "T#SPIRIT#",
+    "####N#E##",
+    "##REGAN##"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "OUIJA"
+    },
+    {
+     "dir": "across",
+     "answer": "HOTEL"
+    },
+    {
+     "dir": "across",
+     "answer": "JACK"
+    },
+    {
+     "dir": "across",
+     "answer": "NUN"
+    },
+    {
+     "dir": "across",
+     "answer": "SPIRIT"
+    },
+    {
+     "dir": "across",
+     "answer": "REGAN"
+    },
+    {
+     "dir": "down",
+     "answer": "COLE"
+    },
+    {
+     "dir": "down",
+     "answer": "KAYAKO"
+    },
+    {
+     "dir": "down",
+     "answer": "HAUNT"
+    },
+    {
+     "dir": "down",
+     "answer": "TWINS"
+    },
+    {
+     "dir": "down",
+     "answer": "DAMIEN"
+    },
+    {
+     "dir": "down",
+     "answer": "RING"
+    }
+   ],
+   "featured": "OUIJA",
+   "clues": {
+    "COLE": {
+     "clue": "Boy in The Sixth Sense who sees dead people",
+     "nudge": "Nat King ___",
+     "about": "Haley Joel Osment was nominated for an Oscar for the role."
+    },
+    "DAMIEN": {
+     "clue": "Boy with 666 hidden on his scalp",
+     "nudge": "Hirst who pickled a shark",
+     "about": "He's the Antichrist of The Omen (1976)."
+    },
+    "HAUNT": {
+     "clue": "What a ghost does to a house",
+     "nudge": "A favourite hangout: 'my old ___'"
+    },
+    "HOTEL": {
+     "clue": "The Overlook, for one",
+     "nudge": "The Eagles' California one, which you can never leave"
+    },
+    "JACK": {
+     "clue": "Torrance who never finishes his novel",
+     "nudge": "Tool for lifting a car, or a playing card",
+     "about": "His 'novel' turns out to be one sentence, typed over and over."
+    },
+    "KAYAKO": {
+     "clue": "Croaking ghost of Ju-On: The Grudge",
+     "nudge": "Starts like a small canoe"
+    },
+    "NUN": {
+     "clue": "Valak's habit-wearing disguise, in a 2018 title",
+     "nudge": "Sister who has taken vows"
+    },
+    "OUIJA": {
+     "clue": "Talking board with YES and NO in the corners",
+     "nudge": "French 'yes' glued to German 'yes'",
+     "about": "Mike Flanagan directed the 2016 prequel, Origin of Evil."
+    },
+    "REGAN": {
+     "clue": "Girl possessed in The Exorcist",
+     "nudge": "One of King Lear's daughters",
+     "about": "Linda Blair was 14 when the film came out."
+    },
+    "RING": {
+     "clue": "The ___ (2002), about a cursed videotape",
+     "nudge": "Wedding band",
+     "about": "It remakes Japan's Ringu (1998)."
+    },
+    "SPIRIT": {
+     "clue": "Ghost, by another name",
+     "nudge": "School ___ or team ___"
+    },
+    "TWINS": {
+     "clue": "Grady girls in matching blue dresses",
+     "nudge": "Gemini's symbol",
+     "about": "Kubrick cast real identical twins, Lisa and Louise Burns."
+    }
+   }
+  },
+  {
+   "title": "New Blood",
+   "style": "freeform",
+   "rows": [
+    "THOMASIN#",
+    "###I#U#O#",
+    "##CAGE#P#",
+    "##U#O#RED",
+    "##L#T#O#A",
+    "WITCH#S#N",
+    "#####DEMI"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "THOMASIN"
+    },
+    {
+     "dir": "across",
+     "answer": "CAGE"
+    },
+    {
+     "dir": "across",
+     "answer": "RED"
+    },
+    {
+     "dir": "across",
+     "answer": "WITCH"
+    },
+    {
+     "dir": "across",
+     "answer": "DEMI"
+    },
+    {
+     "dir": "down",
+     "answer": "MIA"
+    },
+    {
+     "dir": "down",
+     "answer": "SUE"
+    },
+    {
+     "dir": "down",
+     "answer": "NOPE"
+    },
+    {
+     "dir": "down",
+     "answer": "CULT"
+    },
+    {
+     "dir": "down",
+     "answer": "GOTH"
+    },
+    {
+     "dir": "down",
+     "answer": "ROSE"
+    },
+    {
+     "dir": "down",
+     "answer": "DANI"
+    }
+   ],
+   "featured": "WITCH",
+   "clues": {
+    "CAGE": {
+     "clue": "Nicolas who plays the killer in Longlegs",
+     "nudge": "Bird's home",
+     "about": "The director, Osgood Perkins, is the son of Psycho's Anthony Perkins."
+    },
+    "CULT": {
+     "clue": "Midsommar's Hårga, for one",
+     "nudge": "___ classic: a film with devoted fans"
+    },
+    "DANI": {
+     "clue": "Florence Pugh's grieving heroine in Midsommar",
+     "nudge": "Short for Danielle"
+    },
+    "DEMI": {
+     "clue": "Moore who stars in The Substance",
+     "nudge": "Half, as a prefix, as in a ___god",
+     "about": "The role won her a Golden Globe and her first Oscar nomination."
+    },
+    "GOTH": {
+     "clue": "Star of X, Pearl and MaXXXine",
+     "nudge": "Black-clad music subculture"
+    },
+    "MIA": {
+     "clue": "Talk to Me's grieving lead, played by Sophie Wilde",
+     "nudge": "Missing in action, as initials"
+    },
+    "NOPE": {
+     "clue": "Jordan Peele's 2022 UFO western",
+     "nudge": "Not a chance",
+     "about": "The thing in the sky gets the nickname Jean Jacket."
+    },
+    "RED": {
+     "clue": "Lupita Nyong'o's scissor-carrying double in Us",
+     "nudge": "Stop-sign colour"
+    },
+    "ROSE": {
+     "clue": "Chris's girlfriend in Get Out, with a dark secret",
+     "nudge": "Flower with thorns"
+    },
+    "SUE": {
+     "clue": "The younger, 'better' self in The Substance",
+     "nudge": "Take to court",
+     "about": "Margaret Qualley plays her."
+    },
+    "THOMASIN": {
+     "clue": "Anya Taylor-Joy's Puritan girl in Robert Eggers's 2015 debut",
+     "nudge": "Starts with the doubting apostle's name",
+     "about": "Black Phillip, the family goat, steals the film."
+    },
+    "WITCH": {
+     "clue": "The ___ (2015), Eggers's Puritan nightmare",
+     "nudge": "Halloween costume with a pointy hat"
+    }
+   }
+  },
+  {
+   "title": "Behind the Screams",
+   "style": "freeform",
+   "rows": [
+    "#######L#",
+    "#CTHULHU#",
+    "#H###O#C#",
+    "#A#WAN#I#",
+    "#N##S#POE",
+    "LEIGH#R#D",
+    "#Y###KING",
+    "######C#A",
+    "######E#R"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "CTHULHU"
+    },
+    {
+     "dir": "across",
+     "answer": "WAN"
+    },
+    {
+     "dir": "across",
+     "answer": "POE"
+    },
+    {
+     "dir": "across",
+     "answer": "LEIGH"
+    },
+    {
+     "dir": "across",
+     "answer": "KING"
+    },
+    {
+     "dir": "down",
+     "answer": "LUCIO"
+    },
+    {
+     "dir": "down",
+     "answer": "CHANEY"
+    },
+    {
+     "dir": "down",
+     "answer": "LON"
+    },
+    {
+     "dir": "down",
+     "answer": "ASH"
+    },
+    {
+     "dir": "down",
+     "answer": "PRICE"
+    },
+    {
+     "dir": "down",
+     "answer": "EDGAR"
+    }
+   ],
+   "featured": "CTHULHU",
+   "clues": {
+    "ASH": {
+     "clue": "Bruce Campbell's chainsaw-handed hero",
+     "nudge": "Tree whose wood makes baseball bats"
+    },
+    "CHANEY": {
+     "clue": "The Man of a Thousand Faces, of silent horror",
+     "nudge": "Surname of the 1925 Phantom of the Opera",
+     "about": "He did his own makeup, guarding his methods like magic tricks."
+    },
+    "CTHULHU": {
+     "clue": "Lovecraft's tentacled sleeper",
+     "nudge": "Starts with CTH, which almost nothing does",
+     "about": "H. P. Lovecraft introduced Cthulhu in \"The Call of Cthulhu\", published in 1928."
+    },
+    "EDGAR": {
+     "clue": "First name of The Raven's poet",
+     "nudge": "Mystery writers' top award"
+    },
+    "KING": {
+     "clue": "Stephen behind Carrie, It and The Shining",
+     "nudge": "Chess piece you must protect",
+     "about": "Stephen King's first published novel was \"Carrie\", in 1974."
+    },
+    "LEIGH": {
+     "clue": "Janet who checks into the Bates Motel",
+     "nudge": "Vivien who played Scarlett O'Hara",
+     "about": "Janet Leigh's daughter Jamie Lee Curtis became a scream queen too, starting with \"Halloween\" in 1978."
+    },
+    "LON": {
+     "clue": "First name of the 1925 Phantom of the Opera",
+     "nudge": "His son, Junior, played the Wolf Man"
+    },
+    "LUCIO": {
+     "clue": "Fulci, the godfather of gore",
+     "nudge": "Italian form of Lucius"
+    },
+    "POE": {
+     "clue": "Poet behind The Pit and the Pendulum",
+     "nudge": "Pilot Dameron in Star Wars"
+    },
+    "PRICE": {
+     "clue": "Vincent of House on Haunted Hill",
+     "nudge": "Tag at the store",
+     "about": "He delivers the spoken rap on Michael Jackson's Thriller."
+    },
+    "WAN": {
+     "clue": "James behind Saw, Insidious and The Conjuring",
+     "nudge": "Pale, like someone who's seen a ghost"
+    }
+   }
+  }
+ ]
 }

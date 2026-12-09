@@ -1,53 +1,103 @@
 {
  "date": "2026-12-04",
  "rows": [
-  "##WIG",
-  "#BETA",
-  "ALLEY",
-  "CALM#",
-  "EHS##"
+  "BAY#MAP",
+  "ERA#AGE",
+  "EMPEROR",
+  "##PAT##",
+  "SPIRITS",
+  "HEN#AHA",
+  "EGG#LET"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "WIG"
+   "answer": "BAY"
   },
   {
    "dir": "across",
-   "answer": "BETA"
+   "answer": "MAP"
   },
   {
    "dir": "across",
-   "answer": "ALLEY"
+   "answer": "ERA"
   },
   {
    "dir": "across",
-   "answer": "CALM"
+   "answer": "AGE"
   },
   {
    "dir": "across",
-   "answer": "EHS"
+   "answer": "EMPEROR"
+  },
+  {
+   "dir": "across",
+   "answer": "PAT"
+  },
+  {
+   "dir": "across",
+   "answer": "SPIRITS"
+  },
+  {
+   "dir": "across",
+   "answer": "HEN"
+  },
+  {
+   "dir": "across",
+   "answer": "AHA"
+  },
+  {
+   "dir": "across",
+   "answer": "EGG"
+  },
+  {
+   "dir": "across",
+   "answer": "LET"
   },
   {
    "dir": "down",
-   "answer": "WELLS"
+   "answer": "BEE"
   },
   {
    "dir": "down",
-   "answer": "ITEM"
+   "answer": "ARM"
   },
   {
    "dir": "down",
-   "answer": "GAY"
+   "answer": "YAPPING"
   },
   {
    "dir": "down",
-   "answer": "BLAH"
+   "answer": "MARTIAL"
   },
   {
    "dir": "down",
-   "answer": "ACE"
+   "answer": "AGO"
+  },
+  {
+   "dir": "down",
+   "answer": "PER"
+  },
+  {
+   "dir": "down",
+   "answer": "EAR"
+  },
+  {
+   "dir": "down",
+   "answer": "SHE"
+  },
+  {
+   "dir": "down",
+   "answer": "PEG"
+  },
+  {
+   "dir": "down",
+   "answer": "THE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAT"
   }
  ],
- "featured": "ALLEY"
+ "featured": "EMPEROR"
 }

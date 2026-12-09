@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-15",
+ "kind": "stella",
+ "rows": [
+  "#TON##LOS",
+  "HOBO#SAIL",
+  "INSTANTLY",
+  "SEE#LIE##",
+  "##SHOPS##",
+  "##SIN#TAB",
+  "SAIDGRACE",
+  "ALOE#AGED",
+  "YEN##YES#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TON"
+  },
+  {
+   "dir": "across",
+   "answer": "LOS"
+  },
+  {
+   "dir": "across",
+   "answer": "HOBO"
+  },
+  {
+   "dir": "across",
+   "answer": "SAIL"
+  },
+  {
+   "dir": "across",
+   "answer": "INSTANTLY"
+  },
+  {
+   "dir": "across",
+   "answer": "SEE"
+  },
+  {
+   "dir": "across",
+   "answer": "LIE"
+  },
+  {
+   "dir": "across",
+   "answer": "SHOPS"
+  },
+  {
+   "dir": "across",
+   "answer": "SIN"
+  },
+  {
+   "dir": "across",
+   "answer": "TAB"
+  },
+  {
+   "dir": "across",
+   "answer": "SAIDGRACE"
+  },
+  {
+   "dir": "across",
+   "answer": "ALOE"
+  },
+  {
+   "dir": "across",
+   "answer": "AGED"
+  },
+  {
+   "dir": "across",
+   "answer": "YEN"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "TONE"
+  },
+  {
+   "dir": "down",
+   "answer": "OBSESSION"
+  },
+  {
+   "dir": "down",
+   "answer": "NOT"
+  },
+  {
+   "dir": "down",
+   "answer": "LATESTAGE"
+  },
+  {
+   "dir": "down",
+   "answer": "OIL"
+  },
+  {
+   "dir": "down",
+   "answer": "SLY"
+  },
+  {
+   "dir": "down",
+   "answer": "HIS"
+  },
+  {
+   "dir": "down",
+   "answer": "SNIP"
+  },
+  {
+   "dir": "down",
+   "answer": "ALONG"
+  },
+  {
+   "dir": "down",
+   "answer": "HIDE"
+  },
+  {
+   "dir": "down",
+   "answer": "ACES"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "SAY"
+  },
+  {
+   "dir": "down",
+   "answer": "ALE"
+  },
+  {
+   "dir": "down",
+   "answer": "RAY"
+  }
+ ],
+ "featured": "SEE"
+}

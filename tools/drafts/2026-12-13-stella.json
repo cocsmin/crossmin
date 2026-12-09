@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-13",
+ "kind": "stella",
+ "rows": [
+  "##HIT#SPA",
+  "CHICA#PAN",
+  "LEGENDARY",
+  "ASH##ERA#",
+  "WINS#LESS",
+  "#TOE##TIE",
+  "SATELLITE",
+  "ATE#AIMED",
+  "YES#BEE##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HIT"
+  },
+  {
+   "dir": "across",
+   "answer": "SPA"
+  },
+  {
+   "dir": "across",
+   "answer": "CHICA"
+  },
+  {
+   "dir": "across",
+   "answer": "PAN"
+  },
+  {
+   "dir": "across",
+   "answer": "LEGENDARY"
+  },
+  {
+   "dir": "across",
+   "answer": "ASH"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "WINS"
+  },
+  {
+   "dir": "across",
+   "answer": "LESS"
+  },
+  {
+   "dir": "across",
+   "answer": "TOE"
+  },
+  {
+   "dir": "across",
+   "answer": "TIE"
+  },
+  {
+   "dir": "across",
+   "answer": "SATELLITE"
+  },
+  {
+   "dir": "across",
+   "answer": "ATE"
+  },
+  {
+   "dir": "across",
+   "answer": "AIMED"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "across",
+   "answer": "BEE"
+  },
+  {
+   "dir": "down",
+   "answer": "HIGHNOTES"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "TAN"
+  },
+  {
+   "dir": "down",
+   "answer": "SPARETIME"
+  },
+  {
+   "dir": "down",
+   "answer": "PARASITE"
+  },
+  {
+   "dir": "down",
+   "answer": "ANY"
+  },
+  {
+   "dir": "down",
+   "answer": "CLAW"
+  },
+  {
+   "dir": "down",
+   "answer": "HESITATE"
+  },
+  {
+   "dir": "down",
+   "answer": "DEL"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SEED"
+  },
+  {
+   "dir": "down",
+   "answer": "SAY"
+  },
+  {
+   "dir": "down",
+   "answer": "LAB"
+  },
+  {
+   "dir": "down",
+   "answer": "LIE"
+  }
+ ],
+ "featured": "SPA"
+}
