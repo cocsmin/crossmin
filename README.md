@@ -13,7 +13,7 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 ## What it does
 
 - **A new 5×5 every day**, an archive of past days, and themed specials.
-- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, more to come), grouped into shelves like Gaming, Movies & TV and Music. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme.
+- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, Clued by Daylight for Dead by Daylight, more to come), grouped into shelves like Gaming, Movies & TV and Music. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme.
 - **A hint ladder on every clue.** First an easier second clue, then one letter, then the whole word. Unlimited, no shame.
 - **A Check button** that marks wrong letters in red once you want to know. It lights up when the grid is full. Reveal a square, a word or the whole grid from the menu, plus optional autocheck, a timer, streaks and best times.
 - **Notes after every solve**: a short fact about some of the answers.

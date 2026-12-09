@@ -1,5 +1,39 @@
 [
  {
+  "slug": "dead-by-daylight",
+  "category": "Gaming",
+  "title": "Clued by Daylight",
+  "subtitle": "Dead by Daylight crosswords",
+  "blurb": "Criss-cross puzzles for anyone who has escaped the Fog, or hooked their way through it. Every answer comes from the game: killers, survivors, perks, maps and slang.",
+  "notice": "Unofficial fan puzzles. Dead by Daylight is a trademark of Behaviour Interactive, and licensed characters belong to their owners. Crossmin is not affiliated with or endorsed by any of them.",
+  "puzzles": [
+   {
+    "id": "dead-by-daylight-1",
+    "n": 1,
+    "title": "First Trial",
+    "w": 11,
+    "mask": ".###.##.....#...#.##.#.###......#...###.##.##.#.....#.##.####.#.###.#.......##.####.#.###.#....#...#.####.#.#..........#.",
+    "style": "freeform"
+   },
+   {
+    "id": "dead-by-daylight-2",
+    "n": 2,
+    "title": "Killer Instinct",
+    "w": 11,
+    "mask": "###......#..######.##..........#..#.####.##......##.##..#.###.#.#..#.........##.###.#.#.......##.#.##.##.######..........",
+    "style": "freeform"
+   },
+   {
+    "id": "dead-by-daylight-3",
+    "n": 3,
+    "title": "Into the Realms",
+    "w": 11,
+    "mask": ".##.######..##.#.##.#.......##.#..##.#.##.#..#.##.##.#..#.##......##....##.#..#.##.##.#..#..........#.#####.##......#....",
+    "style": "freeform"
+   }
+  ]
+ },
+ {
   "slug": "genshin-impact",
   "category": "Gaming",
   "title": "Grid Impact",

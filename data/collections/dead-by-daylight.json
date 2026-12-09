@@ -1,0 +1,436 @@
+{
+ "slug": "dead-by-daylight",
+ "category": "Gaming",
+ "title": "Clued by Daylight",
+ "subtitle": "Dead by Daylight crosswords",
+ "blurb": "Criss-cross puzzles for anyone who has escaped the Fog, or hooked their way through it. Every answer comes from the game: killers, survivors, perks, maps and slang.",
+ "notice": "Unofficial fan puzzles. Dead by Daylight is a trademark of Behaviour Interactive, and licensed characters belong to their owners. Crossmin is not affiliated with or endorsed by any of them.",
+ "puzzles": [
+  {
+   "title": "First Trial",
+   "style": "freeform",
+   "rows": [
+    "A###M##KATE",
+    "U#NEA#F##O#",
+    "R###PALLET#",
+    "ACE###A##E#",
+    "#A#CHEST#M#",
+    "#M####H#L##",
+    "#P#TOOLBOX#",
+    "#F####I#C##",
+    "#I#FENG#KEY",
+    "#R####H#E#U",
+    "GENERATOR#I"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "KATE"
+    },
+    {
+     "dir": "across",
+     "answer": "NEA"
+    },
+    {
+     "dir": "across",
+     "answer": "PALLET"
+    },
+    {
+     "dir": "across",
+     "answer": "ACE"
+    },
+    {
+     "dir": "across",
+     "answer": "CHEST"
+    },
+    {
+     "dir": "across",
+     "answer": "TOOLBOX"
+    },
+    {
+     "dir": "across",
+     "answer": "FENG"
+    },
+    {
+     "dir": "across",
+     "answer": "KEY"
+    },
+    {
+     "dir": "across",
+     "answer": "GENERATOR"
+    },
+    {
+     "dir": "down",
+     "answer": "AURA"
+    },
+    {
+     "dir": "down",
+     "answer": "MAP"
+    },
+    {
+     "dir": "down",
+     "answer": "TOTEM"
+    },
+    {
+     "dir": "down",
+     "answer": "FLASHLIGHT"
+    },
+    {
+     "dir": "down",
+     "answer": "CAMPFIRE"
+    },
+    {
+     "dir": "down",
+     "answer": "LOCKER"
+    },
+    {
+     "dir": "down",
+     "answer": "YUI"
+    }
+   ],
+   "clues": {
+    "KATE": {
+     "clue": "Country singer survivor who plays guitar",
+     "nudge": "Survivor Denson",
+     "about": "Her perk Windows of Opportunity shows where the nearest windows and pallets are."
+    },
+    "NEA": {
+     "clue": "Swedish street artist survivor, Karlsson",
+     "nudge": "Survivor with Urban Evasion",
+     "about": "Her perk Balanced Landing makes big drops much less painful."
+    },
+    "PALLET": {
+     "clue": "Wooden board you slam down on a killer's head",
+     "nudge": "Drop it, stun them, run"
+    },
+    "ACE": {
+     "clue": "Gambler survivor Visconti",
+     "nudge": "Survivor with Up the Ante and Open-Handed",
+     "about": "Open-Handed boosts aura reading for the whole team."
+    },
+    "CHEST": {
+     "clue": "Box survivors rummage through for items",
+     "nudge": "Plunderer's Instinct helps you find these",
+     "about": "Plunderer's Instinct also makes rarer items more likely."
+    },
+    "TOOLBOX": {
+     "clue": "Item that speeds up repairs and can sabotage hooks",
+     "nudge": "Red box of tools",
+     "about": "Jake's perk Saboteur lets you sabotage even without one."
+    },
+    "FENG": {
+     "clue": "Pro gamer survivor with Lithe",
+     "nudge": "Survivor Min",
+     "about": "Her perk Technician stops failed skill checks from blowing up a repair."
+    },
+    "KEY": {
+     "clue": "Rare item that can unlock the hatch",
+     "nudge": "Broken, dull or skeleton"
+    },
+    "GENERATOR": {
+     "clue": "Repair five of these to power the exit gates",
+     "nudge": "Gen, for short",
+     "about": "Survivors racing through them is called a gen rush."
+    },
+    "AURA": {
+     "clue": "What Kindred or Bond lets you see through walls",
+     "nudge": "Glowing outline"
+    },
+    "MAP": {
+     "clue": "Item that tracks nearby objectives",
+     "nudge": "The rainbow version is the rarest"
+    },
+    "TOTEM": {
+     "clue": "Pile of bones you cleanse to break a hex",
+     "nudge": "Dull or hex, made of skulls and candles",
+     "about": "Nancy's Inner Strength heals you after you cleanse one."
+    },
+    "FLASHLIGHT": {
+     "clue": "Item that blinds the killer",
+     "nudge": "Shine it in their face to save someone",
+     "about": "The perk Lightborn makes a killer immune to it."
+    },
+    "CAMPFIRE": {
+     "clue": "Where survivors sit between trials",
+     "nudge": "The lobby's crackling fire"
+    },
+    "LOCKER": {
+     "clue": "Hiding spot a killer might yank you out of",
+     "nudge": "Metal cabinet, perfect for Head On",
+     "about": "Head On lets you stun the killer by bursting out of one."
+    },
+    "YUI": {
+     "clue": "Street racer survivor Kimura",
+     "nudge": "Survivor with Lucky Break and Any Means Necessary"
+    }
+   },
+   "featured": "FLASHLIGHT"
+  },
+  {
+   "title": "Killer Instinct",
+   "style": "freeform",
+   "rows": [
+    "###LEGION#X",
+    "K######N##E",
+    "NIGHTMARE#N",
+    "I#H####Y##O",
+    "GHOUL##O##M",
+    "H#S###P#L#O",
+    "T#TERRIFIER",
+    "##F###G#C#P",
+    "WRAITH##H#H",
+    "##C##A#####",
+    "#DEMOGORGON"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "LEGION"
+    },
+    {
+     "dir": "across",
+     "answer": "NIGHTMARE"
+    },
+    {
+     "dir": "across",
+     "answer": "GHOUL"
+    },
+    {
+     "dir": "across",
+     "answer": "TERRIFIER"
+    },
+    {
+     "dir": "across",
+     "answer": "WRAITH"
+    },
+    {
+     "dir": "across",
+     "answer": "DEMOGORGON"
+    },
+    {
+     "dir": "down",
+     "answer": "ONRYO"
+    },
+    {
+     "dir": "down",
+     "answer": "XENOMORPH"
+    },
+    {
+     "dir": "down",
+     "answer": "KNIGHT"
+    },
+    {
+     "dir": "down",
+     "answer": "GHOSTFACE"
+    },
+    {
+     "dir": "down",
+     "answer": "PIG"
+    },
+    {
+     "dir": "down",
+     "answer": "LICH"
+    },
+    {
+     "dir": "down",
+     "answer": "HAG"
+    }
+   ],
+   "clues": {
+    "LEGION": {
+     "clue": "Teenage gang killer with Feral Frenzy",
+     "nudge": "Frank, Julie, Susie and Joey",
+     "about": "Their realm is Mount Ormond, a ski resort."
+    },
+    "NIGHTMARE": {
+     "clue": "Freddy Krueger's killer title",
+     "nudge": "Killer who pulls survivors into the Dream World",
+     "about": "His realm is Badham Preschool."
+    },
+    "GHOUL": {
+     "clue": "Ken Kaneki's killer title, from a 2025 anime crossover",
+     "nudge": "Anime killer who leaps on survivors with red tentacles"
+    },
+    "TERRIFIER": {
+     "clue": "Art the Clown's killer title, added in November 2026",
+     "nudge": "The newest killer, a silent clown"
+    },
+    "WRAITH": {
+     "clue": "Killer who rings a bell to turn invisible",
+     "nudge": "Philip Ojomo, one of the original killers",
+     "about": "Philip worked at Autohaven Wreckers, crushing cars."
+    },
+    "DEMOGORGON": {
+     "clue": "Stranger Things monster that opens portals",
+     "nudge": "Killer whose face opens like a flower",
+     "about": "It left the game with its chapter in 2021 and came back in 2023."
+    },
+    "ONRYO": {
+     "clue": "Sadako's killer title, crawling out of TVs",
+     "nudge": "Ring killer who spreads Condemned",
+     "about": "Survivors can carry her VHS tape to another TV to slow the curse."
+    },
+    "XENOMORPH": {
+     "clue": "Alien killer that hunts through tunnels",
+     "nudge": "Creature from the Alien chapter",
+     "about": "Survivors fight back with remote flame turrets."
+    },
+    "KNIGHT": {
+     "clue": "Killer who summons guards to hunt for him",
+     "nudge": "Armored killer Tarhos Kovács",
+     "about": "His guards are the Assassin, the Jailer and the Carnifex."
+    },
+    "GHOSTFACE": {
+     "clue": "Masked killer who stalks to mark survivors",
+     "nudge": "Danny Johnson's killer title"
+    },
+    "PIG": {
+     "clue": "Amanda Young's killer title",
+     "nudge": "Killer with reverse bear traps",
+     "about": "Her realm is Gideon Meat Plant."
+    },
+    "LICH": {
+     "clue": "Vecna's killer title",
+     "nudge": "Dungeons & Dragons spellcaster killer"
+    },
+    "HAG": {
+     "clue": "Swamp killer who draws phantom traps",
+     "nudge": "Lisa Sherwood's killer title",
+     "about": "Her realm is Backwater Swamp."
+    }
+   },
+   "featured": "DEMOGORGON"
+  },
+  {
+   "title": "Into the Realms",
+   "style": "freeform",
+   "rows": [
+    "B##L######M",
+    "A##O#P##A#A",
+    "DEVOUR##D#C",
+    "H##P#E##R#M",
+    "A#Y##S##E#I",
+    "M#A##TUNNEL",
+    "##MORI##A#L",
+    "R#A##G##L#A",
+    "I#OBSESSION",
+    "F#K#####N##",
+    "TEABAG#LERY"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "DEVOUR"
+    },
+    {
+     "dir": "across",
+     "answer": "TUNNEL"
+    },
+    {
+     "dir": "across",
+     "answer": "MORI"
+    },
+    {
+     "dir": "across",
+     "answer": "OBSESSION"
+    },
+    {
+     "dir": "across",
+     "answer": "TEABAG"
+    },
+    {
+     "dir": "across",
+     "answer": "LERY"
+    },
+    {
+     "dir": "down",
+     "answer": "BADHAM"
+    },
+    {
+     "dir": "down",
+     "answer": "LOOP"
+    },
+    {
+     "dir": "down",
+     "answer": "MACMILLAN"
+    },
+    {
+     "dir": "down",
+     "answer": "PRESTIGE"
+    },
+    {
+     "dir": "down",
+     "answer": "ADRENALINE"
+    },
+    {
+     "dir": "down",
+     "answer": "YAMAOKA"
+    },
+    {
+     "dir": "down",
+     "answer": "RIFT"
+    }
+   ],
+   "clues": {
+    "DEVOUR": {
+     "clue": "Hex: ___ Hope, which turns deadly at five tokens",
+     "nudge": "The Hag's famous hex perk",
+     "about": "At three tokens survivors become Exposed; at five, the killer can kill by hand."
+    },
+    "TUNNEL": {
+     "clue": "Slang for chasing the same survivor right off the hook",
+     "nudge": "Dig through the ground, in DBD terms",
+     "about": "Off the Record and Decisive Strike exist mostly because of it."
+    },
+    "MORI": {
+     "clue": "Memento ___, an offering that lets the killer execute",
+     "nudge": "Ivory or ebony offering",
+     "about": "From 'memento mori', Latin for 'remember that you will die'."
+    },
+    "OBSESSION": {
+     "clue": "Survivor singled out by certain perks",
+     "nudge": "The killer's chosen target, marked from the start"
+    },
+    "TEABAG": {
+     "clue": "Crouching over and over to taunt",
+     "nudge": "Bad-mannered celebration at the exit gate"
+    },
+    "LERY": {
+     "clue": "___'s Memorial Institute, the Doctor's realm",
+     "nudge": "Hospital map with a Treatment Theatre"
+    },
+    "BADHAM": {
+     "clue": "___ Preschool, the Nightmare's realm",
+     "nudge": "Springwood's school map"
+    },
+    "LOOP": {
+     "clue": "Run circles around a pallet or window to waste the killer's time",
+     "nudge": "Chase move: keep running the same circuit"
+    },
+    "MACMILLAN": {
+     "clue": "___ Estate, the Trapper's realm",
+     "nudge": "Family name of Evan, the first killer",
+     "about": "Its maps include Coal Tower, Groaning Storehouse and Suffocation Pit."
+    },
+    "PRESTIGE": {
+     "clue": "Reset a character after level 50 for rewards",
+     "nudge": "Bloody outfits come from doing this"
+    },
+    "ADRENALINE": {
+     "clue": "Perk that heals and speeds you up when the gates are powered",
+     "nudge": "Meg's endgame perk"
+    },
+    "YAMAOKA": {
+     "clue": "___ Estate, realm of the Spirit and the Oni",
+     "nudge": "Family name of Rin and Kazan",
+     "about": "Its maps are Family Residence and Sanctum of Wrath."
+    },
+    "RIFT": {
+     "clue": "The Tome's battle-pass track",
+     "nudge": "Earn fragments to climb it"
+    }
+   },
+   "featured": "MACMILLAN"
+  }
+ ]
+}
