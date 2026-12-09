@@ -13,7 +13,7 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 ## What it does
 
 - **A new 5×5 every day**, an archive of past days, and themed specials.
-- **Collections**: series of puzzles on one subject that you can play any time, as many as you like, in any grid size up to 9×9 Midis and beyond.
+- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, more to come), grouped into shelves like Gaming, Movies & TV and Music. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme.
 - **A hint ladder on every clue.** First an easier second clue, then one letter, then the whole word. Unlimited, no shame.
 - **A Check button** that marks wrong letters in red once you want to know. It lights up when the grid is full. Reveal a square, a word or the whole grid from the menu, plus optional autocheck, a timer, streaks and best times.
 - **Notes after every solve**: a short fact about some of the answers.
@@ -59,12 +59,22 @@ npm test
 ### Collections
 
 ```
-node tools/collection.mjs --slug video-games --title "Video Games" --blurb "Boss fights and power-ups." --size 9 --count 3 --words "MARIO,ZELDA,SONIC,..."
-# add clues for the answers it lists (in data/clues.txt, or per puzzle under "clues")
+# criss-cross: every answer is a theme word, crossing on shared letters (fits an 11x11 box by default)
+node tools/crisscross.mjs --slug genshin-impact --title "Domain Clear" --words "MELT,BLOOM,SWIRL,..."
+# or a classic square grid of any size, with theme words planted among everyday fill
+node tools/collection.mjs --slug video-games --size 9 --count 3 --words "MARIO,ZELDA,SONIC,..."
+# add clues for the answers it lists (per puzzle under "clues", or in data/clues.txt)
 node tools/build.mjs
 ```
 
-A collection is one file, `data/collections/<slug>.json`, with `slug`, `title`, `blurb` and a list of `puzzles` (each with `rows`, optional `title`, `featured` and `clues`). The build writes `puzzles/<slug>-<n>.ipuz` and `puzzles/collections.json`. Grids of any size are filled from random rotationally symmetric layouts where every square is checked both ways.
+A collection is one file, `data/collections/<slug>.json`:
+
+- `slug`, `title` (can be a pun), `subtitle` (says plainly what it is, e.g. "Genshin Impact crosswords"), `blurb`
+- `category`: the shelf it sits on in the Collections tab (`Gaming`, `Movies & TV`, `Music`, or a new one)
+- `notice`: the small print under the series, e.g. the "unofficial, not affiliated" trademark line
+- `puzzles`: each with `rows`, `answers`, `clues` (`{ "ANSWER": { "clue", "nudge", "about" } }`), optional `title`, `featured`, and `style: "freeform"` for criss-cross grids (the gaps between words show as open page instead of black squares)
+
+The build writes `puzzles/<slug>-<n>.ipuz` and `puzzles/collections.json`. Use only names and facts from the source; no logos, art, lyrics or text copied from wikis.
 
 ### Themed specials
 

@@ -21,7 +21,8 @@ const byLen = await loadWords(size);
 for (const w of themeWords) {
   const list = (byLen[w.length] ??= []);
   const e = list.find((x) => x.word === w);
-  if (e) e.weight = Math.max(e.weight, 50) * 4; else list.push({ word: w, form: w.toLowerCase(), kind: 'word', weight: 200 });
+  // Heavier than everyday words, so the filler often reaches for a theme answer (too heavy and ordinary words never get tried).
+  if (e) e.weight = 600; else list.push({ word: w, form: w.toLowerCase(), kind: 'word', weight: 600 });
 }
 const fill = makeFiller(byLen);
 const info = entryInfo(byLen);
@@ -32,17 +33,20 @@ for (const p of col.puzzles) for (const a of p.answers) used.set(a.answer, (used
 
 const rng = mulberry32(hash(`${slug}:${col.puzzles.length}`));
 const pick = (a) => a[Math.floor(rng() * a.length)];
-const plant = Number(arg('plant') ?? (size > 5 ? 4 : 2));
+const plant = Number(arg('plant') ?? (size > 5 ? 3 : 2));
+const maxShort = Number(arg('max-short') ?? (size > 5 ? 10 : 99));
 for (let k = 0; k < count; k++) {
   let best = null;
   const tries = Number(arg('tries') ?? (size > 5 ? 150 : 3000));
   for (let attempt = 0; attempt < tries; attempt++) {
-    const layout = makePattern(size, rng);
+    // Few 3-letter slots: that's where abbreviations and crosswordese creep in.
+    let layout = makePattern(size, rng);
+    for (let n = 0; n < 200 && slotsOf(layout).filter((s) => s.cells.length === 3).length > maxShort; n++) layout = makePattern(size, rng);
     const dir = pick(['across', 'down']);
     const grid = layout.map((r) => [...r]);
-    // Theme answers go in parallel slots so they never cross; fresh ones first.
+    // Theme answers go in the longest parallel slots, so they never cross and they get the spotlight; fresh ones first.
     const seeds = [];
-    for (const s of slotsOf(layout).filter((s) => s.dir === dir).sort(() => rng() - 0.5)) {
+    for (const s of slotsOf(layout).filter((s) => s.dir === dir && s.cells.length >= 5).sort((a, b) => b.cells.length - a.cells.length || rng() - 0.5)) {
       if (seeds.length >= plant) break;
       const fits = [...themeWords].filter((w) => w.length === s.cells.length && !seeds.includes(w));
       const fresh = fits.filter((w) => !used.has(w));
@@ -57,7 +61,9 @@ for (let k = 0; k < count; k++) {
     const words = slotsOf(rows).map((s) => s.cells.map(([r, c]) => rows[r][c]).join(''));
     if (new Set(words).size !== words.length) continue;
     const themed = words.filter((w) => themeWords.has(w)).length;
-    const score = themed * 3 - words.filter(junk).length * 4 - words.filter((w) => info.get(w).kind === 'proper').length * 2;
+    // Long theme answers count most; obscure fill and stray names cost.
+    const themeLetters = words.filter((w) => themeWords.has(w)).reduce((n, w) => n + w.length, 0);
+    const score = themeLetters / 2 - words.filter(junk).length * 4 - words.filter((w) => !themeWords.has(w) && info.get(w).kind === 'proper').length * 2;
     if (!best || score > best.score) best = { rows, words, score, themed };
   }
   if (!best) throw new Error(`No ${size}x${size} grid found. Try more --tries or more --words.`);

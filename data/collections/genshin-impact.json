@@ -1,0 +1,404 @@
+{
+ "slug": "genshin-impact",
+ "category": "Gaming",
+ "title": "Grid Impact",
+ "subtitle": "Genshin Impact crosswords",
+ "blurb": "Criss-cross puzzles for anyone who plays Genshin Impact. Every answer comes from the game: characters, places, combat and everyday life in Teyvat.",
+ "notice": "Unofficial fan puzzles. Genshin Impact is a trademark of HoYoverse. Crossmin is not affiliated with or endorsed by HoYoverse.",
+ "puzzles": [
+  {
+   "title": "First Steps",
+   "style": "freeform",
+   "rows": [
+    "####GNOSIS#",
+    "A##K#####U#",
+    "MORA#W#V#M#",
+    "B##TRAVELER",
+    "E##H#Y#N#R#",
+    "R#TEAPOT#U#",
+    "###R#O#I###",
+    "PITY#I##Q##",
+    "###N#NAHIDA",
+    "KLEE#T##Q##",
+    "######SLIME"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "GNOSIS"
+    },
+    {
+     "dir": "across",
+     "answer": "MORA"
+    },
+    {
+     "dir": "across",
+     "answer": "TRAVELER"
+    },
+    {
+     "dir": "across",
+     "answer": "TEAPOT"
+    },
+    {
+     "dir": "across",
+     "answer": "PITY"
+    },
+    {
+     "dir": "across",
+     "answer": "NAHIDA"
+    },
+    {
+     "dir": "across",
+     "answer": "KLEE"
+    },
+    {
+     "dir": "across",
+     "answer": "SLIME"
+    },
+    {
+     "dir": "down",
+     "answer": "SUMERU"
+    },
+    {
+     "dir": "down",
+     "answer": "AMBER"
+    },
+    {
+     "dir": "down",
+     "answer": "KATHERYNE"
+    },
+    {
+     "dir": "down",
+     "answer": "WAYPOINT"
+    },
+    {
+     "dir": "down",
+     "answer": "VENTI"
+    },
+    {
+     "dir": "down",
+     "answer": "QIQI"
+    }
+   ],
+   "clues": {
+    "GNOSIS": {
+     "clue": "God-gem each Archon carries, which the Fatui are collecting",
+     "nudge": "The Tsaritsa wants all seven of these",
+     "about": "The word is Greek for 'knowledge'."
+    },
+    "MORA": {
+     "clue": "Coin you never seem to have enough of",
+     "nudge": "Gold currency for leveling and crafting",
+     "about": "Zhongli famously never carries any, though the coins are said to be minted from his own power."
+    },
+    "TRAVELER": {
+     "clue": "You, crossing Teyvat in search of a lost twin",
+     "nudge": "The protagonist's title",
+     "about": "Whichever twin you pick, the other ends up leading the Abyss Order."
+    },
+    "TEAPOT": {
+     "clue": "Serenitea ___, a pocket realm you decorate",
+     "nudge": "Housing system you unlock in Liyue",
+     "about": "Its caretaker is a teapot spirit named Tubby."
+    },
+    "PITY": {
+     "clue": "Gacha safety net that guarantees a 5-star by wish 90",
+     "nudge": "What counts up with every wish that misses",
+     "about": "Players call the jump in odds after about wish 74 'soft pity'."
+    },
+    "NAHIDA": {
+     "clue": "Lesser Lord Kusanali, the young Dendro Archon",
+     "nudge": "God of wisdom who was kept in the Sanctuary of Surasthana",
+     "about": "She spent five centuries confined in that sanctuary before the Traveler helped free her."
+    },
+    "KLEE": {
+     "clue": "Small Spark Knight with a passion for explosives",
+     "nudge": "Fish-blasting enthusiast who often ends up in confinement",
+     "about": "Her mother Alice is a famous adventurer and author."
+    },
+    "SLIME": {
+     "clue": "Bouncy blob that comes in every element",
+     "nudge": "Its condensate is one of the first drops you collect"
+    },
+    "SUMERU": {
+     "clue": "Nation of wisdom, home of the Akademiya",
+     "nudge": "Rainforest-and-desert nation",
+     "about": "It's named after Mount Sumeru, the sacred mountain of Hindu and Buddhist cosmology."
+    },
+    "AMBER": {
+     "clue": "Outrider who teaches you to glide",
+     "nudge": "Pyro archer of the Knights of Favonius, with her doll Baron Bunny",
+     "about": "Her grandfather founded the Outriders."
+    },
+    "KATHERYNE": {
+     "clue": "Adventurers' Guild receptionist you meet in every city",
+     "nudge": "She hands out your daily commission rewards",
+     "about": "Her greeting, 'Ad astra abyssosque!', is Latin for 'to the stars and the abyss'."
+    },
+    "WAYPOINT": {
+     "clue": "Teleport ___, where fast travel drops you",
+     "nudge": "Glowing pillar you unlock on the map"
+    },
+    "VENTI": {
+     "clue": "Lazy bard who's secretly Barbatos",
+     "nudge": "Anemo Archon who loves dandelion wine",
+     "about": "He borrowed his face from a friend who died in Mondstadt's ancient revolution."
+    },
+    "QIQI": {
+     "clue": "Zombie herbalist at Bubu Pharmacy",
+     "nudge": "Little Cryo healer who writes everything down so she won't forget",
+     "about": "She's afraid of Hu Tao, who keeps trying to bury her."
+    }
+   },
+   "featured": "KATHERYNE"
+  },
+  {
+   "title": "Domain Clear",
+   "style": "freeform",
+   "rows": [
+    "BLOOM#C###M",
+    "###V#FREEZE",
+    "###E##Y###L",
+    "ANDRIUS#L#T",
+    "R##L##T#E##",
+    "T#BOW#ABYSS",
+    "I##A##L#L#W",
+    "F##D##L#I#I",
+    "ASCENSION#R",
+    "C##D##Z#E#L",
+    "T###ORE####"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "BLOOM"
+    },
+    {
+     "dir": "across",
+     "answer": "FREEZE"
+    },
+    {
+     "dir": "across",
+     "answer": "ANDRIUS"
+    },
+    {
+     "dir": "across",
+     "answer": "BOW"
+    },
+    {
+     "dir": "across",
+     "answer": "ABYSS"
+    },
+    {
+     "dir": "across",
+     "answer": "ASCENSION"
+    },
+    {
+     "dir": "across",
+     "answer": "ORE"
+    },
+    {
+     "dir": "down",
+     "answer": "OVERLOADED"
+    },
+    {
+     "dir": "down",
+     "answer": "CRYSTALLIZE"
+    },
+    {
+     "dir": "down",
+     "answer": "MELT"
+    },
+    {
+     "dir": "down",
+     "answer": "ARTIFACT"
+    },
+    {
+     "dir": "down",
+     "answer": "LEYLINE"
+    },
+    {
+     "dir": "down",
+     "answer": "SWIRL"
+    }
+   ],
+   "clues": {
+    "BLOOM": {
+     "clue": "Dendro + Hydro reaction",
+     "nudge": "Reaction that leaves seed-like cores on the ground",
+     "about": "Hit those cores with Pyro or Electro for Burgeon or Hyperbloom."
+    },
+    "FREEZE": {
+     "clue": "Hydro + Cryo reaction",
+     "nudge": "Reaction that locks enemies in ice",
+     "about": "A heavy hit on a frozen enemy triggers Shatter."
+    },
+    "ANDRIUS": {
+     "clue": "Wolf of the North, fought as Lupus Boreas",
+     "nudge": "Wolf lord of Wolvendom who raised Razor",
+     "about": "His weekly-boss name, Boreas, is the Greek god of the north wind."
+    },
+    "BOW": {
+     "clue": "Weapon type that can aim charged shots",
+     "nudge": "Amber, Venti and Tighnari all use one"
+    },
+    "ABYSS": {
+     "clue": "Spiral ___, the endgame floors that reset on a schedule",
+     "nudge": "Also the order of monsters led by the Traveler's twin"
+    },
+    "ASCENSION": {
+     "clue": "Breaking a level cap with boss drops and local specialties",
+     "nudge": "What a character needs at levels 20, 40, 50, 60, 70 and 80"
+    },
+    "ORE": {
+     "clue": "Mystic Enhancement ___, which levels up weapons",
+     "nudge": "What you mine from rocky nodes",
+     "about": "Blacksmiths refine crystal chunks into the enhancement kind."
+    },
+    "OVERLOADED": {
+     "clue": "Pyro + Electro reaction",
+     "nudge": "Explosive reaction that sends enemies flying",
+     "about": "It's a favourite for knocking enemies off cliffs."
+    },
+    "CRYSTALLIZE": {
+     "clue": "Geo + another element, dropping a shield shard",
+     "nudge": "The Geo reaction that makes a shield",
+     "about": "It doesn't work with Anemo or Dendro."
+    },
+    "MELT": {
+     "clue": "Pyro + Cryo reaction",
+     "nudge": "Named for what ice does in the sun",
+     "about": "Pyro hitting Cryo deals double damage; the other way round, 1.5x."
+    },
+    "ARTIFACT": {
+     "clue": "Gear that comes in five slots and never rolls the substats you want",
+     "nudge": "Flower, plume, sands, goblet, circlet",
+     "about": "Five-star ones max out at level 20."
+    },
+    "LEYLINE": {
+     "clue": "___ Outcrop, a blossom that pays out Mora or character EXP",
+     "nudge": "Channels of energy running under Teyvat"
+    },
+    "SWIRL": {
+     "clue": "Anemo + another element",
+     "nudge": "What Kazuha's attacks do to elements",
+     "about": "Kazuha's swirls also boost the team's elemental damage."
+    }
+   },
+   "featured": "CRYSTALLIZE"
+  },
+  {
+   "title": "The Far North",
+   "style": "freeform",
+   "rows": [
+    "MITYA###C##",
+    "##S###A#O##",
+    "##A#S#R#L#P",
+    "DURIN#LAUMA",
+    "##I#E#E#M#N",
+    "##T#Z#C#B#T",
+    "F#S#H#C#I#A",
+    "L#A#N#H#N#L",
+    "I##CAPITANO",
+    "N###Y#N###N",
+    "SCARAMOUCHE"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "MITYA"
+    },
+    {
+     "dir": "across",
+     "answer": "DURIN"
+    },
+    {
+     "dir": "across",
+     "answer": "LAUMA"
+    },
+    {
+     "dir": "across",
+     "answer": "CAPITANO"
+    },
+    {
+     "dir": "across",
+     "answer": "SCARAMOUCHE"
+    },
+    {
+     "dir": "down",
+     "answer": "TSARITSA"
+    },
+    {
+     "dir": "down",
+     "answer": "COLUMBINA"
+    },
+    {
+     "dir": "down",
+     "answer": "ARLECCHINO"
+    },
+    {
+     "dir": "down",
+     "answer": "SNEZHNAYA"
+    },
+    {
+     "dir": "down",
+     "answer": "PANTALONE"
+    },
+    {
+     "dir": "down",
+     "answer": "FLINS"
+    }
+   ],
+   "clues": {
+    "MITYA": {
+     "clue": "5-star Electro catalyst who debuted in Version 7.2",
+     "nudge": "Newcomer from the 'Hour of Ruin' update"
+    },
+    "DURIN": {
+     "clue": "Pyro swordsman, the human form of the dragon child from Simulanka",
+     "nudge": "Shares a name with the dragon Dvalin killed long ago",
+     "about": "The original Durin was created by Rhinedottir, Albedo's teacher, and attacked Mondstadt."
+    },
+    "LAUMA": {
+     "clue": "Frostmoon Scions 5-star who arrived in Version 6.0",
+     "nudge": "One of Nod-Krai's first three characters"
+    },
+    "CAPITANO": {
+     "clue": "First of the Harbingers, who fought beside Natlan",
+     "nudge": "The honourable 'Captain' of the Fatui"
+    },
+    "SCARAMOUCHE": {
+     "clue": "Former Sixth Harbinger, later known as the Wanderer",
+     "nudge": "The Balladeer, a puppet made by the Raiden Shogun",
+     "about": "He erased himself from Irminsul, rewriting history."
+    },
+    "TSARITSA": {
+     "clue": "Cryo Archon who commands the Fatui",
+     "nudge": "The Archon of love, whom every Harbinger serves"
+    },
+    "COLUMBINA": {
+     "clue": "Third Harbinger, the Damselette, playable since 6.3",
+     "nudge": "5-star Hydro catalyst who's also a Harbinger"
+    },
+    "ARLECCHINO": {
+     "clue": "Fourth Harbinger, the Knave, who runs the House of the Hearth",
+     "nudge": "'Father' to Lyney, Lynette and Freminet"
+    },
+    "SNEZHNAYA": {
+     "clue": "Seventh nation, finally reached in Version 7.0",
+     "nudge": "Land of ice and home of the Fatui",
+     "about": "The name comes from the Russian for 'snowy'."
+    },
+    "PANTALONE": {
+     "clue": "Ninth Harbinger, the Fatui's banker",
+     "nudge": "'The Regrator', who controls the Northland Bank"
+    },
+    "FLINS": {
+     "clue": "Lightkeepers 5-star who joined in Version 6.0",
+     "nudge": "Another of Nod-Krai's first three characters"
+    }
+   },
+   "featured": "SCARAMOUCHE"
+  }
+ ]
+}

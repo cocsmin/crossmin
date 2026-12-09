@@ -29,7 +29,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
       <button class="check-btn" data-act="check" aria-label="Check the puzzle for wrong letters">${icon('check')}<span>Check</span></button>
       <button class="icon-btn" data-act="menu" aria-label="Puzzle options">${icon('more')}</button>
     </header>
-    <div class="board-wrap"><div class="grid" role="grid" aria-label="Crossword grid, ${puzzle.w} by ${puzzle.h}" style="--w:${puzzle.w};--h:${puzzle.h}"></div></div>
+    <div class="board-wrap"><div class="grid${puzzle.style === 'freeform' ? ' freeform' : ''}" role="grid" aria-label="Crossword grid, ${puzzle.w} by ${puzzle.h}" style="--w:${puzzle.w};--h:${puzzle.h}"></div></div>
     <div class="cluebar">
       <button class="cb-nav" data-act="prev" aria-label="Previous clue">${icon('left')}</button>
       <button class="cb-text" data-act="flip" aria-label="Switch direction"></button>

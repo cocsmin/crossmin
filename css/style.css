@@ -205,6 +205,9 @@ h1, h2, h3, p { margin: 0; }
 .collections a { display: grid; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
 .collections h2 { font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: -0.03em; }
 .collections p, .col-head p { color: var(--ink-soft); font-size: 16px; line-height: 1.45; }
+.collections .subtitle, .col-head .subtitle { color: var(--ink); font-weight: 600; font-style: italic; margin-top: -2px; }
+.collections .section-head:first-child, .sections + .section-head { margin-top: 22px; }
+.notice { margin-top: 18px; font-size: 13px; line-height: 1.45; color: var(--ink-faint); font-style: italic; }
 .progress { display: block; height: 4px; max-width: 240px; border-radius: 99px; background: var(--hair); overflow: hidden; }
 .progress span { display: block; height: 100%; width: calc(var(--p) * 100%); background: var(--ink); border-radius: inherit; }
 [data-theme='night'] .progress span { background: var(--accent); }
@@ -246,8 +249,9 @@ h1, h2, h3, p { margin: 0; }
 
 .board-wrap { container-type: size; display: grid; place-items: center; padding: 10px 16px; min-height: 0; }
 .grid {
-  --size: min(100cqw, 100cqh, 560px);
-  --cell-size: calc(var(--size) / var(--w));
+  /* Square cells that fit the space whatever the grid's shape (criss-cross grids aren't square). */
+  --cell-size: min(calc(100cqw / var(--w)), calc(100cqh / var(--h)), calc(560px / var(--w)));
+  --size: calc(var(--cell-size) * var(--w));
   width: var(--size); height: calc(var(--cell-size) * var(--h));
   display: grid; grid-template-columns: repeat(var(--w), minmax(0, 1fr)); grid-template-rows: repeat(var(--h), minmax(0, 1fr));
   border: 2px solid var(--line); border-radius: 3px; position: relative;
@@ -272,6 +276,10 @@ h1, h2, h3, p { margin: 0; }
   box-shadow: inset 0 0 calc(var(--cell-size) * 0.3) rgba(0, 0, 0, 0.6);
 }
 [data-theme='night'] .cell.block:nth-child(even) { background: radial-gradient(circle at 64% 26%, rgba(255, 244, 220, 0.7) 0 0.9px, transparent 1.5px), radial-gradient(circle at 24% 76%, rgba(255, 244, 220, 0.4) 0 0.7px, transparent 1.3px), var(--block); }
+/* Criss-cross grids: the gaps between words are open page, and every square carries its own outline. */
+.grid.freeform { border: 0; border-radius: 0; box-shadow: none; }
+.grid.freeform > .cell.block:nth-child(n) { background: none; box-shadow: none; }
+.grid.freeform > .cell:not(.block) { box-shadow: 0 0 0 1px var(--line); }
 .cell.in-word { background: linear-gradient(var(--hl-word), var(--hl-word)), var(--cell); }
 .cell.active { background: var(--hl-cell); color: var(--hl-ink); }
 .cell .num {

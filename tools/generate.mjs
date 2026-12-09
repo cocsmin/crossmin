@@ -92,19 +92,25 @@ export function validPattern(rows) {
 }
 
 // A rotationally symmetric block layout of any size. 5x5 picks from the hand-made PATTERNS.
+// Blocks go in one symmetric pair at a time, and a pair stays only if no run of 1 or 2 squares appears.
 export function makePattern(size, rng) {
   if (size === 5) return PATTERNS[Math.floor(rng() * PATTERNS.length)];
-  for (let tries = 0; tries < 200000; tries++) {
+  const shortRun = (g) => [...g.map((r) => r.join('')), ...g.map((_, c) => g.map((r) => r[c]).join(''))]
+    .some((line) => line.split('#').some((run) => run.length === 1 || run.length === 2));
+  for (let tries = 0; tries < 5000; tries++) {
     const g = Array.from({ length: size }, () => Array(size).fill('.'));
-    const target = Math.round(size * size * (0.15 + rng() * 0.07));
-    for (let blocks = 0, guard = 0; blocks < target && guard < 500; guard++) {
-      const r = Math.floor(rng() * size), c = Math.floor(rng() * size);
-      if (g[r][c] === '#') continue;
-      g[r][c] = g[size - 1 - r][size - 1 - c] = '#';
-      blocks += r * 2 === size - 1 && c * 2 === size - 1 ? 1 : 2;
+    const target = Math.round(size * size * (0.17 + rng() * 0.06));
+    const half = Array.from({ length: Math.ceil((size * size) / 2) }, (_, i) => i).sort(() => rng() - 0.5);
+    let blocks = 0;
+    for (const i of half) {
+      if (blocks >= target) break;
+      const r = Math.floor(i / size), c = i % size, rr = size - 1 - r, cc = size - 1 - c;
+      g[r][c] = g[rr][cc] = '#';
+      if (shortRun(g)) { g[r][c] = g[rr][cc] = '.'; continue; }
+      blocks += r === rr && c === cc ? 1 : 2;
     }
     const rows = g.map((r) => r.join(''));
-    if (validPattern(rows)) return rows;
+    if (blocks >= target - 2 && validPattern(rows)) return rows;
   }
   throw new Error(`No valid ${size}x${size} layout found`);
 }

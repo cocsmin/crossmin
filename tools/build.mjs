@@ -107,11 +107,13 @@ function main() {
     col.puzzles.forEach((draft, k) => {
       const n = k + 1, id = `${col.slug}-${n}`;
       draft.title ??= `No. ${n}`;
-      const puzzle = emit(draft, id, { 'com.crossmin:collection': { slug: col.slug, title: col.title, n } });
-      if (puzzle) puzzles.push({ id, n, title: draft.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows) });
+      // style "freeform": a criss-cross grid where the squares between words are open space, not black squares.
+      const puzzle = emit(draft, id, { 'com.crossmin:collection': { slug: col.slug, title: col.title, n }, ...(draft.style && { 'com.crossmin:style': draft.style }) });
+      if (puzzle) puzzles.push({ id, n, title: draft.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows), style: draft.style });
     });
     if (JSON.stringify(col) !== before) save(file, col);
-    if (puzzles.length) collections.push({ slug: col.slug, title: col.title, blurb: col.blurb ?? '', puzzles });
+    // category: the shelf on the Collections tab. subtitle: says plainly what a pun title is about. notice: trademark line.
+    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: col.title, subtitle: col.subtitle, blurb: col.blurb, notice: col.notice, puzzles });
   }
   save(path.join(OUT, 'collections.json'), collections);
 

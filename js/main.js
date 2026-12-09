@@ -31,8 +31,9 @@ async function getPuzzle(id) {
 
 function thumb(entry, filled = []) {
   const w = entry.w, h = entry.mask.length / w;
-  const cells = [...entry.mask].map((ch, i) => `<rect x="${i % w}" y="${Math.floor(i / w)}" width="1" height="1" class="${ch === '#' ? 'b' : filled[i] ? 'c done' : 'c'}"/>`).join('');
-  return `<svg class="thumb" viewBox="-0.05 -0.05 ${w + 0.1} ${h + 0.1}" aria-hidden="true">${cells}<rect class="frame" width="${w}" height="${h}"/></svg>`;
+  const free = entry.style === 'freeform'; // criss-cross: draw only the squares, no black ones and no frame
+  const cells = [...entry.mask].map((ch, i) => (free && ch === '#' ? '' : `<rect x="${i % w}" y="${Math.floor(i / w)}" width="1" height="1" class="${ch === '#' ? 'b' : filled[i] ? 'c done' : 'c'}"/>`)).join('');
+  return `<svg class="thumb${free ? ' free' : ''}" viewBox="-0.05 -0.05 ${w + 0.1} ${h + 0.1}" aria-hidden="true">${cells}${free ? '' : `<rect class="frame" width="${w}" height="${h}"/>`}</svg>`;
 }
 
 function status(entry) {
@@ -79,12 +80,19 @@ function bindChrome(root) {
   });
 }
 
+// Collections tab: one shelf per category (Gaming, Movies & TV, Music...), each holding its series.
+const SHELVES = ['Gaming', 'Movies & TV', 'Music'];
 function collectionsHtml() {
   if (!collections.length) return `<section class="empty-cols"><h2>Collections are coming</h2><p>Runs of puzzles on one subject, like video games, that you can play any time, as many as you like. Some will be bigger 9×9 grids. The first ones land here soon.</p></section>`;
-  return `<ol class="collections">${collections.map((c, i) => {
-    const done = solvedIn(c), total = c.puzzles.length, sizes = [...new Set(c.puzzles.map((e) => `${e.w}×${e.mask.length / e.w}`))].join(', ');
-    return `<li style="--i:${i}"><a href="#/c/${c.slug}"><span class="label">${total} ${total === 1 ? 'puzzle' : 'puzzles'} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
-  }).join('')}</ol>`;
+  const cats = [...new Set([...SHELVES, ...collections.map((c) => c.category ?? 'More')])].filter((cat) => collections.some((c) => (c.category ?? 'More') === cat));
+  return cats.map((cat) => {
+    const list = collections.filter((c) => (c.category ?? 'More') === cat);
+    return `<div class="section-head"><h2>${esc(cat)}</h2><span class="label">${list.length} series</span></div>
+    <ol class="collections">${list.map((c, i) => {
+      const done = solvedIn(c), total = c.puzzles.length, sizes = [...new Set(c.puzzles.map((e) => `${e.w}×${e.mask.length / e.w}`))].join(', ');
+      return `<li style="--i:${i}"><a href="#/c/${c.slug}"><span class="label">${total} ${total === 1 ? 'puzzle' : 'puzzles'} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
+    }).join('')}</ol>`;
+  }).join('');
 }
 
 function renderCollection(c) {
@@ -93,8 +101,9 @@ function renderCollection(c) {
   <div class="home">
     ${topbar('#/collections')}
     <header class="col-head">
-      <span class="label">Collection</span>
+      <span class="label">${esc(c.category ?? 'Collection')}</span>
       <h1>${esc(c.title)}</h1>
+      ${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}
       ${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}
       <span class="progress" style="--p:${c.puzzles.length ? done / c.puzzles.length : 0}"><span></span></span>
       <span class="label">${done} of ${c.puzzles.length} solved</span>
@@ -103,6 +112,7 @@ function renderCollection(c) {
       const size = `${e.w}×${e.mask.length / e.w}`;
       return row(e, i, e.title, e.title === `No. ${e.n}` ? size : `No. ${e.n} · ${size}`);
     }).join('')}</ol>
+    ${c.notice ? `<p class="notice">${esc(c.notice)}</p>` : ''}
     ${colophon()}
   </div>`;
   bindChrome(app.querySelector('.home'));
