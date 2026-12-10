@@ -1225,3 +1225,320 @@ TUB | Bath you soak in | Container of ice cream
 UGLY | Unattractive, like a bad holiday sweater | Duckling who became a swan
 UNDO | Take back your last move | Ctrl+Z, in words
 YUAN | Money you'd spend in Beijing | Dynasty founded by Kublai Khan | The yuan is the unit; renminbi is the official name of China's currency.
+
+# ---- Extra clues for words that come back often (WORD/2, /3...). The build rotates them so a clue never repeats
+# within 7 days; data/clue-usage.json shows which puzzle got which clue. Add WORD/N+1 when the build asks.
+AAH/2 | Contented sigh after the first sip of cocoa | "Say ___" (doctor's request, with a wooden stick)
+ABS/2 | Midsection muscles a gym regular shows off | Anti-lock brakes, by their initials
+ACE/2 | Card that can count high or low | Expert, informally: "a coding ___"
+ACE/3 | Get a perfect score on, as a test | Hole-in-one, in golf slang
+ACE/4 | Something up your sleeve, they say | "___ in the hole"
+ACT/2 | Part of a play between intervals | Class ___: someone with real style
+ADD/2 | What the plus sign asks you to do | "___ to cart" (online shopping button)
+ADS/2 | Billboard messages | Things a skip button gets rid of
+ADS/3 | Classifieds, e.g. | What the "Mad Men" made a living from
+ADS/4 | Pop-ups you'd rather not see | Things Crossmin has none of
+AGE/2 | What a birthday candle count shows | "Act your ___!"
+AGE/3 | Mature, like cheese in a cellar | Ice ___ (time of mammoths)
+AGE/4 | Number on a driving licence that goes up every year | Coming-of-___ story
+AGO/2 | Earlier than now, as in "two days ___" | Opposite of "from now"
+AGO/3 | "Years ___..." (how grandpa's stories start) | Sounds like "a go", as in "give it ___"
+AGO/4 | Gone by, as in "moments ___" | Hidden inside "dragon"
+AHA/2 | Cry when the penny finally drops | Palindromic cry of discovery
+AHA/3 | Detective's cry on spotting a clue | "Ha!" with an extra A in front
+AHA/4 | "Gotcha!" | What you say when 1 Across finally makes sense
+AID/2 | Teacher's ___, who helps in the classroom | Hearing ___ (it sits behind the ear)
+AIR/2 | What a tyre pump pushes in | "Put on ___s" (act snooty)
+ALE/2 | Hoppy brew at a brewery | Hidden in "stale"
+ALE/3 | Drink in a pewter tankard at a medieval feast | India pale ___ (IPA)
+ALL/2 | Every last one | "___ for one, and one for ___"
+ANT/2 | Insect that lifts many times its own weight | Hidden in "giant"
+ANY/2 | Whichever one, it doesn't matter | "___ day now..." (impatient waiting)
+ANY/3 | "Not ___ more" | "Got ___ gum?"
+APE/2 | Mimic, like a copycat | King Kong, for one
+APE/3 | Orangutan, e.g. | "Planet of the ___s"
+APE/4 | Primate without a tail | Copy someone's moves, mockingly
+ARE/2 | "Who ___ you?" | Plural of "is", sort of
+ARE/3 | "Here we ___!" | Metric unit of 100 square metres
+ARE/4 | "You ___ what you eat" | Sounds like the letter after Q
+ARE/5 | "Where ___ my keys?" | Hidden in "square"
+ARE/6 | "Things ___ looking up" | Present-tense partner of "were"
+ARM/2 | Part of a chair you rest your elbow on | "Twist someone's ___"
+ARM/3 | Equip with weapons | Branch of the military, or of a company
+ART/2 | What hangs in a gallery | Martial ___s
+ART/3 | Skill, as in "the ___ of conversation" | Pop ___ (soup cans and bright colours)
+ART/4 | Subject with paints and easels at school | Hidden in "start"
+ASH/2 | Tree with pale, springy wood | What a cigar leaves behind
+ASH/3 | Grey dust a volcano spews | Hidden in "flash"
+ASK/2 | "___ me anything" (online Q&A) | Request politely, as for help
+ASK/3 | Put a question to | Hidden in "mask"
+ATE/2 | Had dinner | "What's ___ing you?" (what's bothering you)
+ATE/3 | Devoured, as the dog did with the homework | Hidden in "plate"
+ATE/4 | Finished the plate | Slang for "did amazingly": "she ___!"
+AWW/2 | Sound when someone shows a kitten picture | "___, shucks!"
+AYE/2 | Vote in favour, in parliament | "___ ___, Captain!"
+AYE/3 | Scot's agreement | Sounds like "I"
+BAM/2 | "And ___! Just like that." | Rhymes with "slam" and "jam"
+BAT/2 | Cricket club | Blink, as in "didn't ___ an eye"
+BED/2 | Where a river flows | Bunk ___ (stacked sleeping)
+BED/3 | Place with a pillow and a duvet | "Early to ___, early to rise"
+BEE/2 | Insect behind every jar of honey | "Busy as a ___"
+BET/2 | Dare, as in "I ___ you can't..." | "Hedge your ___s"
+BOO/2 | Sound from an unhappy crowd | Sweetheart, in slang
+BRA/2 | Undergarment with an underwire | Hidden in "zebra"
+BUS/2 | City vehicle with its own lane | Clear dishes, as a waiter
+CAN/2 | Is able to | "Kick the ___ down the road"
+CAR/2 | Thing parked in a garage | Train section, in American English
+CON/2 | Argument against | Prisoner, informally
+COP/2 | Officer on the beat | "___ out" (dodge responsibility)
+CUE/2 | Snooker stick | Sounds like the letter after P
+DAD/2 | Teller of groan-worthy puns, stereotypically | Same backwards, like "mum"
+DAY/2 | Twenty-four hours | "Call it a ___"
+DAY/3 | Opposite of night | "One ___ at a time"
+DEMO/2 | Free trial version of a game | Protest march, informally
+DEN/2 | Lion's home | "___ of thieves"
+DEN/3 | Snug study or TV room | Hidden in "garden"
+DIE/2 | One of a pair at the craps table | "Never say ___"
+DOC/2 | Physician, informally | Short for a word-processor file
+DOE/2 | Deer without antlers | Female rabbit, too
+DOE/3 | Female deer | Sounds like "dough"
+DOE/4 | Mother of a fawn | Jane ___ (unnamed woman)
+DON/2 | Put on, as a costume | University lecturer at Oxford
+DOT/2 | Spot on a domino | Connect the ___s
+DRY/2 | Not wet | Like a martini with little vermouth
+EAR/2 | Organ with a drum inside | "Play it by ___"
+EAR/3 | What you lend a friend who needs to talk | Hidden in "heart"
+EAR/4 | Lobe's location | Cauliflower ___ (a boxer's souvenir)
+EAT/2 | Dig in at the dinner table | Hidden in "beat"
+EAT/3 | Consume | "___ your heart out"
+EERIE/2 | Spine-chilling, like a deserted carnival | Five letters, three of them E
+EGG/2 | Breakfast item, sunny side up | "Walk on ___shells"
+EGG/3 | The chicken's rival in a famous riddle | Nest ___ (savings)
+EGG/4 | Thing you crack for an omelette | Good ___ (nice person)
+EGG/5 | ___ on (urge) | Ostrich product, the biggest of its kind
+EGO/2 | What praise inflates | Freud's middle layer, between id and superego
+END/2 | Tail of a story | Dead ___ (no way through)
+ERA/2 | Long stretch of history | Hidden in "camera"
+ERA/3 | The Victorian ___ | Hidden in "federal"
+ERA/4 | Mesozoic ___ (dinosaur times) | Hidden in "literary"
+ERA/5 | Span of years with a feel of its own | Golden ___ of Hollywood
+ERA/6 | "End of an ___" | Age, as in history
+ERA/7 | Chapter in history | Hidden in "generation"
+ERA/8 | Jazz ___ | Before the Common ___ (BCE)
+ERE/2 | Before, poetically | Hidden in "where"
+ERE/3 | Poet's "before" | Same backwards and forwards
+ERE/4 | "___ long" (soon, in old books) | Hidden in "sphere"
+ERE/5 | Archaic "prior to" | Sounds like "air"
+ERE/6 | Before, to a bard | Hidden in "mere"
+ERE/7 | Word before "long" in old tales | Hidden in "cashmere"
+EVE/2 | Night before a big day | Same backwards and forwards
+EVE/3 | Christmas ___ | Hidden in "seven"
+EVE/4 | "On the ___ of battle" | Hidden in "clever"
+EYE/2 | Centre of a hurricane | Bird's-___ view
+EYE/3 | Organ with an iris | "Keep an ___ on"
+EYE/4 | Look at closely, suspiciously | Potato's sprouting spot
+EYE/5 | Thing a camera lens imitates | "See ___ to ___"
+FEE/2 | Price of entry | Giant's opener: "___-fi-fo-fum"
+FEW/2 | A handful | Hidden in "curfew"
+FOR/2 | Intended to go to, as a gift | "___ ever and ever"
+GAG/2 | Running joke | Same backwards and forwards
+GEE/2 | "___ whiz!" | Command that turns a horse right
+GEM/2 | Precious stone | A hidden ___ (a find worth keeping)
+GEM/3 | Jewel in a crown | Polished ___ (a perfect little thing)
+GOT/2 | Understood: "___ it!" | Past of "get"
+HAH/2 | "Gotcha!" in one syllable | Palindromic laugh
+HAS/2 | Possesses | "___ anyone seen my keys?"
+HAS/3 | Is holding | Hidden in "phase"
+HEH/2 | Little laugh in a text | Palindromic chuckle
+HEN/2 | Mother chicken | Female lobster, technically
+HER/2 | That woman | Hidden in "where"
+HEY/2 | "___, you!" | Sounds like what horses eat
+HID/2 | Won at hide-and-seek, say | Concealed, past tense
+HIT/2 | Chart-topper | Struck, as a ball
+HOW/2 | "___ do you do?" | Know-___
+HUH/2 | "Come again?" | Sound of mild surprise
+ICE/2 | Frozen water | Hidden in "price"
+ICE/3 | Cubes in a cocktail | "Skate on thin ___"
+ICE/4 | Hockey surface | Frost, as a cake
+ICE/5 | What a cooler is full of | ___ cream
+ICE/6 | Arctic covering | Hidden in "office"
+ICE/7 | Diamonds, in slang | On ___ (put on hold)
+ILL/2 | Under the weather | Hidden in "pill"
+INN/2 | Place to stay on an old coaching road | Hidden in "dinner"
+ITS/2 | A dog wagging ___ tail | Hidden in "bits"
+IVY/2 | Plant that climbs a brick wall | Poison ___
+JOE/2 | Morning java, in slang | Cup of ___ (diner order)
+JOE/3 | Regular guy | Sloppy ___ (messy sandwich)
+KEY/2 | Piano part, black or white | Off-___ (singing badly)
+KEY/3 | Answer sheet for a test | Low-___ (understated)
+KIT/2 | Gear for a sport, like a football strip | Young fox
+LAB/2 | Science class room | Golden retriever's cousin, for short
+LAM/2 | A fugitive's flight | "Lamb" without its B
+LATE/2 | Tardy | "Sooner or ___"
+LAW/2 | Rule everyone must follow | "Long arm of the ___"
+LED/2 | Guided, as a tour | Light bulb type, by its initials
+LEG/2 | Part of a journey | "Pull my ___"
+LET/2 | Rented out, as a flat | Tennis serve that has to be replayed
+LIE/2 | Fib | Rest flat, as on a beach
+LIE/3 | Untruth | "Let sleeping dogs ___"
+LIE/4 | Whopper | "___ of the land"
+LIP/2 | Rim of a cup | Stiff upper ___
+LOG/2 | Piece of firewood | "___ on" (sign in)
+LOG/3 | Ship's record | "Sleep like a ___"
+LOS/2 | "___ Angeles" | Hidden in "close"
+MAN/2 | Guy | Isle of ___
+MAP/2 | Atlas page | Road ___
+MAT/2 | Yoga essential | Hidden in "format"
+NAH/2 | Casual "no thanks" | "Yeah, ___" (an Aussie no)
+NAH/3 | "I'm good, thanks", shortened | Rhymes with "spa"
+NAH/4 | Slang refusal | Hidden in "Savannah"
+NAH/5 | Reply to "Want to go jogging at 6am?" | Opposite of "yep"
+NAP/2 | Power ___ | Fuzzy surface of velvet
+NAP/3 | Quick doze on the sofa | Hidden in "snap"
+NET/2 | Back of the goal | After-tax, as pay
+NOD/2 | Get the ___ from the boss (approval) | Doze briefly: "___ off"
+NOD/3 | Head bob in time with the beat | Small move that means yes
+NOR/2 | "Not this, ___ that" | Hidden in "minor"
+NOR/3 | "___ any drop to drink" (Coleridge) | Hidden in "normal"
+NOT/2 | "Or ___?" (tacked onto a question) | Hidden in "knot"
+NOT/3 | "Why ___?" | "___ on my watch!"
+NUT/2 | Crazy fan, as in a sports ___ | Squirrel's stash
+OAK/2 | Hardwood of old wine barrels | Hidden in "cloak"
+ODD/2 | Left over, like a sock with no partner | "___s and ends"
+ODD/3 | Strange | "___ one out"
+ODD/4 | Peculiar | The ___ Couple
+ODD/5 | Not divisible by two | "Against all ___s"
+OFF/2 | Cancelled, as a match | Day ___
+OHH/2 | "Ah, now I see!" | Like "oh", held a beat longer
+ONE/2 | First number you count | "___ for the road"
+ONE/3 | A single unit | Hidden in "money"
+ONE/4 | Anyone at all: "___ never knows" | Number ___ fan
+ONE/5 | Lowest face of a die | "All for ___"
+OOF/2 | "Yikes, that was rough" | Sound as you flop onto a sofa
+OUI/2 | Yes, in Paris | Sounds like "we"
+OUI/3 | French yes | Opposite of "non"
+OUI/4 | "___, chef!" in a French kitchen | Hidden in "Louis"
+OUR/2 | Belonging to you and me | Hidden in "hour"
+OUT/2 | Away from home | "___ of this world"
+OWE/2 | Need to pay back | Hidden in "bowed"
+OWE/3 | Be indebted to | Hidden in "towel"
+OWL/2 | Wise bird of fables | Night ___ (someone who stays up late)
+OWL/3 | Hooting hunter of the night | Hidden in "bowl"
+OWN/2 | Admit, with "up" | Hidden in "gown"
+OWN/3 | Have | Hidden in "town"
+PAL/2 | Mate, chum | Hidden in "opal"
+PAT/2 | ___ on the back | Stand ___ (refuse to budge)
+PEG/2 | Clothes ___ on a washing line | "Take down a ___"
+PEG/3 | Tent anchor | Cribbage scoring pin
+PEN/2 | Writer's tool | Hidden in "open"
+PER/2 | Each, in a price: "£5 ___ person" | Hidden in "paper"
+PET/2 | Animal companion | ___ peeve
+PIE/2 | Apple-filled bake | ___ chart
+PIG/2 | Animal in a sty | Guinea ___
+PRO/2 | Expert, not an amateur | "Go ___"
+PRO/3 | Paid player | ___ bono (public-spirited work)
+RAN/2 | Operated, as a business | Hidden in "grand"
+RAP/2 | Criminal record, informally: a ___ sheet | Hidden in "wrap"
+RAP/3 | Verses delivered over a beat | "Take the ___" (accept the blame)
+RAP/4 | Battle-___ (a rhyme duel) | Hidden in "scrap"
+RAT/2 | Snitch, in a gangster film | Lab ___
+RAT/3 | Rodent with a long tail | "Smell a ___"
+RAW/2 | Uncooked | A ___ deal
+RAW/3 | Like unprocessed data | Hidden in "drawer"
+RAY/2 | Sunbeam | X-___
+RED/2 | Colour of a ripe tomato | Caught ___-handed
+REP/2 | Sales ___ | Short for "reputation"
+RID/2 | Clear, as a garden of weeds | Hidden in "bride"
+RIG/2 | Truck, in trucker talk | A sailboat's ropes and masts
+RIG/3 | Fix the outcome of, dishonestly | Hidden in "brigade"
+ROB/2 | Steal from | "___ Peter to pay Paul"
+RUB/2 | Polish with a cloth | Spice ___ for the barbecue
+RUE/2 | Regret | Hidden in "true"
+RUE/3 | Bitter herb of old gardens | "You'll ___ the day!"
+RUG/2 | Floor covering by the fireplace | Hidden in "shrug"
+RUN/2 | Ladder in a pair of tights | "___ for office"
+SAT/2 | Rested on a bench | Day before Sun., briefly
+SAY/2 | "You don't ___!" | "Have your ___"
+SAY/3 | For example: "___, Tuesday?" | Hidden in "essay"
+SEA/2 | Where the waves roll in | "Lost at ___"
+SEA/3 | Body of salt water | Sounds like the letter C
+SEE/2 | Understand: "I ___" | ___-saw
+SEE/3 | Spot | "Wait and ___"
+SEE/4 | Date, as in "___ someone" | Holy ___ (a diocese)
+SET/2 | Collection, like a chess ___ | Where a film is shot
+SET/3 | Put down, as a glass | "Ready, ___, go!"
+SET/4 | Go down, as the sun | Jet ___
+SET/5 | Firm, as jelly in the fridge | Hidden in "closet"
+SEW/2 | Stitch | Sounds like "sow", as with seeds
+SHE/2 | That woman | Hidden in "shell"
+SHE/3 | Seashell seller in a tongue twister | Hidden in "ashes"
+SHY/2 | Timid | Fight-___ (avoids conflict)
+SIR/2 | Polite way to address a man | Hidden in "desire"
+SIS/2 | Sister, for short | Same backwards and forwards
+SIT/2 | Take a seat | "___ on the fence"
+SKY/2 | Blue overhead | Pie in the ___
+SLY/2 | Crafty | "On the ___" (secretly)
+SOL/2 | Sun, in Spanish | Hidden in "solo"
+SOL/3 | Our star, to an astronomer | "Do, re, mi, fa, ___"
+SON/2 | Boy, to his parents | Hidden in "season"
+SPA/2 | Day of mud masks and robes | Hidden in "space"
+SPA/3 | Resort with hot springs | Hot tub, in Britain
+SPA/4 | Place to unwind with cucumber slices on your eyes | Hidden in "spare"
+SPA/5 | Wellness retreat | Day ___
+SPY/2 | Secret agent | "I ___ with my little eye"
+SPY/3 | Catch sight of | Mole, in a thriller
+SUE/2 | Bring a lawsuit | Short for Susan
+SUM/2 | Total | Dim ___ (dumplings)
+TAD/2 | Small amount | Hidden in "stadium"
+TAG/2 | Price label | Hidden in "stage"
+TAN/2 | Light brown | Hidden in "titan"
+TAP/2 | Light knock | On ___ (draught beer)
+TEA/2 | Drink in a china cup | Hidden in "steam"
+TEA/3 | Afternoon meal with scones | "Not my cup of ___"
+TEA/4 | Green or black brew | Sounds like the letter T
+TEA/5 | Leaves in a pot | ___ party
+TEN/2 | Number of pins in bowling | Top ___
+TEN/3 | A decade, in years | Hidden in "often"
+TERRACE/2 | Row of joined houses, in Britain | Old football stand where fans stood
+THE/2 | Word before "end" in fairy tales | Hidden in "other"
+THY/2 | Shakespeare's "your" | Hidden in "healthy"
+TIE/2 | Bind with string | Bow ___
+TIE/3 | Dead heat | "___ the knot" (marry)
+TIN/2 | Can of beans, in Britain | Element with the symbol Sn
+TIN/3 | Grey metal in bronze | ___ whistle (a folk flute)
+TIP/2 | Gratuity | "On the ___ of my tongue"
+TIP/3 | Helpful hint | "___ of the iceberg"
+TIP/4 | Tilt, as a hat | Rubbish dump, in Britain
+TOE/2 | Part of a foot | "___ the line"
+TOE/3 | Sock's front | Hidden in "mistletoe"
+TOO/2 | Also | "___ good to be true"
+TOP/2 | Lid on a jar | Big ___ (circus tent)
+TRY/2 | Rugby score | Taste, as a new dish
+TSK/2 | Disapproving click | Vowel-less sound of disapproval
+TWO/2 | A pair | "___'s company, three's a crowd"
+UGH/2 | Sound of disgust | Hidden in "tough"
+UGH/3 | Groan at a bad pun | Hidden in "laughs"
+UMM/2 | Hesitant "let me think" | "Hum" without the H
+USE/2 | Employ | "Make ___ of"
+USE/3 | Purpose | Hidden in "house"
+VIA/2 | Through, on a route: "Rome ___ Paris" | Hidden in "trivia"
+WAH/2 | Sound of a sad trombone, in a cartoon | Rhymes with "ha"
+WAR/2 | Armed conflict | Card game with no strategy at all
+WAS/2 | Existed | Hidden in "wasp"
+WET/2 | Damp, after a swim | ___ blanket (a spoilsport)
+WIN/2 | Victory | ___-___ situation
+WOO/2 | Romance | "___ the crowd" (win them over)
+YARD/2 | 36 inches | Scotland ___
+YEA/2 | "Yes" vote | Hidden in "year"
+YELLOWTEA/2 | Chinese tea between green and black (2 wds.) | Brew named for a sunny colour
+YEN/2 | Longing | Hidden in "hyena"
+YEN/3 | Money in Tokyo | A strong urge, as for travel
+YEP/2 | Casual "uh-huh" | Rhymes with "step"
+YEP/3 | Laid-back agreement | Opposite of "nope"
+YES/2 | Answer at a wedding, roughly | "___ or no?"
+YES/3 | Affirmative | Hidden in "eyes"
+YES/4 | Word that ends a debate in your favour | ___-man (a flatterer)
+YET/2 | So far | "Not ___!"
+YET/3 | Still, nevertheless | Hidden in "yeti"
+YET/4 | "Are we there ___?" | "Yeti" without its last letter
+YUM/2 | "Tasty!" | Rhymes with "mum"

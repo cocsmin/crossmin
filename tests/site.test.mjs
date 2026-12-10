@@ -88,3 +88,22 @@ test('taglines: 100 unique lines, each shown once per 100 days, no repeats acros
   assert.equal(taglineFor('2028-07-17'), SPECIAL['07-17']);
   assert.equal(taglineFor('2027-03-05'), taglineFor('2027-03-05'), 'the same for everyone on a day');
 });
+
+test('clue rotation: a word never shows the same clue within 7 days (leaks are checked in generate.test)', async () => {
+  const read = (f) => JSON.parse(fs.readFileSync(new URL(`../${f}`, import.meta.url)));
+  const usage = read('data/clue-usage.json');
+  const dateOf = Object.fromEntries(read('puzzles/index.json').map((e) => [e.id, e.date]));
+  for (const [word, u] of Object.entries(usage)) {
+    assert.equal(u.uses, u.log.length, `${word}: use count matches the log`);
+    const last = {};
+    for (const [id, k] of u.log) {
+      assert.ok(k >= 1 && k <= u.clues, `${word}: clue #${k} exists`);
+      if (!dateOf[id]) continue;
+      const day = Date.parse(dateOf[id]) / 864e5;
+      assert.ok(last[k] === undefined || day - last[k] >= 7, `${word} got clue #${k} again on ${dateOf[id]}, under 7 days later`);
+      last[k] = day;
+    }
+  }
+  const { readClues } = await import('../tools/clues.mjs');
+  assert.ok(readClues().get('ERA').alts.length >= 7, 'extra clues load as alternates');
+});

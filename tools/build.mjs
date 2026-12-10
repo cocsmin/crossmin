@@ -19,7 +19,7 @@ export const typeset = (s) => (typeof s !== 'string' ? s : s
   .replace(/(^|[\s([{\u2014\u2013-])"/g, '$1\u201c').replace(/"/g, '\u201d')
   .replace(/(^|[\s([{\u2014\u2013-])'(?=\w)/g, '$1\u2018').replace(/'/g, '\u2019'));
 
-export function toIpuz(draft, bank) {
+export function toIpuz(draft, bank, pick = (answer) => bank.get(answer)) {
   const { rows } = draft;
   const numbers = rows.map((r) => [...r].map((ch) => (ch === '#' ? '#' : 0)));
   const slots = slotsOf(rows);
@@ -30,10 +30,11 @@ export function toIpuz(draft, bank) {
   }
   const clues = { Across: [], Down: [] };
   const missing = [];
+  const words = slots.map((s) => s.cells.map(([r, c]) => rows[r][c]).join(''));
   for (const s of slots) {
     const answer = s.cells.map(([r, c]) => rows[r][c]).join('');
     const own = draft.clues?.[answer]; // themed puzzles can carry their own clue for an answer
-    const entry = own ?? bank.get(answer);
+    const entry = own ?? pick(answer, words.filter((w) => w !== answer));
     if (!entry) { missing.push(answer); continue; }
     for (const text of [entry.clue, entry.nudge]) {
       assert(!new RegExp(`\\b${answer}\\b`, 'i').test(text), `Clue for ${answer} gives the answer away: ${text}`);
@@ -75,8 +76,30 @@ function main() {
   const bank = readClues();
   const missing = new Set();
   // Builds one puzzle file. Returns the ipuz, or null when clues are missing.
+  // Clue rotation: a word may come back, but its clue can't repeat within a week (nor twice on one day).
+  // Every use is logged in data/clue-usage.json: word -> uses, clues available, and which clue each puzzle got.
+  const GAP = 7, lastUse = new Map(), usage = {};
+  // A clue that names another answer in the same grid gives it away, so such a clue is skipped when another is free.
+  // Same rule as the leak test in tests/generate.test.mjs: short answers as whole words, 5+ letters anywhere in the letters.
+  const names = (e, others) => [e.clue, e.nudge].some((text) => others.some((w) => (w.length <= 4
+    ? new RegExp(`\\b${w}\\b`, 'i').test(text) : text.toUpperCase().replace(/[^A-Z]/g, '').includes(w))));
+  const rotate = (date, id) => (answer, others = []) => {
+    const base = bank.get(answer);
+    if (!base) return null;
+    const all = [base, ...base.alts];
+    if (all.some((e) => !e)) throw new Error(`clues.txt: ${answer} has a gap in its numbered clues`);
+    const last = lastUse.get(answer) ?? [], day = date ? Date.parse(date) / 864e5 : null;
+    const free = (i) => day === null || last[i] === undefined || day - last[i] >= GAP;
+    let k = all.findIndex((e, i) => free(i) && !names(e, others));
+    if (k < 0) k = all.findIndex((_, i) => free(i)); // every free clue names a grid word: reported by the leak test
+    if (k < 0) throw new Error(`${answer} on ${date}: all ${all.length} of its clues were used in the last ${GAP} days. Add ${answer}/${all.length + 1} to data/clues.txt.`);
+    if (day !== null) { last[k] = day; lastUse.set(answer, last); }
+    (usage[answer] ??= { uses: 0, clues: all.length, log: [] }).log.push([id, k + 1]);
+    usage[answer].uses++;
+    return k ? { ...all[k], about: all[k].about || base.about } : base; // a fact about the word stays true whatever the clue
+  };
   const emit = (draft, id, extra = {}) => {
-    const { puzzle, missing: m } = toIpuz(draft, bank);
+    const { puzzle, missing: m } = toIpuz(draft, bank, rotate(draft.date, id));
     m.forEach((w) => missing.add(w));
     if (m.length) return null;
     // Self-check: every numbered slot got exactly one clue.
@@ -124,6 +147,7 @@ function main() {
     // unlisted: playable by direct link but not shown in any folder (personal series without a rights holder's permission).
     if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: typeset(col.title), subtitle: typeset(col.subtitle), blurb: typeset(col.blurb), notice: typeset(col.notice), ...(col.skin && { skin: col.skin }), ...(col.unlisted && { unlisted: true }), puzzles });
   }
+  save(path.join(ROOT, 'data/clue-usage.json'), Object.fromEntries(Object.entries(usage).sort(([a], [b]) => a.localeCompare(b))));
   save(path.join(OUT, 'collections.json'), collections);
 
   // Folders on the Collections tab: data/categories.json maps each series' category to one folder. Empty folders show a "coming later" note.
