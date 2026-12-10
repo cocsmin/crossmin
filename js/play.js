@@ -5,6 +5,7 @@ import { settings, saveSettings, loadProgress, saveProgress, usedHints, fmtTime 
 import { celebrate, constellationName, starPoints, starChart, tornEdge, rng } from './sky.js';
 import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick } from './ui.js';
 import { encodeChallenge, challengesFor, cleanName } from './challenge.js';
+import { isSignedIn, pushDirty } from './sync.js';
 import { sound } from './sound.js';
 import { burst, mochi } from './kawaii.js';
 
@@ -287,6 +288,22 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     solvedTimer = setTimeout(solvedSheet, night ? 2600 : 1300);
   }
 
+  async function friendsBoard(box, mySecs) {
+    try {
+      await pushDirty();
+      const res = await fetch('/api/friends/results', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ puzzle: puzzle.id }) });
+      if (!res.ok || !box.isConnected) return;
+      const others = (await res.json()).results.filter((r) => !r.me);
+      if (!others.length) return;
+      box.innerHTML = `<span class="label">Friends</span>${others.map((r) => {
+        const diff = r.secs - mySecs;
+        const verdict = diff > 0 ? `you were ${fmtTime(diff * 1000)} faster ✦` : diff < 0 ? `${esc(r.name)} was ${fmtTime(-diff * 1000)} faster` : 'a dead heat';
+        return `<p><span><b>${esc(r.name)}</b> · ${fmtTime(r.secs * 1000)} · ${r.hints ? `${r.hints} hint${r.hints > 1 ? 's' : ''}` : 'no hints'}</span><small>${verdict}</small></p>`;
+      }).join('')}`;
+      box.hidden = false;
+    } catch {} // offline or signed out: the sheet simply has no friends section
+  }
+
   function solvedSheet() {
     if (document.querySelector('dialog.sheet[open]')) return;
     const hinted = usedHints(game.toJSON());
@@ -330,12 +347,15 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     }).join('')}</div>` : '';
     openSheet(`${head}
       ${versus}
+      <div class="versus" data-friends hidden></div>
       <label class="sign"><span>Sign your challenge</span><input class="name-input" data-sign maxlength="24" autocomplete="nickname" placeholder="Your name" value="${esc(settings.name)}"></label>
       <div class="solved-actions">
         <button class="btn" data-s="share">${icon('share')} Challenge a friend</button>
         <a class="btn ghost" href="${nav.next ? `#/play/${nav.next}` : nav.back}" data-s="home">${nav.next ? 'Next puzzle' : col ? 'Back to the collection' : 'Front page'}</a>
       </div>
       ${notes.length ? `<div class="notes"><span class="label">Notes from this grid</span>${notes.map((s) => `<p><b>${esc(s.answer)}</b>&ensp;${esc(s.about)}</p>`).join('')}</div>` : ''}`, (dlg, close) => {
+      // Signed in: send this solve up, then show friends' times on the same puzzle.
+      if (isSignedIn()) friendsBoard(dlg.querySelector('[data-friends]'), mySecs);
       dlg.addEventListener('input', (e) => {
         if (!e.target.matches('[data-sign]')) return;
         settings.name = cleanName(e.target.value);

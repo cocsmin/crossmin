@@ -1,6 +1,8 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
-// Everything is saved in this browser's localStorage. Nothing leaves the device.
+// Everything is saved in this browser's localStorage. If you're signed in, js/sync.js also keeps your puzzle saves
+// in your account (it listens for the 'crossmin:saved' event below).
 import { cleanName } from './challenge.js';
+import { cleanSave } from './progress.js';
 
 const KEY = 'crossmin:';
 
@@ -18,25 +20,20 @@ export const settings = Object.fromEntries(Object.entries(DEFAULTS).map(([k, v])
 settings.name = cleanName(settings.name); // your name on challenge links
 export const saveSettings = () => write('settings', settings);
 
-function cleanProgress(p) {
-  if (!p || typeof p !== 'object' || !Array.isArray(p.entries) || !p.entries.every((e) => typeof e === 'string' && /^[A-Z]?$/.test(e))) return null;
-  const n = p.entries.length;
-  const flags = (a) => (Array.isArray(a) && a.length === n ? a.map(Boolean) : Array(n).fill(false));
-  const num = (v) => (Number.isFinite(v) && v >= 0 ? v : 0);
-  const h = p.hints && typeof p.hints === 'object' ? p.hints : {};
-  return {
-    entries: p.entries, revealed: flags(p.revealed), wrong: flags(p.wrong),
-    nudged: Array.isArray(p.nudged) ? p.nudged.filter(Number.isInteger) : [],
-    hints: { nudges: num(h.nudges), letters: num(h.letters), words: num(h.words) },
-    elapsed: num(p.elapsed), solvedAt: Number.isFinite(p.solvedAt) && p.solvedAt > 0 ? p.solvedAt : null,
-  };
-}
+const cleanProgress = cleanSave; // the same checks the server runs
 // cells: the grid's square count. Progress saved for a different grid (a puzzle that was since rebuilt) doesn't count.
 export const loadProgress = (id, cells) => {
   const p = cleanProgress(read(`p:${id}`, null));
   return p && (!cells || p.entries.length === cells) ? p : null;
 };
-export const saveProgress = (id, state) => write(`p:${id}`, state);
+export const saveProgress = (id, state) => {
+  write(`p:${id}`, { ...state, updated: Date.now() });
+  globalThis.dispatchEvent?.(new CustomEvent('crossmin:saved', { detail: id }));
+};
+// Every save on this device, checked, by puzzle id. And a write that keeps a copy exactly as given (from sync).
+export const allSaves = () => Object.fromEntries(Object.keys(localStorage).filter((k) => k.startsWith(`${KEY}p:`))
+  .map((k) => [k.slice(KEY.length + 2), cleanProgress(read(k.slice(KEY.length), null))]).filter(([, s]) => s));
+export const putSave = (id, save) => write(`p:${id}`, save);
 
 const hintCount = (h) => (h ? h.nudges + h.letters + h.words : 0);
 export const usedHints = (state) => hintCount(state?.hints) > 0 || state?.revealed?.some(Boolean);

@@ -53,7 +53,8 @@ const TOPICS = [
   ['challenge', 'Challenge your friends', `
     <p>After a solve, tap <b>Challenge a friend</b>. It sends a little picture of the grid's shape (never a letter), your time, how many hints you used, and a link.</p>
     <p>Your friend opens the link and sees the time to beat. When they finish, the results show who was faster, and they can send theirs straight back. Their times are kept on your phone, so a puzzle's results always show everyone who challenged you on it.</p>
-    <p>Set the name your friends see under <b>Settings › Your name</b>. Challenges work on trust: they're for friends, not for a leaderboard.</p>
+    <p>Type the name your friends see in the box after a solve, or set it on your <a href="#/account">account</a>. Challenges work on trust: they're for friends, not for a leaderboard.</p>
+    <p><b>With an account</b>, add friends with your invite link (Account › Friends). Your times show up for each other automatically: on the account page for today's daily, and after every solve. Friends see your times and hints, never your letters.</p>
     <p>On the shared grid, ⬜ is a square you got yourself and 🟨 is one a hint or reveal filled in.</p>`],
   ['settings', 'Looks, sounds and settings', `
     <ul>
@@ -83,10 +84,10 @@ const TOPICS = [
       <li><b>Stuck for a while?</b> Take a nudge. That's what they're for.</li>
     </ul>`],
   ['data', 'Your progress and privacy', `
-    <p>Your progress, settings and challenges are saved in this browser on this device only. There are no ads and nothing is tracked.</p>
-    <p>An <a href="#/account">account</a> is optional. It stores only a name you pick and your passkey, never an email or password, and you can download or delete it any time. The <a href="#/privacy">privacy page</a> has every detail.</p>
+    <p>Your progress, settings and challenges are saved in this browser. There are no ads and nothing is tracked.</p>
+    <p>An <a href="#/account">account</a> is optional. Signed in, your progress and streak follow you to every device. It stores a name you pick, your passkey and your puzzle saves, never an email or password, and you can download or delete it any time. The <a href="#/privacy">privacy page</a> has every detail.</p>
     <ul>
-      <li>Clearing your browser's data for this site erases your progress.</li>
+      <li>Without an account, clearing your browser's data for this site erases your progress.</li>
       <li>On iPhone, the home-screen app and Safari keep <b>separate</b> progress. Pick one and stick with it.</li>
     </ul>`],
   ['problem', 'Found a problem?', `

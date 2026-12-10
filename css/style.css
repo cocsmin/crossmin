@@ -283,6 +283,13 @@ h1, h2, h3, p { margin: 0; }
 .acct-recover summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .acct-recover[open] { display: grid; gap: 10px; justify-items: start; }
 .btn[aria-busy='true'] { opacity: 0.6; pointer-events: none; }
+.acct-sub { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); margin-top: 6px; }
+.acct-board, .acct-friends { list-style: none; padding: 0; margin: 0; width: 100%; max-width: 30em; display: grid; gap: 6px; }
+.acct-board li, .acct-friends li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--hair); font-size: 16px; }
+.acct-board li.me b { color: var(--accent); }
+.acct-board span { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.acct-friends .btn { min-height: 44px; padding: 0 16px; font-size: 14px; }
+.acct-link-url { font: 600 14px/1.4 ui-monospace, 'SF Mono', Menlo, monospace; overflow-wrap: anywhere; user-select: all; }
 .btn.ghost[data-armed]:not(.danger) { box-shadow: inset 0 0 0 2px var(--accent); }
 
 .colophon { margin-top: 40px; padding-top: 14px; border-top: 3px double var(--rule); display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }

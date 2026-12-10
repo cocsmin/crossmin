@@ -10,6 +10,7 @@ import { decodeChallenge, saveChallenge } from './challenge.js';
 import { helpHtml } from './help.js';
 import { mountAccount } from './account.js';
 import { privacyHtml } from './privacy.js';
+import { syncNow, onSyncChange } from './sync.js';
 
 const LAUNCH = '2026-12-01';
 const app = document.getElementById('app');
@@ -193,7 +194,7 @@ function renderHelp(back) {
 function renderAccount(back) {
   app.innerHTML = `<div class="home">${topbar(back)}<div class="account"></div>${colophon()}</div>`;
   bindChrome(app.querySelector('.home'));
-  mountAccount(app.querySelector('.account'));
+  mountAccount(app.querySelector('.account'), { daily: index.filter((e) => !e.theme && !e.kind && e.date <= today).at(-1)?.id });
 }
 function renderPrivacy(back) {
   app.innerHTML = `<div class="home">${topbar(back)}${privacyHtml()}${colophon()}</div>`;
@@ -328,6 +329,9 @@ let routeSeq = 0;
 async function route() {
   const seq = ++routeSeq;
   const hash = location.hash;
+  // A friend's invite link (#/friend/<code>): remember it for this tab, then open the account page to accept.
+  const inv = hash.match(/^#\/friend\/([0-9A-Za-z]{12})$/);
+  if (inv) { sessionStorage.setItem('crossmin:invite', inv[1]); return void location.replace('#/account'); }
   // A friend's challenge link (#/play/<id>?c=...): keep their result, then open the puzzle at its plain address.
   const ch = hash.match(/^#\/play\/([\w-]+)\?c=([\w-]+)$/);
   if (ch) {
@@ -462,6 +466,9 @@ document.addEventListener('visibilitychange', async () => {
   }
   syncSky();
   route();
+  // Signed in: bring in saves from your other devices, then redraw lists if anything changed (never mid-puzzle).
+  onSyncChange(() => { if (!location.hash.startsWith('#/play/')) route(); });
+  syncNow();
   if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
     // The cache answers first, so an update lands one visit late. When a newer version takes over, reload into it,
     // but never mid-puzzle: there it waits until you go back to a list. (No old worker = first visit: nothing to do.)

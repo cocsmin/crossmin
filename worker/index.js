@@ -11,6 +11,7 @@
 // - No IP addresses, emails or passwords are stored. Rate limits use the IP in memory only.
 import { generateRegistrationOptions, verifyRegistrationResponse, generateAuthenticationOptions, verifyAuthenticationResponse } from '@simplewebauthn/server';
 import { isoBase64URL } from '@simplewebauthn/server/helpers';
+import { cleanSave, better, sameSave, summary } from '../js/progress.js';
 
 const DAY = 864e5;
 const SESSION_DAYS = 60;
@@ -36,6 +37,11 @@ export const newRecoveryCode = () => crockford(20, 5);
 // Device code: 8 characters = 40 bits, XXXX-XXXX. Enough because it lives 5 minutes, works once, and guesses are rate limited.
 const newLinkCode = () => crockford(8, 4);
 const LINK_MS = 5 * 60e3;
+const MAX_PROGRESS = 5000; // saved puzzles per account (there are a few hundred puzzles)
+const SYNC_BATCH = 50;     // D1 allows 100 bound values per query
+const MAX_FRIENDS = 100;
+const PUZZLE_ID = /^[\w-]{1,64}$/;
+const USER_ID = /^[\w-]{22}$/;
 
 // ---- spam defence for sign-ups ----
 // 1. Cloudflare Turnstile proves a person is there (on when TURNSTILE_SITEKEY is set; then the secret is required).
@@ -355,24 +361,130 @@ const routes = {
     return json({ ok: true }, 200, { 'set-cookie': cookieHeader('', 0) });
   },
 
+  // ---- progress sync (signed-in only) ----
+  'GET /api/progress': async (env, req) => {
+    const user = await requireUser(env, req);
+    const rows = (await env.DB.prepare('SELECT puzzle_id, data FROM progress WHERE user_id = ?').bind(user.id).all()).results;
+    return json({ items: Object.fromEntries(rows.map((r) => [r.puzzle_id, JSON.parse(r.data)])) });
+  },
+
+  // Send up to 50 saves. Each is cleaned, then merged with the stored copy (better() decides).
+  // The reply lists every puzzle where the server's copy won, so the device can adopt it.
+  'POST /api/progress': async (env, req) => {
+    const user = await requireUser(env, req);
+    const { items } = await readJson(req);
+    if (!items || typeof items !== 'object' || Array.isArray(items)) throw new HttpError(400, 'Bad request.');
+    const incoming = Object.entries(items).slice(0, SYNC_BATCH + 1);
+    if (incoming.length > SYNC_BATCH) throw new HttpError(400, `At most ${SYNC_BATCH} puzzles at a time.`);
+    const clean = incoming.filter(([id]) => PUZZLE_ID.test(id)).map(([id, s]) => [id, cleanSave(s)]).filter(([, s]) => s);
+    if (!clean.length) return json({ items: {} });
+    const now = Date.now();
+    for (const [, s] of clean) if (s.updated > now + DAY || (s.solvedAt && s.solvedAt > now + DAY)) throw new HttpError(400, 'Your device clock looks wrong.');
+    const ids = clean.map(([id]) => id);
+    const stored = Object.fromEntries((await env.DB.prepare(`SELECT puzzle_id, data FROM progress WHERE user_id = ? AND puzzle_id IN (${ids.map(() => '?').join(',')})`)
+      .bind(user.id, ...ids).all()).results.map((r) => [r.puzzle_id, JSON.parse(r.data)]));
+    const newRows = clean.filter(([id]) => !stored[id]).length;
+    if (newRows) {
+      const { n } = await env.DB.prepare('SELECT COUNT(*) AS n FROM progress WHERE user_id = ?').bind(user.id).first();
+      if (n + newRows > MAX_PROGRESS) throw new HttpError(400, 'That’s more saved puzzles than an account can hold.');
+    }
+    const writes = [], theirs = {};
+    for (const [id, s] of clean) {
+      const keep = better(s, stored[id]);
+      if (keep === s && !sameSave(s, stored[id])) {
+        const sum = summary(s);
+        writes.push(env.DB.prepare(`INSERT INTO progress (user_id, puzzle_id, data, updated, solved_at, secs, hints) VALUES (?, ?, ?, ?, ?, ?, ?)
+          ON CONFLICT(user_id, puzzle_id) DO UPDATE SET data = excluded.data, updated = excluded.updated, solved_at = excluded.solved_at, secs = excluded.secs, hints = excluded.hints`)
+          .bind(user.id, id, JSON.stringify(s), s.updated, s.solvedAt, sum?.secs ?? null, sum?.hints ?? null));
+      } else if (keep !== s) theirs[id] = keep;
+    }
+    if (writes.length) await env.DB.batch(writes);
+    return json({ items: theirs });
+  },
+
+  // ---- friends ----
+  'GET /api/friends': async (env, req) => {
+    const user = await requireUser(env, req);
+    const friends = (await env.DB.prepare(`SELECT u.id, u.name, f.created FROM friends f JOIN users u ON u.id = CASE WHEN f.a = ? THEN f.b ELSE f.a END
+      WHERE f.a = ? OR f.b = ? ORDER BY u.name COLLATE NOCASE`).bind(user.id, user.id, user.id).all()).results;
+    return json({ code: await friendCode(env, user.id), friends: friends.map((f) => ({ id: f.id, name: f.name, since: f.created })) });
+  },
+
+  // A new invite link; the old one stops working.
+  'POST /api/friends/code': async (env, req) => {
+    const user = await requireUser(env, req);
+    await readJson(req);
+    return json({ code: await friendCode(env, user.id, true) });
+  },
+
+  // Whose invite is this? Works signed out too, so the page can say "Ana invited you".
+  'POST /api/friends/invite': async (env, req) => {
+    await limit(env, 'RECOVER_LIMIT', req, 'invite');
+    const owner = await inviteOwner(env, (await readJson(req)).code);
+    return json({ name: owner.name });
+  },
+
+  'POST /api/friends/add': async (env, req) => {
+    const user = await requireUser(env, req);
+    const owner = await inviteOwner(env, (await readJson(req)).code);
+    if (owner.id === user.id) throw new HttpError(400, 'That’s your own invite link. Send it to a friend instead.');
+    const [a, b] = [user.id, owner.id].sort();
+    if (!(await env.DB.prepare('SELECT 1 FROM friends WHERE a = ? AND b = ?').bind(a, b).first())) {
+      for (const id of [user.id, owner.id]) {
+        const { n } = await env.DB.prepare('SELECT COUNT(*) AS n FROM friends WHERE a = ? OR b = ?').bind(id, id).first();
+        if (n >= MAX_FRIENDS) throw new HttpError(400, `${id === user.id ? 'You have' : `${owner.name} has`} ${MAX_FRIENDS} friends already.`);
+      }
+      await env.DB.prepare('INSERT OR IGNORE INTO friends (a, b, created) VALUES (?, ?, ?)').bind(a, b, Date.now()).run();
+    }
+    return json({ friend: { id: owner.id, name: owner.name } });
+  },
+
+  'POST /api/friends/remove': async (env, req) => {
+    const user = await requireUser(env, req);
+    const { id } = await readJson(req);
+    if (typeof id !== 'string' || !USER_ID.test(id)) throw new HttpError(400, 'Bad request.');
+    const [a, b] = [user.id, id].sort();
+    await env.DB.prepare('DELETE FROM friends WHERE a = ? AND b = ?').bind(a, b).run();
+    return json({ ok: true });
+  },
+
+  // Your and your friends' solves of one puzzle: name, time and hints only, never the letters.
+  'POST /api/friends/results': async (env, req) => {
+    const user = await requireUser(env, req);
+    const { puzzle } = await readJson(req);
+    if (typeof puzzle !== 'string' || !PUZZLE_ID.test(puzzle)) throw new HttpError(400, 'Bad request.');
+    const rows = (await env.DB.prepare(`SELECT p.user_id, u.name, p.secs, p.hints FROM progress p JOIN users u ON u.id = p.user_id
+      WHERE p.puzzle_id = ? AND p.solved_at IS NOT NULL
+        AND (p.user_id = ? OR p.user_id IN (SELECT b FROM friends WHERE a = ?) OR p.user_id IN (SELECT a FROM friends WHERE b = ?))
+      ORDER BY p.secs, p.hints LIMIT 101`).bind(puzzle, user.id, user.id, user.id).all()).results;
+    return json({ results: rows.map((r) => ({ name: r.name, secs: r.secs, hints: r.hints, me: r.user_id === user.id })) });
+  },
+
   // GDPR access and portability: everything stored about you, as JSON.
   'GET /api/export': async (env, req) => {
     const user = await requireUser(env, req);
     const q = (sql) => env.DB.prepare(sql).bind(user.id);
-    const [account, passkeys, recovery, sessions] = await env.DB.batch([
+    const [account, passkeys, recovery, sessions, progress, codes] = await env.DB.batch([
       q('SELECT id, name, created, last_seen FROM users WHERE id = ?'),
       q('SELECT id, transports, created, last_used FROM passkeys WHERE user_id = ?'),
       q('SELECT kind, created FROM recovery WHERE user_id = ?'),
       q('SELECT created, expires FROM sessions WHERE user_id = ?'),
+      q('SELECT puzzle_id, data, updated, solved_at, secs, hints FROM progress WHERE user_id = ? ORDER BY puzzle_id'),
+      q('SELECT code, created FROM friend_codes WHERE user_id = ?'),
     ]);
+    const friends = (await env.DB.prepare(`SELECT u.name, f.created FROM friends f JOIN users u ON u.id = CASE WHEN f.a = ? THEN f.b ELSE f.a END
+      WHERE f.a = ? OR f.b = ?`).bind(user.id, user.id, user.id).all()).results;
     const iso = (t) => (t ? new Date(t).toISOString() : null);
     return json({
-      about: 'Everything crossmin.app stores about your account. Puzzle progress stays in your browser and is not included. Each passkey’s public key and the scrambled (SHA-256) recovery code are stored too; they can’t be turned back into anything usable, so they’re left out.',
+      about: 'Everything crossmin.app stores about your account, including the puzzle progress synced while you were signed in. Each passkey’s public key and the scrambled (SHA-256) recovery code are stored too; they can’t be turned back into anything usable, so they’re left out.',
       exported: new Date().toISOString(),
       account: account.results.map((a) => ({ id: a.id, name: a.name, created: iso(a.created), lastSeen: iso(a.last_seen) }))[0],
       passkeys: passkeys.results.map((p) => ({ id: p.id, transports: p.transports ? JSON.parse(p.transports) : [], created: iso(p.created), lastUsed: iso(p.last_used) })),
       recovery: recovery.results.map((r) => ({ kind: r.kind, created: iso(r.created) })),
       sessions: sessions.results.map((s) => ({ created: iso(s.created), expires: iso(s.expires) })),
+      progress: progress.results.map((p) => ({ puzzle: p.puzzle_id, updated: iso(p.updated), solved: iso(p.solved_at), seconds: p.secs, hints: p.hints, save: JSON.parse(p.data) })),
+      friends: friends.map((f) => ({ name: f.name, since: iso(f.created) })),
+      inviteCode: codes.results[0] ? { code: codes.results[0].code, created: iso(codes.results[0].created) } : null,
     }, 200, { 'content-disposition': 'attachment; filename="crossmin-account.json"' });
   },
 
@@ -385,8 +497,28 @@ const routes = {
   },
 };
 
-const deleteUser = (env, id) => env.DB.batch(['sessions', 'passkeys', 'recovery', 'challenges'].map((t) => env.DB.prepare(`DELETE FROM ${t} WHERE user_id = ?`).bind(id))
-  .concat(env.DB.prepare('DELETE FROM users WHERE id = ?').bind(id)));
+const deleteUser = (env, id) => env.DB.batch(['sessions', 'passkeys', 'recovery', 'challenges', 'progress', 'friend_codes'].map((t) => env.DB.prepare(`DELETE FROM ${t} WHERE user_id = ?`).bind(id))
+  .concat(env.DB.prepare('DELETE FROM friends WHERE a = ? OR b = ?').bind(id, id), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(id)));
+
+// ---- friend codes ----
+// 12 random Crockford characters (60 bits): unguessable, and the invite lookup is rate limited.
+async function friendCode(env, userId, fresh = false) {
+  if (!fresh) {
+    const row = await env.DB.prepare('SELECT code FROM friend_codes WHERE user_id = ?').bind(userId).first();
+    if (row) return row.code;
+  }
+  const code = crockford(12, 12);
+  await env.DB.prepare('INSERT INTO friend_codes (user_id, code, created) VALUES (?, ?, ?) ON CONFLICT(user_id) DO UPDATE SET code = excluded.code, created = excluded.created')
+    .bind(userId, code, Date.now()).run();
+  return code;
+}
+async function inviteOwner(env, code) {
+  const norm = normalizeCode(code);
+  if (!/^[0-9A-HJKMNP-TV-Z]{12}$/.test(norm)) throw new HttpError(400, 'That invite link looks broken. Ask your friend to send it again.');
+  const owner = await env.DB.prepare('SELECT u.id, u.name FROM friend_codes c JOIN users u ON u.id = c.user_id WHERE c.code = ?').bind(norm).first();
+  if (!owner) throw new HttpError(404, 'That invite link doesn’t work anymore. Ask your friend for a new one.');
+  return owner;
+}
 
 export async function handleApi(req, env) {
   const url = new URL(req.url);

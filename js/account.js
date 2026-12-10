@@ -2,7 +2,8 @@
 // The account page (#/account). Optional: progress and streaks stay on this device with or without it.
 // Sign-in is a passkey (Face ID, fingerprint or the device PIN); a one-time recovery code is the way back in.
 import { esc, toast } from './ui.js';
-import { settings, saveSettings } from './store.js';
+import { settings, saveSettings, fmtTime } from './store.js';
+import { setSignedIn, syncNow } from './sync.js';
 import { cleanName } from './challenge.js';
 
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -100,11 +101,18 @@ function pageHtml() {
   const head = `<header class="col-head help-head">
       <span class="label">Optional</span>
       <h1>Your account</h1>
-      <p>${s.view === 'in' ? `Signed in as <b>${esc(s.user.name)}</b>.` : 'Crossmin works without one. Your progress and streak stay on this device either way. An account is the first step towards playing with friends.'}</p>
+      <p>${s.view === 'in' ? `Signed in as <b>${esc(s.user.name)}</b>.` : 'Crossmin works without one: your progress and streak stay on this device. With an account they follow you to all your devices, and you can add friends.'}</p>
     </header>`;
   if (s.view === 'loading') return `${head}<p class="acct-note" role="status">Checking…</p>`;
   if (s.view === 'error') return `${head}<p class="acct-note" role="alert">${esc(s.error)}</p><button class="btn ghost" data-a="retry">Try again</button>`;
-  if (s.view === 'out') return `${head}
+  // Someone's invite link brought you here.
+  const invite = s.invite ? `<section class="acct-card acct-code" aria-labelledby="inv-h">
+      <h2 id="inv-h">${esc(s.invite.name)} invited you</h2>
+      ${s.view === 'in' ? `<p>Become friends to see each other’s times on the puzzles you both play.</p>
+      <div class="acct-row"><button class="btn" data-a="invite-accept">Add ${esc(s.invite.name)}</button><button class="btn ghost" data-a="invite-dismiss">Not now</button></div>`
+      : `<p>Create an account or sign in below, then you can add ${esc(s.invite.name)} as a friend.</p>`}
+    </section>` : '';
+  if (s.view === 'out') return `${head}${invite}
     <section class="acct-card" aria-labelledby="new-h">
       <h2 id="new-h">Create an account</h2>
       ${canPasskey() ? `
@@ -133,7 +141,21 @@ function pageHtml() {
       </details>
     </section>`;
   // Signed in
-  return `${head}
+  const hints = (n) => (n ? ` · ${n} hint${n > 1 ? 's' : ''}` : ' · no hints');
+  const board = s.board ?? [];
+  const waiting = s.friends ? s.friends.length - board.filter((r) => !r.me).length : 0;
+  const friends = !s.friends ? '<p class="acct-note" role="status">Loading friends…</p>' : `
+      ${s.daily ? `<h3 class="acct-sub">Today’s daily</h3>
+      ${board.length ? `<ol class="acct-board">${board.map((r) => `<li${r.me ? ' class="me"' : ''}><b>${r.me ? 'You' : esc(r.name)}</b><span>${fmtTime(r.secs * 1000)}${hints(r.hints)}</span></li>`).join('')}</ol>` : '<p class="acct-small">Nobody has solved it yet.</p>'}
+      ${waiting > 0 ? `<p class="acct-small">${waiting === 1 ? '1 friend hasn’t' : `${waiting} friends haven’t`} solved it yet.</p>` : ''}` : ''}
+      <h3 class="acct-sub">Your friends</h3>
+      ${s.friends.length ? `<ul class="acct-friends">${s.friends.map((f) => `<li><span>${esc(f.name)}</span><button class="btn ghost danger" data-a="unfriend" data-id="${esc(f.id)}">Remove</button></li>`).join('')}</ul>`
+        : '<p class="acct-small">No friends yet. Send someone your invite link.</p>'}
+      <h3 class="acct-sub">Your invite link</h3>
+      <p class="acct-link-url">${esc(`${location.origin}/#/friend/${s.friendCode}`)}</p>
+      <div class="acct-row"><button class="btn" data-a="invite-share">Send invite link</button><button class="btn ghost" data-a="invite-new">New link</button></div>
+      <p class="acct-small">Anyone with the link can ask to be your friend; a new link stops the old one. Friends see your name and your times and hints on puzzles, never your letters.</p>`;
+  return `${head}${invite}
     ${s.code ? codeBox(s.code, s.recovered) : ''}
     <section class="acct-card" aria-labelledby="name-h">
       <h2 id="name-h">Name</h2>
@@ -151,6 +173,10 @@ function pageHtml() {
         <p class="acct-small">Works once, until ${new Date(s.link.expires).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}. Only type it on your own device: Crossmin will never ask you for it.</p>
       </div>` : ''}
     </section>
+    <section class="acct-card" aria-labelledby="friends-h">
+      <h2 id="friends-h">Friends</h2>
+      ${friends}
+    </section>
     <section class="acct-card" aria-labelledby="data-h">
       <h2 id="data-h">Your data</h2>
       <p>See exactly what’s stored, or erase it all. Deleting is immediate and can’t be undone. Your progress on this device stays.</p>
@@ -160,13 +186,32 @@ function pageHtml() {
 }
 
 // Mounts the page into el; returns nothing. Re-renders in place as things change.
-export function mountAccount(el) {
+export function mountAccount(el, { daily } = {}) {
+  state.daily = daily;
   const draw = () => { el.innerHTML = pageHtml(); if (state.view === 'out') mountHumanCheck(el); };
   const set = (patch) => { state = { ...state, ...patch }; draw(); };
+  // Friends, today's board, and your invite link (loaded after the account itself).
+  const loadFriends = async () => {
+    try {
+      const [f, r] = await Promise.all([api('friends'), daily ? api('friends/results', { puzzle: daily }) : { results: [] }]);
+      if (state.view === 'in') set({ friends: f.friends, friendCode: f.code, board: r.results });
+    } catch (e) {
+      if (state.view === 'in') set({ friends: [], board: [], friendCode: '' });
+      if (e.status !== 401) toast(e.message);
+    }
+  };
   const signedIn = (user, code = null, recovered = false) => {
     syncName(user);
-    set({ view: 'in', user, code, recovered });
+    setSignedIn(true);
+    set({ view: 'in', user, code, recovered, friends: null });
+    syncNow().finally(loadFriends); // bring this device's progress into the account, then show friends' times
   };
+  const signedOut = (patch = {}) => { setSignedIn(false); set({ view: 'out', user: null, code: null, link: null, friends: null, board: null, ...patch }); };
+  // An invite link opened in this tab: find out whose it is.
+  const inviteCode = sessionStorage.getItem('crossmin:invite');
+  if (inviteCode && state.invite?.code !== inviteCode) {
+    api('friends/invite', { code: inviteCode }).then((r) => set({ invite: { code: inviteCode, name: r.name } }), (e) => { sessionStorage.removeItem('crossmin:invite'); toast(e.message); });
+  }
   const load = async () => {
     set({ view: 'loading' });
     try {
@@ -174,7 +219,7 @@ export function mountAccount(el) {
       const { user } = me;
       syncName(user);
       state.turnstile = me.turnstile; // the human check's public key, kept for after a sign-out
-      user ? set({ view: 'in', user }) : set({ view: 'out', user: null, code: null, link: null }); // an unsaved code stays on screen
+      if (user) { setSignedIn(true); set({ view: 'in', user }); loadFriends(); } else signedOut(); // an unsaved code stays on screen if signed in
     } catch (e) { set({ view: 'error', error: e.message }); }
   };
   let busy = false;
@@ -242,18 +287,40 @@ export function mountAccount(el) {
         const link = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })), download: 'crossmin-account.json' });
         link.click();
         setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+      } else if (a === 'invite-accept') {
+        const { friend } = await api('friends/add', { code: state.invite.code });
+        sessionStorage.removeItem('crossmin:invite');
+        set({ invite: null });
+        toast(`You and ${friend.name} are friends now.`);
+        loadFriends();
+      } else if (a === 'invite-dismiss') {
+        sessionStorage.removeItem('crossmin:invite');
+        set({ invite: null });
+      } else if (a === 'unfriend') {
+        if (!btn.dataset.armed) { btn.dataset.armed = '1'; btn.textContent = 'Tap again to remove'; return; }
+        await api('friends/remove', { id: btn.dataset.id });
+        loadFriends();
+      } else if (a === 'invite-share') {
+        const url = `${location.origin}/#/friend/${state.friendCode}`;
+        const text = `Be my friend on Crossmin, the daily crossword, and let’s compare times.`;
+        if (navigator.share) await navigator.share({ text, url }).catch(() => {});
+        else await navigator.clipboard.writeText(`${text} ${url}`).then(() => toast('Invite link copied.'), () => toast('Couldn’t copy. Select the link and copy it.'));
+      } else if (a === 'invite-new') {
+        if (!btn.dataset.armed) { btn.dataset.armed = '1'; btn.textContent = 'Old link stops working. Sure?'; return; }
+        set({ friendCode: (await api('friends/code', {})).code });
+        toast('New invite link ready.');
       } else if (a === 'logout') {
         await api('logout', {});
-        set({ view: 'out', user: null, code: null, link: null });
+        signedOut();
         toast('Signed out.');
       } else if (a === 'delete') {
         if (!btn.dataset.armed) { btn.dataset.armed = '1'; btn.textContent = 'Tap again to delete for good'; return; }
         await api('delete', {});
-        set({ view: 'out', user: null, code: null });
+        signedOut();
         toast('Account deleted. Everything about it is gone.');
       }
     } catch (err) {
-      if (err.status === 401) { set({ view: 'out', user: null, code: null }); toast('You were signed out. Sign in again.'); }
+      if (err.status === 401) { signedOut(); toast('You were signed out. Sign in again.'); }
       else toast(err.message);
     } finally {
       busy = false;
