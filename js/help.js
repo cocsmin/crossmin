@@ -89,7 +89,7 @@ const TOPICS = [
       <li>On iPhone, the home-screen app and Safari keep <b>separate</b> progress. Pick one and stick with it.</li>
     </ul>`],
   ['problem', 'Found a problem?', `
-    <p>A clue that's wrong, unfair or gives the game away, or something that doesn't work? Tell Cosmin which puzzle and which clue, and it'll be fixed.</p>`],
+    <p>A clue that's wrong, unfair or gives the game away, or something that doesn't work? Email Cosmin at <a href="mailto:hello@crossmin.app?subject=Crossmin">hello@crossmin.app</a> with the puzzle and the clue, and it'll be fixed. Ideas and kind words are welcome too.</p>`],
 ];
 
 export const helpHtml = () => `

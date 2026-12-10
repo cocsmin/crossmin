@@ -271,6 +271,7 @@ function aboutSheet() {
       <p><b>Copyright.</b> © 2026 Cosmin Secrier. All rights reserved. The code, puzzles, clues and artwork may not be copied or reused without permission. The <a href="https://github.com/cocsmin/crossmin">source</a> is public to read.</p>
       <p><b>Credits.</b> Grids are built with <a href="https://www.spreadthewordlist.com/">Spread the Wordlist</a> by Brooke Husic and Enrique Henestroza Anguiano (CC BY-NC-SA 4.0), with word frequencies from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0). Neither list is included in the site. Type is Newsreader (© The Newsreader Project Authors) for the nameplate and Libre Franklin (© The Libre Franklin Project Authors) for everything else, both under the SIL Open Font License 1.1. Sounds are made live in your browser, no recordings. <a href="https://github.com/cocsmin/crossmin/blob/main/CREDITS.md">Full credits</a>.</p>
       <p><b>Privacy.</b> Your progress is saved in this browser only. Nothing is tracked.</p>
+      <p><b>Say hello.</b> Found a mistake, or have an idea? Email <a href="mailto:hello@crossmin.app?subject=Crossmin">hello@crossmin.app</a>.</p>
     </div>`, (dlg, close) => dlg.addEventListener('click', (e) => { if (e.target.closest('[data-a="install"]')) { close(); installSheet(); } }));
 }
 
