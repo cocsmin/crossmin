@@ -234,7 +234,7 @@ function renderHome(tab = 'today') {
     <header class="masthead">
       <div class="dateline"><span class="label">Vol. I · No. ${issue}</span><span class="label"><span class="wide">${d.full}</span><span class="narrow">${d.short}</span></span><span class="label">No ads</span></div>
       <h1 class="nameplate">Cross<em>min</em></h1>
-      <p class="motto">Every square fit to fill</p>
+      <p class="motto">Hints whenever you want them</p>
     </header>
     <nav class="sections" aria-label="Sections">
       <a href="#/" ${tab === 'today' ? 'aria-current="page"' : ''}>Today</a>

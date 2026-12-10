@@ -18,7 +18,7 @@ p { font-style:italic; font-size:34px; color:#a3abc1; margin:0 0 26px; }
 </style></head><body>
 <canvas id="c" width="1200" height="630"></canvas>
 <div class="m"><div class="d"><span>Vol. I</span><span>A daily crossword</span><span>No ads</span></div>
-<h1>Cross<em>min</em></h1><p>Every square fit to fill. Hints whenever you want them.</p><div class="r"></div></div>
+<h1>Cross<em>min</em></h1><p>A fresh grid every day. Hints whenever you want them.</p><div class="r"></div></div>
 <script>
 const x = c.getContext('2d'); let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
 for (let i = 0; i < 260; i++) { x.fillStyle = `rgba(245,240,228,${.2 + r() * .7})`; x.beginPath(); x.arc(r() * 1200, r() * 630, r() ** 3 * 1.6 + .3, 0, 7); x.fill(); }
