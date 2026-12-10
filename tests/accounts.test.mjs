@@ -229,7 +229,7 @@ test('an old device signs in with a one-time code from a signed-in one', async (
 test('sign-ups need a passed human check when Turnstile is on, and stop at the daily cap', async (t) => {
   const env = { ...newEnv(), TURNSTILE_SITEKEY: 'site', TURNSTILE_SECRET: 'secret', NEW_ACCOUNTS_PER_DAY: '2' };
   const seen = [];
-  const verdicts = { good: { success: true, action: 'register', hostname: RP_ID }, bad: { success: false }, elsewhere: { success: true, action: 'register', hostname: 'evil.example' }, wrongAction: { success: true, action: 'login', hostname: RP_ID } };
+  const verdicts = { good: { success: true, action: 'register', hostname: RP_ID }, bad: { success: false }, elsewhere: { success: true, action: 'register', hostname: 'evil.example' }, wrongAction: { success: true, action: 'login', hostname: RP_ID }, badSecret: { success: false, 'error-codes': ['invalid-input-secret'] } };
   t.mock.method(globalThis, 'fetch', async (url, init) => {
     assert.equal(url, 'https://challenges.cloudflare.com/turnstile/v0/siteverify');
     assert.equal(init.body.get('secret'), 'secret');
@@ -243,8 +243,9 @@ test('sign-ups need a passed human check when Turnstile is on, and stop at the d
   assert.equal((await start('bad')).status, 403);
   assert.equal((await start('elsewhere')).status, 403, 'a token solved on another site');
   assert.equal((await start('wrongAction')).status, 403);
+  assert.equal((await start('badSecret')).status, 503, 'a misconfigured secret pauses sign-ups');
   assert.equal((await start('good')).status, 200);
-  assert.deepEqual(seen, ['bad', 'elsewhere', 'wrongAction', 'good']);
+  assert.deepEqual(seen, ['bad', 'elsewhere', 'wrongAction', 'badSecret', 'good']);
   // Without the secret, sign-ups pause rather than skip the check.
   assert.equal((await browser({ ...env, TURNSTILE_SECRET: '' }).call('POST', '/api/register/options', { name: 'A', turnstile: 'good' })).status, 503);
   // Daily cap: 2 accounts, then sign-ups pause.

@@ -53,6 +53,8 @@ async function checkHuman(env, token) {
   } catch {
     throw new HttpError(503, 'Couldn’t run the human check. Try again in a moment.');
   }
+  // A wrong or missing secret is our setup problem, not the visitor's: say sign-ups are paused.
+  if ((r?.['error-codes'] ?? []).some((c) => String(c).includes('secret'))) throw new HttpError(503, 'New accounts are paused for a moment. Try again later.');
   if (!r?.success || r.action !== 'register' || r.hostname !== env.RP_ID) throw new HttpError(403, 'The human check didn’t pass. Try again.');
 }
 
