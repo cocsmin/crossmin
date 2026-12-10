@@ -193,8 +193,7 @@ h1, h2, h3, p { margin: 0; }
 .archive .day small { display: block; font-family: var(--sans); font-size: 12px; font-weight: 500; color: var(--ink-soft); letter-spacing: 0.02em; }
 .archive .leader { align-self: center; height: 0; border-bottom: 1.5px dotted var(--hair); margin-top: 6px; }
 .archive .status { font-family: var(--sans); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
-.archive .status.solved { color: var(--ink); }
-.archive .status.solved::before { content: '✦ '; color: var(--accent); }
+.archive .status.solved { color: var(--accent); font-weight: 700; }
 .archive li { animation: rise 500ms var(--ease) both; animation-delay: calc(var(--i, 0) * 40ms); }
 .empty-note { padding: 18px 0; color: var(--ink-soft); font-style: italic; }
 
@@ -287,6 +286,8 @@ h1, h2, h3, p { margin: 0; }
 .acct-board, .acct-friends { list-style: none; padding: 0; margin: 0; width: 100%; max-width: 30em; display: grid; gap: 6px; }
 .acct-board li, .acct-friends li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--hair); font-size: 16px; }
 .acct-board li.me b { color: var(--accent); }
+.acct-board .rank { display: inline-block; min-width: 1.6em; color: var(--ink-faint); font-weight: 600; font-variant-numeric: tabular-nums; }
+.acct-board li.gap { justify-content: center; color: var(--ink-faint); border-bottom: 0; padding: 0; }
 .acct-board span { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .acct-friends .btn { min-height: 44px; padding: 0 16px; font-size: 14px; }
 .acct-link-url { font: 600 14px/1.4 ui-monospace, 'SF Mono', Menlo, monospace; overflow-wrap: anywhere; user-select: all; }
@@ -294,7 +295,8 @@ h1, h2, h3, p { margin: 0; }
 
 .colophon { margin-top: 40px; padding-top: 14px; border-top: 3px double var(--rule); display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
 .colophon .copyright { flex-basis: 100%; padding: 6px 0 4px; font-size: 14px; font-style: italic; color: var(--ink-soft); }
-.colophon button, .colophon a { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--ink-soft); padding: 8px 0; }
+.colophon button, .colophon a { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--ink-soft); padding: 8px 0; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+@media (hover: hover) and (pointer: fine) { .colophon button:hover, .colophon a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; } }
 
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 
@@ -749,3 +751,6 @@ html[data-skin='kawaii'] dialog.sheet { background: rgba(255, 246, 250, 0.96); b
 @media (prefers-reduced-motion: reduce) { .kawaii-fx, .kawaii-bg { display: none; } }
 html[data-skin='kawaii'] .thumb rect.c { stroke: #e889b3; stroke-width: 0.07; }
 html[data-skin='kawaii'] .thumb rect.done { fill: #ffc4dc; }
+.acct-card button.link { min-height: 44px; }
+
+.solved-head .const .icon { width: 1.05em; height: 1.05em; vertical-align: -0.15em; margin-right: 0.3em; }

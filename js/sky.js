@@ -106,10 +106,12 @@ export function createSky(canvas) {
       for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) out.push({ x: x0 + ((c + 0.5) * (x1 - x0)) / cols, y: y0 + (r + 0.5) * cell });
     };
     const side = (w - 720) / 2; // room beside the 680px front page
-    if (side - 8 >= cell) { fill(8, side, 110, h - 20); fill(w - side, w - 8, 110, h - 20); }
-    else fill(8, w - 8, h * 0.42, h); // phones and small windows: below the masthead
+    // Only in the margins beside the page. On phones there are none, and a constellation behind the text reads as
+    // a glitch, so the sky stays plain stars there; the almanac on the front page shows every constellation anyway.
+    if (side - 8 < cell) return [];
+    fill(8, side, 110, h - 20); fill(w - side, w - 8, 110, h - 20);
     out.sort((a, b) => a.y - b.y || a.x - b.x);
-    return out.slice(0, side - 8 >= cell ? 12 : 6);
+    return out.slice(0, 12);
   }
 
   // Your most recently solved constellations hang in the sky; the almanac keeps every one.

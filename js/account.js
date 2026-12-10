@@ -81,6 +81,16 @@ async function mountHumanCheck(el) {
 // A token works once: after any sign-up attempt, get a fresh one.
 const resetHumanCheck = () => { turnstileToken = null; if (turnstileWidget != null) window.turnstile?.reset(turnstileWidget); };
 
+// With lots of friends, lists stay short: the top 5 on the board (plus you, wherever you are) and 8 names in the list.
+const BOARD_TOP = 5, FRIENDS_TOP = 8, GAP = {};
+function shortBoard(board, all) {
+  const ranked = board.map((r, i) => ({ ...r, rank: i + 1 }));
+  if (all || ranked.length <= BOARD_TOP + 1) return ranked;
+  const me = ranked.find((r) => r.me);
+  const top = ranked.slice(0, BOARD_TOP);
+  return me && me.rank > BOARD_TOP ? [...top, GAP, me] : top;
+}
+
 // The account name also signs your challenge links.
 const syncName = (user) => { if (user && settings.name !== user.name) { settings.name = user.name; saveSettings(); } };
 
@@ -99,7 +109,7 @@ const codeBox = (code, afterRecovery) => `
 function pageHtml() {
   const s = state;
   const head = `<header class="col-head help-head">
-      <span class="label">Optional</span>
+      <span class="label">${s.view === 'in' ? 'Account' : 'Optional'}</span>
       <h1>Your account</h1>
       <p>${s.view === 'in' ? `Signed in as <b>${esc(s.user.name)}</b>.` : 'Crossmin works without one: your progress and streak stay on this device. With an account they follow you to all your devices, and you can add friends.'}</p>
     </header>`;
@@ -146,11 +156,14 @@ function pageHtml() {
   const waiting = s.friends ? s.friends.length - board.filter((r) => !r.me).length : 0;
   const friends = !s.friends ? '<p class="acct-note" role="status">Loading friends…</p>' : `
       ${s.daily ? `<h3 class="acct-sub">Today’s daily</h3>
-      ${board.length ? `<ol class="acct-board">${board.map((r) => `<li${r.me ? ' class="me"' : ''}><b>${r.me ? 'You' : esc(r.name)}</b><span>${fmtTime(r.secs * 1000)}${hints(r.hints)}</span></li>`).join('')}</ol>` : '<p class="acct-small">Nobody has solved it yet.</p>'}
+      ${board.length ? `<ol class="acct-board">${shortBoard(board, s.showAll).map((r) => r === GAP ? '<li class="gap" aria-hidden="true">…</li>'
+        : `<li${r.me ? ' class="me"' : ''}><b><span class="rank">${r.rank}</span>${r.me ? 'You' : esc(r.name)}</b><span>${fmtTime(r.secs * 1000)}${hints(r.hints)}</span></li>`).join('')}</ol>
+      ${board.length > BOARD_TOP + 1 ? `<button class="link" data-a="board-all">${s.showAll ? 'Show fewer' : `Show all ${board.length}`}</button>` : ''}` : '<p class="acct-small">Nobody has solved it yet.</p>'}
       ${waiting > 0 ? `<p class="acct-small">${waiting === 1 ? '1 friend hasn’t' : `${waiting} friends haven’t`} solved it yet.</p>` : ''}` : ''}
       <h3 class="acct-sub">Your friends</h3>
-      ${s.friends.length ? `<ul class="acct-friends">${s.friends.map((f) => `<li><span>${esc(f.name)}</span><button class="btn ghost danger" data-a="unfriend" data-id="${esc(f.id)}">Remove</button></li>`).join('')}</ul>`
+      ${s.friends.length ? `<ul class="acct-friends">${(s.showFriends ? s.friends : s.friends.slice(0, FRIENDS_TOP)).map((f) => `<li><span>${esc(f.name)}</span><button class="btn ghost danger" data-a="unfriend" data-id="${esc(f.id)}">Remove</button></li>`).join('')}</ul>`
         : '<p class="acct-small">No friends yet. Send someone your invite link.</p>'}
+      ${s.friends.length > FRIENDS_TOP ? `<button class="link" data-a="friends-all">${s.showFriends ? 'Show fewer' : `Show all ${s.friends.length} friends`}</button>` : ''}
       <h3 class="acct-sub">Your invite link</h3>
       <p class="acct-link-url">${esc(`${location.origin}/#/friend/${s.friendCode}`)}</p>
       <div class="acct-row"><button class="btn" data-a="invite-share">Send invite link</button><button class="btn ghost" data-a="invite-new">New link</button></div>
@@ -293,7 +306,9 @@ export function mountAccount(el, { daily } = {}) {
         set({ invite: null });
         toast(`You and ${friend.name} are friends now.`);
         loadFriends();
-      } else if (a === 'invite-dismiss') {
+      } else if (a === 'board-all') set({ showAll: !state.showAll });
+      else if (a === 'friends-all') set({ showFriends: !state.showFriends });
+      else if (a === 'invite-dismiss') {
         sessionStorage.removeItem('crossmin:invite');
         set({ invite: null });
       } else if (a === 'unfriend') {

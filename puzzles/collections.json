@@ -46,7 +46,7 @@
    {
     "id": "gilmore-girls-1",
     "n": 1,
-    "title": "Coffee at Luke's",
+    "title": "Coffee at Luke’s",
     "w": 7,
     "mask": "#.##.###....###.##......##.###....###.#.####....###.#.##",
     "style": "freeform"
@@ -140,8 +140,8 @@
   "category": "Gaming",
   "title": "Off the Hook",
   "subtitle": "Dead by Daylight crosswords",
-  "blurb": "Criss-cross puzzles for anyone who has escaped the Fog, or hooked their way through it. Every answer comes from Behaviour's own game: its killers, survivors, perks, realms and slang. No licensed guest characters.",
-  "notice": "Unofficial fan puzzles, free and non-commercial, using only Behaviour Interactive's own characters and places, no licensed guest characters. Dead by Daylight is a trademark of Behaviour Interactive Inc. Crossmin is not affiliated with or endorsed by Behaviour Interactive.",
+  "blurb": "Criss-cross puzzles for anyone who has escaped the Fog, or hooked their way through it. Every answer comes from the game: killers, survivors, perks, realms and slang.",
+  "notice": "Unofficial fan puzzles, free and non-commercial, using only Behaviour Interactive’s own characters and places, no licensed guest characters. Dead by Daylight is a trademark of Behaviour Interactive Inc. Crossmin is not affiliated with or endorsed by Behaviour Interactive.",
   "puzzles": [
    {
     "id": "off-the-hook-1",

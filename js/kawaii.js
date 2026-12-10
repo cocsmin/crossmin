@@ -51,7 +51,7 @@ export function kawaii(on) {
   bg.className = 'kawaii-bg';
   for (const el of [fx, bg]) el.setAttribute('aria-hidden', 'true');
   // A handful of slow sparkles and hearts drifting up behind the page.
-  bg.innerHTML = Array.from({ length: 12 }, (_, i) => `<i style="--x:${(i * 37 + 7) % 100}%;--d:${11 + ((i * 7) % 9)}s;--delay:-${(i * 5) % 17}s;--s:${(0.7 + ((i * 3) % 5) / 7).toFixed(2)}">${'✦♡✧'[i % 3]}</i>`).join('');
+  bg.innerHTML = Array.from({ length: 12 }, (_, i) => `<i style="--x:${(i * 37 + 7) % 100}%;--d:${11 + ((i * 7) % 9)}s;--delay:-${(i * 5) % 17}s;--s:${(0.7 + ((i * 3) % 5) / 7).toFixed(2)}">${'⋆♡✧'[i % 3]}</i>`).join('');
   document.body.append(bg, fx);
   addEventListener('pointermove', trail, { passive: true });
 }
@@ -72,11 +72,11 @@ function trail(e) {
   const now = performance.now();
   if (now - last < 50) return;
   last = now;
-  spawn(e.clientX, e.clientY, Math.random() < 0.5 ? '✦' : '✧', 'spark');
+  spawn(e.clientX, e.clientY, Math.random() < 0.5 ? '⋆' : '✧', 'spark');
 }
 
 // Hearts, paws and sparkles from a solved grid.
 export function burst(el) {
   const r = el.getBoundingClientRect();
-  for (let i = 0; i < 26; i++) spawn(r.left + Math.random() * r.width, r.top + Math.random() * r.height, ['♡', PAW, '✦', '♡', PAW][i % 5], 'burst');
+  for (let i = 0; i < 26; i++) spawn(r.left + Math.random() * r.width, r.top + Math.random() * r.height, ['♡', PAW, '⋆', '♡', PAW][i % 5], 'burst');
 }

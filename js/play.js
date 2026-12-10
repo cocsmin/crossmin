@@ -293,13 +293,16 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
       await pushDirty();
       const res = await fetch('/api/friends/results', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ puzzle: puzzle.id }) });
       if (!res.ok || !box.isConnected) return;
-      const others = (await res.json()).results.filter((r) => !r.me);
-      if (!others.length) return;
+      const all = (await res.json()).results.filter((r) => !r.me);
+      if (!all.length) return;
+      // With many friends, show the three closest to your time; the account page has the full board.
+      const others = all.length <= 4 ? all : [...all].sort((a, b) => Math.abs(a.secs - mySecs) - Math.abs(b.secs - mySecs)).slice(0, 3).sort((a, b) => a.secs - b.secs);
+      const more = all.length - others.length;
       box.innerHTML = `<span class="label">Friends</span>${others.map((r) => {
         const diff = r.secs - mySecs;
-        const verdict = diff > 0 ? `you were ${fmtTime(diff * 1000)} faster ✦` : diff < 0 ? `${esc(r.name)} was ${fmtTime(-diff * 1000)} faster` : 'a dead heat';
+        const verdict = diff > 0 ? `you were ${fmtTime(diff * 1000)} faster` : diff < 0 ? `${esc(r.name)} was ${fmtTime(-diff * 1000)} faster` : 'a dead heat';
         return `<p><span><b>${esc(r.name)}</b> · ${fmtTime(r.secs * 1000)} · ${r.hints ? `${r.hints} hint${r.hints > 1 ? 's' : ''}` : 'no hints'}</span><small>${verdict}</small></p>`;
-      }).join('')}`;
+      }).join('')}${more ? `<p class="more"><a href="#/account">${more} more friend${more > 1 ? 's' : ''} solved it</a></p>` : ''}`;
       box.hidden = false;
     } catch {} // offline or signed out: the sheet simply has no friends section
   }
@@ -323,12 +326,12 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
         ${mochi('hero')}
         <p class="big">Purr-fect! :3</p>
         <p class="time">${t} · ${hintText}</p>
-        <p class="const">✦ ${esc(name)} joins your sky</p>
+        <p class="const">${icon('star')}${esc(name)} joins your sky</p>
       </div>` : night ? `
       <div class="solved-head">
         <p class="big">Solved.</p>
         <p class="time">${t} · ${hintText}</p>
-        <p class="const">✦ You found ${esc(name)}</p>
+        <p class="const">${icon('star')}You found ${esc(name)}</p>
       </div>` : `
       <div class="clip-wrap"><figure class="clipping" style="--torn:${tornEdge(puzzle.id)}">
         <span class="label">The Almanac · ${esc(tag)}</span>
@@ -342,7 +345,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     const rivals = challengesFor(puzzle.id);
     const versus = rivals.length ? `<div class="versus"><span class="label">Challenges</span>${rivals.map((r) => {
       const diff = r.secs - mySecs;
-      const verdict = diff > 0 ? `you were ${fmtTime(diff * 1000)} faster ✦` : diff < 0 ? `${esc(r.name)} was ${fmtTime(-diff * 1000)} faster` : 'a dead heat';
+      const verdict = diff > 0 ? `you were ${fmtTime(diff * 1000)} faster` : diff < 0 ? `${esc(r.name)} was ${fmtTime(-diff * 1000)} faster` : 'a dead heat';
       return `<p><span><b>${esc(r.name)}</b> · ${fmtTime(r.secs * 1000)} · ${r.hints ? `${r.hints} hint${r.hints > 1 ? 's' : ''}` : 'no hints'}</span><small>${verdict}</small></p>`;
     }).join('')}</div>` : '';
     openSheet(`${head}

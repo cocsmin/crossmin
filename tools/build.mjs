@@ -14,6 +14,11 @@ const DRAFTS = path.join(ROOT, 'tools/drafts');
 const THEMED = path.join(ROOT, 'data/themed');
 const OUT = path.join(ROOT, 'puzzles');
 
+// Typewriter quotes to typographic ones, so every clue and note reads as set type: "I" -> “I”, Luke's -> Luke’s.
+export const typeset = (s) => (typeof s !== 'string' ? s : s
+  .replace(/(^|[\s([{\u2014\u2013-])"/g, '$1\u201c').replace(/"/g, '\u201d')
+  .replace(/(^|[\s([{\u2014\u2013-])'(?=\w)/g, '$1\u2018').replace(/'/g, '\u2019'));
+
 export function toIpuz(draft, bank) {
   const { rows } = draft;
   const numbers = rows.map((r) => [...r].map((ch) => (ch === '#' ? '#' : 0)));
@@ -33,14 +38,14 @@ export function toIpuz(draft, bank) {
     for (const text of [entry.clue, entry.nudge]) {
       assert(!new RegExp(`\\b${answer}\\b`, 'i').test(text), `Clue for ${answer} gives the answer away: ${text}`);
     }
-    const clue = { number: numberAt.get(`${s.cells[0][0]},${s.cells[0][1]}`), clue: entry.clue, hints: [entry.nudge] };
-    if (entry.about) clue.explanation = entry.about;
+    const clue = { number: numberAt.get(`${s.cells[0][0]},${s.cells[0][1]}`), clue: typeset(entry.clue), hints: [typeset(entry.nudge)] };
+    if (entry.about) clue.explanation = typeset(entry.about);
     clues[s.dir === 'across' ? 'Across' : 'Down'].push(clue);
   }
   const puzzle = {
     version: 'http://ipuz.org/v2',
     kind: ['http://ipuz.org/crossword#1'],
-    title: draft.title ?? (draft.kind === 'stella' ? 'Stella' : 'The Daily'),
+    title: typeset(draft.title) ?? (draft.kind === 'stella' ? 'Stella' : 'The Daily'),
     author: 'Cosmin Secrier',
     publisher: 'Crossmin',
     copyright: '© 2026 Cosmin Secrier. All rights reserved.',
@@ -110,14 +115,14 @@ function main() {
       const n = k + 1, id = `${col.slug}-${n}`;
       draft.title ??= `No. ${n}`;
       // style "freeform": a criss-cross grid where the squares between words are open space, not black squares.
-      const puzzle = emit(draft, id, { 'com.crossmin:collection': { slug: col.slug, title: col.title, n }, ...(draft.style && { 'com.crossmin:style': draft.style }) });
-      if (puzzle) puzzles.push({ id, n, title: draft.title, w: puzzle.dimensions.width, mask: maskOf(draft.rows), style: draft.style });
+      const puzzle = emit(draft, id, { 'com.crossmin:collection': { slug: col.slug, title: typeset(col.title), n }, ...(draft.style && { 'com.crossmin:style': draft.style }) });
+      if (puzzle) puzzles.push({ id, n, title: typeset(draft.title), w: puzzle.dimensions.width, mask: maskOf(draft.rows), style: draft.style });
     });
     if (JSON.stringify(col) !== before) save(file, col);
     // category: the shelf on the Collections tab. subtitle: says plainly what a pun title is about. notice: trademark line.
     // skin: an optional look the series wears on its pages (see js/kawaii.js).
     // unlisted: playable by direct link but not shown in any folder (personal series without a rights holder's permission).
-    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: col.title, subtitle: col.subtitle, blurb: col.blurb, notice: col.notice, ...(col.skin && { skin: col.skin }), ...(col.unlisted && { unlisted: true }), puzzles });
+    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: typeset(col.title), subtitle: typeset(col.subtitle), blurb: typeset(col.blurb), notice: typeset(col.notice), ...(col.skin && { skin: col.skin }), ...(col.unlisted && { unlisted: true }), puzzles });
   }
   save(path.join(OUT, 'collections.json'), collections);
 
