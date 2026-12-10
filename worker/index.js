@@ -29,12 +29,13 @@ const sha256 = async (s) => [...new Uint8Array(await crypto.subtle.digest('SHA-2
 // Same rule as the app's cleanName: no control characters, at most 24 characters counted whole.
 export const cleanName = (s) => Array.from(String(s ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').trim()).slice(0, 24).join('').trim();
 
-// 20 Crockford base32 characters = 100 random bits, shown as XXXXX-XXXXX-XXXXX-XXXXX.
-export function newRecoveryCode() {
-  const bytes = randomBytes(20);
-  const chars = [...bytes].map((b) => CROCKFORD[b & 31]).join('');
-  return chars.match(/.{5}/g).join('-');
-}
+// Random Crockford base32 (5 bits a character), grouped for reading aloud.
+const crockford = (n, group) => [...randomBytes(n)].map((b) => CROCKFORD[b & 31]).join('').match(new RegExp(`.{${group}}`, 'g')).join('-');
+// Recovery code: 20 characters = 100 random bits, XXXXX-XXXXX-XXXXX-XXXXX.
+export const newRecoveryCode = () => crockford(20, 5);
+// Device code: 8 characters = 40 bits, XXXX-XXXX. Enough because it lives 5 minutes, works once, and guesses are rate limited.
+const newLinkCode = () => crockford(8, 4);
+const LINK_MS = 5 * 60e3;
 // Forgiving input: any case, spaces or dashes, and the letters people confuse with digits.
 export const normalizeCode = (s) => String(s ?? '').toUpperCase().replace(/[\s-]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
 
@@ -254,6 +255,29 @@ const routes = {
     ]);
     const recoveryCode = await issueRecoveryCode(env, row.user_id);
     return json({ user: await publicUser(env, row.user_id), recoveryCode }, 200, { 'set-cookie': await startSession(env, row.user_id) });
+  },
+
+  // Old phones and computers without passkeys: a signed-in device shows a short code, the other device types it.
+  'POST /api/link/new': async (env, req) => {
+    const user = await requireUser(env, req);
+    await readJson(req);
+    const code = newLinkCode();
+    const expires = Date.now() + LINK_MS;
+    await env.DB.batch([
+      env.DB.prepare("DELETE FROM challenges WHERE kind = 'link' AND user_id = ?").bind(user.id),
+      env.DB.prepare("INSERT INTO challenges (id, challenge, kind, user_id, expires) VALUES (?, ?, 'link', ?, ?)").bind(randomId(), await sha256(normalizeCode(code)), user.id, expires),
+    ]);
+    return json({ code, expires });
+  },
+
+  'POST /api/link/use': async (env, req) => {
+    await limit(env, 'RECOVER_LIMIT', req, 'link');
+    const norm = normalizeCode((await readJson(req)).code);
+    if (!/^[0-9A-HJKMNP-TV-Z]{8}$/.test(norm)) throw new HttpError(400, 'That doesn’t look like a device code. It has 8 letters and digits.');
+    const row = await env.DB.prepare("DELETE FROM challenges WHERE kind = 'link' AND challenge = ? RETURNING user_id, expires").bind(await sha256(norm)).first();
+    if (!row || row.expires < Date.now()) throw new HttpError(400, 'That code didn’t work. Codes last 5 minutes and work once: make a new one.');
+    await env.DB.prepare('UPDATE users SET last_seen = ? WHERE id = ?').bind(Date.now(), row.user_id).run();
+    return json({ user: await publicUser(env, row.user_id) }, 200, { 'set-cookie': await startSession(env, row.user_id) });
   },
 
   'POST /api/passkeys/options': async (env, req) => {

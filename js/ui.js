@@ -1,7 +1,6 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Small shared UI pieces: icons, bottom sheets, toast, dates, theme switching.
 import { settings, saveSettings } from './store.js';
-import { cleanName } from './challenge.js';
 
 const PATHS = {
   back: '<path d="M19 12H5M11 18l-6-6 6-6"/>',
@@ -17,6 +16,7 @@ const PATHS = {
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
   star: '<path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>',
   help: '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.6v.6"/><circle cx="12" cy="16.9" r=".9" fill="currentColor" stroke="none"/>',
+  user: '<circle cx="12" cy="8.2" r="3.7"/><path d="M4.8 20.2a7.2 7.2 0 0 1 14.4 0"/>',
   sliders: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
 };
 export const icon = (name) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${PATHS[name]}</svg>`;
@@ -60,6 +60,8 @@ export function openSheet(html, bind) {
   };
   dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); }); // Escape slides it away too
   dlg.addEventListener('close', () => setTimeout(() => dlg.remove(), 400));
+  // A link inside a sheet always closes it, even one to the page you're already on (that one changes nothing else).
+  dlg.addEventListener('click', (e) => { if (e.target.closest('a[href^="#"]')) close(); });
   // Backdrop tap closes, but not the second half of a double tap that opened it.
   dlg.addEventListener('click', (e) => { if (e.target === dlg && performance.now() - opened > 400) close(); });
 
@@ -156,17 +158,7 @@ const TOGGLES = [
 export const settingsHtml = () => `
   <div class="menu-group"><span class="label">Look</span><div class="seg">${['paper', 'night', 'auto']
     .map((t) => `<button data-theme-pick="${t}" aria-pressed="${settings.theme === t}">${t[0].toUpperCase() + t.slice(1)}</button>`).join('')}</div></div>
-  <label class="toggle name-row"><span>Your name<small>Shown to friends on your challenge links</small></span><input class="name-input" data-name maxlength="24" autocomplete="nickname" placeholder="A friend" value="${esc(settings.name)}"></label>
   ${TOGGLES.map(([k, title, sub]) => `<div class="toggle"><span>${title}<small>${sub}</small></span><button class="switch" role="switch" aria-checked="${settings[k]}" data-set="${k}" aria-label="${title}"></button></div>`).join('')}`;
-
-// The name field saves as you type (it isn't a click, so settingsClick doesn't see it).
-export function bindName(dlg) {
-  dlg.addEventListener('input', (e) => {
-    if (!e.target.matches('[data-name]')) return;
-    settings.name = cleanName(e.target.value);
-    saveSettings();
-  });
-}
 
 // Handles clicks on the settings controls inside a sheet. Returns true if the click was a setting.
 export function settingsClick(e, dlg, onChange) {

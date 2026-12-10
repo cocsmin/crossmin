@@ -40,7 +40,7 @@ const SECTIONS = [
   ['how-long', 'How long it’s kept', `
     <ul>
       <li><b>Your account:</b> until you delete it. Accounts nobody has used for 2 years are deleted automatically.</li>
-      <li><b>Sign-ins:</b> 60 days after last use. Using your recovery code signs out every other device. Passkey prompts: 5 minutes.</li>
+      <li><b>Sign-ins:</b> 60 days after last use. Using your recovery code signs out every other device. Passkey prompts and device codes (for signing in on an old phone or computer): 5 minutes, device codes stored only scrambled.</li>
       <li><b>After you delete:</b> gone from the database at once. Cloudflare keeps database backups for up to 7 days, so a copy can exist that long before it disappears for good.</li>
     </ul>`],
   ['rights', 'Your rights', `

@@ -42,7 +42,7 @@ CREATE INDEX sessions_user ON sessions(user_id);
 CREATE TABLE challenges (
   id TEXT PRIMARY KEY,
   challenge TEXT NOT NULL,
-  kind TEXT NOT NULL,             -- 'register' | 'login' | 'add'
+  kind TEXT NOT NULL,             -- 'register' | 'login' | 'add' | 'link' (device code: challenge holds its SHA-256)
   user_id TEXT,
   name TEXT,
   expires INTEGER NOT NULL

@@ -197,3 +197,31 @@ test('nightly cleanup removes expired sessions and accounts unused for 2 years',
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 0);
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM passkeys').get().n, 0);
 });
+
+test('an old device signs in with a one-time code from a signed-in one', async () => {
+  const env = newEnv(), phone = browser(env);
+  const { body } = await register(phone, await makeDevice());
+  const old = browser(env);
+  assert.equal((await old.call('POST', '/api/link/new', {})).status, 401, 'only a signed-in device can make a code');
+  const { code, expires } = (await phone.call('POST', '/api/link/new', {})).body;
+  assert.match(code, /^[0-9A-HJKMNP-TV-Z]{4}-[0-9A-HJKMNP-TV-Z]{4}$/);
+  assert.ok(expires > Date.now() && expires <= Date.now() + 5 * 60e3);
+  assert.equal(env.DB.raw.prepare('SELECT COUNT(*) AS n FROM challenges WHERE challenge LIKE ?').get(`%${normalizeCode(code)}%`).n, 0, 'stored hashed');
+  assert.equal((await old.call('POST', '/api/link/use', { code: 'ABCD' })).status, 400);
+  assert.equal((await old.call('POST', '/api/link/use', { code: 'ABCD-EFGH' })).status, 400);
+  const r = await old.call('POST', '/api/link/use', { code: code.toLowerCase() });
+  assert.equal(r.status, 200);
+  assert.equal(r.body.user.name, 'Cosmin');
+  assert.equal((await old.call('GET', '/api/me')).body.user.name, 'Cosmin');
+  assert.equal((await phone.call('GET', '/api/me')).body.user.name, 'Cosmin', 'the phone stays signed in');
+  assert.equal((await browser(env).call('POST', '/api/link/use', { code })).status, 400, 'works once');
+  assert.equal((await browser(env).call('POST', '/api/recover', { code: body.recoveryCode })).status, 200, 'the recovery code is untouched');
+  // A new code replaces the old one; an expired code fails.
+  const phone2 = browser(env);
+  await register(phone2, await makeDevice(), 'Two');
+  const c1 = (await phone2.call('POST', '/api/link/new', {})).body.code;
+  const c2 = (await phone2.call('POST', '/api/link/new', {})).body.code;
+  assert.equal((await browser(env).call('POST', '/api/link/use', { code: c1 })).status, 400);
+  env.DB.raw.prepare("UPDATE challenges SET expires = 0 WHERE kind = 'link'").run();
+  assert.equal((await browser(env).call('POST', '/api/link/use', { code: c2 })).status, 400);
+});

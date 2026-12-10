@@ -526,7 +526,6 @@ dialog.sheet.closing::backdrop { opacity: 0; }
 .sign[hidden] { display: none; }
 .name-input { font: inherit; font-size: 16px; font-weight: 500; color: var(--ink); background: var(--key); border: 1px solid var(--hair); border-radius: 10px; padding: 9px 12px; width: 11em; min-width: 0; }
 .name-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.name-row { cursor: default; }
 .notes p { font-size: 16px; line-height: 1.45; }
 .notes b { font-family: var(--sans); font-weight: 700; font-size: 13px; letter-spacing: 0.08em; }
 .about p, p.about { font-size: 16px; line-height: 1.5; margin-bottom: 10px; }

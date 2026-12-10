@@ -3,7 +3,7 @@
 import { Game } from './game.js';
 import { settings, saveSettings, loadProgress, saveProgress, usedHints, fmtTime } from './store.js';
 import { celebrate, constellationName, starPoints, starChart, tornEdge, rng } from './sky.js';
-import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick, bindName } from './ui.js';
+import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick } from './ui.js';
 import { encodeChallenge, challengesFor, cleanName } from './challenge.js';
 import { sound } from './sound.js';
 import { burst, mochi } from './kawaii.js';
@@ -235,7 +235,6 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
       ${settingsHtml()}
       <div class="toggle"><span>How to play<small>Hints, the sky, challenges and crossword tips</small></span><a class="btn ghost" href="#/help">Open</a></div>
       <div class="toggle"><span>Start over<small>Clears every square and the timer</small></span><button class="btn ghost danger" data-m="clear">Clear</button></div>`, (dlg, close) => {
-      bindName(dlg);
       dlg.addEventListener('click', (e) => {
         if (settingsClick(e, dlg, () => { game.skipFilled = settings.skipFilled; showTime(); paint(); })) return;
         const m = e.target.closest('[data-m]')?.dataset.m;
@@ -331,7 +330,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     }).join('')}</div>` : '';
     openSheet(`${head}
       ${versus}
-      <label class="sign" ${settings.name ? 'hidden' : ''}><span>Sign your challenge</span><input class="name-input" data-sign maxlength="24" autocomplete="nickname" placeholder="Your name"></label>
+      <label class="sign"><span>Sign your challenge</span><input class="name-input" data-sign maxlength="24" autocomplete="nickname" placeholder="Your name" value="${esc(settings.name)}"></label>
       <div class="solved-actions">
         <button class="btn" data-s="share">${icon('share')} Challenge a friend</button>
         <a class="btn ghost" href="${nav.next ? `#/play/${nav.next}` : nav.back}" data-s="home">${nav.next ? 'Next puzzle' : col ? 'Back to the collection' : 'Front page'}</a>

@@ -53,6 +53,9 @@ const passkeyError = (e) => e?.name === 'NotAllowedError' ? 'Cancelled, or the p
   : e?.name === 'InvalidStateError' ? 'This device already has a passkey for your account.'
   : e?.message || 'That didn’t work. Try again.';
 
+// The account name also signs your challenge links.
+const syncName = (user) => { if (user && settings.name !== user.name) { settings.name = user.name; saveSettings(); } };
+
 // What the page shows: 'loading' | 'error' | 'out' | 'in', plus a fresh recovery code to show once.
 let state = { view: 'loading' };
 
@@ -82,12 +85,19 @@ function pageHtml() {
       <input id="acct-name" class="name-input acct-input" maxlength="24" autocomplete="nickname" value="${esc(settings.name)}" placeholder="A name friends know">
       <button class="btn" data-a="create">Create with a passkey</button>
       <p class="acct-small">A passkey uses your phone’s Face ID, fingerprint or PIN. No email, no password. You’ll also get a recovery code. By creating an account you agree to the <a href="#/privacy">privacy page</a>. Accounts are for ages 13 and up.</p>`
-      : '<p>This browser can’t make passkeys. Try an up-to-date Safari, Chrome, Edge or Firefox, or add Crossmin to your home screen.</p>'}
+      : '<p>This browser can’t make passkeys, so create your account on your phone or another computer. Then sign in here with a code from it, below.</p>'}
     </section>
     <section class="acct-card" aria-labelledby="in-h">
       <h2 id="in-h">Already have one?</h2>
-      ${canPasskey() ? '<button class="btn ghost" data-a="login">Sign in with a passkey</button>' : ''}
+      ${canPasskey() ? '<button class="btn ghost" data-a="login">Sign in with a passkey</button><p class="acct-small">No passkey on this computer? The passkey window can show a QR code to scan with your phone.</p>' : ''}
       <details class="acct-recover"${canPasskey() ? '' : ' open'}>
+        <summary>Old phone or computer? Use a code from another device</summary>
+        <p class="acct-small">On a device where you’re signed in, open Account and tap “Sign in on another device”. Type the code it shows here.</p>
+        <label class="acct-label" for="acct-link">Device code</label>
+        <input id="acct-link" class="name-input acct-input" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX">
+        <button class="btn ghost" data-a="link">Sign in</button>
+      </details>
+      <details class="acct-recover">
         <summary>Lost your passkey? Use your recovery code</summary>
         <label class="acct-label" for="acct-code">Recovery code</label>
         <input id="acct-code" class="name-input acct-input" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX">
@@ -106,7 +116,12 @@ function pageHtml() {
     <section class="acct-card" aria-labelledby="keys-h">
       <h2 id="keys-h">Signing in</h2>
       <p>${s.user.passkeys === 1 ? '1 passkey' : `${s.user.passkeys} passkeys`}. Passkeys saved to iCloud Keychain or Google Password Manager follow you to your other devices on their own. For a device that doesn’t share them, add one there.</p>
-      <div class="acct-row">${canPasskey() ? '<button class="btn ghost" data-a="add">Add a passkey on this device</button>' : ''}<button class="btn ghost" data-a="newcode">New recovery code</button></div>
+      <div class="acct-row"><button class="btn ghost" data-a="linknew">Sign in on another device</button>${canPasskey() ? '<button class="btn ghost" data-a="add">Add a passkey on this device</button>' : ''}<button class="btn ghost" data-a="newcode">New recovery code</button></div>
+      ${s.link ? `<div class="acct-code acct-link" role="status">
+        <p>On your other device, open crossmin.app → Account → “Use a code from another device”, and type:</p>
+        <p class="code">${esc(s.link.code)}</p>
+        <p class="acct-small">Works once, until ${new Date(s.link.expires).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}. Only type it on your own device: Crossmin will never ask you for it.</p>
+      </div>` : ''}
     </section>
     <section class="acct-card" aria-labelledby="data-h">
       <h2 id="data-h">Your data</h2>
@@ -121,14 +136,15 @@ export function mountAccount(el) {
   const draw = () => { el.innerHTML = pageHtml(); };
   const set = (patch) => { state = { ...state, ...patch }; draw(); };
   const signedIn = (user, code = null, recovered = false) => {
-    if (!settings.name) { settings.name = user.name; saveSettings(); }
+    syncName(user);
     set({ view: 'in', user, code, recovered });
   };
   const load = async () => {
     set({ view: 'loading' });
     try {
       const { user } = await api('me');
-      user ? set({ view: 'in', user }) : set({ view: 'out', user: null, code: null }); // an unsaved code stays on screen
+      syncName(user);
+      user ? set({ view: 'in', user }) : set({ view: 'out', user: null, code: null, link: null }); // an unsaved code stays on screen
     } catch (e) { set({ view: 'error', error: e.message }); }
   };
   let busy = false;
@@ -163,6 +179,12 @@ export function mountAccount(el) {
       } else if (a === 'recover') {
         const r = await api('recover', { code: val('acct-code') });
         signedIn(r.user, r.recoveryCode, true);
+      } else if (a === 'link') {
+        signedIn((await api('link/use', { code: val('acct-link') })).user);
+        toast(`Signed in as ${state.user.name}.`);
+      } else if (a === 'linknew') {
+        set({ link: await api('link/new', {}) });
+        el.querySelector('.acct-link')?.scrollIntoView({ block: 'center' });
       } else if (a === 'add') {
         const { flow, options } = await api('passkeys/options', {});
         const response = await createPasskey(options).catch((err) => { throw new Error(passkeyError(err)); });
@@ -178,7 +200,9 @@ export function mountAccount(el) {
       } else if (a === 'rename') {
         const name = cleanName(val('acct-name'));
         if (!name) { toast('Your name can’t be empty.'); return; }
-        set({ user: (await api('name', { name })).user });
+        const { user } = await api('name', { name });
+        syncName(user);
+        set({ user });
         toast('Name saved.');
       } else if (a === 'export') {
         const data = await api('export');
@@ -187,7 +211,7 @@ export function mountAccount(el) {
         setTimeout(() => URL.revokeObjectURL(link.href), 1000);
       } else if (a === 'logout') {
         await api('logout', {});
-        set({ view: 'out', user: null, code: null });
+        set({ view: 'out', user: null, code: null, link: null });
         toast('Signed out.');
       } else if (a === 'delete') {
         if (!btn.dataset.armed) { btn.dataset.armed = '1'; btn.textContent = 'Tap again to delete for good'; return; }
@@ -207,7 +231,7 @@ export function mountAccount(el) {
   el.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' || !e.target.matches('input')) return;
     e.preventDefault();
-    el.querySelector({ 'acct-code': '[data-a="recover"]', 'acct-name': state.view === 'in' ? '[data-a="rename"]' : '[data-a="create"]' }[e.target.id])?.click();
+    el.querySelector({ 'acct-code': '[data-a="recover"]', 'acct-link': '[data-a="link"]', 'acct-name': state.view === 'in' ? '[data-a="rename"]' : '[data-a="create"]' }[e.target.id])?.click();
   });
   load();
 }

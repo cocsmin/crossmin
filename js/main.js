@@ -3,7 +3,7 @@
 import { parsePuzzle } from './game.js';
 import { settings, saveSettings, stats, loadProgress, usedHints, fmtTime } from './store.js';
 import { createSky, starPoints, constellationName, starChart } from './sky.js';
-import { icon, openSheet, toast, longDate, applyTheme, setSkin, esc, settingsHtml, settingsClick, bindName } from './ui.js';
+import { icon, openSheet, toast, longDate, applyTheme, setSkin, esc, settingsHtml, settingsClick } from './ui.js';
 import { kawaii, mochi } from './kawaii.js';
 import { renderPlay } from './play.js';
 import { decodeChallenge, saveChallenge } from './challenge.js';
@@ -62,6 +62,7 @@ function topbar(back) {
       ${back ? `<a class="icon-btn back" href="${back}" aria-label="Back">${icon('back')}</a>` : ''}
       <button class="icon-btn" data-h="theme" aria-label="${night ? 'Switch to paper' : 'Switch to night'}">${icon(night ? 'sun' : 'moon')}</button>
       <a class="icon-btn" href="#/help" aria-label="How Crossmin works">${icon('help')}</a>
+      <a class="icon-btn" href="#/account" aria-label="Your account">${icon('user')}</a>
       <button class="icon-btn" data-h="settings" aria-label="Settings">${icon('sliders')}</button>
     </nav>`;
 }
@@ -85,7 +86,7 @@ function bindChrome(root) {
       saveSettings();
       applyTheme(e.target.closest('button'));
     }
-    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device. <a href="#/account">Account (optional)</a></p>${settingsHtml()}`, (dlg) => { dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)); bindName(dlg); });
+    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device.</p>${settingsHtml()}`, (dlg) => dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)));
     if (h === 'about') aboutSheet();
     if (h === 'install') installSheet();
   });
