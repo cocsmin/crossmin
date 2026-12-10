@@ -144,6 +144,7 @@ test('a lost passkey: the recovery code gets you in once, then a new code and a 
   assert.equal(r.body.user.name, 'Cosmin');
   assert.notEqual(r.body.recoveryCode, first);
   assert.equal((await browser(env).call('POST', '/api/recover', { code: first })).status, 400, 'a used code is burned');
+  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null }, 'the lost phone is signed out');
   // Add a passkey on the new phone
   const newPhone = await makeDevice();
   const o = await other.call('POST', '/api/passkeys/options', {});

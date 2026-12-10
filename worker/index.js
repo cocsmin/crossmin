@@ -247,7 +247,11 @@ const routes = {
     if (!/^[0-9A-HJKMNP-TV-Z]{20}$/.test(norm)) throw new HttpError(400, 'That doesn’t look like a recovery code. It has 20 letters and digits.');
     const row = await env.DB.prepare("DELETE FROM recovery WHERE kind = 'code' AND secret_hash = ? RETURNING user_id").bind(await sha256(norm)).first();
     if (!row) throw new HttpError(400, 'That recovery code doesn’t match any account. Check it and try again.');
-    await env.DB.prepare('UPDATE users SET last_seen = ? WHERE id = ?').bind(Date.now(), row.user_id).run();
+    // A lost device may still be signed in: recovering signs out everywhere else.
+    await env.DB.batch([
+      env.DB.prepare('UPDATE users SET last_seen = ? WHERE id = ?').bind(Date.now(), row.user_id),
+      env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(row.user_id),
+    ]);
     const recoveryCode = await issueRecoveryCode(env, row.user_id);
     return json({ user: await publicUser(env, row.user_id), recoveryCode }, 200, { 'set-cookie': await startSession(env, row.user_id) });
   },

@@ -59,7 +59,7 @@ let state = { view: 'loading' };
 const codeBox = (code, afterRecovery) => `
   <section class="acct-card acct-code" aria-labelledby="code-h">
     <h2 id="code-h">${afterRecovery ? 'You’re back in. Here’s your new recovery code' : 'Save your recovery code'}</h2>
-    <p>If you ever lose your passkey, this code gets you back in${afterRecovery ? '. Your old code no longer works' : ''}. It’s shown only this once, and Crossmin can’t show it again.</p>
+    <p>If you ever lose your passkey, this code gets you back in${afterRecovery ? '. Your old code no longer works, and every other device was signed out' : ''}. It’s shown only this once, and Crossmin can’t show it again.</p>
     <p class="code" data-code>${esc(code)}</p>
     <div class="acct-row"><button class="btn" data-a="copy">Copy code</button><button class="btn ghost" data-a="saved">I’ve saved it</button></div>
     ${afterRecovery && canPasskey() ? '<p>Next, add a passkey on this device so you won’t need the code to sign in here.</p><button class="btn ghost" data-a="add">Add a passkey here</button>' : ''}
