@@ -32,7 +32,7 @@ const TOPICS = [
     <p>Puzzles for days that haven't come yet stay locked. No peeking!</p>`],
   ['collections', 'Collections', `
     <p>The <b>Collections</b> tab holds folders, and each folder holds series: runs of puzzles on one subject, like video games or horror films. Play them any time, in any order, as many as you like.</p>
-    <p>Many series are <b>criss-cross</b> puzzles: every answer is on theme, and the gaps between words are open page instead of black squares. Some series wear their own look. Gilmore Grids turns everything pink, with a cat.</p>
+    <p>Many series are <b>criss-cross</b> puzzles: every answer is on theme, and the gaps between words are open page instead of black squares. Some series wear their own look.</p>
     <p>Folders marked <b>Soon</b> are still being built.</p>`],
   ['sky', 'Your sky: constellations and the almanac', `
     <p>Every puzzle you solve becomes a <b>constellation</b>, drawn from the shape of your finished grid. It's named after the puzzle's star answer:</p>
