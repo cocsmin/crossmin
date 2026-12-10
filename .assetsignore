@@ -1,0 +1,13 @@
+# Files Cloudflare must not publish (gitignore syntax). Only the app itself goes up.
+.*
+node_modules
+tools
+tests
+data
+notes
+*.md
+LICENSE
+package.json
+package-lock.json
+wrangler.jsonc
+font-options.png

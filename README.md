@@ -2,7 +2,7 @@
 
 A tiny daily crossword for me and my friends. No ads, no daily limit, and hints whenever you want them.
 
-**Play it:** https://cocsmin.github.io/crossmin/
+**Play it:** https://crossmin.app/
 
 ![Crossmin](icons/og.png)
 

@@ -3,7 +3,7 @@
   "description": "A tiny daily crossword with unlimited hints.",
   "author": "Cosmin Secrier",
   "license": "UNLICENSED",
-  "homepage": "https://cocsmin.github.io/crossmin/",
+  "homepage": "https://crossmin.app/",
   "repository": {
     "type": "git",
     "url": "https://github.com/cocsmin/crossmin.git"
