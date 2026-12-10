@@ -11,6 +11,7 @@ import { helpHtml } from './help.js';
 import { mountAccount } from './account.js';
 import { privacyHtml } from './privacy.js';
 import { syncNow, onSyncChange } from './sync.js';
+import { taglineFor } from './taglines.js';
 
 const LAUNCH = '2026-12-01';
 const app = document.getElementById('app');
@@ -234,7 +235,7 @@ function renderHome(tab = 'today') {
     <header class="masthead">
       <div class="dateline"><span class="label">Vol. I · No. ${issue}</span><span class="label"><span class="wide">${d.full}</span><span class="narrow">${d.short}</span></span><span class="label">No ads</span></div>
       <h1 class="nameplate">Cross<em>min</em></h1>
-      <p class="motto">Hints whenever you want them</p>
+      <p class="motto">${esc(taglineFor(today))}</p>
     </header>
     <nav class="sections" aria-label="Sections">
       <a href="#/" ${tab === 'today' ? 'aria-current="page"' : ''}>Today</a>

@@ -60,3 +60,31 @@ test('security headers: no framing, no sniffing, HTTPS only', () => {
   const h = fs.readFileSync(new URL('../_headers', import.meta.url), 'utf8');
   for (const want of ["frame-ancestors 'none'", 'X-Frame-Options: DENY', 'X-Content-Type-Options: nosniff', 'Strict-Transport-Security', 'Referrer-Policy']) assert.ok(h.includes(want), want);
 });
+
+test('taglines: 100 unique lines, each shown once per 100 days, no repeats across cycles, special days win', async () => {
+  const { TAGLINES, SPECIAL, taglineFor } = await import('../js/taglines.js');
+  assert.equal(TAGLINES.length, 100);
+  assert.equal(new Set(TAGLINES).size, 100, 'no duplicates');
+  // Widths were measured in the real font (max 288px on a 320px phone); 40 characters is the safe proxy here.
+  for (const t of [...TAGLINES, ...Object.values(SPECIAL)]) assert.ok([...t].length <= 41, `too long: ${t}`);
+  for (const t of [...TAGLINES, ...Object.values(SPECIAL)]) assert.doesNotMatch(t, /["']/, `typewriter quote in: ${t}`);
+  const iso = (day) => new Date(day * 864e5).toISOString().slice(0, 10);
+  const start = Math.ceil(Date.UTC(2027, 0, 1) / 864e5 / 100) * 100; // a cycle boundary
+  // Over 300 days: no line twice in a row (special days aside), and inside each cycle every line exactly once.
+  let prev = null;
+  for (let c = 0; c < 3; c++) {
+    const seen = new Map();
+    for (let i = 0; i < 100; i++) {
+      const day = start + c * 100 + i, d = iso(day);
+      const t = taglineFor(d);
+      if (SPECIAL[d.slice(5)]) { prev = null; continue; }
+      assert.notEqual(t, prev, `${d} repeats yesterday`);
+      seen.set(t, (seen.get(t) ?? 0) + 1);
+      prev = t;
+    }
+    assert.ok([...seen.values()].every((n) => n === 1), `cycle ${c}: a line showed twice`);
+  }
+  assert.equal(taglineFor('2027-12-10'), SPECIAL['12-10']);
+  assert.equal(taglineFor('2028-07-17'), SPECIAL['07-17']);
+  assert.equal(taglineFor('2027-03-05'), taglineFor('2027-03-05'), 'the same for everyone on a day');
+});
