@@ -27,7 +27,7 @@ const randomId = (n = 16) => isoBase64URL.fromBuffer(randomBytes(n));
 const sha256 = async (s) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s)))].map((b) => b.toString(16).padStart(2, '0')).join('');
 
 // Same rule as the app's cleanName: no control characters, at most 24 characters counted whole.
-export const cleanName = (s) => Array.from(String(s ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').trim()).slice(0, 24).join('').trim();
+export const cleanName = (s) => Array.from((typeof s === 'string' ? s : '').normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').trim()).slice(0, 24).join('').trim();
 
 // Random Crockford base32 (5 bits a character), grouped for reading aloud.
 const crockford = (n, group) => [...randomBytes(n)].map((b) => CROCKFORD[b & 31]).join('').match(new RegExp(`.{${group}}`, 'g')).join('-');
@@ -64,7 +64,7 @@ async function checkDailyCap(env) {
   if (n >= cap) throw new HttpError(503, 'Lots of people joined today, so new accounts are paused until tomorrow. Everything else works as usual.');
 }
 // Forgiving input: any case, spaces or dashes, and the letters people confuse with digits.
-export const normalizeCode = (s) => String(s ?? '').toUpperCase().replace(/[\s-]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
+export const normalizeCode = (s) => (typeof s === 'string' ? s : '').toUpperCase().replace(/[\s-]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
 
 class HttpError extends Error {
   constructor(status, message) { super(message); this.status = status; }
@@ -72,7 +72,10 @@ class HttpError extends Error {
 
 const json = (data, status = 200, headers = {}) => new Response(JSON.stringify(data), {
   status,
-  headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', ...headers },
+  headers: {
+    'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff',
+    'content-security-policy': "default-src 'none'; frame-ancestors 'none'", 'referrer-policy': 'no-referrer', ...headers,
+  },
 });
 
 const cookieHeader = (token, maxAgeSecs) => `${COOKIE}=${token}; Path=/; Max-Age=${maxAgeSecs}; HttpOnly; Secure; SameSite=Strict`;
@@ -80,6 +83,7 @@ const readCookie = (req) => (req.headers.get('cookie') ?? '').split(/;\s*/).find
 
 async function readJson(req) {
   if (!(req.headers.get('content-type') ?? '').startsWith('application/json')) throw new HttpError(415, 'Expected JSON.');
+  if (Number(req.headers.get('content-length')) > MAX_BODY) throw new HttpError(413, 'Too big.'); // refuse before reading it
   const text = await req.text();
   if (text.length > MAX_BODY) throw new HttpError(413, 'Too big.');
   try {
@@ -134,6 +138,8 @@ async function currentUser(env, req) {
 async function requireUser(env, req) {
   const user = await currentUser(env, req);
   if (!user) throw new HttpError(401, 'You’re signed out.');
+  // Signed-in writes are limited too, so a script with a session can't flood the database.
+  if (req.method !== 'GET') await limit(env, 'AUTH_LIMIT', req, `user:${new URL(req.url).pathname}`);
   return user;
 }
 

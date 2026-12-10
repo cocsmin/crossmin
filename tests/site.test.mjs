@@ -45,3 +45,18 @@ test('challenge links: round trip, and anything odd in a link is rejected or cle
     assert.equal(decodeChallenge(bad), null, bad);
   }
 });
+
+test('names: invisible and text-direction characters are stripped, and only text counts as a name', async () => {
+  const { cleanName, decodeChallenge } = await import('../js/challenge.js');
+  assert.equal(cleanName('‮evil‬ name​'), 'evil name');
+  assert.equal(cleanName({ a: 1 }), '');
+  assert.equal(cleanName(42), '');
+  const enc = (o) => Buffer.from(JSON.stringify(o)).toString('base64url');
+  assert.equal(decodeChallenge(enc({ v: 1, n: { a: 1 }, t: 30, h: 0 })).name, 'A friend');
+  assert.equal(decodeChallenge(enc({ v: 1, n: '‮abc', t: 30, h: 0 })).name, 'abc');
+});
+
+test('security headers: no framing, no sniffing, HTTPS only', () => {
+  const h = fs.readFileSync(new URL('../_headers', import.meta.url), 'utf8');
+  for (const want of ["frame-ancestors 'none'", 'X-Frame-Options: DENY', 'X-Content-Type-Options: nosniff', 'Strict-Transport-Security', 'Referrer-Policy']) assert.ok(h.includes(want), want);
+});

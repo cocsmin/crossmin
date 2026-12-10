@@ -126,6 +126,11 @@ test('requests from other sites, without JSON, or oversized are refused', async 
   assert.equal((await b.call('POST', '/api/register/options', { name: 'x'.repeat(20000) })).status, 413);
   assert.equal((await b.call('POST', '/api/register/options', { name: ' ​ ' })).status, 400);
   assert.equal((await b.call('GET', '/api/nope')).status, 404);
+  assert.equal((await b.call('POST', '/api/register/options', { name: { a: 1 } })).status, 400, 'a name must be text');
+  assert.equal((await b.call('POST', '/api/recover', { code: ['x'] })).status, 400, 'a code must be text');
+  const big = await handleApi(new Request(`${ORIGIN}/api/recover`, { method: 'POST', headers: { origin: ORIGIN, 'content-type': 'application/json', 'content-length': '99999999' }, body: '{}' }), env);
+  assert.equal(big.status, 413, 'refused from the declared size, before reading');
+  assert.match((await b.call('GET', '/api/me')).headers.get('content-security-policy'), /frame-ancestors 'none'/);
   for (const p of ['/api/name', '/api/delete', '/api/recovery-code', '/api/passkeys/options']) assert.equal((await b.call('POST', p, { name: 'Z' })).status, 401, p);
   assert.equal((await b.call('GET', '/api/export')).status, 401);
   b.cookie = '__Host-cm_session=' + 'A'.repeat(43);
