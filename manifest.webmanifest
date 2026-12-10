@@ -1,7 +1,7 @@
 {
   "name": "Crossmin",
   "short_name": "Crossmin",
-  "description": "A tiny daily crossword with unlimited hints.",
+  "description": "A daily crossword with unlimited hints.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

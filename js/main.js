@@ -280,7 +280,7 @@ function aboutSheet() {
   openSheet(`
     <h2>About Crossmin</h2>
     <div class="about">
-      <p>A tiny daily crossword for me and my friends. No ads, no daily limits, and hints whenever you want them: a nudge, a letter, or the whole word.</p>
+      <p>A daily crossword for me and my friends. No ads, no daily limits, and hints whenever you want them: a nudge, a letter, or the whole word.</p>
       <p><b>How to play.</b> Tap a square to start. Tap it again, or tap the clue, to switch between across and down. The light bulb opens the hints. When the grid is full, Check marks any wrong letters in red. <a href="#/help">Read the full guide</a></p>
       <p><b>Your sky.</b> Every puzzle you solve becomes a constellation named after its star answer: Major if you used no hints, Minor if you did. Your latest few hang in the night sky, and every one is kept as a star chart in the almanac on the front page.</p>
       <p><b>On your phone.</b> Crossmin can live on your home screen and open like an app, even offline. <button class="link" data-a="install">Show me how</button></p>

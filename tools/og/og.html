@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE. -->
-<!-- Source for icons/og.png (link preview). Render: see README. -->
+<!-- Source for icons/og.png (link preview). Render: "Google Chrome" --headless=new --hide-scrollbars --force-device-scale-factor=1 --allow-file-access-from-files --virtual-time-budget=3000 --window-size=1200,630 --screenshot=icons/og.png file://$PWD/tools/og/og.html -->
 <html><head><meta charset="utf-8"><style>
 @font-face { font-family: N; src: url(../../fonts/newsreader.woff2); font-weight: 200 800; }
 @font-face { font-family: N; src: url(../../fonts/newsreader-italic.woff2); font-weight: 200 800; font-style: italic; }
@@ -17,7 +17,7 @@ p { font-style:italic; font-size:34px; color:#a3abc1; margin:0 0 26px; }
 .r { border-bottom:5px double rgba(239,231,212,.75); }
 </style></head><body>
 <canvas id="c" width="1200" height="630"></canvas>
-<div class="m"><div class="d"><span>Vol. I</span><span>A daily mini crossword</span><span>No ads</span></div>
+<div class="m"><div class="d"><span>Vol. I</span><span>A daily crossword</span><span>No ads</span></div>
 <h1>Cross<em>min</em></h1><p>Every square fit to fill. Hints whenever you want them.</p><div class="r"></div></div>
 <script>
 const x = c.getContext('2d'); let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;

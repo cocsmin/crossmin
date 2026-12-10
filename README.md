@@ -1,6 +1,6 @@
 # Crossmin
 
-A tiny daily crossword for me and my friends. No ads, no daily limit, and hints whenever you want them.
+A daily crossword for me and my friends. No ads, no daily limit, and hints whenever you want them.
 
 **Play it:** https://crossmin.app/
 
