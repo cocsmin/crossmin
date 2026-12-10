@@ -11,7 +11,7 @@
     <rect x="306" y="106" width="100" height="100" fill="url(#sky)"/>
     <rect x="106" y="306" width="100" height="100" fill="url(#sky)"/>
     <path d="M206 106v300M306 106v300M106 206h300M106 306h300" stroke="#0a1024" stroke-width="7"/>
-    <path d="M356 128l6 22 22 6-22 6-6 22-6-22-22-6 22-6z" fill="#f2c46d"/>
+    <path d="M328 182L350 138L382 160" stroke="#f2c46d" stroke-width="2" stroke-opacity=".55" fill="none"/><circle cx="328" cy="182" r="5" fill="#f2c46d"/><circle cx="350" cy="138" r="7" fill="#f2c46d"/><circle cx="382" cy="160" r="4.5" fill="#f2c46d"/>
     <circle cx="138" cy="340" r="3.5" fill="#efe7d4"/><circle cx="176" cy="376" r="2.5" fill="#efe7d4" opacity=".7"/>
   </g>
 </svg>
