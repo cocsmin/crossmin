@@ -1,11 +1,45 @@
 [
  {
+  "slug": "clued-by-daylight",
+  "category": "Gaming",
+  "title": "Clued by Daylight",
+  "subtitle": "Dead by Daylight crosswords",
+  "blurb": "Criss-cross puzzles for anyone who has escaped the Fog, or hooked their way through it. Every answer comes from Behaviour's own game: its killers, survivors, perks, realms and slang. No licensed guest characters.",
+  "notice": "Unofficial fan puzzles, free and non-commercial, using only Behaviour Interactive's own characters and places, no licensed guest characters. Dead by Daylight is a trademark of Behaviour Interactive Inc. Crossmin is not affiliated with or endorsed by Behaviour Interactive.",
+  "puzzles": [
+   {
+    "id": "clued-by-daylight-1",
+    "n": 1,
+    "title": "First Trial",
+    "w": 11,
+    "mask": ".###.##.....#...#.##.#.###......#...###.##.##.#.....#.##.####.#.###.#.......##.####.#.###.#....#...#.####.#.#..........#.",
+    "style": "freeform"
+   },
+   {
+    "id": "clued-by-daylight-2",
+    "n": 2,
+    "title": "Killer Instinct",
+    "w": 11,
+    "mask": "####.##########.##########............#.###.##.##...........#.#.#.#.##.#...#.#......#.###.##.###.###.##.###.###....######",
+    "style": "freeform"
+   },
+   {
+    "id": "clued-by-daylight-3",
+    "n": 3,
+    "title": "Into the Realms",
+    "w": 11,
+    "mask": ".##.#######......#####.##.#######....#.#######.##.#######.##.#######......########.##.#.####.......#####.##.#.###........",
+    "style": "freeform"
+   }
+  ]
+ },
+ {
   "slug": "genshin-impact",
   "category": "Gaming",
   "title": "Grid Impact",
   "subtitle": "Genshin Impact crosswords",
   "blurb": "Criss-cross puzzles for anyone who plays Genshin Impact. Every answer comes from the game: characters, places, combat and everyday life in Teyvat.",
-  "notice": "Unofficial fan puzzles. Genshin Impact is a trademark of HoYoverse. Crossmin is not affiliated with or endorsed by HoYoverse.",
+  "notice": "Unofficial fan puzzles, free and non-commercial. Genshin Impact is a trademark of HoYoverse, and its game content is © All rights reserved by miHoYo. Crossmin is not affiliated with or endorsed by HoYoverse.",
   "puzzles": [
    {
     "id": "genshin-impact-1",

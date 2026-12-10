@@ -1,0 +1,428 @@
+{
+ "slug": "clued-by-daylight",
+ "category": "Gaming",
+ "title": "Clued by Daylight",
+ "subtitle": "Dead by Daylight crosswords",
+ "blurb": "Criss-cross puzzles for anyone who has escaped the Fog, or hooked their way through it. Every answer comes from Behaviour's own game: its killers, survivors, perks, realms and slang. No licensed guest characters.",
+ "notice": "Unofficial fan puzzles, free and non-commercial, using only Behaviour Interactive's own characters and places, no licensed guest characters. Dead by Daylight is a trademark of Behaviour Interactive Inc. Crossmin is not affiliated with or endorsed by Behaviour Interactive.",
+ "puzzles": [
+  {
+   "title": "First Trial",
+   "style": "freeform",
+   "rows": [
+    "A###M##KATE",
+    "U#NEA#F##O#",
+    "R###PALLET#",
+    "ACE###A##E#",
+    "#A#CHEST#M#",
+    "#M####H#L##",
+    "#P#TOOLBOX#",
+    "#F####I#C##",
+    "#I#FENG#KEY",
+    "#R####H#E#U",
+    "GENERATOR#I"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "KATE"
+    },
+    {
+     "dir": "across",
+     "answer": "NEA"
+    },
+    {
+     "dir": "across",
+     "answer": "PALLET"
+    },
+    {
+     "dir": "across",
+     "answer": "ACE"
+    },
+    {
+     "dir": "across",
+     "answer": "CHEST"
+    },
+    {
+     "dir": "across",
+     "answer": "TOOLBOX"
+    },
+    {
+     "dir": "across",
+     "answer": "FENG"
+    },
+    {
+     "dir": "across",
+     "answer": "KEY"
+    },
+    {
+     "dir": "across",
+     "answer": "GENERATOR"
+    },
+    {
+     "dir": "down",
+     "answer": "AURA"
+    },
+    {
+     "dir": "down",
+     "answer": "MAP"
+    },
+    {
+     "dir": "down",
+     "answer": "TOTEM"
+    },
+    {
+     "dir": "down",
+     "answer": "FLASHLIGHT"
+    },
+    {
+     "dir": "down",
+     "answer": "CAMPFIRE"
+    },
+    {
+     "dir": "down",
+     "answer": "LOCKER"
+    },
+    {
+     "dir": "down",
+     "answer": "YUI"
+    }
+   ],
+   "clues": {
+    "KATE": {
+     "clue": "Country singer survivor who plays guitar",
+     "nudge": "\"Kiss Me, ___\" (Cole Porter musical)",
+     "about": "Her perk Windows of Opportunity shows where the nearest windows and pallets are."
+    },
+    "NEA": {
+     "clue": "Swedish street artist survivor, Karlsson",
+     "nudge": "Three letters, like the U.S. arts endowment, fitting for a painter",
+     "about": "Her perk Balanced Landing makes big drops much less painful."
+    },
+    "PALLET": {
+     "clue": "Wooden board you slam down on a killer's head",
+     "nudge": "Shipping platform a forklift picks up"
+    },
+    "ACE": {
+     "clue": "Gambler survivor Visconti",
+     "nudge": "Top card in the deck",
+     "about": "Open-Handed boosts aura reading for the whole team."
+    },
+    "CHEST": {
+     "clue": "Box survivors rummage through for items",
+     "nudge": "Pirate's treasure box",
+     "about": "Plunderer's Instinct also makes rarer items more likely."
+    },
+    "TOOLBOX": {
+     "clue": "Item that speeds up repairs and can sabotage hooks",
+     "nudge": "Where a handyman keeps the hammer",
+     "about": "Jake's perk Saboteur lets you sabotage even without one."
+    },
+    "FENG": {
+     "clue": "Pro gamer survivor with Lithe",
+     "nudge": "___ shui",
+     "about": "Her perk Technician stops failed skill checks from blowing up a repair."
+    },
+    "KEY": {
+     "clue": "Rare item that can unlock the hatch",
+     "nudge": "Piano ___"
+    },
+    "GENERATOR": {
+     "clue": "Repair five of these to power the exit gates",
+     "nudge": "Backup power for a storm blackout",
+     "about": "Survivors racing through them is called a gen rush."
+    },
+    "AURA": {
+     "clue": "What Kindred or Bond lets you see through walls",
+     "nudge": "What psychics claim to read around you"
+    },
+    "MAP": {
+     "clue": "Item that tracks nearby objectives",
+     "nudge": "What a treasure hunt starts with"
+    },
+    "TOTEM": {
+     "clue": "Pile of bones you cleanse to break a hex",
+     "nudge": "___ pole",
+     "about": "Survivors who cleanse every dull totem can stop a hex before it ever lights up."
+    },
+    "FLASHLIGHT": {
+     "clue": "Item that blinds the killer",
+     "nudge": "What you read with under the covers",
+     "about": "The perk Lightborn makes a killer immune to it."
+    },
+    "CAMPFIRE": {
+     "clue": "Where survivors sit between trials",
+     "nudge": "Where you toast marshmallows"
+    },
+    "LOCKER": {
+     "clue": "Hiding spot a killer might yank you out of",
+     "nudge": "School hallway storage with a combination",
+     "about": "Head On lets you stun the killer by bursting out of one."
+    },
+    "YUI": {
+     "clue": "Street racer survivor Kimura",
+     "nudge": "Sounds like \"you-ee\""
+    }
+   },
+   "featured": "FLASHLIGHT"
+  },
+  {
+   "title": "Killer Instinct",
+   "style": "freeform",
+   "rows": [
+    "####S######",
+    "####T######",
+    "####UNKNOWN",
+    "CLOWN#N###U",
+    "##N##KILLER",
+    "TWINS#G#E#S",
+    "#R##P#HAG#E",
+    "#ARTIST#I##",
+    "#I##R###O##",
+    "#T##I###N##",
+    "#HUNT######"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "UNKNOWN"
+    },
+    {
+     "dir": "across",
+     "answer": "CLOWN"
+    },
+    {
+     "dir": "across",
+     "answer": "KILLER"
+    },
+    {
+     "dir": "across",
+     "answer": "TWINS"
+    },
+    {
+     "dir": "across",
+     "answer": "HAG"
+    },
+    {
+     "dir": "across",
+     "answer": "ARTIST"
+    },
+    {
+     "dir": "across",
+     "answer": "HUNT"
+    },
+    {
+     "dir": "down",
+     "answer": "STUN"
+    },
+    {
+     "dir": "down",
+     "answer": "KNIGHT"
+    },
+    {
+     "dir": "down",
+     "answer": "NURSE"
+    },
+    {
+     "dir": "down",
+     "answer": "ONI"
+    },
+    {
+     "dir": "down",
+     "answer": "LEGION"
+    },
+    {
+     "dir": "down",
+     "answer": "WRAITH"
+    },
+    {
+     "dir": "down",
+     "answer": "SPIRIT"
+    }
+   ],
+   "clues": {
+    "UNKNOWN": {
+     "clue": "Cryptid that can teleport to its own hallucinations",
+     "nudge": "Tomb of the ___ Soldier",
+     "about": "It fires UVX, a projectile that leaves survivors Weakened."
+    },
+    "CLOWN": {
+     "clue": "Carnival slasher who lobs bottles of gas",
+     "nudge": "Class ___ (the joker at the back of the room)"
+    },
+    "KILLER": {
+     "clue": "The role one of the five players takes in every trial",
+     "nudge": "___ whale (the orca)"
+    },
+    "TWINS": {
+     "clue": "Charlotte and Victor, a two-in-one slasher",
+     "nudge": "Gemini, in the zodiac",
+     "about": "Victor can pounce on a survivor and cling on."
+    },
+    "HAG": {
+     "clue": "Swamp dweller who draws phantom traps",
+     "nudge": "Witch, unkindly",
+     "about": "Her realm is Backwater Swamp."
+    },
+    "ARTIST": {
+     "clue": "Slasher who sends crows after survivors",
+     "nudge": "Painter, sculptor or singer",
+     "about": "Her name is Carmina Mora."
+    },
+    "HUNT": {
+     "clue": "Chase down, as the Entity’s servants do to survivors",
+     "nudge": "Scavenger ___ (party game with a list)"
+    },
+    "STUN": {
+     "clue": "What a dropped pallet does to the slasher underneath it",
+     "nudge": "___ gun (taser)"
+    },
+    "KNIGHT": {
+     "clue": "Armoured slasher who summons guards to track you down",
+     "nudge": "Chess piece that moves in an L",
+     "about": "His guards are the Assassin, the Jailer and the Carnifex."
+    },
+    "NURSE": {
+     "clue": "Slasher who blinks through walls",
+     "nudge": "Florence Nightingale, by trade",
+     "about": "Her realm is Crotus Prenn Asylum."
+    },
+    "ONI": {
+     "clue": "Brute who soaks up blood orbs to unleash Blood Fury",
+     "nudge": "Ogre of Japanese folklore",
+     "about": "He is Kazan Yamaoka, an ancestor of the Spirit."
+    },
+    "LEGION": {
+     "clue": "Teenage gang of slashers with Feral Frenzy",
+     "nudge": "\"My name is ___, for we are many\"",
+     "about": "Their realm is Mount Ormond, a ski resort."
+    },
+    "WRAITH": {
+     "clue": "Stalker who rings a bell to turn invisible",
+     "nudge": "Ghostly apparition from Scottish lore",
+     "about": "Philip worked at Autohaven Wreckers, crushing cars."
+    },
+    "SPIRIT": {
+     "clue": "Vengeful slasher who phase-walks unseen",
+     "nudge": "Team ___ (school pride)",
+     "about": "Her name is Rin Yamaoka."
+    }
+   },
+   "featured": "UNKNOWN"
+  },
+  {
+   "title": "Into the Realms",
+   "style": "freeform",
+   "rows": [
+    "L##H#######",
+    "ORMOND#####",
+    "O##O#######",
+    "PERK#G#####",
+    "##I##L#####",
+    "##F##E#####",
+    "##TUNNEL###",
+    "#####V##M#G",
+    "####YAMAOKA",
+    "#####L##R#T",
+    "###PRESTIGE"
+   ],
+   "answers": [
+    {
+     "dir": "across",
+     "answer": "ORMOND"
+    },
+    {
+     "dir": "across",
+     "answer": "PERK"
+    },
+    {
+     "dir": "across",
+     "answer": "TUNNEL"
+    },
+    {
+     "dir": "across",
+     "answer": "YAMAOKA"
+    },
+    {
+     "dir": "across",
+     "answer": "PRESTIGE"
+    },
+    {
+     "dir": "down",
+     "answer": "LOOP"
+    },
+    {
+     "dir": "down",
+     "answer": "HOOK"
+    },
+    {
+     "dir": "down",
+     "answer": "RIFT"
+    },
+    {
+     "dir": "down",
+     "answer": "GLENVALE"
+    },
+    {
+     "dir": "down",
+     "answer": "MORI"
+    },
+    {
+     "dir": "down",
+     "answer": "GATE"
+    }
+   ],
+   "clues": {
+    "ORMOND": {
+     "clue": "Mount ___, the ski resort that is the Legion’s realm",
+     "nudge": "Earls of ___, an old Irish title of the Butler family"
+    },
+    "PERK": {
+     "clue": "One of the four abilities you bring into a trial",
+     "nudge": "Job benefit, like a company car"
+    },
+    "TUNNEL": {
+     "clue": "Slang for chasing the same survivor again the moment they’re rescued",
+     "nudge": "Channel ___ (under the English Channel)",
+     "about": "Off the Record exists mostly because of it."
+    },
+    "YAMAOKA": {
+     "clue": "___ Estate, realm of the Spirit and the Oni",
+     "nudge": "Starts with the Japanese word for \"mountain\"",
+     "about": "Its maps are Family Residence and Sanctum of Wrath."
+    },
+    "PRESTIGE": {
+     "clue": "Reset a character after level 50 for rewards",
+     "nudge": "Christopher Nolan film about rival magicians"
+    },
+    "LOOP": {
+     "clue": "Run circles around a pallet or window to waste the killer's time",
+     "nudge": "Fruit ___s (cereal)"
+    },
+    "HOOK": {
+     "clue": "Where a caught survivor is hung for the Entity",
+     "nudge": "Peter Pan’s one-handed captain"
+    },
+    "RIFT": {
+     "clue": "The Tome's battle-pass track",
+     "nudge": "Gap or split, like a valley"
+    },
+    "GLENVALE": {
+     "clue": "Grave of ___, the Deathslinger’s realm",
+     "nudge": "Sounds like a sleepy valley town in the Highlands",
+     "about": "Its map is Dead Dawg Saloon."
+    },
+    "MORI": {
+     "clue": "Memento ___, an offering that lets the killer execute",
+     "nudge": "Japanese word for \"forest\"",
+     "about": "From 'memento mori', Latin for 'remember that you will die'."
+    },
+    "GATE": {
+     "clue": "Exit ___, opened once every generator is powered",
+     "nudge": "Airport waiting spot before boarding"
+    }
+   },
+   "featured": "YAMAOKA"
+  }
+ ]
+}
