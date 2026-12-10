@@ -17,6 +17,8 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 - **A hint ladder on every clue.** First an easier second clue, then one letter, then the whole word. Unlimited, no shame.
 - **A Check button** that marks wrong letters in red once you want to know. It lights up when the grid is full. Reveal a square, a word or the whole grid from the menu, plus optional autocheck, a timer, streaks and best times.
 - **Notes after every solve**: a short fact about some of the answers.
+- **Challenge a friend** after a solve: a spoiler-free picture of the grid's shape, your time and hints, and a link. Your result rides inside the link (`#/play/<id>?c=...`), so your friend sees the time to beat, and the results compare you when they finish. No server involved.
+- **A reader's guide** (`#/help`, the ? button): how to play, hints, the sky and almanac, streaks, challenges and crossword tips for new solvers.
 - **Two looks.** *Paper* is a newsprint front page, with a red rubber stamp when you finish and a newspaper clipping that prints your constellation as an almanac star chart. *Night* is the same newspaper under a starry sky. The black squares are dark windows with stars in them, and every puzzle you solve draws a constellation in the sky, named after its star answer (*Emcee Major* with no hints, *Emcee Minor* with some).
 - **Sounds** made live with the Web Audio API: a pencil tick on paper, glass and little bells at night. No audio files.
 - **Made for phones.** Custom keyboard, safe-area aware, installable to the home screen with steps for your exact browser, works offline.
@@ -36,6 +38,8 @@ js/main.js    router and front page
 js/sky.js     starfield, shooting stars, constellations, printed star charts
 js/sound.js   synthesized sound effects
 js/ui.js      sheets, icons, theme switch
+js/challenge.js  challenge links: encode, check and keep friends' results
+js/help.js    the reader's guide text
 sw.js         offline cache
 ```
 

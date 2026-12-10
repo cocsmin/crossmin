@@ -5,7 +5,7 @@ const KEY = 'crossmin:';
 const read = (k, dflt) => { try { return JSON.parse(localStorage.getItem(KEY + k)) ?? dflt; } catch { return dflt; } };
 const write = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch {} };
 
-export const DEFAULTS = { theme: 'night', autocheck: false, skipFilled: true, timer: true, sound: true, haptics: true };
+export const DEFAULTS = { theme: 'night', autocheck: false, skipFilled: true, timer: true, sound: true, haptics: true, name: '' };
 const THEMES = ['paper', 'night', 'auto'];
 // Saved data is checked on the way in, so a corrupted or hand-edited save can't break a screen.
 const savedSettings = read('settings', {});
@@ -13,6 +13,7 @@ export const settings = Object.fromEntries(Object.entries(DEFAULTS).map(([k, v])
   const s = savedSettings?.[k];
   return [k, typeof s === typeof v && (k !== 'theme' || THEMES.includes(s)) ? s : v];
 }));
+settings.name = settings.name.replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim().slice(0, 24); // your name on challenge links
 export const saveSettings = () => write('settings', settings);
 
 function cleanProgress(p) {

@@ -250,6 +250,20 @@ h1, h2, h3, p { margin: 0; }
 .construction h2 { font-weight: 800; font-size: 26px; letter-spacing: -0.025em; }
 .construction p { max-width: 420px; color: var(--ink-soft); font-size: 16px; line-height: 1.5; }
 
+/* The reader's guide (#/help): topic chips, then calm sections set like a newspaper explainer. */
+.help-toc { display: flex; flex-wrap: wrap; gap: 8px; padding: 18px 0 6px; }
+.help-toc button { font-family: var(--sans); font-size: 14px; font-weight: 600; padding: 8px 13px; min-height: 40px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--hair); color: var(--ink); transition: background-color 160ms var(--ease); }
+.help-toc button:active { background: var(--key-press); }
+@media (hover: hover) and (pointer: fine) { .help-toc button:hover { background: var(--key); } }
+.help section { padding: 26px 0 8px; border-top: 1px solid var(--rule); margin-top: 22px; scroll-margin-top: calc(var(--safe-t) + 12px); }
+.help section:first-child { border-top: 3px double var(--rule); }
+.help h2 { font-weight: 800; font-size: 24px; letter-spacing: -0.025em; margin-bottom: 10px; outline: none; }
+.help p, .help li { font-size: 17px; line-height: 1.55; max-width: 62ch; }
+.help p + p, .help ul + p, .help ol + p, .help p + ul, .help p + ol { margin-top: 10px; }
+.help ul, .help ol { margin: 10px 0 0; padding-left: 1.2em; display: grid; gap: 7px; }
+.help li::marker { color: var(--accent); }
+.help b { font-weight: 700; }
+
 .colophon { margin-top: 40px; padding-top: 14px; border-top: 3px double var(--rule); display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
 .colophon .copyright { flex-basis: 100%; padding: 6px 0 4px; font-size: 14px; font-style: italic; color: var(--ink-soft); }
 .colophon button, .colophon a { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--ink-soft); padding: 8px 0; }
@@ -484,6 +498,15 @@ dialog.sheet.closing::backdrop { opacity: 0; }
 [data-theme='paper'] .solved-head .const { color: var(--accent); }
 .solved-actions { display: flex; gap: 10px; justify-content: center; margin: 6px 0 18px; flex-wrap: wrap; }
 .notes { border-top: 1px solid var(--hair); padding-top: 14px; display: grid; gap: 12px; }
+/* Challenges: friends' times next to yours, and the one-time "sign your challenge" field. */
+.versus { display: grid; gap: 8px; margin: 0 0 14px; padding: 12px 14px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--hair); }
+.versus p { display: grid; font-size: 16px; font-variant-numeric: tabular-nums; }
+.versus small { font-size: 14px; color: var(--ink-soft); }
+.sign { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 12px; font-weight: 600; font-size: 15px; }
+.sign[hidden] { display: none; }
+.name-input { font: inherit; font-size: 16px; font-weight: 500; color: var(--ink); background: var(--key); border: 1px solid var(--hair); border-radius: 10px; padding: 9px 12px; width: 11em; min-width: 0; }
+.name-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.name-row { cursor: default; }
 .notes p { font-size: 16px; line-height: 1.45; }
 .notes b { font-family: var(--sans); font-weight: 700; font-size: 13px; letter-spacing: 0.08em; }
 .about p, p.about { font-size: 16px; line-height: 1.5; margin-bottom: 10px; }

@@ -1,9 +1,10 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // The puzzle screen: grid, clue bar, keyboard, hints, timer, and the solve moment.
 import { Game } from './game.js';
-import { settings, loadProgress, saveProgress, usedHints, fmtTime } from './store.js';
+import { settings, saveSettings, loadProgress, saveProgress, usedHints, fmtTime } from './store.js';
 import { celebrate, constellationName, starPoints, starChart, tornEdge, rng } from './sky.js';
-import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick } from './ui.js';
+import { icon, openSheet, toast, longDate, esc, settingsHtml, settingsClick, bindName } from './ui.js';
+import { encodeChallenge, challengesFor, cleanName } from './challenge.js';
 import { sound } from './sound.js';
 import { burst, mochi } from './kawaii.js';
 
@@ -232,7 +233,9 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
       <div class="menu-group" ${game.solved ? 'hidden' : ''}><span class="label">Check</span><div class="seg"><button data-m="check:cell">Square</button><button data-m="check:word">Word</button><button data-m="check:puzzle">Puzzle</button></div></div>
       <div class="menu-group" ${game.solved ? 'hidden' : ''}><span class="label">Reveal</span><div class="seg"><button data-m="reveal:cell">Square</button><button data-m="reveal:word">Word</button><button data-m="reveal:puzzle">Puzzle</button></div></div>
       ${settingsHtml()}
+      <div class="toggle"><span>How to play<small>Hints, the sky, challenges and crossword tips</small></span><a class="btn ghost" href="#/help">Open</a></div>
       <div class="toggle"><span>Start over<small>Clears every square and the timer</small></span><button class="btn ghost danger" data-m="clear">Clear</button></div>`, (dlg, close) => {
+      bindName(dlg);
       dlg.addEventListener('click', (e) => {
         if (settingsClick(e, dlg, () => { game.skipFilled = settings.skipFilled; showTime(); paint(); })) return;
         const m = e.target.closest('[data-m]')?.dataset.m;
@@ -318,18 +321,39 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
         ${starChart(puzzle)}
         <figcaption>${esc(name)}, charted from your grid</figcaption>
       </figure></div>`;
+    // Friends who sent you this puzzle as a challenge: how you compare (time first, hints as a tiebreak note).
+    const mySecs = Math.max(1, Math.round(game.elapsed / 1000)), myHints = h.nudges + shown;
+    const rivals = challengesFor(puzzle.id);
+    const versus = rivals.length ? `<div class="versus"><span class="label">Challenges</span>${rivals.map((r) => {
+      const diff = r.secs - mySecs;
+      const verdict = diff > 0 ? `you were ${fmtTime(diff * 1000)} faster ✦` : diff < 0 ? `${esc(r.name)} was ${fmtTime(-diff * 1000)} faster` : 'a dead heat';
+      return `<p><span><b>${esc(r.name)}</b> · ${fmtTime(r.secs * 1000)} · ${r.hints ? `${r.hints} hint${r.hints > 1 ? 's' : ''}` : 'no hints'}</span><small>${verdict}</small></p>`;
+    }).join('')}</div>` : '';
     openSheet(`${head}
+      ${versus}
+      <label class="sign" ${settings.name ? 'hidden' : ''}><span>Sign your challenge</span><input class="name-input" data-sign maxlength="24" autocomplete="nickname" placeholder="Your name"></label>
       <div class="solved-actions">
-        <button class="btn" data-s="share">${icon('share')} Share</button>
+        <button class="btn" data-s="share">${icon('share')} Challenge a friend</button>
         <a class="btn ghost" href="${nav.next ? `#/play/${nav.next}` : nav.back}" data-s="home">${nav.next ? 'Next puzzle' : col ? 'Back to the collection' : 'Front page'}</a>
       </div>
       ${notes.length ? `<div class="notes"><span class="label">Notes from this grid</span>${notes.map((s) => `<p><b>${esc(s.answer)}</b>&ensp;${esc(s.about)}</p>`).join('')}</div>` : ''}`, (dlg, close) => {
+      dlg.addEventListener('input', (e) => {
+        if (!e.target.matches('[data-sign]')) return;
+        settings.name = cleanName(e.target.value);
+        saveSettings();
+      });
       dlg.addEventListener('click', async (e) => {
         const a = e.target.closest('[data-s]')?.dataset.s;
         if (a === 'home') close();
         if (a !== 'share') return;
-        const text = `Crossmin, ${tag}\n✦ Solved in ${fmtTime(game.elapsed)}, ${hintText}\n${name}`;
-        const url = location.href.split('#')[0];
+        // Spoiler-free, like the best daily games: the grid's shape and which squares you got yourself, never a letter
+        // (the constellation's name is made from an answer, so it stays out too). Your result rides in the link.
+        const own = kawaiiSkin() ? '🩷' : '⬜';
+        const rows = Array.from({ length: puzzle.h }, (_, r) => puzzle.sol.slice(r * puzzle.w, (r + 1) * puzzle.w)
+          .map((ch, c) => (ch === null ? '⬛' : game.revealed[r * puzzle.w + c] ? '🟨' : own)).join(''));
+        const kind = puzzle.kind === 'stella' ? ' · Stella' : '';
+        const text = `Crossmin · ${tag}${kind}\n${rows.join('\n')}\n⏱ ${fmtTime(mySecs * 1000)} · ${myHints ? `${myHints} hint${myHints > 1 ? 's' : ''}` : 'no hints'}\nCan you beat it?`;
+        const url = `${location.href.split('#')[0]}#/play/${puzzle.id}?c=${encodeChallenge({ name: settings.name, secs: mySecs, hints: myHints })}`;
         // Share menu first; if there isn't one (or it fails), copy; if copying is blocked too, say so.
         try {
           if (navigator.share) return void (await navigator.share({ text, url }));
@@ -348,6 +372,9 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
 
   showTime();
   paint();
+  // Just arrived from a friend's challenge link: say who to beat (or, if already solved, where to compare).
+  const ch = nav.challenge;
+  if (ch) toast(wasSolved ? `${ch.name}: ${fmtTime(ch.secs * 1000)}. Compare in Results.` : `${ch.name} did this in ${fmtTime(ch.secs * 1000)}. Beat it!`);
   if (wasSolved) {
     gridEl.classList.add('solved');
     if (document.documentElement.dataset.theme === 'paper') stamp(true);

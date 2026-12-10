@@ -32,3 +32,15 @@ test('collection folders: every series sits in exactly one folder, and empty fol
     if (!f.series.length) assert.ok(f.soon, `${f.name} is empty, so it needs a "soon" message`);
   }
 });
+
+test('challenge links: round trip, and anything odd in a link is rejected or cleaned', async () => {
+  const { encodeChallenge, decodeChallenge } = await import('../js/challenge.js');
+  const c = encodeChallenge({ name: 'Ana 🐱', secs: 134, hints: 2 });
+  assert.match(c, /^[\w-]+$/, 'safe to put in a URL');
+  assert.deepEqual(decodeChallenge(c), { name: 'Ana 🐱', secs: 134, hints: 2 });
+  assert.equal(decodeChallenge(encodeChallenge({ name: '', secs: 5, hints: 0 })).name, 'A friend');
+  assert.equal(decodeChallenge(encodeChallenge({ name: 'x'.repeat(80) + '\u0007', secs: 5, hints: 0 })).name.length, 24);
+  for (const bad of ['', 'not base64!', 'e30', encodeChallenge({ name: 'a', secs: -3, hints: 0 }), encodeChallenge({ name: 'a', secs: 9, hints: 1.5 }), 'a'.repeat(400)]) {
+    assert.equal(decodeChallenge(bad), null, bad);
+  }
+});

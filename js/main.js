@@ -3,9 +3,11 @@
 import { parsePuzzle } from './game.js';
 import { settings, saveSettings, stats, loadProgress, usedHints, fmtTime } from './store.js';
 import { createSky, starPoints, constellationName, starChart } from './sky.js';
-import { icon, openSheet, toast, longDate, applyTheme, setSkin, esc, settingsHtml, settingsClick } from './ui.js';
+import { icon, openSheet, toast, longDate, applyTheme, setSkin, esc, settingsHtml, settingsClick, bindName } from './ui.js';
 import { kawaii, mochi } from './kawaii.js';
 import { renderPlay } from './play.js';
+import { decodeChallenge, saveChallenge } from './challenge.js';
+import { helpHtml } from './help.js';
 
 const LAUNCH = '2026-12-01';
 const app = document.getElementById('app');
@@ -57,12 +59,14 @@ function topbar(back) {
   return `<nav class="topbar" aria-label="Quick settings">
       ${back ? `<a class="icon-btn back" href="${back}" aria-label="Back">${icon('back')}</a>` : ''}
       <button class="icon-btn" data-h="theme" aria-label="${night ? 'Switch to paper' : 'Switch to night'}">${icon(night ? 'sun' : 'moon')}</button>
+      <a class="icon-btn" href="#/help" aria-label="How Crossmin works">${icon('help')}</a>
       <button class="icon-btn" data-h="settings" aria-label="Settings">${icon('sliders')}</button>
     </nav>`;
 }
 
 const colophon = () => `<footer class="colophon">
       <button data-h="about">About Crossmin</button>
+      <a href="#/help">How it works</a>
       <button data-h="install" ${installed() ? 'hidden' : ''}>Add to home screen</button>
       <button data-h="settings">Settings</button>
       <a href="https://github.com/cocsmin/crossmin">Source</a>
@@ -77,7 +81,7 @@ function bindChrome(root) {
       saveSettings();
       applyTheme(e.target.closest('button'));
     }
-    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device.</p>${settingsHtml()}`, (dlg) => dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)));
+    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device.</p>${settingsHtml()}`, (dlg) => { dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)); bindName(dlg); });
     if (h === 'about') aboutSheet();
     if (h === 'install') installSheet();
   });
@@ -161,6 +165,25 @@ function renderCollection(c) {
   bindChrome(app.querySelector('.home'));
 }
 
+// The reader's guide. Back returns to wherever you came from (a puzzle, a folder...), or the front page.
+function renderHelp(back) {
+  app.innerHTML = `
+  <div class="home">
+    ${topbar(back)}
+    ${helpHtml()}
+    ${colophon()}
+  </div>`;
+  const home = app.querySelector('.home');
+  bindChrome(home);
+  home.querySelector('.help-toc').addEventListener('click', (e) => {
+    const id = e.target.closest('[data-jump]')?.dataset.jump;
+    const sec = id && document.getElementById(`help-${id}`);
+    if (!sec) return;
+    sec.scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth', block: 'start' });
+    sec.querySelector('h2').focus({ preventScroll: true });
+  });
+}
+
 function renderHome(tab = 'today') {
   const d = longDate(today);
   const daily = index.filter((e) => !e.theme && !e.kind && e.date <= today);
@@ -242,7 +265,7 @@ function aboutSheet() {
     <h2>About Crossmin</h2>
     <div class="about">
       <p>A tiny daily crossword for me and my friends. No ads, no daily limits, and hints whenever you want them: a nudge, a letter, or the whole word.</p>
-      <p><b>How to play.</b> Tap a square to start. Tap it again, or tap the clue, to switch between across and down. The light bulb opens the hints. When the grid is full, Check marks any wrong letters in red.</p>
+      <p><b>How to play.</b> Tap a square to start. Tap it again, or tap the clue, to switch between across and down. The light bulb opens the hints. When the grid is full, Check marks any wrong letters in red. <a href="#/help">Read the full guide</a></p>
       <p><b>Your sky.</b> Every puzzle you solve becomes a constellation named after its star answer: Major if you used no hints, Minor if you did. Your latest few hang in the night sky, and every one is kept as a star chart in the almanac on the front page.</p>
       <p><b>On your phone.</b> Crossmin can live on your home screen and open like an app, even offline. <button class="link" data-a="install">Show me how</button></p>
       <p><b>Copyright.</b> © 2026 Cosmin Secrier. All rights reserved. The code, puzzles, clues and artwork may not be copied or reused without permission. The <a href="https://github.com/cocsmin/crossmin">source</a> is public to read.</p>
@@ -288,6 +311,13 @@ let routeSeq = 0;
 async function route() {
   const seq = ++routeSeq;
   const hash = location.hash;
+  // A friend's challenge link (#/play/<id>?c=...): keep their result, then open the puzzle at its plain address.
+  const ch = hash.match(/^#\/play\/([\w-]+)\?c=([\w-]+)$/);
+  if (ch) {
+    const c = decodeChallenge(ch[2]);
+    if (c) { saveChallenge(ch[1], c); freshChallenge = { id: ch[1], ...c }; }
+    return void location.replace(`#/play/${ch[1]}`);
+  }
   const m = hash.match(/^#\/play\/([\w-]+)$/);
   const col = hash.match(/^#\/c\/([\w-]+)$/) && collections.find((c) => c.slug === hash.slice(4));
   const cat = hash.match(/^#\/cat\/([\w-]+)$/) && folders.find((f) => f.slug === hash.slice(6));
@@ -305,6 +335,8 @@ async function route() {
     }
     const c = puzzle.collection && collections.find((x) => x.slug === puzzle.collection.slug);
     if (c) nav = { back: `#/c/${c.slug}`, next: c.puzzles[c.puzzles.findIndex((e) => e.id === puzzle.id) + 1]?.id };
+    if (freshChallenge?.id === puzzle.id) nav.challenge = freshChallenge;
+    freshChallenge = null;
   }
   // Redirects replace the bad entry, so Back doesn't bounce straight into them again.
   if ((hash.startsWith('#/c/') && !col) || (hash.startsWith('#/cat/') && !cat)) return void location.replace('#/collections');
@@ -320,13 +352,15 @@ async function route() {
     if (toPlay) cleanup = renderPlay(app, puzzle, nav);
     else if (col) renderCollection(col);
     else if (cat) renderCategory(cat);
+    else if (hash === '#/help') renderHelp(helpBack);
     else renderHome(hash === '#/collections' ? 'collections' : 'today');
     scrollTo(0, 0);
     onScroll();
   };
   const root = document.documentElement;
   // Page turns forward going deeper (Collections → folder → series → puzzle) and back on the way up.
-  const depth = toPlay ? 3 : col ? 2 : cat ? 1 : 0;
+  const depth = toPlay ? 3 : col ? 2 : cat || hash === '#/help' ? 1 : 0;
+  if (hash !== '#/help') helpBack = /^#\/(play|c|cat)\/[\w-]+$|^#\/collections$/.test(hash) ? hash : '#/';
   root.classList.toggle('back', depth < lastDepth || (depth === 0 && hash !== '#/collections'));
   lastDepth = depth;
   if (!document.startViewTransition || reduce.matches || document.hidden || !app.childElementCount) return render();
@@ -351,7 +385,7 @@ async function route() {
     if (skinTx === t) root.classList.remove('skin-tx', 'skin-out');
   });
 }
-let skinTx = null, lastTap = null, lastDepth = 0;
+let skinTx = null, lastTap = null, lastDepth = 0, freshChallenge = null, helpBack = '#/';
 addEventListener('pointerdown', (e) => (lastTap = { x: e.clientX, y: e.clientY, t: performance.now() }), { capture: true, passive: true });
 
 // Sunset scroll: the dusk glow sinks and the stars come out as you scroll down the front page.
