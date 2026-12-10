@@ -22,10 +22,11 @@ test('every file the offline cache needs exists', () => {
   for (const f of shell) assert.ok(fs.existsSync(new URL(`../${f}`, import.meta.url)), `${f} is missing`);
 });
 
-test('collection folders: every series sits in exactly one folder, and empty folders say what is coming', () => {
+test('collection folders: every listed series sits in exactly one folder, unlisted ones in none, and empty folders say what is coming', () => {
   const read = (f) => JSON.parse(fs.readFileSync(new URL(`../puzzles/${f}`, import.meta.url)));
   const folders = read('categories.json'), series = read('collections.json');
-  for (const c of series) assert.equal(folders.filter((f) => f.series.includes(c.slug)).length, 1, `${c.slug} is not in exactly one folder`);
+  // Unlisted series (playable by link only) must be in no folder; every other series in exactly one.
+  for (const c of series) assert.equal(folders.filter((f) => f.series.includes(c.slug)).length, c.unlisted ? 0 : 1, `${c.slug} is in the wrong number of folders`);
   assert.equal(new Set(folders.map((f) => f.slug)).size, folders.length, 'folder slugs are unique');
   for (const f of folders) {
     assert.match(f.slug, /^[\w-]+$/, 'folder slugs fit the #/cat/<slug> route');

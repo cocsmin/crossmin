@@ -116,14 +116,15 @@ function main() {
     if (JSON.stringify(col) !== before) save(file, col);
     // category: the shelf on the Collections tab. subtitle: says plainly what a pun title is about. notice: trademark line.
     // skin: an optional look the series wears on its pages (see js/kawaii.js).
-    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: col.title, subtitle: col.subtitle, blurb: col.blurb, notice: col.notice, ...(col.skin && { skin: col.skin }), puzzles });
+    // unlisted: playable by direct link but not shown in any folder (personal series without a rights holder's permission).
+    if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: col.title, subtitle: col.subtitle, blurb: col.blurb, notice: col.notice, ...(col.skin && { skin: col.skin }), ...(col.unlisted && { unlisted: true }), puzzles });
   }
   save(path.join(OUT, 'collections.json'), collections);
 
   // Folders on the Collections tab: data/categories.json maps each series' category to one folder. Empty folders show a "coming later" note.
   const folders = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json')));
   for (const c of collections) assert.equal(folders.filter((f) => f.categories?.includes(c.category)).length, 1, `${c.slug}: category "${c.category}" must belong to exactly one folder in data/categories.json`);
-  save(path.join(OUT, 'categories.json'), folders.map(({ categories = [], ...f }) => ({ ...f, series: collections.filter((c) => categories.includes(c.category)).map((c) => c.slug) })));
+  save(path.join(OUT, 'categories.json'), folders.map(({ categories = [], ...f }) => ({ ...f, series: collections.filter((c) => categories.includes(c.category) && !c.unlisted).map((c) => c.slug) })));
 
   console.log(`Built ${index.length} dated puzzles and ${collections.reduce((n, c) => n + c.puzzles.length, 0)} collection puzzles.`);
   if (missing.size) {

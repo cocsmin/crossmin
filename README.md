@@ -13,7 +13,7 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 ## What it does
 
 - **A new 7×7 every day**, plus **Stella**, a bigger 9×9 daily for when one isn't enough. An archive of past days, and themed specials.
-- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, Clued by Daylight for Dead by Daylight, A Nightmare on Grid Street for horror films, Gilmore Grids for Gilmore Girls, more to come), kept in folders like Games and Movies & TV shows. Tap a folder to see its series; folders still being built (Food, Music, Books and more) say so. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme, packed so each word gets letters from the words crossing it. A series can wear its own look: Gilmore Grids is pink, with a cat.
+- **Collections**: series of puzzles on one subject (Grid Impact for Genshin Impact, A Nightmare on Grid Street for horror films, more to come), kept in folders like Games and Movies & TV shows. Tap a folder to see its series; folders still being built (Food, Music, Books and more) say so. Play them any time, as many as you like. Some are criss-cross grids where every answer is on theme, packed so each word gets letters from the words crossing it. A series can wear its own look.
 - **A hint ladder on every clue.** First an easier second clue, then one letter, then the whole word. Unlimited, no shame.
 - **A Check button** that marks wrong letters in red once you want to know. It lights up when the grid is full. Reveal a square, a word or the whole grid from the menu, plus optional autocheck, a timer, streaks and best times.
 - **Notes after every solve**: a short fact about some of the answers.
@@ -78,6 +78,7 @@ A collection is one file, `data/collections/<slug>.json`:
 
 - `slug`, `title` (can be a pun), `subtitle` (says plainly what it is, e.g. "Genshin Impact crosswords"), `blurb`
 - `category`: which folder it sits in on the Collections tab (`Gaming` goes in Games, `Movies & TV` in Movies & TV shows). The folders themselves live in `data/categories.json`: `slug` (its page is `#/cat/<slug>`), `name`, `blurb`, the `categories` it holds, and a `soon` line shown while it is still empty. The build fails if a series' category isn't in exactly one folder.
+- `unlisted: true`: the series is built and playable by direct link, but no folder shows it. For personal series whose rights holder hasn't given permission.
 - `notice`: the small print under the series, e.g. the "unofficial, not affiliated" trademark line
 - `puzzles`: each with `rows`, `answers`, `clues` (`{ "ANSWER": { "clue", "nudge", "about" } }`), optional `title`, `featured`, and `style: "freeform"` for criss-cross grids (the gaps between words show as open page instead of black squares)
 
