@@ -1,5 +1,7 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Everything is saved in this browser's localStorage. Nothing leaves the device.
+import { cleanName } from './challenge.js';
+
 const KEY = 'crossmin:';
 
 const read = (k, dflt) => { try { return JSON.parse(localStorage.getItem(KEY + k)) ?? dflt; } catch { return dflt; } };
@@ -13,7 +15,7 @@ export const settings = Object.fromEntries(Object.entries(DEFAULTS).map(([k, v])
   const s = savedSettings?.[k];
   return [k, typeof s === typeof v && (k !== 'theme' || THEMES.includes(s)) ? s : v];
 }));
-settings.name = settings.name.replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim().slice(0, 24); // your name on challenge links
+settings.name = cleanName(settings.name); // your name on challenge links
 export const saveSettings = () => write('settings', settings);
 
 function cleanProgress(p) {

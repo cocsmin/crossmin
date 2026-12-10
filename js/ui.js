@@ -1,6 +1,7 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Small shared UI pieces: icons, bottom sheets, toast, dates, theme switching.
 import { settings, saveSettings } from './store.js';
+import { cleanName } from './challenge.js';
 
 const PATHS = {
   back: '<path d="M19 12H5M11 18l-6-6 6-6"/>',
@@ -162,7 +163,7 @@ export const settingsHtml = () => `
 export function bindName(dlg) {
   dlg.addEventListener('input', (e) => {
     if (!e.target.matches('[data-name]')) return;
-    settings.name = e.target.value.replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim().slice(0, 24);
+    settings.name = cleanName(e.target.value);
     saveSettings();
   });
 }

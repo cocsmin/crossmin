@@ -7,8 +7,9 @@ const MAX_PER_PUZZLE = 10, MAX_PUZZLES = 60;
 const b64url = (bytes) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const unb64url = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
 
-// A display name: no control characters, at most 24 characters. Empty means "A friend".
-export const cleanName = (s) => String(s ?? '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim().slice(0, 24);
+// A display name: no control characters, at most 24 characters (counted whole, so an emoji is never cut in half).
+// Empty means "A friend".
+export const cleanName = (s) => Array.from(String(s ?? '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0, 24).join('').trim();
 
 // result: { name, secs, hints } -> the ?c= value
 export const encodeChallenge = ({ name, secs, hints }) =>

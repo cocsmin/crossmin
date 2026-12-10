@@ -315,7 +315,9 @@ async function route() {
   const ch = hash.match(/^#\/play\/([\w-]+)\?c=([\w-]+)$/);
   if (ch) {
     const c = decodeChallenge(ch[2]);
-    if (c) { saveChallenge(ch[1], c); freshChallenge = { id: ch[1], ...c }; }
+    // Your own link opened on your own phone isn't a rival.
+    const real = index.some((e) => e.id === ch[1]) || collections.some((x) => x.puzzles.some((e) => e.id === ch[1]));
+    if (c && real && !(settings.name && c.name === settings.name)) { saveChallenge(ch[1], c); freshChallenge = { id: ch[1], ...c }; }
     return void location.replace(`#/play/${ch[1]}`);
   }
   const m = hash.match(/^#\/play\/([\w-]+)$/);

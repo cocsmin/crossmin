@@ -322,7 +322,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
         <figcaption>${esc(name)}, charted from your grid</figcaption>
       </figure></div>`;
     // Friends who sent you this puzzle as a challenge: how you compare (time first, hints as a tiebreak note).
-    const mySecs = Math.max(1, Math.round(game.elapsed / 1000)), myHints = h.nudges + shown;
+    const mySecs = Math.max(1, Math.floor(game.elapsed / 1000)), myHints = h.nudges + shown; // floor, like the time on screen
     const rivals = challengesFor(puzzle.id);
     const versus = rivals.length ? `<div class="versus"><span class="label">Challenges</span>${rivals.map((r) => {
       const diff = r.secs - mySecs;
