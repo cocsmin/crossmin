@@ -119,12 +119,29 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     showTime();
     if (Math.round(game.elapsed / 1000) % 5 === 0) save();
   }, 1000);
-  const onVis = () => { tick = performance.now(); save(); };
+  // Keep the screen awake while you think, so the phone doesn't dim mid-clue. Let go on a solve, when you leave,
+  // and after 3 quiet minutes (a puzzle left open on the table shouldn't drain the battery); any input asks again.
+  let wake = null, asking = false, alive = true, idle;
+  const letGo = () => { clearTimeout(idle); wake?.release().catch(() => {}); wake = null; };
+  const stayAwake = async () => {
+    clearTimeout(idle);
+    idle = setTimeout(letGo, 180000);
+    if (wake || asking || game.solved || document.hidden || !navigator.wakeLock) return;
+    asking = true;
+    try {
+      const lock = await navigator.wakeLock.request('screen');
+      if (!alive || game.solved) lock.release().catch(() => {});
+      else { wake = lock; lock.addEventListener('release', () => { if (wake === lock) wake = null; }); }
+    } catch {} // refused (low battery, not allowed here): the screen just dims as usual
+    asking = false;
+  };
+  const onVis = () => { tick = performance.now(); save(); if (!document.hidden) stayAwake(); }; // the browser drops the lock when hidden
   document.addEventListener('visibilitychange', onVis);
 
   function act(fn) { fn(); paint(); }
   const input = (key) => {
     if (game.solved) return;
+    stayAwake();
     if (key === '⌫') { sound('del'); act(() => game.backspace()); }
     else if (key === '⇄') act(() => game.toggleDir());
     else if (/^[A-Z]$/.test(key)) { sound('key'); act(() => game.type(key)); }
@@ -133,6 +150,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   gridEl.addEventListener('pointerdown', (e) => {
     const el = e.target.closest('.cell:not(.block)');
     if (!el) return;
+    stayAwake();
     const r = el.getBoundingClientRect();
     const ring = Object.assign(document.createElement('span'), { className: 'ripple' });
     ring.style.setProperty('--x', `${e.clientX - r.left}px`); ring.style.setProperty('--y', `${e.clientY - r.top}px`);
@@ -251,6 +269,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   const kawaiiSkin = () => document.documentElement.dataset.skin === 'kawaii';
   const stamp = (still) => gridEl.insertAdjacentHTML('beforeend', `<div class="stamp${still ? ' still' : ''}" aria-hidden="true">${kawaiiSkin() ? 'Purr-fect' : 'Solved'}<small>${kawaiiSkin() ? ':3' : esc(tag)}</small></div>`);
   function onSolved() {
+    letGo();
     solvedShown = true;
     save();
     showTime();
@@ -337,7 +356,11 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   const onTheme = () => { if (game.solved && document.documentElement.dataset.theme === 'paper' && !gridEl.querySelector('.stamp')) stamp(true); };
   addEventListener('themechange', onTheme);
 
+  stayAwake();
+
   return () => {
+    alive = false;
+    letGo();
     clearInterval(timer);
     clearTimeout(solvedTimer); // leaving right after solving: don't pop the results over the next screen
     removeEventListener('themechange', onTheme);

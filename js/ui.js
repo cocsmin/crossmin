@@ -31,6 +31,8 @@ let toastTimer;
 export function toast(msg) {
   const el = document.getElementById('toast');
   el.textContent = msg;
+  // Already showing: a small bump says the message changed, instead of the text just swapping.
+  if (el.classList.contains('show') && !matchMedia('(prefers-reduced-motion: reduce)').matches) el.animate([{ scale: 0.94 }, { scale: 1 }], { duration: 220, easing: 'cubic-bezier(0.23, 1, 0.32, 1)' });
   el.classList.add('show');
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
@@ -45,7 +47,16 @@ export function openSheet(html, bind) {
   // Focus lands on the sheet itself, not its first button, so nothing looks selected when it opens.
   dlg.innerHTML = `<div class="sheet-body" tabindex="-1" autofocus><div class="sheet-grab" aria-hidden="true"></div>${html}</div>`;
   document.getElementById('sheet-root').append(dlg);
-  const close = () => dlg.open && dlg.close();
+  // Slide away, then close. CSS alone can't animate a closing dialog in Safari (no `overlay` support), so the sheet
+  // leaves with a class and closes for real once the slide ends (or after 450ms if no transition runs).
+  const close = () => {
+    if (!dlg.open || dlg.classList.contains('closing')) return;
+    dlg.classList.add('closing');
+    const done = () => { clearTimeout(t); dlg.classList.remove('closing'); if (dlg.open) dlg.close(); };
+    const t = setTimeout(done, 450);
+    dlg.addEventListener('transitionend', (e) => { if (e.target === dlg && e.propertyName === 'translate') done(); });
+  };
+  dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); }); // Escape slides it away too
   dlg.addEventListener('close', () => setTimeout(() => dlg.remove(), 400));
   // Backdrop tap closes, but not the second half of a double tap that opened it.
   dlg.addEventListener('click', (e) => { if (e.target === dlg && performance.now() - opened > 400) close(); });

@@ -7,7 +7,7 @@ import { crisscross } from '../tools/crisscross.mjs';
 import fs from 'node:fs';
 
 test('layouts: every run of squares is 3+ long and the grid is connected', () => {
-  assert.ok(PATTERNS.every(validPattern));
+  assert.ok(PATTERNS.every((p) => validPattern(p)));
   assert.equal(validPattern(['.....', '.#...', '.....', '.....', '.....']), false); // a 1-square run
   assert.equal(validPattern(['..#..', '..#..', '#####', '..#..', '..#..']), false); // short runs and split
 });
