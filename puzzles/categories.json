@@ -1,0 +1,69 @@
+[
+ {
+  "slug": "games",
+  "name": "Games",
+  "blurb": "Video games you can't stop thinking about, one grid at a time.",
+  "series": [
+   "dead-by-daylight",
+   "genshin-impact"
+  ]
+ },
+ {
+  "slug": "movies-tv",
+  "name": "Movies & TV shows",
+  "blurb": "For anyone who quotes films at dinner and rewatches the same shows every autumn.",
+  "series": [
+   "gilmore-girls",
+   "horror-movies"
+  ]
+ },
+ {
+  "slug": "food",
+  "name": "Food",
+  "blurb": "Kitchens, cafés and everything on the menu.",
+  "soon": "The kitchen is still being built. We're sharpening knives and pencils, and the first food grids will come out of the oven later. Come back hungry.",
+  "series": []
+ },
+ {
+  "slug": "music",
+  "name": "Music",
+  "blurb": "Bands, albums, instruments and the odd power chord.",
+  "soon": "The band is still tuning up. Grids about music are in the works and will take the stage later. Keep your ears open.",
+  "series": []
+ },
+ {
+  "slug": "books",
+  "name": "Books",
+  "blurb": "Authors, characters and famous first lines.",
+  "soon": "This shelf is still being sanded and painted. Book grids are being written, slowly and with a lot of tea, and will be shelved later.",
+  "series": []
+ },
+ {
+  "slug": "sport",
+  "name": "Sport",
+  "blurb": "Teams, terms and the rules nobody quite remembers.",
+  "soon": "The pitch is still being marked out. Sport grids are warming up on the sidelines and will kick off later.",
+  "series": []
+ },
+ {
+  "slug": "science-nature",
+  "name": "Science & Nature",
+  "blurb": "Stars, beasts, elements and the weather.",
+  "soon": "The lab is still under construction, and the plants haven't been watered yet. Science and nature grids will grow here later.",
+  "series": []
+ },
+ {
+  "slug": "history",
+  "name": "History",
+  "blurb": "Kings, empires and the people who wrote it all down.",
+  "soon": "We're still digging. History grids are being dusted off one brushstroke at a time and will be put on display later.",
+  "series": []
+ },
+ {
+  "slug": "travel",
+  "name": "Travel",
+  "blurb": "Cities, landmarks and places worth the long flight.",
+  "soon": "The bags aren't packed yet. Travel grids are still stuck at the gate and will take off later. Window seat saved.",
+  "series": []
+ }
+]

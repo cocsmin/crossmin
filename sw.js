@@ -1,13 +1,13 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Offline support. Puzzle lists: network first, so new puzzles show up.
 // Everything else: stale-while-revalidate, so code updates land on the next visit without a version bump.
-const VERSION = 'crossmin-v12';
+const VERSION = 'crossmin-v13';
 const SHELL = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest',
   'js/main.js', 'js/play.js', 'js/game.js', 'js/store.js', 'js/sky.js', 'js/ui.js', 'js/sound.js', 'js/kawaii.js',
   'fonts/newsreader.woff2', 'fonts/newsreader-italic.woff2', 'fonts/librefranklin.woff2', 'fonts/librefranklin-italic.woff2',
   'icons/icon.svg', 'icons/icon-192.png',
-  'puzzles/index.json', 'puzzles/collections.json',
+  'puzzles/index.json', 'puzzles/collections.json', 'puzzles/categories.json',
 ];
 
 self.addEventListener('install', (e) => {
@@ -30,7 +30,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   const keep = (res) => { if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy)); } return res; };
-  if (/\/puzzles\/(index|collections)\.json$/.test(url.pathname)) {
+  if (/\/puzzles\/(index|collections|categories)\.json$/.test(url.pathname)) {
     e.respondWith(fetch(e.request).then(keep)
       .catch(() => caches.match(e.request, { ignoreSearch: true })));
     return;

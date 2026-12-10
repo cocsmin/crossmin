@@ -21,3 +21,14 @@ test('every file the offline cache needs exists', () => {
   const shell = sw.match(/const SHELL = \[([\s\S]*?)\];/)[1].match(/'([^']+)'/g).map((s) => s.slice(1, -1)).filter((f) => f !== './');
   for (const f of shell) assert.ok(fs.existsSync(new URL(`../${f}`, import.meta.url)), `${f} is missing`);
 });
+
+test('collection folders: every series sits in exactly one folder, and empty folders say what is coming', () => {
+  const read = (f) => JSON.parse(fs.readFileSync(new URL(`../puzzles/${f}`, import.meta.url)));
+  const folders = read('categories.json'), series = read('collections.json');
+  for (const c of series) assert.equal(folders.filter((f) => f.series.includes(c.slug)).length, 1, `${c.slug} is not in exactly one folder`);
+  assert.equal(new Set(folders.map((f) => f.slug)).size, folders.length, 'folder slugs are unique');
+  for (const f of folders) {
+    assert.match(f.slug, /^[\w-]+$/, 'folder slugs fit the #/cat/<slug> route');
+    if (!f.series.length) assert.ok(f.soon, `${f.name} is empty, so it needs a "soon" message`);
+  }
+});

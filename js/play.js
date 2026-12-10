@@ -271,7 +271,9 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
     const hinted = usedHints(game.toJSON());
     const name = constellationName(starPoints(puzzle).featured.answer, hinted);
     const h = game.hints;
-    const parts = [h.nudges && `${h.nudges} nudge${h.nudges > 1 ? 's' : ''}`, h.letters && `${h.letters} letter${h.letters > 1 ? 's' : ''}`, h.words && `${h.words} word${h.words > 1 ? 's' : ''}`].filter(Boolean);
+    // Count revealed squares, not hint presses, so a reveal from the menu shows up too.
+    const shown = game.revealed.filter(Boolean).length;
+    const parts = [h.nudges && `${h.nudges} nudge${h.nudges > 1 ? 's' : ''}`, shown && `${shown} square${shown > 1 ? 's' : ''} revealed`].filter(Boolean);
     const hintText = parts.length ? `with ${parts.join(', ')}` : hinted ? 'with some reveals' : 'no hints';
     const notes = puzzle.slots.filter((s) => s.about);
     const night = document.documentElement.dataset.theme === 'night';

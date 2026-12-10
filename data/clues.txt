@@ -338,7 +338,7 @@ ACEHIGH | Like a poker hand topped by its best card (hyph.) | The top card in th
 ACIDITY | Tartness in coffee or wine | What a pH strip measures
 ACTRESS | Meryl Streep or Viola Davis | Oscar category: "Best ___"
 ADAPTED | Turned from a book into a film | What Darwin's finches did to their islands
-ADD | Plus | "___ insult to injury"
+ADD | Tot up | "___ insult to injury"
 ADS | Commercials | What a premium subscription takes away | The first TV commercial in the U.S. aired in 1941, for Bulova watches, and lasted about ten seconds.
 AGO | Back in time | "A long time ___ in a galaxy far, far away" | Ago comes from "agone", an old way of saying "gone by".
 AGONIES | Torments | Plural of the word paired with "ecstasy" in a Michelangelo novel title
@@ -451,7 +451,7 @@ GHASTLY | Horrible | Pale as a ghost
 GLANCES | Quick looks | Hits at an angle, as a ball off a post
 GUN | Pistol | "Top ___"
 HAD | Owned | "You ___ me at hello"
-HAH | "Gotcha!" | A single laugh, typed out
+HAH | Scornful little laugh | What a comic-book villain barks when the hero trips
 HAM | Over-the-top actor | Easter dinner roast
 HARMING | Hurting | "First, do no ___," turned into an -ING word
 HAS | Owns | "___-been" (faded star)
@@ -531,7 +531,7 @@ NUN | Sister in a convent | Whoopi's disguise in "Sister Act"
 NUT | Acorn or almond | Bolt's partner
 ODD | Strange | Like 1, 3 or 5
 OFF | Switched down, as a light | "Hands ___!"
-OHH | "Now I get it!" | Sound of the penny dropping
+OHH | Drawn-out "Now it makes sense" | Sound of the penny dropping
 OIL | Olive ___ | What a car needs changed every few thousand miles
 OLD | Aged | "Good ___ days"
 ORIFICE | Opening | Mouth or nostril, clinically
@@ -594,7 +594,7 @@ SEE | Notice | "___ you later!" | A bishop's "see" is the seat of their diocese,
 SEEPAST | Overlook (2 wds.) | Look beyond someone's flaws
 SET | Group | Tennis unit
 SHADOWS | Dark shapes | Follows closely, like a detective
-SHE | Her | "___-Ra" (cartoon princess)
+SHE | Pronoun for a ship, traditionally | "___-Ra" (cartoon princess)
 SHY | Bashful | Coconut ___
 SINGLED | Picked (out) | Hit safely to first base
 SIP | Small drink | What you do with a too-hot latte

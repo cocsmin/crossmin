@@ -120,6 +120,11 @@ function main() {
   }
   save(path.join(OUT, 'collections.json'), collections);
 
+  // Folders on the Collections tab: data/categories.json maps each series' category to one folder. Empty folders show a "coming later" note.
+  const folders = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json')));
+  for (const c of collections) assert.equal(folders.filter((f) => f.categories?.includes(c.category)).length, 1, `${c.slug}: category "${c.category}" must belong to exactly one folder in data/categories.json`);
+  save(path.join(OUT, 'categories.json'), folders.map(({ categories = [], ...f }) => ({ ...f, series: collections.filter((c) => categories.includes(c.category)).map((c) => c.slug) })));
+
   console.log(`Built ${index.length} dated puzzles and ${collections.reduce((n, c) => n + c.puzzles.length, 0)} collection puzzles.`);
   if (missing.size) {
     console.error(`Missing clues for ${missing.size} answers:\n${[...missing].sort().join('\n')}`);

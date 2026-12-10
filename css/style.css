@@ -221,6 +221,35 @@ h1, h2, h3, p { margin: 0; }
 .empty-cols h2 { font-weight: 800; font-size: 26px; letter-spacing: -0.025em; margin-bottom: 8px; }
 .empty-cols p { max-width: 420px; margin: 0 auto; color: var(--ink-soft); font-size: 16px; line-height: 1.5; }
 
+/* Folders on the Collections tab: a card with a tab on top, little grids peeking out, and progress. */
+.folders { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px 14px; padding-top: 18px; }
+.folders.soon-list { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 26px 12px; }
+.folders li { animation: rise 500ms var(--ease) both; animation-delay: calc(var(--i, 0) * 60ms); }
+.folders a {
+  position: relative; display: grid; gap: 7px; padding: 18px 18px 16px; min-height: 44px; text-decoration: none;
+  background: var(--cell); border: 1.5px solid var(--rule); border-radius: 4px 14px 14px 14px; box-shadow: var(--shadow);
+  transition: transform 160ms var(--ease);
+}
+.folders a::before { /* the folder tab */
+  content: ''; position: absolute; left: -1.5px; top: -13px; width: 42%; max-width: 150px; height: 13px;
+  background: inherit; border: 1.5px solid var(--rule); border-bottom: 0; border-radius: 10px 14px 0 0;
+}
+.folders a:active { transform: scale(0.985); }
+[data-theme='night'] .folders a { background: rgba(31, 42, 85, 0.78); }
+.folders h2 { font-weight: 800; font-size: 28px; line-height: 1.02; letter-spacing: -0.03em; text-wrap: balance; }
+.folders .minis { display: flex; gap: 8px; margin-bottom: 4px; }
+.folders .minis span { display: block; width: 40px; padding: 3px; border-radius: 8px; background: var(--canvas); box-shadow: 0 0 0 1px var(--hair); rotate: -3deg; }
+.folders .minis span:nth-child(even) { rotate: 4deg; translate: 0 3px; }
+.folders .minis span[data-skin='kawaii'] { background: #ffe3ee; box-shadow: 0 0 0 1.5px #f6b8d1; }
+.folders .minis span[data-skin='kawaii'] .thumb rect.c { fill: #fff; stroke: #e889b3; stroke-width: 0.07; }
+.folders .soon a { background: transparent; border-style: dashed; box-shadow: none; padding: 14px 14px 12px; }
+.folders .soon a::before { background: var(--canvas); border-style: dashed; }
+.folders .soon h2 { font-size: 20px; color: var(--ink-soft); }
+.construction { margin-top: 24px; padding: 22px 20px 24px; text-align: center; border: 1.5px dashed var(--rule); border-radius: 14px; display: grid; gap: 12px; justify-items: center; }
+.construction .tape { width: calc(100% + 40px); height: 16px; margin: -22px -20px 6px; border-radius: 12px 12px 0 0; background: repeating-linear-gradient(-45deg, #f2c230 0 14px, #1b1916 14px 28px); opacity: 0.9; }
+.construction h2 { font-weight: 800; font-size: 26px; letter-spacing: -0.025em; }
+.construction p { max-width: 420px; color: var(--ink-soft); font-size: 16px; line-height: 1.5; }
+
 .colophon { margin-top: 40px; padding-top: 14px; border-top: 3px double var(--rule); display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
 .colophon .copyright { flex-basis: 100%; padding: 6px 0 4px; font-size: 14px; font-style: italic; color: var(--ink-soft); }
 .colophon button, .colophon a { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--ink-soft); padding: 8px 0; }

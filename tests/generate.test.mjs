@@ -53,3 +53,25 @@ function connected(rows) {
   }
   return seen.size === rows.join('').replace(/#/g, '').length;
 }
+
+test('no clue or nudge names another answer in its grid, and every puzzle has 3+ notes', () => {
+  const dir = new URL('../puzzles/', import.meta.url);
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.ipuz'))) {
+    const p = JSON.parse(fs.readFileSync(new URL(f, dir)));
+    const g = p.solution, pos = {};
+    p.puzzle.forEach((row, r) => row.forEach((x, c) => { if (typeof x === 'number' && x > 0) pos[x] = [r, c]; }));
+    const slots = [];
+    for (const [d, dr, dc] of [['Across', 0, 1], ['Down', 1, 0]]) for (const cl of p.clues[d]) {
+      let [r, c] = pos[cl.number], a = '';
+      while (g[r]?.[c] && g[r][c] !== '#') { a += g[r][c]; r += dr; c += dc; }
+      slots.push({ a, cl });
+    }
+    assert.ok(slots.filter((s) => s.cl.explanation).length >= 3, `${f} needs 3+ notes`);
+    for (const { a, cl } of slots) for (const text of [cl.clue, cl.hints?.[0] ?? '']) for (const { a: o } of slots) {
+      if (o === a) continue;
+      // Short answers match as whole words; 5+ letters also inside longer words.
+      const hit = o.length <= 4 ? new RegExp(`\\b${o}\\b`, 'i').test(text) : text.toUpperCase().replace(/[^A-Z]/g, '').includes(o);
+      assert.ok(!hit, `${f} ${a}: "${text}" names ${o}`);
+    }
+  }
+});

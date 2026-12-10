@@ -19,6 +19,7 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
 let index = [];
 let collections = []; // [{ slug, title, blurb, puzzles: [{ id, n, title, w, mask }] }]
+let folders = []; // [{ slug, name, blurb, soon, series: [collection slugs] }] from puzzles/categories.json
 let cleanup = null;
 const puzzles = new Map();
 
@@ -82,29 +83,68 @@ function bindChrome(root) {
   });
 }
 
-// Collections tab: one shelf per category (Gaming, Movies & TV, Music...), each holding its series.
-const SHELVES = ['Gaming', 'Movies & TV', 'Music'];
+// Collections tab: big folders (Games, Movies & TV shows, and some still being built). A folder opens its series; a series opens its puzzles.
+const inFolder = (f) => f.series.map((slug) => collections.find((c) => c.slug === slug)).filter(Boolean);
+const folderOf = (c) => folders.find((f) => f.series.includes(c.slug));
+const count = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+function folderCard(f, i) {
+  const list = inFolder(f);
+  if (!list.length) return `<li class="folder soon" style="--i:${i}"><a href="#/cat/${f.slug}"><h2>${esc(f.name)}</h2><span class="label">Soon</span></a></li>`;
+  const all = list.flatMap((c) => c.puzzles), done = list.reduce((n, c) => n + solvedIn(c), 0);
+  return `<li class="folder" style="--i:${i}"><a href="#/cat/${f.slug}">
+      <span class="minis">${list.map((c) => `<span${c.skin ? ` data-skin="${esc(c.skin)}"` : ''}>${thumb(c.puzzles[0])}</span>`).join('')}</span>
+      <h2>${esc(f.name)}</h2>
+      <span class="label">${count(list.length, 'series', 'series')} · ${count(all.length, 'puzzle')}</span>
+      <span class="progress" style="--p:${done / all.length}"><span></span></span>
+      <span class="label">${done ? `${done} of ${all.length} solved` : 'Not started'}</span>
+    </a></li>`;
+}
+
 function collectionsHtml() {
-  if (!collections.length) return `<section class="empty-cols"><h2>Collections are coming</h2><p>Runs of puzzles on one subject, like video games, that you can play any time, as many as you like. Some will be bigger 9×9 grids. The first ones land here soon.</p></section>`;
-  const cats = [...new Set([...SHELVES, ...collections.map((c) => c.category ?? 'More')])].filter((cat) => collections.some((c) => (c.category ?? 'More') === cat));
-  return cats.map((cat) => {
-    const list = collections.filter((c) => (c.category ?? 'More') === cat);
-    return `<div class="section-head"><h2>${esc(cat)}</h2><span class="label">${list.length} series</span></div>
-    <ol class="collections">${list.map((c, i) => {
-      const done = solvedIn(c), total = c.puzzles.length, sizes = [...new Set(c.puzzles.map((e) => `${e.w}×${e.mask.length / e.w}`))].join(', ');
-      return `<li style="--i:${i}"${c.skin ? ` data-skin="${esc(c.skin)}"` : ''}><a href="#/c/${c.slug}">${c.skin === 'kawaii' ? mochi('mini') : ''}<span class="label">${total} ${total === 1 ? 'puzzle' : 'puzzles'} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
-    }).join('')}</ol>`;
-  }).join('');
+  const open = folders.filter((f) => inFolder(f).length), soon = folders.filter((f) => !inFolder(f).length);
+  return `<div class="section-head"><h2>Folders</h2><span class="label">${count(open.length, 'folder')}</span></div>
+    <ol class="folders">${open.map(folderCard).join('')}</ol>
+    ${soon.length ? `<div class="section-head"><h2>Coming later</h2><span class="label">Under construction</span></div>
+    <ol class="folders soon-list">${soon.map(folderCard).join('')}</ol>` : ''}`;
+}
+
+function seriesCard(c, i) {
+  const done = solvedIn(c), total = c.puzzles.length, sizes = [...new Set(c.puzzles.map((e) => `${e.w}×${e.mask.length / e.w}`))].join(', ');
+  return `<li style="--i:${i}"${c.skin ? ` data-skin="${esc(c.skin)}"` : ''}><a href="#/c/${c.slug}">${c.skin === 'kawaii' ? mochi('mini') : ''}<span class="label">${count(total, 'puzzle')} · ${sizes}</span><h2>${esc(c.title)}</h2>${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="progress" style="--p:${total ? done / total : 0}"><span></span></span><span class="label">${done ? `${done} of ${total} solved` : 'Not started'}</span></a></li>`;
+}
+
+function renderCategory(f) {
+  const list = inFolder(f);
+  app.innerHTML = `
+  <div class="home">
+    ${topbar('#/collections')}
+    <header class="col-head">
+      <span class="label">Collections</span>
+      <h1>${esc(f.name)}</h1>
+      ${f.blurb ? `<p>${esc(f.blurb)}</p>` : ''}
+      ${list.length ? `<span class="label">${count(list.length, 'series', 'series')}</span>` : ''}
+    </header>
+    ${list.length ? `<ol class="collections">${list.map(seriesCard).join('')}</ol>` : `
+    <section class="construction" aria-labelledby="soon-h">
+      <div class="tape" aria-hidden="true"></div>
+      <h2 id="soon-h">Under construction</h2>
+      <p>${esc(f.soon ?? 'This folder is still being built. Puzzles are coming later.')}</p>
+      <a class="btn ghost" href="#/collections">See the open folders</a>
+    </section>`}
+    ${colophon()}
+  </div>`;
+  bindChrome(app.querySelector('.home'));
 }
 
 function renderCollection(c) {
   const done = solvedIn(c);
   app.innerHTML = `
   <div class="home">
-    ${topbar('#/collections')}
+    ${topbar(folderOf(c) ? `#/cat/${folderOf(c).slug}` : '#/collections')}
     <header class="col-head">
       ${c.skin === 'kawaii' ? `<div class="mascot">${mochi()}<span class="bubble">:3</span></div>` : ''}
-      <span class="label">${esc(c.category ?? 'Collection')}</span>
+      <span class="label">${esc(folderOf(c)?.name ?? 'Collection')}</span>
       <h1>${esc(c.title)}</h1>
       ${c.subtitle ? `<p class="subtitle">${esc(c.subtitle)}</p>` : ''}
       ${c.blurb ? `<p>${esc(c.blurb)}</p>` : ''}
@@ -250,22 +290,24 @@ async function route() {
   const hash = location.hash;
   const m = hash.match(/^#\/play\/([\w-]+)$/);
   const col = hash.match(/^#\/c\/([\w-]+)$/) && collections.find((c) => c.slug === hash.slice(4));
+  const cat = hash.match(/^#\/cat\/([\w-]+)$/) && folders.find((f) => f.slug === hash.slice(6));
   const toPlay = !!m;
   let puzzle = null, nav = { back: '#/' };
   if (toPlay) {
     // Dated puzzles stay locked until their day.
     const locked = index.find((e) => e.id === m[1] && e.date > today);
-    if (locked) { toast(`That one comes out on ${longDate(locked.date).monthDay}. No peeking!`); return void (location.hash = '#/'); }
+    if (locked) { toast(`That one comes out on ${longDate(locked.date).monthDay}. No peeking!`); return void location.replace('#/'); }
     puzzle = await getPuzzle(m[1]).catch(() => null);
     if (seq !== routeSeq) return; // a newer tap won while this puzzle was loading
     if (!puzzle) {
       toast(navigator.onLine ? 'Couldn’t open that puzzle.' : 'You’re offline, and that puzzle isn’t saved on this device yet.');
-      return void (location.hash = '#/');
+      return void location.replace('#/');
     }
     const c = puzzle.collection && collections.find((x) => x.slug === puzzle.collection.slug);
     if (c) nav = { back: `#/c/${c.slug}`, next: c.puzzles[c.puzzles.findIndex((e) => e.id === puzzle.id) + 1]?.id };
   }
-  if (hash.startsWith('#/c/') && !col) return void (location.hash = '#/collections');
+  // Redirects replace the bad entry, so Back doesn't bounce straight into them again.
+  if ((hash.startsWith('#/c/') && !col) || (hash.startsWith('#/cat/') && !cat)) return void location.replace('#/collections');
   // A series with its own look (Gilmore Grids) wears it on its page and on its puzzles.
   const skin = (toPlay ? collections.find((x) => x.slug === puzzle.collection?.slug) : col)?.skin;
   const render = () => {
@@ -277,12 +319,16 @@ async function route() {
     kawaii(skin === 'kawaii');
     if (toPlay) cleanup = renderPlay(app, puzzle, nav);
     else if (col) renderCollection(col);
+    else if (cat) renderCategory(cat);
     else renderHome(hash === '#/collections' ? 'collections' : 'today');
     scrollTo(0, 0);
     onScroll();
   };
   const root = document.documentElement;
-  root.classList.toggle('back', !toPlay);
+  // Page turns forward going deeper (Collections → folder → series → puzzle) and back on the way up.
+  const depth = toPlay ? 3 : col ? 2 : cat ? 1 : 0;
+  root.classList.toggle('back', depth < lastDepth || (depth === 0 && hash !== '#/collections'));
+  lastDepth = depth;
   if (!document.startViewTransition || reduce.matches || document.hidden || !app.childElementCount) return render();
   if ((root.dataset.skin ?? '') === (skin ?? '')) return void document.startViewTransition(render).ready.catch(() => {});
   // Into or out of a skin: a fade would blend the two palettes into mud, so the new look blooms open
@@ -305,7 +351,7 @@ async function route() {
     if (skinTx === t) root.classList.remove('skin-tx', 'skin-out');
   });
 }
-let skinTx = null, lastTap = null;
+let skinTx = null, lastTap = null, lastDepth = 0;
 addEventListener('pointerdown', (e) => (lastTap = { x: e.clientX, y: e.clientY, t: performance.now() }), { capture: true, passive: true });
 
 // Sunset scroll: the dusk glow sinks and the stars come out as you scroll down the front page.
@@ -333,6 +379,9 @@ addEventListener('hashchange', route);
 async function loadLists() {
   index = await (await fetch('puzzles/index.json', { cache: 'no-cache' })).json();
   collections = await fetch('puzzles/collections.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+  folders = await fetch('puzzles/categories.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+  // An old cached list without folders still shows every series, in one folder.
+  if (!folders.length && collections.length) folders = [{ slug: 'all', name: 'All series', series: collections.map((c) => c.slug) }];
 }
 
 // A home-screen app can stay open for days. Coming back on a new day reloads the lists and shows the new puzzle.
