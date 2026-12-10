@@ -374,7 +374,12 @@ addEventListener('themechange', () => {
   const btn = app.querySelector('[data-h="theme"]');
   if (btn) { const night = document.documentElement.dataset.theme === 'night'; btn.innerHTML = icon(night ? 'sun' : 'moon'); btn.ariaLabel = night ? 'Switch to paper' : 'Switch to night'; }
 });
-addEventListener('hashchange', route);
+let updateReady = false;
+addEventListener('hashchange', () => {
+  if (!updateReady || location.hash.startsWith('#/play/')) return route();
+  cleanup?.(); // leaving a puzzle: save it before reloading into the new version
+  location.reload();
+});
 
 async function loadLists() {
   index = await (await fetch('puzzles/index.json', { cache: 'no-cache' })).json();
@@ -401,5 +406,15 @@ document.addEventListener('visibilitychange', async () => {
   }
   syncSky();
   route();
-  if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') navigator.serviceWorker.register('sw.js');
+  if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+    // The cache answers first, so an update lands one visit late. When a newer version takes over, reload into it,
+    // but never mid-puzzle: there it waits until you go back to a list. (No old worker = first visit: nothing to do.)
+    const hadWorker = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadWorker || updateReady) return;
+      updateReady = true;
+      if (!location.hash.startsWith('#/play/')) location.reload();
+    });
+    navigator.serviceWorker.register('sw.js');
+  }
 })();
