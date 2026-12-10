@@ -166,7 +166,7 @@ function renderHome(tab = 'today') {
   const daily = index.filter((e) => !e.theme && !e.kind && e.date <= today);
   const todays = daily[daily.length - 1];
   const stella = index.filter((e) => e.kind === 'stella' && e.date <= today).at(-1);
-  // The archive: every earlier mini and Stella, newest first.
+  // The archive: every earlier daily and Stella, newest first.
   const past = index.filter((e) => !e.theme && e.date <= today && e !== todays && e !== stella).reverse();
   const themed = index.filter((e) => e.theme && e.date <= today).reverse();
   const st = stats(index, today);
@@ -201,7 +201,7 @@ function renderHome(tab = 'today') {
       <a href="#/collections" ${tab === 'collections' ? 'aria-current="page"' : ''}>Collections</a>
     </nav>
     ${tab === 'collections' ? collectionsHtml() : `
-    ${todays ? lead(todays, todays.date === today ? 'Today’s mini' : 'Latest mini', `${longDate(todays.date).weekday}’s puzzle`) : `<p class="empty-note">Today’s edition hasn’t been printed yet.</p>`}
+    ${todays ? lead(todays, todays.date === today ? 'Today’s daily · 7×7' : 'Latest daily · 7×7', `${longDate(todays.date).weekday}’s puzzle`) : `<p class="empty-note">Today’s edition hasn’t been printed yet.</p>`}
     ${stella ? lead(stella, stella.date === today ? 'Today’s Stella · the big one' : 'Latest Stella · the big one', 'Stella', ' stella') : ''}
     <section class="record" aria-label="Your record">
       <div><span class="label">Solved</span><b>${st.solved}</b></div>

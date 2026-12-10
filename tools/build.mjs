@@ -40,7 +40,7 @@ export function toIpuz(draft, bank) {
   const puzzle = {
     version: 'http://ipuz.org/v2',
     kind: ['http://ipuz.org/crossword#1'],
-    title: draft.title ?? (draft.kind === 'stella' ? 'Stella' : 'The Daily Mini'),
+    title: draft.title ?? (draft.kind === 'stella' ? 'Stella' : 'The Daily'),
     author: 'Cosmin Secrier',
     publisher: 'Crossmin',
     copyright: '© 2026 Cosmin Secrier. All rights reserved.',
@@ -88,7 +88,7 @@ function main() {
     .filter((d) => fs.existsSync(d))
     .flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => ({ file: path.join(d, f), data: JSON.parse(fs.readFileSync(path.join(d, f))) })));
   const index = [];
-  const rank = (d) => (d.theme ? 2 : d.kind ? 1 : 0); // per day: mini, then Stella, then any special
+  const rank = (d) => (d.theme ? 2 : d.kind ? 1 : 0); // per day: the daily, then Stella, then any special
   for (const { file, data: draft } of drafts.sort((a, b) => a.data.date.localeCompare(b.data.date) || rank(a.data) - rank(b.data))) {
     const id = draft.theme ? `${draft.date}-${draft.slug}` : draft.kind ? `${draft.date}-${draft.kind}` : draft.date;
     const had = draft.featured;

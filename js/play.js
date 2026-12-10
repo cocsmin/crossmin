@@ -19,7 +19,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   // Collection puzzles have no date: they're named after their series instead.
   const col = puzzle.collection, d = puzzle.date ? longDate(puzzle.date) : null;
   const label = col ? col.title : puzzle.theme ? 'Themed puzzle' : d.weekday;
-  const title = col || puzzle.theme ? puzzle.title : `${d.monthDay} ${puzzle.kind === 'stella' ? 'Stella' : 'Mini'}`;
+  const title = col || puzzle.theme ? puzzle.title : `${d.monthDay} ${puzzle.kind === 'stella' ? 'Stella' : 'Daily'}`;
   const tag = col ? `${col.title} No. ${col.n}` : d.short; // on the stamp, the clipping and the share text
 
   app.innerHTML = `

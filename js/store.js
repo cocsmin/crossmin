@@ -38,7 +38,7 @@ export const saveProgress = (id, state) => write(`p:${id}`, state);
 const hintCount = (h) => (h ? h.nudges + h.letters + h.words : 0);
 export const usedHints = (state) => hintCount(state?.hints) > 0 || state?.revealed?.some(Boolean);
 
-// Stats from real saved games only: solved count (minis and Stellas), current daily streak and best time (minis).
+// Stats from real saved games only: solved count (dailies and Stellas), current daily streak and best time (7x7 dailies).
 export function stats(index, today) {
   const dated = index.filter((e) => !e.theme && e.date <= today);
   const prog = Object.fromEntries(dated.map((e) => [e.id, loadProgress(e.id, e.mask.length)]));
