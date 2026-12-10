@@ -27,7 +27,7 @@ export function renderPlay(app, puzzle, nav = { back: '#/' }) {
   <section class="play">
     <header class="play-head">
       <a class="icon-btn" href="${nav.back}" aria-label="Back">${icon('back')}</a>
-      <div class="title"><span class="label"><span class="label-name">${esc(label)}</span><span class="timer" role="timer" aria-label="Time spent"></span></span><strong>${esc(title)}</strong></div>
+      <div class="title"><span class="label"><span class="label-name">${esc(label)}</span><span class="timer" role="timer" aria-label="Time spent"></span></span><h1>${esc(title)}</h1></div>
       <button class="check-btn" data-act="check" aria-label="Check the puzzle for wrong letters">${icon('check')}<span>Check</span></button>
       <button class="icon-btn" data-act="menu" aria-label="Puzzle options">${icon('more')}</button>
     </header>
