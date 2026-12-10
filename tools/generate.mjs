@@ -1,6 +1,7 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Fills daily crossword grids from the Spread the Wordlist dictionary.
-// Usage: node tools/generate.mjs --from 2026-12-01 --count 31 [--size 7] [--kind stella --size 9]
+// Usage: node tools/generate.mjs --from 2026-12-01 --count 31 [--size 7] [--kind stella --size 9] [--min-len 4]
+// --min-len: shortest answer allowed. 7x7 dailies default to 4 (no 3-letter answers, which were too easy to guess).
 // Writes tools/drafts/<date>[-<kind>].json (solution grids only) and prints answers that still need clues.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -76,11 +77,24 @@ export const PATTERNS = [
   ['....#', '....#', '.....', '#....', '#....'],
 ];
 
-// Every run of open squares is at least 3 long (so every square is checked both ways) and all open squares connect.
-export function validPattern(rows) {
+// 7x7 squares with no 3-letter answers (every word 4 to 7 letters), rotationally symmetric. Out of the 39 such layouts,
+// these filled 5 or 6 times in 6 with everyday words (checked 2026-12-10); the open ones in between rarely fill.
+export const SQUARE7_4 = [
+  ['###....', '##.....', '##.....', '.......', '.....##', '.....##', '....###'],
+  ['....###', '....###', '......#', '.......', '#......', '###....', '###....'],
+  ['###....', '###....', '#......', '.......', '......#', '....###', '....###'],
+  ['....###', '....###', '.....##', '.......', '##.....', '###....', '###....'],
+  ['###....', '###....', '##.....', '.......', '.....##', '....###', '....###'],
+  ['###....', '##.....', '#......', '.......', '......#', '.....##', '....###'],
+  ['....###', '.....##', '.....##', '.......', '##.....', '##.....', '###....'],
+];
+
+// Every run of open squares is at least minLen long (3 by default, so every square is checked both ways) and all open squares connect.
+const hasShort = (lines, minLen) => lines.some((line) => line.split('#').some((run) => run.length > 0 && run.length < minLen));
+export function validPattern(rows, minLen = 3) {
   const h = rows.length, w = rows[0].length;
   const cols = Array.from({ length: w }, (_, c) => rows.map((r) => r[c]).join(''));
-  if ([...rows, ...cols].some((line) => line.split('#').some((run) => run.length === 1 || run.length === 2))) return false;
+  if (hasShort([...rows, ...cols], minLen)) return false;
   const open = rows.join('').split('').flatMap((ch, i) => (ch === '#' ? [] : [i]));
   const seen = new Set([open[0]]), stack = [open[0]];
   while (stack.length) {
@@ -94,14 +108,16 @@ export function validPattern(rows) {
 }
 
 // A rotationally symmetric block layout of any size. 5x5 picks from the hand-made PATTERNS.
-// Blocks go in one symmetric pair at a time, and a pair stays only if no run of 1 or 2 squares appears.
-export function makePattern(size, rng) {
-  if (size === 5) return PATTERNS[Math.floor(rng() * PATTERNS.length)];
-  const shortRun = (g) => [...g.map((r) => r.join('')), ...g.map((_, c) => g.map((r) => r[c]).join(''))]
-    .some((line) => line.split('#').some((run) => run.length === 1 || run.length === 2));
+// Blocks go in one symmetric pair at a time, and a pair stays only if no run shorter than minLen appears.
+// minLen 4 (no 3-letter answers) fills best as corner staircases, which need a few more blocks.
+export function makePattern(size, rng, minLen = 3) {
+  if (size === 5 && minLen === 3) return PATTERNS[Math.floor(rng() * PATTERNS.length)];
+  if (size === 7 && minLen >= 4) return SQUARE7_4[Math.floor(rng() * SQUARE7_4.length)];
+  const shortRun = (g) => hasShort([...g.map((r) => r.join('')), ...g.map((_, c) => g.map((r) => r[c]).join(''))], minLen);
+  const [lo, spread] = minLen >= 4 ? [0.2, 0.08] : [0.17, 0.06];
   for (let tries = 0; tries < 5000; tries++) {
     const g = Array.from({ length: size }, () => Array(size).fill('.'));
-    const target = Math.round(size * size * (0.17 + rng() * 0.06));
+    const target = Math.round(size * size * (lo + rng() * spread));
     const half = Array.from({ length: Math.ceil((size * size) / 2) }, (_, i) => i).sort(() => rng() - 0.5);
     let blocks = 0;
     for (const i of half) {
@@ -112,7 +128,7 @@ export function makePattern(size, rng) {
       blocks += r === rr && c === cc ? 1 : 2;
     }
     const rows = g.map((r) => r.join(''));
-    if (blocks >= target - 2 && validPattern(rows)) return rows;
+    if (blocks >= target - 2 && validPattern(rows, minLen)) return rows;
   }
   throw new Error(`No valid ${size}x${size} layout found`);
 }
@@ -201,6 +217,7 @@ async function main() {
   const from = arg('from', new Date().toISOString().slice(0, 10));
   const count = Number(arg('count', 30));
   const size = Number(arg('size', 7)), kind = arg('kind');
+  const minLen = Number(arg('min-len', size === 7 ? 4 : 3));
   const byLen = await loadWords(size);
   // Words that already have a clue count double: friendlier fill we know works, and fewer new clues to write.
   const bank = readClues();
@@ -228,7 +245,7 @@ async function main() {
     // Several good fills per day; keep the one made of the most everyday words.
     let rows = null, bestScore = -Infinity;
     for (let attempt = 0, found = 0; found < (size <= 5 ? 1 : size <= 7 ? 8 : 4) && attempt < 400; attempt++) {
-      const layout = size === 5 ? PATTERNS[Math.floor(rng() * PATTERNS.length)] : makePattern(size, rng);
+      const layout = size === 5 ? PATTERNS[Math.floor(rng() * PATTERNS.length)] : makePattern(size, rng, minLen);
       const got = fill(layout, rng, used, { budget: size <= 7 ? 20000 : 60000 });
       if (!got) continue;
       const words = slotsOf(got).map((s) => s.cells.map(([r, c]) => got[r][c]).join(''));

@@ -2,7 +2,7 @@
 // Run: npm test
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PATTERNS, validPattern, makePattern, mulberry32, slotsOf } from '../tools/generate.mjs';
+import { PATTERNS, SQUARE7_4, validPattern, makePattern, mulberry32, slotsOf } from '../tools/generate.mjs';
 import { crisscross } from '../tools/crisscross.mjs';
 import fs from 'node:fs';
 
@@ -74,4 +74,13 @@ test('no clue or nudge names another answer in its grid, and every puzzle has 3+
       assert.ok(!hit, `${f} ${a}: "${text}" names ${o}`);
     }
   }
+});
+
+test('4+ squares: every 7x7 layout is symmetric, connected and has no answer shorter than 4', () => {
+  for (const rows of SQUARE7_4) {
+    assert.ok(validPattern(rows, 4), rows.join('/'));
+    assert.equal(rows.join(''), [...rows.join('')].reverse().join(''));
+    assert.ok(slotsOf(rows).every((s) => s.cells.length >= 4));
+  }
+  assert.deepEqual(makePattern(7, mulberry32(3), 4).length, 7);
 });

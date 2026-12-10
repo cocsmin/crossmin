@@ -51,6 +51,7 @@ Open http://localhost:8000. Add `?today=2026-12-20` to the URL to see the front 
 
 ```
 node tools/generate.mjs --from 2027-01-01 --count 31   # 7x7 dailies in tools/drafts/, lists answers with no clue yet
+# 7x7 dailies use only 4+ letter answers by default (corner-staircase squares that fill well); --min-len 3 brings back the old layouts
 node tools/generate.mjs --from 2027-01-01 --count 31 --size 9 --kind stella   # the 9x9 Stellas
 # add the missing answers to data/clues.txt:  ANSWER | clue | nudge | note
 node tools/build.mjs                                     # writes puzzles/*.ipuz and puzzles/index.json
