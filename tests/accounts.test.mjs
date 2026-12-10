@@ -15,7 +15,7 @@ const RP_ID = 'crossmin.app';
 function d1() {
   const db = new DatabaseSync(':memory:');
   db.exec('PRAGMA foreign_keys = ON');
-  db.exec(fs.readFileSync(new URL('../migrations/0001_accounts.sql', import.meta.url), 'utf8'));
+  for (const f of fs.readdirSync(new URL('../migrations/', import.meta.url)).sort()) db.exec(fs.readFileSync(new URL(`../migrations/${f}`, import.meta.url), 'utf8'));
   const stmt = (sql, args = []) => ({
     bind: (...a) => stmt(sql, a),
     first: async () => db.prepare(sql).get(...args) ?? null,
@@ -68,7 +68,7 @@ async function login(b, device, opts) {
 
 test('create an account, sign out, sign back in with the passkey', async () => {
   const env = newEnv(), b = browser(env), phone = await makeDevice();
-  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null });
+  assert.equal((await b.call('GET', '/api/me')).body.user, null);
   const r = await register(b, phone, '  Cosmin \u0007 ');
   assert.equal(r.status, 200);
   assert.equal(r.body.user.name, 'Cosmin');
@@ -82,7 +82,7 @@ test('create an account, sign out, sign back in with the passkey', async () => {
 
   assert.equal((await b.call('POST', '/api/logout')).status, 200);
   assert.equal(b.cookie, '');
-  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null });
+  assert.equal((await b.call('GET', '/api/me')).body.user, null);
 
   const l = await login(b, phone);
   assert.equal(l.status, 200);
@@ -129,7 +129,7 @@ test('requests from other sites, without JSON, or oversized are refused', async 
   for (const p of ['/api/name', '/api/delete', '/api/recovery-code', '/api/passkeys/options']) assert.equal((await b.call('POST', p, { name: 'Z' })).status, 401, p);
   assert.equal((await b.call('GET', '/api/export')).status, 401);
   b.cookie = '__Host-cm_session=' + 'A'.repeat(43);
-  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null });
+  assert.equal((await b.call('GET', '/api/me')).body.user, null);
 });
 
 test('a lost passkey: the recovery code gets you in once, then a new code and a new passkey', async () => {
@@ -144,7 +144,7 @@ test('a lost passkey: the recovery code gets you in once, then a new code and a 
   assert.equal(r.body.user.name, 'Cosmin');
   assert.notEqual(r.body.recoveryCode, first);
   assert.equal((await browser(env).call('POST', '/api/recover', { code: first })).status, 400, 'a used code is burned');
-  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null }, 'the lost phone is signed out');
+  assert.equal((await b.call('GET', '/api/me')).body.user, null, 'the lost phone is signed out');
   // Add a passkey on the new phone
   const newPhone = await makeDevice();
   const o = await other.call('POST', '/api/passkeys/options', {});
@@ -224,4 +224,36 @@ test('an old device signs in with a one-time code from a signed-in one', async (
   assert.equal((await browser(env).call('POST', '/api/link/use', { code: c1 })).status, 400);
   env.DB.raw.prepare("UPDATE challenges SET expires = 0 WHERE kind = 'link'").run();
   assert.equal((await browser(env).call('POST', '/api/link/use', { code: c2 })).status, 400);
+});
+
+test('sign-ups need a passed human check when Turnstile is on, and stop at the daily cap', async (t) => {
+  const env = { ...newEnv(), TURNSTILE_SITEKEY: 'site', TURNSTILE_SECRET: 'secret', NEW_ACCOUNTS_PER_DAY: '2' };
+  const seen = [];
+  const verdicts = { good: { success: true, action: 'register', hostname: RP_ID }, bad: { success: false }, elsewhere: { success: true, action: 'register', hostname: 'evil.example' }, wrongAction: { success: true, action: 'login', hostname: RP_ID } };
+  t.mock.method(globalThis, 'fetch', async (url, init) => {
+    assert.equal(url, 'https://challenges.cloudflare.com/turnstile/v0/siteverify');
+    assert.equal(init.body.get('secret'), 'secret');
+    seen.push(init.body.get('response'));
+    return new Response(JSON.stringify(verdicts[init.body.get('response')] ?? { success: false }));
+  });
+  const b = browser(env);
+  assert.equal((await b.call('GET', '/api/me')).body.turnstile, 'site', 'the page learns the public site key');
+  const start = (turnstile) => b.call('POST', '/api/register/options', { name: 'A', turnstile });
+  assert.equal((await start(undefined)).status, 400);
+  assert.equal((await start('bad')).status, 403);
+  assert.equal((await start('elsewhere')).status, 403, 'a token solved on another site');
+  assert.equal((await start('wrongAction')).status, 403);
+  assert.equal((await start('good')).status, 200);
+  assert.deepEqual(seen, ['bad', 'elsewhere', 'wrongAction', 'good']);
+  // Without the secret, sign-ups pause rather than skip the check.
+  assert.equal((await browser({ ...env, TURNSTILE_SECRET: '' }).call('POST', '/api/register/options', { name: 'A', turnstile: 'good' })).status, 503);
+  // Daily cap: 2 accounts, then sign-ups pause.
+  for (const name of ['One', 'Two']) {
+    const o = await browser(env).call('POST', '/api/register/options', { name, turnstile: 'good' });
+    const x = browser(env);
+    assert.equal((await x.call('POST', '/api/register/verify', { flow: o.body.flow, response: await (await makeDevice()).create(o.body.options) })).status, 200);
+  }
+  assert.equal((await start('good')).status, 503);
+  env.DB.raw.prepare('UPDATE users SET created = created - 2 * 864e5').run();
+  assert.equal((await start('good')).status, 200, 'the cap counts only the last 24 hours');
 });

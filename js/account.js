@@ -53,6 +53,33 @@ const passkeyError = (e) => e?.name === 'NotAllowedError' ? 'Cancelled, or the p
   : e?.name === 'InvalidStateError' ? 'This device already has a passkey for your account.'
   : e?.message || 'That didn’t work. Try again.';
 
+// Cloudflare Turnstile, the "are you human" check on sign-up. Loaded only when the create form is on screen.
+let turnstileApi = null, turnstileToken = null, turnstileWidget = null;
+const loadTurnstile = () => turnstileApi ??= new Promise((resolve, reject) => {
+  const s = Object.assign(document.createElement('script'), { src: 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit', async: true });
+  s.onload = () => resolve(window.turnstile);
+  s.onerror = () => { turnstileApi = null; reject(new Error('Couldn’t load the human check. Check your connection and try again.')); };
+  document.head.append(s);
+});
+async function mountHumanCheck(el) {
+  const box = el.querySelector('[data-human]');
+  if (!box || !state.turnstile) return;
+  turnstileToken = null;
+  try {
+    const ts = await loadTurnstile();
+    if (!box.isConnected) return;
+    turnstileWidget = ts.render(box, {
+      sitekey: state.turnstile, action: 'register', size: 'flexible',
+      theme: document.documentElement.dataset.theme === 'night' ? 'dark' : 'light',
+      callback: (tok) => { turnstileToken = tok; },
+      'expired-callback': () => { turnstileToken = null; },
+      'error-callback': () => { turnstileToken = null; },
+    });
+  } catch (e) { box.textContent = e.message; }
+}
+// A token works once: after any sign-up attempt, get a fresh one.
+const resetHumanCheck = () => { turnstileToken = null; if (turnstileWidget != null) window.turnstile?.reset(turnstileWidget); };
+
 // The account name also signs your challenge links.
 const syncName = (user) => { if (user && settings.name !== user.name) { settings.name = user.name; saveSettings(); } };
 
@@ -83,6 +110,7 @@ function pageHtml() {
       ${canPasskey() ? `
       <label class="acct-label" for="acct-name">Your name<small>What friends will see. You can change it later.</small></label>
       <input id="acct-name" class="name-input acct-input" maxlength="24" autocomplete="nickname" value="${esc(settings.name)}" placeholder="A name friends know">
+      ${s.turnstile ? '<div class="acct-human" data-human></div>' : ''}
       <button class="btn" data-a="create">Create with a passkey</button>
       <p class="acct-small">A passkey uses your phone’s Face ID, fingerprint or PIN. No email, no password. You’ll also get a recovery code. By creating an account you agree to the <a href="#/privacy">privacy page</a>. Accounts are for ages 13 and up.</p>`
       : '<p>This browser can’t make passkeys, so create your account on your phone or another computer. Then sign in here with a code from it, below.</p>'}
@@ -133,7 +161,7 @@ function pageHtml() {
 
 // Mounts the page into el; returns nothing. Re-renders in place as things change.
 export function mountAccount(el) {
-  const draw = () => { el.innerHTML = pageHtml(); };
+  const draw = () => { el.innerHTML = pageHtml(); if (state.view === 'out') mountHumanCheck(el); };
   const set = (patch) => { state = { ...state, ...patch }; draw(); };
   const signedIn = (user, code = null, recovered = false) => {
     syncName(user);
@@ -142,8 +170,10 @@ export function mountAccount(el) {
   const load = async () => {
     set({ view: 'loading' });
     try {
-      const { user } = await api('me');
+      const me = await api('me');
+      const { user } = me;
       syncName(user);
+      state.turnstile = me.turnstile; // the human check's public key, kept for after a sign-out
       user ? set({ view: 'in', user }) : set({ view: 'out', user: null, code: null, link: null }); // an unsaved code stays on screen
     } catch (e) { set({ view: 'error', error: e.message }); }
   };
@@ -160,7 +190,10 @@ export function mountAccount(el) {
       else if (a === 'create') {
         const name = cleanName(val('acct-name'));
         if (!name) { toast('Pick a name first.'); el.querySelector('#acct-name')?.focus(); return; }
-        const { flow, options } = await api('register/options', { name });
+        if (state.turnstile && !turnstileToken) { toast('Finish the “are you human” check first.'); return; }
+        const started = api('register/options', { name, turnstile: turnstileToken });
+        resetHumanCheck();
+        const { flow, options } = await started;
         const response = await createPasskey(options).catch((err) => { throw new Error(passkeyError(err)); });
         const r = await api('register/verify', { flow, response });
         signedIn(r.user, r.recoveryCode);

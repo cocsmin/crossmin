@@ -278,6 +278,7 @@ h1, h2, h3, p { margin: 0; }
 .acct-note { padding: 22px 0; color: var(--ink-soft); }
 .acct-code { border: 1.5px dashed var(--accent); border-radius: 14px; padding: 20px; margin-top: 22px; }
 .acct-code .code { font: 700 clamp(18px, 5.2vw, 24px)/1.3 ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0.04em; user-select: all; overflow-wrap: anywhere; }
+.acct-human { width: min(100%, 22em); min-height: 65px; }
 .acct-recover { width: 100%; }
 .acct-recover summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .acct-recover[open] { display: grid; gap: 10px; justify-items: start; }

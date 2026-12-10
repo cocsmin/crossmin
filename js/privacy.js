@@ -26,15 +26,16 @@ const SECTIONS = [
       <li><b>When you last used your account</b>, to delete forgotten accounts (see below).</li>
     </ul>
     <p>Crossmin does <b>not</b> store your email, a password, your phone number, your IP address, your location, or your puzzle progress.</p>
-    <p>To stop people guessing sign-in codes, the number of sign-in attempts from one IP address is counted for one minute, in memory only. The address isn’t saved.</p>`],
+    <p>To stop people guessing sign-in codes, the number of sign-in attempts from one IP address is counted for one minute, in memory only. The address isn’t saved.</p>
+    <p>To stop bots creating accounts in bulk, the sign-up form runs <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile</a>, a check that you’re a person. It runs in Cloudflare’s own frame on the page and looks at technical signals from your browser for that one check. Crossmin receives only a pass or fail, and Cloudflare doesn’t use the check for advertising.</p>`],
   ['why', 'Why, and on what legal basis', `
     <ul>
       <li>Your account data is used only to give you the account you asked for: signing you in and showing your name. The legal basis is performing that agreement with you (GDPR article 6(1)(b)).</li>
-      <li>Counting sign-in attempts protects everyone’s accounts. The legal basis is Crossmin’s legitimate interest in keeping accounts safe (article 6(1)(f)).</li>
+      <li>Counting sign-in attempts and the human check on sign-up protect everyone’s accounts and keep the service running. The legal basis is Crossmin’s legitimate interest in keeping accounts safe (article 6(1)(f)).</li>
     </ul>
     <p>No data is used for advertising, profiling or automated decisions, and none is sold or given to anyone else.</p>`],
   ['cookies', 'Cookies', `
-    <p>Crossmin sets one cookie, <code>__Host-cm_session</code>, and only while you’re signed in. It keeps you signed in, can only be read by crossmin.app, and expires 60 days after you last used it, or when you sign out. Because it’s strictly necessary for a service you asked for, no cookie banner is needed. There are no tracking or advertising cookies.</p>`],
+    <p>Crossmin sets one cookie, <code>__Host-cm_session</code>, and only while you’re signed in. It keeps you signed in, can only be read by crossmin.app, and expires 60 days after you last used it, or when you sign out. Because it’s strictly necessary for a service you asked for, no cookie banner is needed. There are no tracking or advertising cookies. The human check on the sign-up form is run by Cloudflare in its own frame, under Cloudflare’s Turnstile privacy policy.</p>`],
   ['where', 'Where your data lives, and who handles it', `
     <p>Crossmin runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, which acts as Crossmin’s data processor under its <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing agreement</a>. The account database is restricted to the <b>European Union</b>: it’s stored and processed there only. Cloudflare is a US company; where its network handles a request outside the EU, that transfer is covered by the EU–US Data Privacy Framework and the EU’s standard contractual clauses.</p>`],
   ['how-long', 'How long it’s kept', `

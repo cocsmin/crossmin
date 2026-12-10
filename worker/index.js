@@ -36,6 +36,31 @@ export const newRecoveryCode = () => crockford(20, 5);
 // Device code: 8 characters = 40 bits, XXXX-XXXX. Enough because it lives 5 minutes, works once, and guesses are rate limited.
 const newLinkCode = () => crockford(8, 4);
 const LINK_MS = 5 * 60e3;
+
+// ---- spam defence for sign-ups ----
+// 1. Cloudflare Turnstile proves a person is there (on when TURNSTILE_SITEKEY is set; then the secret is required).
+// 2. A cap on new accounts per day keeps a flood from eating the database's free daily writes.
+async function checkHuman(env, token) {
+  if (!env.TURNSTILE_SITEKEY) return; // not configured: local dev and tests
+  if (!env.TURNSTILE_SECRET) throw new HttpError(503, 'New accounts are paused for a moment. Try again later.');
+  if (typeof token !== 'string' || !token || token.length > 2048) throw new HttpError(400, 'Finish the “are you human” check first.');
+  const body = new FormData();
+  body.append('secret', env.TURNSTILE_SECRET);
+  body.append('response', token);
+  let r;
+  try {
+    r = await (await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body })).json();
+  } catch {
+    throw new HttpError(503, 'Couldn’t run the human check. Try again in a moment.');
+  }
+  if (!r?.success || r.action !== 'register' || r.hostname !== env.RP_ID) throw new HttpError(403, 'The human check didn’t pass. Try again.');
+}
+
+async function checkDailyCap(env) {
+  const cap = Number(env.NEW_ACCOUNTS_PER_DAY) || 500;
+  const { n } = await env.DB.prepare('SELECT COUNT(*) AS n FROM users WHERE created > ?').bind(Date.now() - DAY).first();
+  if (n >= cap) throw new HttpError(503, 'Lots of people joined today, so new accounts are paused until tomorrow. Everything else works as usual.');
+}
 // Forgiving input: any case, spaces or dashes, and the letters people confuse with digits.
 export const normalizeCode = (s) => String(s ?? '').toUpperCase().replace(/[\s-]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
 
@@ -180,15 +205,17 @@ const insertPasskey = (env, userId, pk) => env.DB.prepare('INSERT INTO passkeys 
 const routes = {
   'GET /api/me': async (env, req) => {
     const user = await currentUser(env, req);
-    if (!user) return json({ user: null });
-    return json({ user: await publicUser(env, user.id) }, 200, user.refresh ? { 'set-cookie': user.refresh } : {});
+    if (!user) return json({ user: null, turnstile: env.TURNSTILE_SITEKEY || null });
+    return json({ user: await publicUser(env, user.id), turnstile: env.TURNSTILE_SITEKEY || null }, 200, user.refresh ? { 'set-cookie': user.refresh } : {});
   },
 
   'POST /api/register/options': async (env, req) => {
     await limit(env, 'AUTH_LIMIT', req, 'register');
-    const { name } = await readJson(req);
+    const { name, turnstile } = await readJson(req);
     const clean = cleanName(name);
     if (!clean) throw new HttpError(400, 'Pick a name first.');
+    await checkDailyCap(env);
+    await checkHuman(env, turnstile);
     const userId = randomId();
     const options = await registrationOptions(env, { userId, name: clean });
     return json({ flow: await saveChallenge(env, 'register', options.challenge, userId, clean), options });
@@ -199,6 +226,7 @@ const routes = {
     const { flow, response } = await readJson(req);
     const ch = await takeChallenge(env, 'register', flow);
     const pk = await verifyNewPasskey(env, response, ch.challenge);
+    await checkDailyCap(env);
     const now = Date.now();
     await env.DB.batch([
       env.DB.prepare('INSERT INTO users (id, name, created, last_seen) VALUES (?, ?, ?, ?)').bind(ch.user_id, ch.name, now, now),

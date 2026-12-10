@@ -6,7 +6,9 @@
   "workers_dev": false,         // one address only: crossmin.app (passkeys are tied to it)
   "preview_urls": false,
   "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
-  "vars": { "ORIGIN": "https://crossmin.app", "RP_ID": "crossmin.app" },
+  // TURNSTILE_SITEKEY is public. Its secret is the Worker secret TURNSTILE_SECRET (set in the dashboard, never in git):
+  // while it's missing, sign-ups pause instead of skipping the human check.
+  "vars": { "ORIGIN": "https://crossmin.app", "RP_ID": "crossmin.app", "TURNSTILE_SITEKEY": "0x4AAAAAAGpkr1hAHI7yI343", "NEW_ACCOUNTS_PER_DAY": "500" },
   "d1_databases": [
     // EU jurisdiction: the data is stored and processed in the EU only.
     { "binding": "DB", "database_name": "crossmin", "database_id": "c2766141-52ac-4b92-a398-46a51f6771ee", "migrations_dir": "migrations" }
