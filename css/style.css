@@ -263,6 +263,26 @@ h1, h2, h3, p { margin: 0; }
 .help ul, .help ol { margin: 10px 0 0; padding-left: 1.2em; display: grid; gap: 7px; }
 .help li::marker { color: var(--accent); }
 .help b { font-weight: 700; }
+.help code { font-size: 0.9em; overflow-wrap: anywhere; }
+
+/* The account page (#/account): plain cards in the guide's column. */
+.account { padding-bottom: 8px; }
+.acct-card { padding: 24px 0 10px; border-top: 1px solid var(--rule); margin-top: 22px; display: grid; gap: 12px; justify-items: start; max-width: 62ch; }
+.acct-card h2 { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+.acct-card p { font-size: 16px; line-height: 1.55; }
+.acct-label { display: grid; gap: 2px; font-weight: 600; font-size: 15px; }
+.acct-label small, .acct-small { font-weight: 400; font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+.account .acct-input { width: min(100%, 22em); min-height: 46px; }
+.help-head + .acct-card { border-top: 0; margin-top: 0; }
+.acct-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.acct-note { padding: 22px 0; color: var(--ink-soft); }
+.acct-code { border: 1.5px dashed var(--accent); border-radius: 14px; padding: 20px; margin-top: 22px; }
+.acct-code .code { font: 700 clamp(18px, 5.2vw, 24px)/1.3 ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0.04em; user-select: all; overflow-wrap: anywhere; }
+.acct-recover { width: 100%; }
+.acct-recover summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.acct-recover[open] { display: grid; gap: 10px; justify-items: start; }
+.btn[aria-busy='true'] { opacity: 0.6; pointer-events: none; }
+.btn.ghost[data-armed]:not(.danger) { box-shadow: inset 0 0 0 2px var(--accent); }
 
 .colophon { margin-top: 40px; padding-top: 14px; border-top: 3px double var(--rule); display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
 .colophon .copyright { flex-basis: 100%; padding: 6px 0 4px; font-size: 14px; font-style: italic; color: var(--ink-soft); }

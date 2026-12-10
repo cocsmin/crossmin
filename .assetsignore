@@ -11,3 +11,5 @@ package.json
 package-lock.json
 wrangler.jsonc
 font-options.png
+worker
+migrations

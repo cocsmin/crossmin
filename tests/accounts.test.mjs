@@ -1,0 +1,198 @@
+// Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
+// Accounts end to end: the real Worker code, a real SQLite database (Node's built-in, standing in for D1),
+// and a software passkey that signs like a phone does. Nothing is mocked in the security checks.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
+import { handleApi, cleanup, newRecoveryCode, normalizeCode } from '../worker/index.js';
+import { makeDevice } from './helpers/passkey.mjs';
+
+const ORIGIN = 'https://crossmin.app';
+const RP_ID = 'crossmin.app';
+
+// ---- D1 stand-in ----
+function d1() {
+  const db = new DatabaseSync(':memory:');
+  db.exec('PRAGMA foreign_keys = ON');
+  db.exec(fs.readFileSync(new URL('../migrations/0001_accounts.sql', import.meta.url), 'utf8'));
+  const stmt = (sql, args = []) => ({
+    bind: (...a) => stmt(sql, a),
+    first: async () => db.prepare(sql).get(...args) ?? null,
+    all: async () => ({ results: db.prepare(sql).all(...args) }),
+    run: async () => ({ meta: { changes: db.prepare(sql).run(...args).changes } }),
+  });
+  return {
+    raw: db,
+    prepare: (sql) => stmt(sql),
+    batch: async (list) => {
+      db.exec('BEGIN');
+      try {
+        const out = [];
+        for (const s of list) out.push(await s.all());
+        db.exec('COMMIT');
+        return out;
+      } catch (e) { db.exec('ROLLBACK'); throw e; }
+    },
+  };
+}
+
+// ---- a browser with a cookie jar ----
+function browser(env) {
+  let cookie = '';
+  const call = async (method, path, body, { origin = ORIGIN, type = 'application/json' } = {}) => {
+    const headers = { cookie };
+    if (method !== 'GET') { headers.origin = origin; headers['content-type'] = type; }
+    const res = await handleApi(new Request(`${ORIGIN}${path}`, { method, headers, body: method === 'GET' ? undefined : JSON.stringify(body ?? {}) }), env);
+    const set = res.headers.get('set-cookie');
+    if (set) {
+      assert.match(set, /^__Host-cm_session=[^;]*; Path=\/; Max-Age=\d+; HttpOnly; Secure; SameSite=Strict$/);
+      cookie = set.split(';')[0].endsWith('=') ? '' : set.split(';')[0];
+    }
+    return { status: res.status, body: await res.json(), headers: res.headers };
+  };
+  return { call, get cookie() { return cookie; }, set cookie(c) { cookie = c; } };
+}
+
+const newEnv = () => ({ DB: d1(), ORIGIN, RP_ID });
+
+async function register(b, device, name = 'Cosmin') {
+  const o = await b.call('POST', '/api/register/options', { name });
+  assert.equal(o.status, 200);
+  return b.call('POST', '/api/register/verify', { flow: o.body.flow, response: await device.create(o.body.options) });
+}
+async function login(b, device, opts) {
+  const o = await b.call('POST', '/api/login/options', {});
+  return b.call('POST', '/api/login/verify', { flow: o.body.flow, response: await device.get(o.body.options, opts) });
+}
+
+test('create an account, sign out, sign back in with the passkey', async () => {
+  const env = newEnv(), b = browser(env), phone = await makeDevice();
+  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null });
+  const r = await register(b, phone, '  Cosmin \u0007 ');
+  assert.equal(r.status, 200);
+  assert.equal(r.body.user.name, 'Cosmin');
+  assert.equal(r.body.user.passkeys, 1);
+  assert.match(r.body.recoveryCode, /^[0-9A-HJKMNP-TV-Z]{5}(-[0-9A-HJKMNP-TV-Z]{5}){3}$/);
+  assert.equal((await b.call('GET', '/api/me')).body.user.name, 'Cosmin');
+  // Stored data: no recovery code or session token in the clear.
+  const db = env.DB.raw;
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM recovery WHERE secret_hash LIKE ?').get(`%${normalizeCode(r.body.recoveryCode)}%`).n, 0);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM sessions WHERE token_hash = ?').get(b.cookie.split('=')[1]).n, 0);
+
+  assert.equal((await b.call('POST', '/api/logout')).status, 200);
+  assert.equal(b.cookie, '');
+  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null });
+
+  const l = await login(b, phone);
+  assert.equal(l.status, 200);
+  assert.equal(l.body.user.name, 'Cosmin');
+  assert.equal(db.prepare('SELECT counter FROM passkeys').get().counter, 1);
+});
+
+test('forged, replayed and foreign sign-ins are refused', async () => {
+  const env = newEnv(), b = browser(env), phone = await makeDevice();
+  await register(b, phone);
+  await b.call('POST', '/api/logout');
+  // Bad signature
+  assert.equal((await login(b, phone, { tamper: true })).status, 400);
+  // Signed for another website
+  assert.equal((await login(b, phone, { origin: 'https://evil.example' })).status, 400);
+  // A passkey this server never saw
+  assert.equal((await login(b, await makeDevice())).status, 404);
+  // Replay: the same challenge twice
+  const o = await b.call('POST', '/api/login/options', {});
+  const resp = await phone.get(o.body.options);
+  assert.equal((await b.call('POST', '/api/login/verify', { flow: o.body.flow, response: resp })).status, 200);
+  await b.call('POST', '/api/logout');
+  assert.equal((await b.call('POST', '/api/login/verify', { flow: o.body.flow, response: resp })).status, 400);
+  // A challenge minted for registration can't be spent on login
+  const reg = await b.call('POST', '/api/register/options', { name: 'X' });
+  assert.equal((await b.call('POST', '/api/login/verify', { flow: reg.body.flow, response: await phone.get(reg.body.options) })).status, 400);
+  // Registration without user verification (no Face ID / PIN) is refused
+  const o2 = await b.call('POST', '/api/register/options', { name: 'NoUV' });
+  assert.equal((await b.call('POST', '/api/register/verify', { flow: o2.body.flow, response: await (await makeDevice()).create(o2.body.options, { uv: false }) })).status, 400);
+  // Expired challenge
+  const o3 = await b.call('POST', '/api/login/options', {});
+  env.DB.raw.prepare('UPDATE challenges SET expires = 0').run();
+  assert.equal((await b.call('POST', '/api/login/verify', { flow: o3.body.flow, response: await phone.get(o3.body.options) })).status, 400);
+});
+
+test('requests from other sites, without JSON, or oversized are refused', async () => {
+  const env = newEnv(), b = browser(env);
+  assert.equal((await b.call('POST', '/api/register/options', { name: 'A' }, { origin: 'https://evil.example' })).status, 403);
+  assert.equal((await b.call('POST', '/api/register/options', { name: 'A' }, { origin: null })).status, 403);
+  assert.equal((await b.call('POST', '/api/register/options', { name: 'A' }, { type: 'text/plain' })).status, 415);
+  assert.equal((await b.call('POST', '/api/register/options', { name: 'x'.repeat(20000) })).status, 413);
+  assert.equal((await b.call('POST', '/api/register/options', { name: ' ​ ' })).status, 400);
+  assert.equal((await b.call('GET', '/api/nope')).status, 404);
+  for (const p of ['/api/name', '/api/delete', '/api/recovery-code', '/api/passkeys/options']) assert.equal((await b.call('POST', p, { name: 'Z' })).status, 401, p);
+  assert.equal((await b.call('GET', '/api/export')).status, 401);
+  b.cookie = '__Host-cm_session=' + 'A'.repeat(43);
+  assert.deepEqual((await b.call('GET', '/api/me')).body, { user: null });
+});
+
+test('a lost passkey: the recovery code gets you in once, then a new code and a new passkey', async () => {
+  const env = newEnv(), b = browser(env), phone = await makeDevice();
+  const { body } = await register(b, phone);
+  const first = body.recoveryCode;
+  const other = browser(env); // a new phone, signed out
+  assert.equal((await other.call('POST', '/api/recover', { code: 'nope' })).status, 400);
+  assert.equal((await other.call('POST', '/api/recover', { code: newRecoveryCode() })).status, 400);
+  const r = await other.call('POST', '/api/recover', { code: first.toLowerCase().replace(/-/g, ' ') });
+  assert.equal(r.status, 200);
+  assert.equal(r.body.user.name, 'Cosmin');
+  assert.notEqual(r.body.recoveryCode, first);
+  assert.equal((await browser(env).call('POST', '/api/recover', { code: first })).status, 400, 'a used code is burned');
+  // Add a passkey on the new phone
+  const newPhone = await makeDevice();
+  const o = await other.call('POST', '/api/passkeys/options', {});
+  assert.equal(o.status, 200);
+  assert.deepEqual(o.body.options.excludeCredentials.map((c) => c.id), [phone.credId]);
+  const v = await other.call('POST', '/api/passkeys/verify', { flow: o.body.flow, response: await newPhone.create(o.body.options) });
+  assert.equal(v.body.user.passkeys, 2);
+  await other.call('POST', '/api/logout');
+  assert.equal((await login(other, newPhone)).status, 200);
+  // Someone else's "add passkey" challenge can't be used on your account
+  const mallory = browser(env);
+  await register(mallory, await makeDevice(), 'Mallory');
+  const mo = await mallory.call('POST', '/api/passkeys/options', {});
+  assert.equal((await other.call('POST', '/api/passkeys/verify', { flow: mo.body.flow, response: await (await makeDevice()).create(mo.body.options) })).status, 400);
+  // A fresh code replaces the old one
+  const fresh = (await other.call('POST', '/api/recovery-code', {})).body.recoveryCode;
+  assert.equal((await browser(env).call('POST', '/api/recover', { code: r.body.recoveryCode })).status, 400);
+  assert.equal((await browser(env).call('POST', '/api/recover', { code: fresh })).status, 200);
+});
+
+test('rename, export everything, delete everything', async () => {
+  const env = newEnv(), b = browser(env), phone = await makeDevice();
+  await register(b, phone);
+  assert.equal((await b.call('POST', '/api/name', { name: '' })).status, 400);
+  assert.equal((await b.call('POST', '/api/name', { name: 'Cosmin 🧩' })).body.user.name, 'Cosmin 🧩');
+  const ex = await b.call('GET', '/api/export');
+  assert.equal(ex.status, 200);
+  assert.match(ex.headers.get('content-disposition'), /attachment/);
+  assert.equal(ex.body.account.name, 'Cosmin 🧩');
+  assert.equal(ex.body.passkeys.length, 1);
+  assert.equal(ex.body.recovery[0].kind, 'code');
+  assert.ok(!JSON.stringify(ex.body).includes('secret_hash') && !JSON.stringify(ex.body).includes('token_hash'));
+  const other = browser(env);
+  await register(other, await makeDevice(), 'Friend');
+  assert.equal((await b.call('POST', '/api/delete', {})).status, 200);
+  assert.equal(b.cookie, '');
+  const db = env.DB.raw;
+  for (const t of ['users', 'passkeys', 'recovery', 'sessions']) assert.equal(db.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n, 1, `${t}: only Friend's row is left`);
+  assert.equal((await login(b, phone)).status, 404);
+});
+
+test('nightly cleanup removes expired sessions and accounts unused for 2 years', async () => {
+  const env = newEnv(), b = browser(env), phone = await makeDevice();
+  await register(b, phone);
+  const db = env.DB.raw;
+  await cleanup(env, Date.now() + 61 * 864e5);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM sessions').get().n, 0);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 1);
+  await cleanup(env, Date.now() + 731 * 864e5);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 0);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM passkeys').get().n, 0);
+});

@@ -1,6 +1,20 @@
-// Cloudflare Workers config: serves the site as static files, no server code.
+// Cloudflare Workers config. Static files are served straight from the edge; only /api/* runs worker/index.js.
 {
   "name": "crossmin",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." }
+  "workers_dev": false,         // one address only: crossmin.app (passkeys are tied to it)
+  "preview_urls": false,
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "vars": { "ORIGIN": "https://crossmin.app", "RP_ID": "crossmin.app" },
+  "d1_databases": [
+    // EU jurisdiction: the data is stored and processed in the EU only.
+    { "binding": "DB", "database_name": "crossmin", "database_id": "c2766141-52ac-4b92-a398-46a51f6771ee", "migrations_dir": "migrations" }
+  ],
+  "ratelimits": [
+    { "name": "AUTH_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } },
+    { "name": "RECOVER_LIMIT", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "triggers": { "crons": ["17 3 * * *"] },   // nightly cleanup (expired sessions, accounts unused 2 years)
+  "observability": { "enabled": false }        // no request logs: nothing about visitors is kept
 }

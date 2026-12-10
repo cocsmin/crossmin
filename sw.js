@@ -1,10 +1,10 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Offline support. Puzzle lists: network first, so new puzzles show up.
 // Everything else: stale-while-revalidate, so code updates land on the next visit without a version bump.
-const VERSION = 'crossmin-v20';
+const VERSION = 'crossmin-v21';
 const SHELL = [
   './', 'css/style.css', 'manifest.webmanifest',
-  'js/main.js', 'js/play.js', 'js/game.js', 'js/store.js', 'js/sky.js', 'js/ui.js', 'js/sound.js', 'js/kawaii.js', 'js/challenge.js', 'js/help.js',
+  'js/main.js', 'js/play.js', 'js/game.js', 'js/store.js', 'js/sky.js', 'js/ui.js', 'js/sound.js', 'js/kawaii.js', 'js/challenge.js', 'js/help.js', 'js/account.js', 'js/privacy.js',
   'fonts/newsreader.woff2', 'fonts/newsreader-italic.woff2', 'fonts/librefranklin.woff2', 'fonts/librefranklin-italic.woff2',
   'icons/icon.svg', 'icons/icon-192.png',
   'puzzles/index.json', 'puzzles/collections.json', 'puzzles/categories.json',
@@ -28,7 +28,8 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // Account requests always go to the server, never into the cache.
+  if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
   const keep = (res) => { if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy)); } return res; };
   if (/\/puzzles\/(index|collections|categories)\.json$/.test(url.pathname)) {
     e.respondWith(fetch(e.request).then(keep)

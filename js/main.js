@@ -8,6 +8,8 @@ import { kawaii, mochi } from './kawaii.js';
 import { renderPlay } from './play.js';
 import { decodeChallenge, saveChallenge } from './challenge.js';
 import { helpHtml } from './help.js';
+import { mountAccount } from './account.js';
+import { privacyHtml } from './privacy.js';
 
 const LAUNCH = '2026-12-01';
 const app = document.getElementById('app');
@@ -67,6 +69,8 @@ function topbar(back) {
 const colophon = () => `<footer class="colophon">
       <button data-h="about">About Crossmin</button>
       <a href="#/help">How it works</a>
+      <a href="#/account">Account</a>
+      <a href="#/privacy">Privacy</a>
       <button data-h="install" ${installed() ? 'hidden' : ''}>Add to home screen</button>
       <button data-h="settings">Settings</button>
       <a href="https://github.com/cocsmin/crossmin">Source</a>
@@ -81,7 +85,7 @@ function bindChrome(root) {
       saveSettings();
       applyTheme(e.target.closest('button'));
     }
-    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device.</p>${settingsHtml()}`, (dlg) => { dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)); bindName(dlg); });
+    if (h === 'settings') openSheet(`<h2>Settings</h2><p class="sub">Saved on this device. <a href="#/account">Account (optional)</a></p>${settingsHtml()}`, (dlg) => { dlg.addEventListener('click', (ev) => settingsClick(ev, dlg)); bindName(dlg); });
     if (h === 'about') aboutSheet();
     if (h === 'install') installSheet();
   });
@@ -184,6 +188,17 @@ function renderHelp(back) {
   });
 }
 
+// The account page and the privacy page share the reader's-guide layout.
+function renderAccount(back) {
+  app.innerHTML = `<div class="home">${topbar(back)}<div class="account"></div>${colophon()}</div>`;
+  bindChrome(app.querySelector('.home'));
+  mountAccount(app.querySelector('.account'));
+}
+function renderPrivacy(back) {
+  app.innerHTML = `<div class="home">${topbar(back)}${privacyHtml()}${colophon()}</div>`;
+  bindChrome(app.querySelector('.home'));
+}
+
 function renderHome(tab = 'today') {
   const d = longDate(today);
   const daily = index.filter((e) => !e.theme && !e.kind && e.date <= today);
@@ -270,7 +285,7 @@ function aboutSheet() {
       <p><b>On your phone.</b> Crossmin can live on your home screen and open like an app, even offline. <button class="link" data-a="install">Show me how</button></p>
       <p><b>Copyright.</b> © 2026 Cosmin Secrier. All rights reserved. The code, puzzles, clues and artwork may not be copied or reused without permission. The <a href="https://github.com/cocsmin/crossmin">source</a> is public to read.</p>
       <p><b>Credits.</b> Grids are built with <a href="https://www.spreadthewordlist.com/">Spread the Wordlist</a> by Brooke Husic and Enrique Henestroza Anguiano (CC BY-NC-SA 4.0), with word frequencies from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0). Neither list is included in the site. Type is Newsreader (© The Newsreader Project Authors) for the nameplate and Libre Franklin (© The Libre Franklin Project Authors) for everything else, both under the SIL Open Font License 1.1. Sounds are made live in your browser, no recordings. <a href="https://github.com/cocsmin/crossmin/blob/main/CREDITS.md">Full credits</a>.</p>
-      <p><b>Privacy.</b> Your progress is saved in this browser only. Nothing is tracked.</p>
+      <p><b>Privacy.</b> Your progress is saved in this browser only. Nothing is tracked. Accounts are optional and store no email or password. <a href="#/privacy">The full privacy page</a></p>
       <p><b>Say hello.</b> Found a mistake, or have an idea? Email <a href="mailto:hello@crossmin.app?subject=Crossmin">hello@crossmin.app</a>.</p>
     </div>`, (dlg, close) => dlg.addEventListener('click', (e) => { if (e.target.closest('[data-a="install"]')) { close(); installSheet(); } }));
 }
@@ -356,14 +371,17 @@ async function route() {
     else if (col) renderCollection(col);
     else if (cat) renderCategory(cat);
     else if (hash === '#/help') renderHelp(helpBack);
+    else if (hash === '#/account') renderAccount(helpBack);
+    else if (hash === '#/privacy') renderPrivacy(helpBack);
     else renderHome(hash === '#/collections' ? 'collections' : 'today');
     scrollTo(0, 0);
     onScroll();
   };
   const root = document.documentElement;
   // Page turns forward going deeper (Collections → folder → series → puzzle) and back on the way up.
-  const depth = toPlay ? 3 : col ? 2 : cat || hash === '#/help' ? 1 : 0;
-  if (hash !== '#/help') helpBack = /^#\/(play|c|cat)\/[\w-]+$|^#\/collections$/.test(hash) ? hash : '#/';
+  const page = ['#/help', '#/account', '#/privacy'].includes(hash);
+  const depth = toPlay ? 3 : col ? 2 : cat || page ? 1 : 0;
+  if (!page) helpBack = /^#\/(play|c|cat)\/[\w-]+$|^#\/collections$/.test(hash) ? hash : '#/';
   root.classList.toggle('back', depth < lastDepth || (depth === 0 && hash !== '#/collections'));
   lastDepth = depth;
   if (!document.startViewTransition || reduce.matches || document.hidden || !app.childElementCount) return render();
