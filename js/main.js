@@ -206,7 +206,7 @@ function renderHome(tab = 'today') {
   const d = longDate(today);
   const daily = index.filter((e) => !e.theme && !e.kind && e.date <= today);
   const todays = daily[daily.length - 1];
-  const stella = index.filter((e) => e.kind === 'stella' && e.date <= today).at(-1);
+  const stella = index.find((e) => e.kind === 'stella' && e.date === today); // earlier ones live in the archive
   // The archive: every earlier daily and Stella, newest first.
   const past = index.filter((e) => !e.theme && e.date <= today && e !== todays && e !== stella).reverse();
   const themed = index.filter((e) => e.theme && e.date <= today).reverse();
@@ -243,7 +243,7 @@ function renderHome(tab = 'today') {
     </nav>
     ${tab === 'collections' ? collectionsHtml() : `
     ${todays ? lead(todays, todays.date === today ? 'Today’s daily' : 'Latest daily', `${longDate(todays.date).weekday}’s puzzle`) : `<p class="empty-note">Today’s edition hasn’t been printed yet.</p>`}
-    ${stella ? lead(stella, stella.date === today ? 'Today’s Stella · the big one' : 'Latest Stella · the big one', 'Stella', ' stella') : ''}
+    ${stella ? lead(stella, 'Today’s Stella · the big one', 'Stella', ' stella') : `<p class="empty-note">Today’s Stella is under construction. Check back soon.</p>`}
     <section class="record" aria-label="Your record">
       <div><span class="label">Solved</span><b>${st.solved}</b></div>
       <div><span class="label">Streak</span><b>${st.streak} ${st.streak === 1 ? 'day' : 'days'}</b></div>
