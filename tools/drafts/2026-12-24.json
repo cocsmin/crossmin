@@ -1,103 +1,71 @@
 {
  "date": "2026-12-24",
  "rows": [
-  "CRY#EGG",
-  "OUI#VIA",
-  "NEEDING",
-  "##LID##",
-  "SADDENS",
-  "PIE#NAP",
-  "ADD#THY"
+  "###GLEN",
+  "###ROLE",
+  "##LOOSE",
+  "KNOCKED",
+  "NOSES##",
+  "OVER###",
+  "WARY###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "CRY"
+   "answer": "GLEN"
   },
   {
    "dir": "across",
-   "answer": "EGG"
+   "answer": "ROLE"
   },
   {
    "dir": "across",
-   "answer": "OUI"
+   "answer": "LOOSE"
   },
   {
    "dir": "across",
-   "answer": "VIA"
+   "answer": "KNOCKED"
   },
   {
    "dir": "across",
-   "answer": "NEEDING"
+   "answer": "NOSES"
   },
   {
    "dir": "across",
-   "answer": "LID"
+   "answer": "OVER"
   },
   {
    "dir": "across",
-   "answer": "SADDENS"
-  },
-  {
-   "dir": "across",
-   "answer": "PIE"
-  },
-  {
-   "dir": "across",
-   "answer": "NAP"
-  },
-  {
-   "dir": "across",
-   "answer": "ADD"
-  },
-  {
-   "dir": "across",
-   "answer": "THY"
+   "answer": "WARY"
   },
   {
    "dir": "down",
-   "answer": "CON"
+   "answer": "GROCERY"
   },
   {
    "dir": "down",
-   "answer": "RUE"
+   "answer": "LOOKS"
   },
   {
    "dir": "down",
-   "answer": "YIELDED"
+   "answer": "ELSE"
   },
   {
    "dir": "down",
-   "answer": "EVIDENT"
+   "answer": "NEED"
   },
   {
    "dir": "down",
-   "answer": "GIN"
+   "answer": "LOSER"
   },
   {
    "dir": "down",
-   "answer": "GAG"
+   "answer": "KNOW"
   },
   {
    "dir": "down",
-   "answer": "DID"
-  },
-  {
-   "dir": "down",
-   "answer": "SPA"
-  },
-  {
-   "dir": "down",
-   "answer": "AID"
-  },
-  {
-   "dir": "down",
-   "answer": "NAH"
-  },
-  {
-   "dir": "down",
-   "answer": "SPY"
+   "answer": "NOVA"
   }
  ],
- "featured": "NEEDING"
+ "featured": "KNOCKED"
 }

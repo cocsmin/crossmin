@@ -1,103 +1,71 @@
 {
  "date": "2026-12-02",
  "rows": [
-  "SAY#ASH",
-  "ICE#TEA",
-  "PELLETS",
-  "##LED##",
-  "ORIGINS",
-  "WAN#RAP",
-  "EGG#THY"
+  "###HATS",
+  "###AREA",
+  "##SPEAK",
+  "PREPARE",
+  "SIDES##",
+  "SCAN###",
+  "TENS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SAY"
+   "answer": "HATS"
   },
   {
    "dir": "across",
-   "answer": "ASH"
+   "answer": "AREA"
   },
   {
    "dir": "across",
-   "answer": "ICE"
+   "answer": "SPEAK"
   },
   {
    "dir": "across",
-   "answer": "TEA"
+   "answer": "PREPARE"
   },
   {
    "dir": "across",
-   "answer": "PELLETS"
+   "answer": "SIDES"
   },
   {
    "dir": "across",
-   "answer": "LED"
+   "answer": "SCAN"
   },
   {
    "dir": "across",
-   "answer": "ORIGINS"
-  },
-  {
-   "dir": "across",
-   "answer": "WAN"
-  },
-  {
-   "dir": "across",
-   "answer": "RAP"
-  },
-  {
-   "dir": "across",
-   "answer": "EGG"
-  },
-  {
-   "dir": "across",
-   "answer": "THY"
+   "answer": "TENS"
   },
   {
    "dir": "down",
-   "answer": "SIP"
+   "answer": "HAPPENS"
   },
   {
    "dir": "down",
-   "answer": "ACE"
+   "answer": "AREAS"
   },
   {
    "dir": "down",
-   "answer": "YELLING"
+   "answer": "TEAR"
   },
   {
    "dir": "down",
-   "answer": "ATEDIRT"
+   "answer": "SAKE"
   },
   {
    "dir": "down",
-   "answer": "SET"
+   "answer": "SEDAN"
   },
   {
    "dir": "down",
-   "answer": "HAS"
+   "answer": "PSST"
   },
   {
    "dir": "down",
-   "answer": "LEG"
-  },
-  {
-   "dir": "down",
-   "answer": "OWE"
-  },
-  {
-   "dir": "down",
-   "answer": "RAG"
-  },
-  {
-   "dir": "down",
-   "answer": "NAH"
-  },
-  {
-   "dir": "down",
-   "answer": "SPY"
+   "answer": "RICE"
   }
  ],
- "featured": "PELLETS"
+ "featured": "PREPARE"
 }

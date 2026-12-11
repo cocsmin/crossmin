@@ -1,103 +1,71 @@
 {
  "date": "2026-12-01",
  "rows": [
-  "TIN#FRY",
-  "ACE#RUE",
-  "BEACONS",
-  "##RAN##",
-  "AVERTED",
-  "SIS#ARE",
-  "HAT#LAB"
+  "###WRAP",
+  "###HOBO",
+  "##WELLS",
+  "SCARLET",
+  "LOVES##",
+  "IDEA###",
+  "MESS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TIN"
+   "answer": "WRAP"
   },
   {
    "dir": "across",
-   "answer": "FRY"
+   "answer": "HOBO"
   },
   {
    "dir": "across",
-   "answer": "ACE"
+   "answer": "WELLS"
   },
   {
    "dir": "across",
-   "answer": "RUE"
+   "answer": "SCARLET"
   },
   {
    "dir": "across",
-   "answer": "BEACONS"
+   "answer": "LOVES"
   },
   {
    "dir": "across",
-   "answer": "RAN"
+   "answer": "IDEA"
   },
   {
    "dir": "across",
-   "answer": "AVERTED"
-  },
-  {
-   "dir": "across",
-   "answer": "SIS"
-  },
-  {
-   "dir": "across",
-   "answer": "ARE"
-  },
-  {
-   "dir": "across",
-   "answer": "HAT"
-  },
-  {
-   "dir": "across",
-   "answer": "LAB"
+   "answer": "MESS"
   },
   {
    "dir": "down",
-   "answer": "TAB"
+   "answer": "WHEREAS"
   },
   {
    "dir": "down",
-   "answer": "ICE"
+   "answer": "ROLLS"
   },
   {
    "dir": "down",
-   "answer": "NEAREST"
+   "answer": "ABLE"
   },
   {
    "dir": "down",
-   "answer": "FRONTAL"
+   "answer": "POST"
   },
   {
    "dir": "down",
-   "answer": "RUN"
+   "answer": "WAVES"
   },
   {
    "dir": "down",
-   "answer": "YES"
+   "answer": "SLIM"
   },
   {
    "dir": "down",
-   "answer": "CAR"
-  },
-  {
-   "dir": "down",
-   "answer": "ASH"
-  },
-  {
-   "dir": "down",
-   "answer": "VIA"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
-  },
-  {
-   "dir": "down",
-   "answer": "DEB"
+   "answer": "CODE"
   }
  ],
- "featured": "BEACONS"
+ "featured": "WELLS"
 }

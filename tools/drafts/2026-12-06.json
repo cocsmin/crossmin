@@ -1,103 +1,71 @@
 {
  "date": "2026-12-06",
  "rows": [
-  "CAP#SPA",
-  "USE#ERA",
-  "PHARAOH",
-  "##SOL##",
-  "DRAWERS",
-  "RUN#GAL",
-  "YET#SPY"
+  "###SLOT",
+  "###TAPE",
+  "#NOISES",
+  "SERPENT",
+  "ORDERS#",
+  "OVEN###",
+  "NERD###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "CAP"
+   "answer": "SLOT"
   },
   {
    "dir": "across",
-   "answer": "SPA"
+   "answer": "TAPE"
   },
   {
    "dir": "across",
-   "answer": "USE"
+   "answer": "NOISES"
   },
   {
    "dir": "across",
-   "answer": "ERA"
+   "answer": "SERPENT"
   },
   {
    "dir": "across",
-   "answer": "PHARAOH"
+   "answer": "ORDERS"
   },
   {
    "dir": "across",
-   "answer": "SOL"
+   "answer": "OVEN"
   },
   {
    "dir": "across",
-   "answer": "DRAWERS"
-  },
-  {
-   "dir": "across",
-   "answer": "RUN"
-  },
-  {
-   "dir": "across",
-   "answer": "GAL"
-  },
-  {
-   "dir": "across",
-   "answer": "YET"
-  },
-  {
-   "dir": "across",
-   "answer": "SPY"
+   "answer": "NERD"
   },
   {
    "dir": "down",
-   "answer": "CUP"
+   "answer": "STIPEND"
   },
   {
    "dir": "down",
-   "answer": "ASH"
+   "answer": "LASER"
   },
   {
    "dir": "down",
-   "answer": "PEASANT"
+   "answer": "OPENS"
   },
   {
    "dir": "down",
-   "answer": "SEALEGS"
+   "answer": "TEST"
   },
   {
    "dir": "down",
-   "answer": "PRO"
+   "answer": "NERVE"
   },
   {
    "dir": "down",
-   "answer": "AAH"
+   "answer": "ORDER"
   },
   {
    "dir": "down",
-   "answer": "ROW"
-  },
-  {
-   "dir": "down",
-   "answer": "DRY"
-  },
-  {
-   "dir": "down",
-   "answer": "RUE"
-  },
-  {
-   "dir": "down",
-   "answer": "RAP"
-  },
-  {
-   "dir": "down",
-   "answer": "SLY"
+   "answer": "SOON"
   }
  ],
- "featured": "PHARAOH"
+ "featured": "SERPENT"
 }

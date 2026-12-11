@@ -84,3 +84,14 @@ test('4+ squares: every 7x7 layout is symmetric, connected and has no answer sho
   }
   assert.deepEqual(makePattern(7, mulberry32(3), 4).length, 7);
 });
+
+test('HARD RULE: no word appears in two dated puzzles within 7 days of each other', () => {
+  const read = (dir) => fs.readdirSync(new URL(dir, import.meta.url)).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(new URL(dir + f, import.meta.url))));
+  const dated = [...read('../tools/drafts/'), ...read('../data/themed/')].filter((d) => d.date);
+  const seen = new Map(); // word -> [{date, where}]
+  for (const d of dated) for (const { answer } of d.answers) (seen.get(answer) ?? seen.set(answer, []).get(answer)).push(`${d.date}${d.kind ? `-${d.kind}` : d.slug ? `-${d.slug}` : ''}`);
+  for (const [word, uses] of seen) {
+    const days = uses.map((u) => Date.parse(u.slice(0, 10)) / 864e5).sort((a, b) => a - b);
+    for (let i = 1; i < days.length; i++) assert.ok(days[i] - days[i - 1] >= 7, `${word} repeats within 7 days: ${uses.sort().join(', ')}`);
+  }
+});

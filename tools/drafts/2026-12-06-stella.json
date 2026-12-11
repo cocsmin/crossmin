@@ -2,145 +2,145 @@
  "date": "2026-12-06",
  "kind": "stella",
  "rows": [
-  "##JOE#RAP",
-  "#HOOD#ERA",
-  "FULFILLED",
-  "ALL#TOE##",
-  "RAYS#WASP",
-  "##GOT#SPA",
-  "ABOLITION",
-  "BRO#FONT#",
-  "SAD#FOG##"
+  "ESTA##THY",
+  "ACED#BRIE",
+  "ROAD#LAMA",
+  "LOT#FED##",
+  "#PALADIN#",
+  "##SON#TUB",
+  "RATS#WIRE",
+  "AGES#HOST",
+  "NOR##ONES"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "JOE"
+   "answer": "ESTA"
   },
   {
    "dir": "across",
-   "answer": "RAP"
+   "answer": "THY"
   },
   {
    "dir": "across",
-   "answer": "HOOD"
+   "answer": "ACED"
   },
   {
    "dir": "across",
-   "answer": "ERA"
+   "answer": "BRIE"
   },
   {
    "dir": "across",
-   "answer": "FULFILLED"
+   "answer": "ROAD"
   },
   {
    "dir": "across",
-   "answer": "ALL"
+   "answer": "LAMA"
   },
   {
    "dir": "across",
-   "answer": "TOE"
+   "answer": "LOT"
   },
   {
    "dir": "across",
-   "answer": "RAYS"
+   "answer": "FED"
   },
   {
    "dir": "across",
-   "answer": "WASP"
+   "answer": "PALADIN"
   },
   {
    "dir": "across",
-   "answer": "GOT"
+   "answer": "SON"
   },
   {
    "dir": "across",
-   "answer": "SPA"
+   "answer": "TUB"
   },
   {
    "dir": "across",
-   "answer": "ABOLITION"
+   "answer": "RATS"
   },
   {
    "dir": "across",
-   "answer": "BRO"
+   "answer": "WIRE"
   },
   {
    "dir": "across",
-   "answer": "FONT"
+   "answer": "AGES"
   },
   {
    "dir": "across",
-   "answer": "SAD"
+   "answer": "HOST"
   },
   {
    "dir": "across",
-   "answer": "FOG"
+   "answer": "NOR"
+  },
+  {
+   "dir": "across",
+   "answer": "ONES"
   },
   {
    "dir": "down",
-   "answer": "JOLLYGOOD"
+   "answer": "EARL"
   },
   {
    "dir": "down",
-   "answer": "OOF"
+   "answer": "SCOOP"
   },
   {
    "dir": "down",
-   "answer": "EDIT"
+   "answer": "TEATASTER"
   },
   {
    "dir": "down",
-   "answer": "RELEASING"
+   "answer": "ADD"
   },
   {
    "dir": "down",
-   "answer": "ARE"
+   "answer": "TRADITION"
   },
   {
    "dir": "down",
-   "answer": "PAD"
+   "answer": "HIM"
   },
   {
    "dir": "down",
-   "answer": "HULA"
+   "answer": "YEA"
   },
   {
    "dir": "down",
-   "answer": "FAR"
+   "answer": "BLED"
   },
   {
    "dir": "down",
-   "answer": "LOW"
+   "answer": "FAN"
   },
   {
    "dir": "down",
-   "answer": "SOL"
+   "answer": "LOSS"
   },
   {
    "dir": "down",
-   "answer": "SPOT"
+   "answer": "NURSE"
   },
   {
    "dir": "down",
-   "answer": "PAN"
+   "answer": "BETS"
   },
   {
    "dir": "down",
-   "answer": "TIFF"
+   "answer": "RAN"
   },
   {
    "dir": "down",
-   "answer": "ABS"
+   "answer": "AGO"
   },
   {
    "dir": "down",
-   "answer": "BRA"
-  },
-  {
-   "dir": "down",
-   "answer": "TOO"
+   "answer": "WHO"
   }
  ],
- "featured": "HULA"
+ "featured": "BRIE"
 }

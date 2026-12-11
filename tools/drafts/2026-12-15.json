@@ -1,103 +1,71 @@
 {
  "date": "2026-12-15",
  "rows": [
-  "COW#EVE",
-  "OWE#LOG",
-  "PLAYING",
-  "##PUT##",
-  "BROMIDE",
-  "RUN#SIR",
-  "ABS#TEA"
+  "###SUIT",
+  "###UNDO",
+  "##SPILL",
+  "STARTED",
+  "TALES##",
+  "EXAM###",
+  "WIDE###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "COW"
+   "answer": "SUIT"
   },
   {
    "dir": "across",
-   "answer": "EVE"
+   "answer": "UNDO"
   },
   {
    "dir": "across",
-   "answer": "OWE"
+   "answer": "SPILL"
   },
   {
    "dir": "across",
-   "answer": "LOG"
+   "answer": "STARTED"
   },
   {
    "dir": "across",
-   "answer": "PLAYING"
+   "answer": "TALES"
   },
   {
    "dir": "across",
-   "answer": "PUT"
+   "answer": "EXAM"
   },
   {
    "dir": "across",
-   "answer": "BROMIDE"
-  },
-  {
-   "dir": "across",
-   "answer": "RUN"
-  },
-  {
-   "dir": "across",
-   "answer": "SIR"
-  },
-  {
-   "dir": "across",
-   "answer": "ABS"
-  },
-  {
-   "dir": "across",
-   "answer": "TEA"
+   "answer": "WIDE"
   },
   {
    "dir": "down",
-   "answer": "COP"
+   "answer": "SUPREME"
   },
   {
    "dir": "down",
-   "answer": "OWL"
+   "answer": "UNITS"
   },
   {
    "dir": "down",
-   "answer": "WEAPONS"
+   "answer": "IDLE"
   },
   {
    "dir": "down",
-   "answer": "ELITIST"
+   "answer": "TOLD"
   },
   {
    "dir": "down",
-   "answer": "VON"
+   "answer": "SALAD"
   },
   {
    "dir": "down",
-   "answer": "EGG"
+   "answer": "STEW"
   },
   {
    "dir": "down",
-   "answer": "YUM"
-  },
-  {
-   "dir": "down",
-   "answer": "BRA"
-  },
-  {
-   "dir": "down",
-   "answer": "RUB"
-  },
-  {
-   "dir": "down",
-   "answer": "DIE"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
+   "answer": "TAXI"
   }
  ],
- "featured": "PLAYING"
+ "featured": "STARTED"
 }

@@ -2,40 +2,36 @@
  "date": "2026-12-13",
  "kind": "stella",
  "rows": [
-  "##HIT#SPA",
-  "CHICA#PAN",
-  "LEGENDARY",
-  "ASH##ERA#",
-  "WINS#LESS",
-  "#TOE##TIE",
-  "SATELLITE",
-  "ATE#AIMED",
-  "YES#BEE##"
+  "##POP#FAN",
+  "#WAWA#AGO",
+  "FOREIGNER",
+  "ERA#NUT##",
+  "DECK#NANA",
+  "##HIT#SUN",
+  "BRUTALITY",
+  "RAT#TIES#",
+  "AYE#ADS##"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "HIT"
+   "answer": "POP"
   },
   {
    "dir": "across",
-   "answer": "SPA"
+   "answer": "FAN"
   },
   {
    "dir": "across",
-   "answer": "CHICA"
+   "answer": "WAWA"
   },
   {
    "dir": "across",
-   "answer": "PAN"
+   "answer": "AGO"
   },
   {
    "dir": "across",
-   "answer": "LEGENDARY"
-  },
-  {
-   "dir": "across",
-   "answer": "ASH"
+   "answer": "FOREIGNER"
   },
   {
    "dir": "across",
@@ -43,59 +39,87 @@
   },
   {
    "dir": "across",
-   "answer": "WINS"
+   "answer": "NUT"
   },
   {
    "dir": "across",
-   "answer": "LESS"
+   "answer": "DECK"
   },
   {
    "dir": "across",
-   "answer": "TOE"
+   "answer": "NANA"
   },
   {
    "dir": "across",
-   "answer": "TIE"
+   "answer": "HIT"
   },
   {
    "dir": "across",
-   "answer": "SATELLITE"
+   "answer": "SUN"
   },
   {
    "dir": "across",
-   "answer": "ATE"
+   "answer": "BRUTALITY"
   },
   {
    "dir": "across",
-   "answer": "AIMED"
+   "answer": "RAT"
   },
   {
    "dir": "across",
-   "answer": "YES"
+   "answer": "TIES"
   },
   {
    "dir": "across",
-   "answer": "BEE"
+   "answer": "AYE"
+  },
+  {
+   "dir": "across",
+   "answer": "ADS"
   },
   {
    "dir": "down",
-   "answer": "HIGHNOTES"
+   "answer": "PARACHUTE"
   },
   {
    "dir": "down",
-   "answer": "ICE"
+   "answer": "OWE"
   },
   {
    "dir": "down",
-   "answer": "TAN"
+   "answer": "PAIN"
   },
   {
    "dir": "down",
-   "answer": "SPARETIME"
+   "answer": "FANTASIES"
   },
   {
    "dir": "down",
-   "answer": "PARASITE"
+   "answer": "AGE"
+  },
+  {
+   "dir": "down",
+   "answer": "NOR"
+  },
+  {
+   "dir": "down",
+   "answer": "WORE"
+  },
+  {
+   "dir": "down",
+   "answer": "FED"
+  },
+  {
+   "dir": "down",
+   "answer": "GUN"
+  },
+  {
+   "dir": "down",
+   "answer": "KIT"
+  },
+  {
+   "dir": "down",
+   "answer": "NUTS"
   },
   {
    "dir": "down",
@@ -103,36 +127,20 @@
   },
   {
    "dir": "down",
-   "answer": "CLAW"
+   "answer": "TATA"
   },
   {
    "dir": "down",
-   "answer": "HESITATE"
+   "answer": "BRA"
   },
   {
    "dir": "down",
-   "answer": "DEL"
+   "answer": "RAY"
   },
   {
    "dir": "down",
-   "answer": "SEE"
-  },
-  {
-   "dir": "down",
-   "answer": "SEED"
-  },
-  {
-   "dir": "down",
-   "answer": "SAY"
-  },
-  {
-   "dir": "down",
-   "answer": "LAB"
-  },
-  {
-   "dir": "down",
-   "answer": "LIE"
+   "answer": "LID"
   }
  ],
- "featured": "SPA"
+ "featured": "AGO"
 }

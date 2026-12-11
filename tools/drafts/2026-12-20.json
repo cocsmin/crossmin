@@ -1,103 +1,71 @@
 {
  "date": "2026-12-20",
  "rows": [
-  "BID#LAW",
-  "ALE#ERA",
-  "GLANCES",
-  "##DOT##",
-  "DISTURB",
-  "ACE#RUE",
-  "YET#EGG"
+  "###TOSH",
+  "###ONTO",
+  "##SPIES",
+  "AWESOME",
+  "CHAIN##",
+  "HOLD###",
+  "EASE###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "BID"
+   "answer": "TOSH"
   },
   {
    "dir": "across",
-   "answer": "LAW"
+   "answer": "ONTO"
   },
   {
    "dir": "across",
-   "answer": "ALE"
+   "answer": "SPIES"
   },
   {
    "dir": "across",
-   "answer": "ERA"
+   "answer": "AWESOME"
   },
   {
    "dir": "across",
-   "answer": "GLANCES"
+   "answer": "CHAIN"
   },
   {
    "dir": "across",
-   "answer": "DOT"
+   "answer": "HOLD"
   },
   {
    "dir": "across",
-   "answer": "DISTURB"
-  },
-  {
-   "dir": "across",
-   "answer": "ACE"
-  },
-  {
-   "dir": "across",
-   "answer": "RUE"
-  },
-  {
-   "dir": "across",
-   "answer": "YET"
-  },
-  {
-   "dir": "across",
-   "answer": "EGG"
+   "answer": "EASE"
   },
   {
    "dir": "down",
-   "answer": "BAG"
+   "answer": "TOPSIDE"
   },
   {
    "dir": "down",
-   "answer": "ILL"
+   "answer": "ONION"
   },
   {
    "dir": "down",
-   "answer": "DEADSET"
+   "answer": "STEM"
   },
   {
    "dir": "down",
-   "answer": "LECTURE"
+   "answer": "HOSE"
   },
   {
    "dir": "down",
-   "answer": "ARE"
+   "answer": "SEALS"
   },
   {
    "dir": "down",
-   "answer": "WAS"
+   "answer": "ACHE"
   },
   {
    "dir": "down",
-   "answer": "NOT"
-  },
-  {
-   "dir": "down",
-   "answer": "DAY"
-  },
-  {
-   "dir": "down",
-   "answer": "ICE"
-  },
-  {
-   "dir": "down",
-   "answer": "RUG"
-  },
-  {
-   "dir": "down",
-   "answer": "BEG"
+   "answer": "WHOA"
   }
  ],
- "featured": "GLANCES"
+ "featured": "ONION"
 }

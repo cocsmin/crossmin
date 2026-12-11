@@ -20,6 +20,13 @@ export const settings = Object.fromEntries(Object.entries(DEFAULTS).map(([k, v])
 settings.name = cleanName(settings.name); // your name on challenge links
 export const saveSettings = () => write('settings', settings);
 
+// One-time (11 Dec 2026): December's dailies and Stellas were rebuilt so no word repeats within a week. Saves from the
+// old grids are dropped instead of painting old letters onto new ones. Themed specials and collections are untouched.
+if (!read('regen-2026-12', false)) {
+  Object.keys(localStorage).filter((k) => /^crossmin:p:2026-12-\d\d(-stella)?$/.test(k)).forEach((k) => localStorage.removeItem(k));
+  write('regen-2026-12', true);
+}
+
 const cleanProgress = cleanSave; // the same checks the server runs
 // cells: the grid's square count. Progress saved for a different grid (a puzzle that was since rebuilt) doesn't count.
 export const loadProgress = (id, cells) => {

@@ -27,6 +27,7 @@ Every crossword app I tried either made me pay for hints or had none at all. Whe
 ## How it's built
 
 - Plain HTML, CSS and JavaScript modules. No framework, no build step, hosted on GitHub Pages.
+- **Hard rule: no word appears in two dated puzzles (dailies, Stellas, themed specials) within 7 days of each other.** `tools/generate.mjs` blocks those words, even when crossings would form one by accident, and the test suite checks it. Generate dailies first, then Stellas.
 - Grids are made ahead of time by `tools/generate.mjs`: a backtracking filler (most-constrained slot first, weighted shuffle, seeded per date) over Spread the Wordlist, weighted towards everyday words so the fill isn't crosswordese.
 - Clues and notes were written with Claude (in Claude Code) into `data/clues.txt`. Each answer has a clue, a nudge and a short note shown after you solve. The nudge never repeats the clue in other words: it comes at the answer from another side (a phrase it completes, a second meaning, a sound-alike). `tools/build.mjs` turns grids and clues into [ipuz](http://ipuz.org/) files and refuses to build if a clue gives its answer away.
 - No AI runs on the site and there are no API keys anywhere in it.
@@ -54,9 +55,9 @@ Open http://localhost:8000. Add `?today=2026-12-20` to the URL to see the front 
 ## Making more puzzles
 
 ```
-node tools/generate.mjs --from 2027-01-01 --count 31   # 7x7 dailies in tools/drafts/, lists answers with no clue yet
+node tools/generate.mjs --from 2027-01-01 --count 31 --bank-weight 6 --fresh-min 100   # 7x7 dailies in tools/drafts/, lists answers with no clue yet
 # 7x7 dailies use only 4+ letter answers by default (corner-staircase squares that fill well); --min-len 3 brings back the old layouts
-node tools/generate.mjs --from 2027-01-01 --count 31 --size 9 --kind stella   # the 9x9 Stellas
+node tools/generate.mjs --from 2027-01-01 --count 31 --size 9 --kind stella --bank-weight 6 --fresh-min 100   # the 9x9 Stellas (after the dailies)
 # add the missing answers to data/clues.txt:  ANSWER | clue | nudge | note
 node tools/build.mjs                                     # writes puzzles/*.ipuz and puzzles/index.json
 npm test

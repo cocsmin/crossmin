@@ -1,103 +1,71 @@
 {
  "date": "2026-12-14",
  "rows": [
-  "ROB#CAN",
-  "OUI#AGO",
-  "DROWNED",
-  "##LIT##",
-  "AGONIES",
-  "HUG#NAH",
-  "ANY#ATE"
+  "###AGED",
+  "###CODE",
+  "##STAGE",
+  "AVERTED",
+  "LIVES##",
+  "SEES###",
+  "OWNS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "ROB"
+   "answer": "AGED"
   },
   {
    "dir": "across",
-   "answer": "CAN"
+   "answer": "CODE"
   },
   {
    "dir": "across",
-   "answer": "OUI"
+   "answer": "STAGE"
   },
   {
    "dir": "across",
-   "answer": "AGO"
+   "answer": "AVERTED"
   },
   {
    "dir": "across",
-   "answer": "DROWNED"
+   "answer": "LIVES"
   },
   {
    "dir": "across",
-   "answer": "LIT"
+   "answer": "SEES"
   },
   {
    "dir": "across",
-   "answer": "AGONIES"
-  },
-  {
-   "dir": "across",
-   "answer": "HUG"
-  },
-  {
-   "dir": "across",
-   "answer": "NAH"
-  },
-  {
-   "dir": "across",
-   "answer": "ANY"
-  },
-  {
-   "dir": "across",
-   "answer": "ATE"
+   "answer": "OWNS"
   },
   {
    "dir": "down",
-   "answer": "ROD"
+   "answer": "ACTRESS"
   },
   {
    "dir": "down",
-   "answer": "OUR"
+   "answer": "GOATS"
   },
   {
    "dir": "down",
-   "answer": "BIOLOGY"
+   "answer": "EDGE"
   },
   {
    "dir": "down",
-   "answer": "CANTINA"
+   "answer": "DEED"
   },
   {
    "dir": "down",
-   "answer": "AGE"
+   "answer": "SEVEN"
   },
   {
    "dir": "down",
-   "answer": "NOD"
+   "answer": "ALSO"
   },
   {
    "dir": "down",
-   "answer": "WIN"
-  },
-  {
-   "dir": "down",
-   "answer": "AHA"
-  },
-  {
-   "dir": "down",
-   "answer": "GUN"
-  },
-  {
-   "dir": "down",
-   "answer": "EAT"
-  },
-  {
-   "dir": "down",
-   "answer": "SHE"
+   "answer": "VIEW"
   }
  ],
- "featured": "DROWNED"
+ "featured": "AVERTED"
 }

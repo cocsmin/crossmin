@@ -1,103 +1,71 @@
 {
  "date": "2026-12-16",
  "rows": [
-  "JAR#BAH",
-  "AGE#ICE",
-  "YOUNGER",
-  "##NOT##",
-  "ACIDITY",
-  "WHO#PIE",
-  "WIN#SPA"
+  "###FEEL",
+  "###LAVA",
+  "##NOTED",
+  "SHOWERS",
+  "HAVEN##",
+  "OVER###",
+  "EELS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "JAR"
+   "answer": "FEEL"
   },
   {
    "dir": "across",
-   "answer": "BAH"
+   "answer": "LAVA"
   },
   {
    "dir": "across",
-   "answer": "AGE"
+   "answer": "NOTED"
   },
   {
    "dir": "across",
-   "answer": "ICE"
+   "answer": "SHOWERS"
   },
   {
    "dir": "across",
-   "answer": "YOUNGER"
+   "answer": "HAVEN"
   },
   {
    "dir": "across",
-   "answer": "NOT"
+   "answer": "OVER"
   },
   {
    "dir": "across",
-   "answer": "ACIDITY"
-  },
-  {
-   "dir": "across",
-   "answer": "WHO"
-  },
-  {
-   "dir": "across",
-   "answer": "PIE"
-  },
-  {
-   "dir": "across",
-   "answer": "WIN"
-  },
-  {
-   "dir": "across",
-   "answer": "SPA"
+   "answer": "EELS"
   },
   {
    "dir": "down",
-   "answer": "JAY"
+   "answer": "FLOWERS"
   },
   {
    "dir": "down",
-   "answer": "AGO"
+   "answer": "EATEN"
   },
   {
    "dir": "down",
-   "answer": "REUNION"
+   "answer": "EVER"
   },
   {
    "dir": "down",
-   "answer": "BIGTIPS"
+   "answer": "LADS"
   },
   {
    "dir": "down",
-   "answer": "ACE"
+   "answer": "NOVEL"
   },
   {
    "dir": "down",
-   "answer": "HER"
+   "answer": "SHOE"
   },
   {
    "dir": "down",
-   "answer": "NOD"
-  },
-  {
-   "dir": "down",
-   "answer": "AWW"
-  },
-  {
-   "dir": "down",
-   "answer": "CHI"
-  },
-  {
-   "dir": "down",
-   "answer": "TIP"
-  },
-  {
-   "dir": "down",
-   "answer": "YEA"
+   "answer": "HAVE"
   }
  ],
- "featured": "YOUNGER"
+ "featured": "EELS"
 }

@@ -1,103 +1,71 @@
 {
  "date": "2026-12-11",
  "rows": [
-  "BIG#BET",
-  "EVE#EAR",
-  "DYNASTY",
-  "##TIE##",
-  "HELMETS",
-  "AYE#COP",
-  "HER#HEY"
+  "###SAYS",
+  "###TRUE",
+  "##HUMAN",
+  "EVIDENT",
+  "VALID##",
+  "ISLE###",
+  "LESS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "BIG"
+   "answer": "SAYS"
   },
   {
    "dir": "across",
-   "answer": "BET"
+   "answer": "TRUE"
   },
   {
    "dir": "across",
-   "answer": "EVE"
+   "answer": "HUMAN"
   },
   {
    "dir": "across",
-   "answer": "EAR"
+   "answer": "EVIDENT"
   },
   {
    "dir": "across",
-   "answer": "DYNASTY"
+   "answer": "VALID"
   },
   {
    "dir": "across",
-   "answer": "TIE"
+   "answer": "ISLE"
   },
   {
    "dir": "across",
-   "answer": "HELMETS"
-  },
-  {
-   "dir": "across",
-   "answer": "AYE"
-  },
-  {
-   "dir": "across",
-   "answer": "COP"
-  },
-  {
-   "dir": "across",
-   "answer": "HER"
-  },
-  {
-   "dir": "across",
-   "answer": "HEY"
+   "answer": "LESS"
   },
   {
    "dir": "down",
-   "answer": "BED"
+   "answer": "STUDIES"
   },
   {
    "dir": "down",
-   "answer": "IVY"
+   "answer": "ARMED"
   },
   {
    "dir": "down",
-   "answer": "GENTLER"
+   "answer": "YUAN"
   },
   {
    "dir": "down",
-   "answer": "BESEECH"
+   "answer": "SENT"
   },
   {
    "dir": "down",
-   "answer": "EAT"
+   "answer": "HILLS"
   },
   {
    "dir": "down",
-   "answer": "TRY"
+   "answer": "EVIL"
   },
   {
    "dir": "down",
-   "answer": "AIM"
-  },
-  {
-   "dir": "down",
-   "answer": "HAH"
-  },
-  {
-   "dir": "down",
-   "answer": "EYE"
-  },
-  {
-   "dir": "down",
-   "answer": "TOE"
-  },
-  {
-   "dir": "down",
-   "answer": "SPY"
+   "answer": "VASE"
   }
  ],
- "featured": "DYNASTY"
+ "featured": "YUAN"
 }

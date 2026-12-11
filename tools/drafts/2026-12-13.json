@@ -1,103 +1,71 @@
 {
  "date": "2026-12-13",
  "rows": [
-  "AIR#AWW",
-  "ACE#TEA",
-  "HEATHER",
-  "##PAL##",
-  "STIPEND",
-  "OWN#TOO",
-  "LOG#ERE"
+  "###MODE",
+  "###AREA",
+  "##UNDER",
+  "WINNERS",
+  "ENTER##",
+  "STIR###",
+  "TOES###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "AIR"
+   "answer": "MODE"
   },
   {
    "dir": "across",
-   "answer": "AWW"
+   "answer": "AREA"
   },
   {
    "dir": "across",
-   "answer": "ACE"
+   "answer": "UNDER"
   },
   {
    "dir": "across",
-   "answer": "TEA"
+   "answer": "WINNERS"
   },
   {
    "dir": "across",
-   "answer": "HEATHER"
+   "answer": "ENTER"
   },
   {
    "dir": "across",
-   "answer": "PAL"
+   "answer": "STIR"
   },
   {
    "dir": "across",
-   "answer": "STIPEND"
-  },
-  {
-   "dir": "across",
-   "answer": "OWN"
-  },
-  {
-   "dir": "across",
-   "answer": "TOO"
-  },
-  {
-   "dir": "across",
-   "answer": "LOG"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
+   "answer": "TOES"
   },
   {
    "dir": "down",
-   "answer": "AAH"
+   "answer": "MANNERS"
   },
   {
    "dir": "down",
-   "answer": "ICE"
+   "answer": "ORDER"
   },
   {
    "dir": "down",
-   "answer": "REAPING"
+   "answer": "DEER"
   },
   {
    "dir": "down",
-   "answer": "ATHLETE"
+   "answer": "EARS"
   },
   {
    "dir": "down",
-   "answer": "WEE"
+   "answer": "UNTIE"
   },
   {
    "dir": "down",
-   "answer": "WAR"
+   "answer": "WEST"
   },
   {
    "dir": "down",
-   "answer": "TAP"
-  },
-  {
-   "dir": "down",
-   "answer": "SOL"
-  },
-  {
-   "dir": "down",
-   "answer": "TWO"
-  },
-  {
-   "dir": "down",
-   "answer": "NOR"
-  },
-  {
-   "dir": "down",
-   "answer": "DOE"
+   "answer": "INTO"
   }
  ],
- "featured": "HEATHER"
+ "featured": "WINNERS"
 }

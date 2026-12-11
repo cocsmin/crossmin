@@ -1,103 +1,71 @@
 {
  "date": "2026-12-18",
  "rows": [
-  "SUM#SOY",
-  "AGE#CUE",
-  "THREATS",
-  "##CAN##",
-  "SPURNED",
-  "PER#ERE",
-  "ANY#RAN"
+  "###GOAL",
+  "###RUDE",
+  "#STANDS",
+  "CHANCES",
+  "LISTED#",
+  "ANTE###",
+  "WEED###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SUM"
+   "answer": "GOAL"
   },
   {
    "dir": "across",
-   "answer": "SOY"
+   "answer": "RUDE"
   },
   {
    "dir": "across",
-   "answer": "AGE"
+   "answer": "STANDS"
   },
   {
    "dir": "across",
-   "answer": "CUE"
+   "answer": "CHANCES"
   },
   {
    "dir": "across",
-   "answer": "THREATS"
+   "answer": "LISTED"
   },
   {
    "dir": "across",
-   "answer": "CAN"
+   "answer": "ANTE"
   },
   {
    "dir": "across",
-   "answer": "SPURNED"
-  },
-  {
-   "dir": "across",
-   "answer": "PER"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
-  },
-  {
-   "dir": "across",
-   "answer": "ANY"
-  },
-  {
-   "dir": "across",
-   "answer": "RAN"
+   "answer": "WEED"
   },
   {
    "dir": "down",
-   "answer": "SAT"
+   "answer": "GRANTED"
   },
   {
    "dir": "down",
-   "answer": "UGH"
+   "answer": "OUNCE"
   },
   {
    "dir": "down",
-   "answer": "MERCURY"
+   "answer": "ADDED"
   },
   {
    "dir": "down",
-   "answer": "SCANNER"
+   "answer": "LESS"
   },
   {
    "dir": "down",
-   "answer": "OUT"
+   "answer": "SHINE"
   },
   {
    "dir": "down",
-   "answer": "YES"
+   "answer": "TASTE"
   },
   {
    "dir": "down",
-   "answer": "EAR"
-  },
-  {
-   "dir": "down",
-   "answer": "SPA"
-  },
-  {
-   "dir": "down",
-   "answer": "PEN"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
-  },
-  {
-   "dir": "down",
-   "answer": "DEN"
+   "answer": "CLAW"
   }
  ],
- "featured": "SOY"
+ "featured": "ANTE"
 }

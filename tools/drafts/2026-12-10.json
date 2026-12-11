@@ -1,103 +1,71 @@
 {
  "date": "2026-12-10",
  "rows": [
-  "MUM#MAN",
-  "EGO#AGO",
-  "THUNDER",
-  "##NUN##",
-  "JITTERY",
-  "ONE#SUE",
-  "END#SEA"
+  "###SWAY",
+  "###CANE",
+  "##PASTA",
+  "SMARTER",
+  "TITLE##",
+  "ACHE###",
+  "BEST###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "MUM"
+   "answer": "SWAY"
   },
   {
    "dir": "across",
-   "answer": "MAN"
+   "answer": "CANE"
   },
   {
    "dir": "across",
-   "answer": "EGO"
+   "answer": "PASTA"
   },
   {
    "dir": "across",
-   "answer": "AGO"
+   "answer": "SMARTER"
   },
   {
    "dir": "across",
-   "answer": "THUNDER"
+   "answer": "TITLE"
   },
   {
    "dir": "across",
-   "answer": "NUN"
+   "answer": "ACHE"
   },
   {
    "dir": "across",
-   "answer": "JITTERY"
-  },
-  {
-   "dir": "across",
-   "answer": "ONE"
-  },
-  {
-   "dir": "across",
-   "answer": "SUE"
-  },
-  {
-   "dir": "across",
-   "answer": "END"
-  },
-  {
-   "dir": "across",
-   "answer": "SEA"
+   "answer": "BEST"
   },
   {
    "dir": "down",
-   "answer": "MET"
+   "answer": "SCARLET"
   },
   {
    "dir": "down",
-   "answer": "UGH"
+   "answer": "WASTE"
   },
   {
    "dir": "down",
-   "answer": "MOUNTED"
+   "answer": "ANTE"
   },
   {
    "dir": "down",
-   "answer": "MADNESS"
+   "answer": "YEAR"
   },
   {
    "dir": "down",
-   "answer": "AGE"
+   "answer": "PATHS"
   },
   {
    "dir": "down",
-   "answer": "NOR"
+   "answer": "STAB"
   },
   {
    "dir": "down",
-   "answer": "NUT"
-  },
-  {
-   "dir": "down",
-   "answer": "JOE"
-  },
-  {
-   "dir": "down",
-   "answer": "INN"
-  },
-  {
-   "dir": "down",
-   "answer": "RUE"
-  },
-  {
-   "dir": "down",
-   "answer": "YEA"
+   "answer": "MICE"
   }
  ],
- "featured": "THUNDER"
+ "featured": "ANTE"
 }

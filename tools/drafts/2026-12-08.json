@@ -1,103 +1,71 @@
 {
  "date": "2026-12-08",
  "rows": [
-  "BUS#OFF",
-  "AGE#TOE",
-  "THEATRE",
-  "##PRO##",
-  "SLAMMED",
-  "HIS#AGO",
-  "YET#NOT"
+  "###WERE",
+  "###AMEN",
+  "##GRAND",
+  "SPIRITS",
+  "NAVAL##",
+  "OPEN###",
+  "WANT###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "BUS"
+   "answer": "WERE"
   },
   {
    "dir": "across",
-   "answer": "OFF"
+   "answer": "AMEN"
   },
   {
    "dir": "across",
-   "answer": "AGE"
+   "answer": "GRAND"
   },
   {
    "dir": "across",
-   "answer": "TOE"
+   "answer": "SPIRITS"
   },
   {
    "dir": "across",
-   "answer": "THEATRE"
+   "answer": "NAVAL"
   },
   {
    "dir": "across",
-   "answer": "PRO"
+   "answer": "OPEN"
   },
   {
    "dir": "across",
-   "answer": "SLAMMED"
-  },
-  {
-   "dir": "across",
-   "answer": "HIS"
-  },
-  {
-   "dir": "across",
-   "answer": "AGO"
-  },
-  {
-   "dir": "across",
-   "answer": "YET"
-  },
-  {
-   "dir": "across",
-   "answer": "NOT"
+   "answer": "WANT"
   },
   {
    "dir": "down",
-   "answer": "BAT"
+   "answer": "WARRANT"
   },
   {
    "dir": "down",
-   "answer": "UGH"
+   "answer": "EMAIL"
   },
   {
    "dir": "down",
-   "answer": "SEEPAST"
+   "answer": "RENT"
   },
   {
    "dir": "down",
-   "answer": "OTTOMAN"
+   "answer": "ENDS"
   },
   {
    "dir": "down",
-   "answer": "FOR"
+   "answer": "GIVEN"
   },
   {
    "dir": "down",
-   "answer": "FEE"
+   "answer": "SNOW"
   },
   {
    "dir": "down",
-   "answer": "ARM"
-  },
-  {
-   "dir": "down",
-   "answer": "SHY"
-  },
-  {
-   "dir": "down",
-   "answer": "LIE"
-  },
-  {
-   "dir": "down",
-   "answer": "EGO"
-  },
-  {
-   "dir": "down",
-   "answer": "DOT"
+   "answer": "PAPA"
   }
  ],
- "featured": "THEATRE"
+ "featured": "AMEN"
 }

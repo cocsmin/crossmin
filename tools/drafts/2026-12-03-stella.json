@@ -2,137 +2,145 @@
  "date": "2026-12-03",
  "kind": "stella",
  "rows": [
-  "LAME##DUG",
-  "ALERT#ONE",
-  "METRO#TIE",
-  "##RANAMOK",
-  "#BON#RAN#",
-  "CONTACT##",
-  "AGO#HARSH",
-  "GEM#ADIEU",
-  "EYE##EXAM"
+  "##HAM#FEE",
+  "AWARE#ANY",
+  "DETECTIVE",
+  "SEE#HOLY#",
+  "###DAY###",
+  "#UPON#MOB",
+  "PRECISELY",
+  "AGE#SHADE",
+  "YEP#MET##"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "LAME"
+   "answer": "HAM"
   },
   {
    "dir": "across",
-   "answer": "DUG"
+   "answer": "FEE"
   },
   {
    "dir": "across",
-   "answer": "ALERT"
+   "answer": "AWARE"
   },
   {
    "dir": "across",
-   "answer": "ONE"
+   "answer": "ANY"
   },
   {
    "dir": "across",
-   "answer": "METRO"
+   "answer": "DETECTIVE"
   },
   {
    "dir": "across",
-   "answer": "TIE"
+   "answer": "SEE"
   },
   {
    "dir": "across",
-   "answer": "RANAMOK"
+   "answer": "HOLY"
   },
   {
    "dir": "across",
-   "answer": "BON"
+   "answer": "DAY"
   },
   {
    "dir": "across",
-   "answer": "RAN"
+   "answer": "UPON"
   },
   {
    "dir": "across",
-   "answer": "CONTACT"
+   "answer": "MOB"
   },
   {
    "dir": "across",
-   "answer": "AGO"
+   "answer": "PRECISELY"
   },
   {
    "dir": "across",
-   "answer": "HARSH"
+   "answer": "AGE"
   },
   {
    "dir": "across",
-   "answer": "GEM"
+   "answer": "SHADE"
   },
   {
    "dir": "across",
-   "answer": "ADIEU"
+   "answer": "YEP"
   },
   {
    "dir": "across",
+   "answer": "MET"
+  },
+  {
+   "dir": "down",
+   "answer": "HATE"
+  },
+  {
+   "dir": "down",
+   "answer": "ARE"
+  },
+  {
+   "dir": "down",
+   "answer": "MECHANISM"
+  },
+  {
+   "dir": "down",
+   "answer": "FAIL"
+  },
+  {
+   "dir": "down",
+   "answer": "ENVY"
+  },
+  {
+   "dir": "down",
    "answer": "EYE"
   },
   {
-   "dir": "across",
-   "answer": "EXAM"
+   "dir": "down",
+   "answer": "ADS"
   },
   {
    "dir": "down",
-   "answer": "LAM"
+   "answer": "WEE"
   },
   {
    "dir": "down",
-   "answer": "ALE"
+   "answer": "TOY"
   },
   {
    "dir": "down",
-   "answer": "METRONOME"
+   "answer": "DOC"
   },
   {
    "dir": "down",
-   "answer": "ERRANT"
+   "answer": "URGE"
   },
   {
    "dir": "down",
-   "answer": "DOTMATRIX"
+   "answer": "PEEP"
   },
   {
    "dir": "down",
-   "answer": "UNION"
+   "answer": "MEAT"
   },
   {
    "dir": "down",
-   "answer": "GEEK"
+   "answer": "OLD"
   },
   {
    "dir": "down",
-   "answer": "TON"
+   "answer": "BYE"
   },
   {
    "dir": "down",
-   "answer": "ARCADE"
+   "answer": "PAY"
   },
   {
    "dir": "down",
-   "answer": "BOGEY"
-  },
-  {
-   "dir": "down",
-   "answer": "CAGE"
-  },
-  {
-   "dir": "down",
-   "answer": "AHA"
-  },
-  {
-   "dir": "down",
-   "answer": "SEA"
-  },
-  {
-   "dir": "down",
-   "answer": "HUM"
+   "answer": "SHE"
   }
  ],
- "featured": "UNION"
+ "featured": "SEE"
 }

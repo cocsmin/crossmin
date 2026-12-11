@@ -2,145 +2,137 @@
  "date": "2026-12-04",
  "kind": "stella",
  "rows": [
-  "#ZOO##WHO",
-  "DEBUT#HOW",
-  "OBSTINATE",
-  "ERE#EAT##",
-  "#ARK#PAT#",
-  "##VIA#BIG",
-  "LOATHSOME",
-  "INN#HAREM",
-  "PET##YES#"
+  "MAD###ODD",
+  "ITEM##BRA",
+  "SOLID#SUN",
+  "SMILE#EGG",
+  "##GLASS##",
+  "SHH#LOSER",
+  "LIT#SLIDE",
+  "AYE##DOGS",
+  "PAD###NET"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "ZOO"
+   "answer": "MAD"
   },
   {
    "dir": "across",
-   "answer": "WHO"
+   "answer": "ODD"
   },
   {
    "dir": "across",
-   "answer": "DEBUT"
+   "answer": "ITEM"
   },
   {
    "dir": "across",
-   "answer": "HOW"
+   "answer": "BRA"
   },
   {
    "dir": "across",
-   "answer": "OBSTINATE"
+   "answer": "SOLID"
   },
   {
    "dir": "across",
-   "answer": "ERE"
+   "answer": "SUN"
   },
   {
    "dir": "across",
-   "answer": "EAT"
+   "answer": "SMILE"
   },
   {
    "dir": "across",
-   "answer": "ARK"
+   "answer": "EGG"
   },
   {
    "dir": "across",
-   "answer": "PAT"
+   "answer": "GLASS"
   },
   {
    "dir": "across",
-   "answer": "VIA"
+   "answer": "SHH"
   },
   {
    "dir": "across",
-   "answer": "BIG"
+   "answer": "LOSER"
   },
   {
    "dir": "across",
-   "answer": "LOATHSOME"
+   "answer": "LIT"
   },
   {
    "dir": "across",
-   "answer": "INN"
+   "answer": "SLIDE"
   },
   {
    "dir": "across",
-   "answer": "HAREM"
+   "answer": "AYE"
   },
   {
    "dir": "across",
-   "answer": "PET"
+   "answer": "DOGS"
   },
   {
    "dir": "across",
-   "answer": "YES"
+   "answer": "PAD"
+  },
+  {
+   "dir": "across",
+   "answer": "NET"
   },
   {
    "dir": "down",
-   "answer": "ZEBRA"
+   "answer": "MISS"
   },
   {
    "dir": "down",
-   "answer": "OBSERVANT"
+   "answer": "ATOM"
   },
   {
    "dir": "down",
-   "answer": "OUT"
+   "answer": "DELIGHTED"
   },
   {
    "dir": "down",
-   "answer": "WHATABORE"
+   "answer": "OBSESSION"
   },
   {
    "dir": "down",
-   "answer": "HOT"
+   "answer": "DRUG"
   },
   {
    "dir": "down",
-   "answer": "OWE"
+   "answer": "DANG"
   },
   {
    "dir": "down",
-   "answer": "DOE"
+   "answer": "MILL"
   },
   {
    "dir": "down",
-   "answer": "TIE"
+   "answer": "DEALS"
   },
   {
    "dir": "down",
-   "answer": "NAP"
+   "answer": "SOLD"
   },
   {
    "dir": "down",
-   "answer": "KIT"
+   "answer": "SLAP"
   },
   {
    "dir": "down",
-   "answer": "TIMES"
+   "answer": "HIYA"
   },
   {
    "dir": "down",
-   "answer": "AHH"
+   "answer": "EDGE"
   },
   {
    "dir": "down",
-   "answer": "GEM"
-  },
-  {
-   "dir": "down",
-   "answer": "LIP"
-  },
-  {
-   "dir": "down",
-   "answer": "ONE"
-  },
-  {
-   "dir": "down",
-   "answer": "SAY"
+   "answer": "REST"
   }
  ],
- "featured": "ERE"
+ "featured": "EGG"
 }

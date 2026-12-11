@@ -2,52 +2,52 @@
  "date": "2026-12-09",
  "kind": "stella",
  "rows": [
-  "BUN##ODD#",
-  "APE##WRAP",
-  "GOTINLATE",
-  "#NICE#CAT",
-  "##NEWDO##",
-  "DOC#LANE#",
-  "ANONYMITY",
-  "DEMO##ATE",
-  "#SEW##NUT"
+  "BAD###ARK",
+  "ALOE#PLAN",
+  "GETS#RIPE",
+  "###COOKIE",
+  "#CHANGED#",
+  "PROPER###",
+  "LANE#ACES",
+  "USED#MOVE",
+  "SHY###WET"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "BUN"
+   "answer": "BAD"
   },
   {
    "dir": "across",
-   "answer": "ODD"
+   "answer": "ARK"
   },
   {
    "dir": "across",
-   "answer": "APE"
+   "answer": "ALOE"
   },
   {
    "dir": "across",
-   "answer": "WRAP"
+   "answer": "PLAN"
   },
   {
    "dir": "across",
-   "answer": "GOTINLATE"
+   "answer": "GETS"
   },
   {
    "dir": "across",
-   "answer": "NICE"
+   "answer": "RIPE"
   },
   {
    "dir": "across",
-   "answer": "CAT"
+   "answer": "COOKIE"
   },
   {
    "dir": "across",
-   "answer": "NEWDO"
+   "answer": "CHANGED"
   },
   {
    "dir": "across",
-   "answer": "DOC"
+   "answer": "PROPER"
   },
   {
    "dir": "across",
@@ -55,23 +55,23 @@
   },
   {
    "dir": "across",
-   "answer": "ANONYMITY"
+   "answer": "ACES"
   },
   {
    "dir": "across",
-   "answer": "DEMO"
+   "answer": "USED"
   },
   {
    "dir": "across",
-   "answer": "ATE"
+   "answer": "MOVE"
   },
   {
    "dir": "across",
-   "answer": "SEW"
+   "answer": "SHY"
   },
   {
    "dir": "across",
-   "answer": "NUT"
+   "answer": "WET"
   },
   {
    "dir": "down",
@@ -79,60 +79,60 @@
   },
   {
    "dir": "down",
-   "answer": "UPON"
+   "answer": "ALE"
   },
   {
    "dir": "down",
-   "answer": "NETINCOME"
+   "answer": "DOT"
   },
   {
    "dir": "down",
-   "answer": "OWL"
+   "answer": "ALIKE"
   },
   {
    "dir": "down",
-   "answer": "DRACONIAN"
+   "answer": "RAPID"
   },
   {
    "dir": "down",
-   "answer": "DATA"
+   "answer": "KNEE"
   },
   {
    "dir": "down",
-   "answer": "PET"
+   "answer": "ESCAPED"
   },
   {
    "dir": "down",
-   "answer": "ICE"
+   "answer": "PROGRAM"
   },
   {
    "dir": "down",
-   "answer": "NEWLY"
+   "answer": "ONE"
   },
   {
    "dir": "down",
-   "answer": "DAM"
+   "answer": "CRASH"
   },
   {
    "dir": "down",
-   "answer": "DAD"
+   "answer": "HONEY"
   },
   {
    "dir": "down",
-   "answer": "ONES"
+   "answer": "PLUS"
   },
   {
    "dir": "down",
-   "answer": "ETTU"
+   "answer": "COW"
   },
   {
    "dir": "down",
-   "answer": "NOW"
+   "answer": "EVE"
   },
   {
    "dir": "down",
-   "answer": "YET"
+   "answer": "SET"
   }
  ],
- "featured": "APE"
+ "featured": "ALOE"
 }

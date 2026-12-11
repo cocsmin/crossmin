@@ -1,103 +1,71 @@
 {
  "date": "2026-12-07",
  "rows": [
-  "SON#NAP",
-  "PIE#AGO",
-  "ALTERED",
-  "##WAR##",
-  "TWOTONE",
-  "EAR#WAY",
-  "ASK#SHE"
+  "###PHEW",
+  "###ROLE",
+  "##MOOSE",
+  "SPOTTED",
+  "CODES##",
+  "APES###",
+  "MELT###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SON"
+   "answer": "PHEW"
   },
   {
    "dir": "across",
-   "answer": "NAP"
+   "answer": "ROLE"
   },
   {
    "dir": "across",
-   "answer": "PIE"
+   "answer": "MOOSE"
   },
   {
    "dir": "across",
-   "answer": "AGO"
+   "answer": "SPOTTED"
   },
   {
    "dir": "across",
-   "answer": "ALTERED"
+   "answer": "CODES"
   },
   {
    "dir": "across",
-   "answer": "WAR"
+   "answer": "APES"
   },
   {
    "dir": "across",
-   "answer": "TWOTONE"
-  },
-  {
-   "dir": "across",
-   "answer": "EAR"
-  },
-  {
-   "dir": "across",
-   "answer": "WAY"
-  },
-  {
-   "dir": "across",
-   "answer": "ASK"
-  },
-  {
-   "dir": "across",
-   "answer": "SHE"
+   "answer": "MELT"
   },
   {
    "dir": "down",
-   "answer": "SPA"
+   "answer": "PROTEST"
   },
   {
    "dir": "down",
-   "answer": "OIL"
+   "answer": "HOOTS"
   },
   {
    "dir": "down",
-   "answer": "NETWORK"
+   "answer": "ELSE"
   },
   {
    "dir": "down",
-   "answer": "NARROWS"
+   "answer": "WEED"
   },
   {
    "dir": "down",
-   "answer": "AGE"
+   "answer": "MODEL"
   },
   {
    "dir": "down",
-   "answer": "POD"
+   "answer": "SCAM"
   },
   {
    "dir": "down",
-   "answer": "EAT"
-  },
-  {
-   "dir": "down",
-   "answer": "TEA"
-  },
-  {
-   "dir": "down",
-   "answer": "WAS"
-  },
-  {
-   "dir": "down",
-   "answer": "NAH"
-  },
-  {
-   "dir": "down",
-   "answer": "EYE"
+   "answer": "POPE"
   }
  ],
- "featured": "ALTERED"
+ "featured": "SPOTTED"
 }

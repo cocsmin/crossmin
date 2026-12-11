@@ -1,103 +1,71 @@
 {
  "date": "2026-12-31",
  "rows": [
-  "JET#MAN",
-  "AAH#AGO",
-  "WRECKED",
-  "##RUE##",
-  "STATURE",
-  "HOP#PER",
-  "HEY#SPA"
+  "###DISC",
+  "##SINCE",
+  "#HEAVEN",
+  "SERPENT",
+  "CLIENT#",
+  "ALERT##",
+  "MOSS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "JET"
+   "answer": "DISC"
   },
   {
    "dir": "across",
-   "answer": "MAN"
+   "answer": "SINCE"
   },
   {
    "dir": "across",
-   "answer": "AAH"
+   "answer": "HEAVEN"
   },
   {
    "dir": "across",
-   "answer": "AGO"
+   "answer": "SERPENT"
   },
   {
    "dir": "across",
-   "answer": "WRECKED"
+   "answer": "CLIENT"
   },
   {
    "dir": "across",
-   "answer": "RUE"
+   "answer": "ALERT"
   },
   {
    "dir": "across",
-   "answer": "STATURE"
-  },
-  {
-   "dir": "across",
-   "answer": "HOP"
-  },
-  {
-   "dir": "across",
-   "answer": "PER"
-  },
-  {
-   "dir": "across",
-   "answer": "HEY"
-  },
-  {
-   "dir": "across",
-   "answer": "SPA"
+   "answer": "MOSS"
   },
   {
    "dir": "down",
-   "answer": "JAW"
+   "answer": "DIAPERS"
   },
   {
    "dir": "down",
-   "answer": "EAR"
+   "answer": "INVENT"
   },
   {
    "dir": "down",
-   "answer": "THERAPY"
+   "answer": "SCENT"
   },
   {
    "dir": "down",
-   "answer": "MAKEUPS"
+   "answer": "CENT"
   },
   {
    "dir": "down",
-   "answer": "AGE"
+   "answer": "SERIES"
   },
   {
    "dir": "down",
-   "answer": "NOD"
+   "answer": "HELLO"
   },
   {
    "dir": "down",
-   "answer": "CUT"
-  },
-  {
-   "dir": "down",
-   "answer": "SHH"
-  },
-  {
-   "dir": "down",
-   "answer": "TOE"
-  },
-  {
-   "dir": "down",
-   "answer": "REP"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
+   "answer": "SCAM"
   }
  ],
- "featured": "WRECKED"
+ "featured": "SERPENT"
 }

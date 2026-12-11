@@ -1,103 +1,71 @@
 {
  "date": "2026-12-30",
  "rows": [
-  "LOT#APE",
-  "AHA#CAR",
-  "WHISTLE",
-  "##NOR##",
-  "WITNESS",
-  "ACE#SEE",
-  "RED#SAW"
+  "###CAGE",
+  "###AWAY",
+  "##CRATE",
+  "STORIES",
+  "ORBIT##",
+  "FIRE###",
+  "TOAD###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "LOT"
+   "answer": "CAGE"
   },
   {
    "dir": "across",
-   "answer": "APE"
+   "answer": "AWAY"
   },
   {
    "dir": "across",
-   "answer": "AHA"
+   "answer": "CRATE"
   },
   {
    "dir": "across",
-   "answer": "CAR"
+   "answer": "STORIES"
   },
   {
    "dir": "across",
-   "answer": "WHISTLE"
+   "answer": "ORBIT"
   },
   {
    "dir": "across",
-   "answer": "NOR"
+   "answer": "FIRE"
   },
   {
    "dir": "across",
-   "answer": "WITNESS"
-  },
-  {
-   "dir": "across",
-   "answer": "ACE"
-  },
-  {
-   "dir": "across",
-   "answer": "SEE"
-  },
-  {
-   "dir": "across",
-   "answer": "RED"
-  },
-  {
-   "dir": "across",
-   "answer": "SAW"
+   "answer": "TOAD"
   },
   {
    "dir": "down",
-   "answer": "LAW"
+   "answer": "CARRIED"
   },
   {
    "dir": "down",
-   "answer": "OHH"
+   "answer": "AWAIT"
   },
   {
    "dir": "down",
-   "answer": "TAINTED"
+   "answer": "GATE"
   },
   {
    "dir": "down",
-   "answer": "ACTRESS"
+   "answer": "EYES"
   },
   {
    "dir": "down",
-   "answer": "PAL"
+   "answer": "COBRA"
   },
   {
    "dir": "down",
-   "answer": "ERE"
+   "answer": "SOFT"
   },
   {
    "dir": "down",
-   "answer": "SON"
-  },
-  {
-   "dir": "down",
-   "answer": "WAR"
-  },
-  {
-   "dir": "down",
-   "answer": "ICE"
-  },
-  {
-   "dir": "down",
-   "answer": "SEA"
-  },
-  {
-   "dir": "down",
-   "answer": "SEW"
+   "answer": "TRIO"
   }
  ],
- "featured": "WHISTLE"
+ "featured": "STORIES"
 }

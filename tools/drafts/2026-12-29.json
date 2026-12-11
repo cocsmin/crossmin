@@ -1,103 +1,71 @@
 {
  "date": "2026-12-29",
  "rows": [
-  "WET#APE",
-  "AYE#RAG",
-  "YELLING",
-  "##LEG##",
-  "DOITALL",
-  "INN#TEA",
-  "PEG#ODD"
+  "###FREE",
+  "###LIVE",
+  "##MODEL",
+  "SHOWERS",
+  "LOVES##",
+  "UBER###",
+  "GODS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "WET"
+   "answer": "FREE"
   },
   {
    "dir": "across",
-   "answer": "APE"
+   "answer": "LIVE"
   },
   {
    "dir": "across",
-   "answer": "AYE"
+   "answer": "MODEL"
   },
   {
    "dir": "across",
-   "answer": "RAG"
+   "answer": "SHOWERS"
   },
   {
    "dir": "across",
-   "answer": "YELLING"
+   "answer": "LOVES"
   },
   {
    "dir": "across",
-   "answer": "LEG"
+   "answer": "UBER"
   },
   {
    "dir": "across",
-   "answer": "DOITALL"
-  },
-  {
-   "dir": "across",
-   "answer": "INN"
-  },
-  {
-   "dir": "across",
-   "answer": "TEA"
-  },
-  {
-   "dir": "across",
-   "answer": "PEG"
-  },
-  {
-   "dir": "across",
-   "answer": "ODD"
+   "answer": "GODS"
   },
   {
    "dir": "down",
-   "answer": "WAY"
+   "answer": "FLOWERS"
   },
   {
    "dir": "down",
-   "answer": "EYE"
+   "answer": "RIDES"
   },
   {
    "dir": "down",
-   "answer": "TELLING"
+   "answer": "EVER"
   },
   {
    "dir": "down",
-   "answer": "ARIGATO"
+   "answer": "EELS"
   },
   {
    "dir": "down",
-   "answer": "PAN"
+   "answer": "MOVED"
   },
   {
    "dir": "down",
-   "answer": "EGG"
+   "answer": "SLUG"
   },
   {
    "dir": "down",
-   "answer": "LET"
-  },
-  {
-   "dir": "down",
-   "answer": "DIP"
-  },
-  {
-   "dir": "down",
-   "answer": "ONE"
-  },
-  {
-   "dir": "down",
-   "answer": "LED"
-  },
-  {
-   "dir": "down",
-   "answer": "LAD"
+   "answer": "HOBO"
   }
  ],
- "featured": "YELLING"
+ "featured": "UBER"
 }

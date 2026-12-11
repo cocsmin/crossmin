@@ -1,103 +1,71 @@
 {
  "date": "2026-12-22",
  "rows": [
-  "HUG#DOG",
-  "ASH#RUE",
-  "MEASURE",
-  "##SUM##",
-  "ATTEMPT",
-  "SOL#ERA",
-  "KEY#ROB"
+  "###HAND",
+  "###AREA",
+  "##GREAT",
+  "PRIVATE",
+  "LOVES##",
+  "APES###",
+  "NEST###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "HUG"
+   "answer": "HAND"
   },
   {
    "dir": "across",
-   "answer": "DOG"
+   "answer": "AREA"
   },
   {
    "dir": "across",
-   "answer": "ASH"
+   "answer": "GREAT"
   },
   {
    "dir": "across",
-   "answer": "RUE"
+   "answer": "PRIVATE"
   },
   {
    "dir": "across",
-   "answer": "MEASURE"
+   "answer": "LOVES"
   },
   {
    "dir": "across",
-   "answer": "SUM"
+   "answer": "APES"
   },
   {
    "dir": "across",
-   "answer": "ATTEMPT"
-  },
-  {
-   "dir": "across",
-   "answer": "SOL"
-  },
-  {
-   "dir": "across",
-   "answer": "ERA"
-  },
-  {
-   "dir": "across",
-   "answer": "KEY"
-  },
-  {
-   "dir": "across",
-   "answer": "ROB"
+   "answer": "NEST"
   },
   {
    "dir": "down",
-   "answer": "HAM"
+   "answer": "HARVEST"
   },
   {
    "dir": "down",
-   "answer": "USE"
+   "answer": "AREAS"
   },
   {
    "dir": "down",
-   "answer": "GHASTLY"
+   "answer": "NEAT"
   },
   {
    "dir": "down",
-   "answer": "DRUMMER"
+   "answer": "DATE"
   },
   {
    "dir": "down",
-   "answer": "OUR"
+   "answer": "GIVES"
   },
   {
    "dir": "down",
-   "answer": "GEE"
+   "answer": "PLAN"
   },
   {
    "dir": "down",
-   "answer": "SUE"
-  },
-  {
-   "dir": "down",
-   "answer": "ASK"
-  },
-  {
-   "dir": "down",
-   "answer": "TOE"
-  },
-  {
-   "dir": "down",
-   "answer": "PRO"
-  },
-  {
-   "dir": "down",
-   "answer": "TAB"
+   "answer": "ROPE"
   }
  ],
- "featured": "MEASURE"
+ "featured": "PRIVATE"
 }

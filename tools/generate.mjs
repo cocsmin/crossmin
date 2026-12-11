@@ -1,6 +1,9 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // Fills daily crossword grids from the Spread the Wordlist dictionary.
-// Usage: node tools/generate.mjs --from 2026-12-01 --count 31 [--size 7] [--kind stella --size 9] [--min-len 4]
+// Usage: node tools/generate.mjs --from 2026-12-01 --count 31 [--size 7] [--kind stella --size 9] [--min-len 4] [--rev 2] [--bank-weight 2]
+// HARD RULE (owner, 10 Dec 2026): no word may appear in a dated puzzle (daily, Stella or themed special) within 7 days
+// of another dated puzzle that has it, before or after. Blocked words can't be placed or formed by crossings.
+// --rev: stamp on regenerated grids so old saved progress never lands on a new grid (see js/progress.js).
 // --min-len: shortest answer allowed. 7x7 dailies default to 4 (no 3-letter answers, which were too easy to guess).
 // Writes tools/drafts/<date>[-<kind>].json (solution grids only) and prints answers that still need clues.
 import fs from 'node:fs';
@@ -170,7 +173,7 @@ export function makeFiller(byLen) {
   };
 
   // Backtracking fill with most-constrained-slot-first; returns rows or null when the node budget runs out.
-  return function fill(layout, rng, used, { budget = 20000, seedWords = [] } = {}) {
+  return function fill(layout, rng, used, { budget = 20000, seedWords = [], blocked = new Set() } = {}) {
     const grid = layout.map((r) => [...r]);
     const slots = slotsOf(layout);
     const placed = new Set(seedWords);
@@ -182,8 +185,8 @@ export function makeFiller(byLen) {
       for (const s of slots) {
         const p = patternOf(s);
         // A slot completed by its crossings must still spell a real entry.
-        if (!p.includes('.')) { if (candidates(p).length === 0) return false; continue; }
-        const list = candidates(p).filter((e) => !placed.has(e.word));
+        if (!p.includes('.')) { if (candidates(p).length === 0 || blocked.has(p)) return false; continue; }
+        const list = candidates(p).filter((e) => !placed.has(e.word) && !blocked.has(e.word));
         if (!bestList || list.length < bestList.length) { best = s; bestList = list; }
         if (list.length === 0) return false;
       }
@@ -221,10 +224,15 @@ async function main() {
   const byLen = await loadWords(size);
   // Words that already have a clue count double: friendlier fill we know works, and fewer new clues to write.
   const bank = readClues();
-  for (const list of Object.values(byLen)) for (const e of list) if (bank.has(e.word)) e.weight *= 2;
+  const bankWeight = Number(arg('bank-weight', 2)), rev = Number(arg('rev', 0));
+  for (const list of Object.values(byLen)) for (const e of list) if (bank.has(e.word)) e.weight *= bankWeight;
   // Bigger grids: everyday words and phrases only (drops rare names, abbreviations and crossword-only fill).
   // Three-letter answers must be really common words: that's where crossword-only fill hides.
-  if (size > 5) for (const l in byLen) byLen[l] = byLen[l].filter((e) => e.weight >= (l === '3' ? 49 : Number(arg('min-weight', 4))));
+  if (size > 5) for (const l in byLen) byLen[l] = byLen[l].filter((e) => e.weight >= (l === '3' ? Number(arg('min3', 49)) : Number(arg('min-weight', 4))));
+  // --fresh-min W: words without a clue yet are allowed only if they're very common (weight >= W), so a regenerated
+  // month reuses the clue bank and needs few new clues. Without it, any word passing the filters above is allowed.
+  const freshMin = Number(arg('fresh-min', 0));
+  if (freshMin) for (const l in byLen) byLen[l] = byLen[l].filter((e) => bank.has(e.word) || e.weight >= freshMin);
   const info = entryInfo(byLen);
   const fill = makeFiller(byLen);
   fs.mkdirSync(DRAFTS, { recursive: true });
@@ -235,6 +243,12 @@ async function main() {
     for (const s of JSON.parse(fs.readFileSync(path.join(DRAFTS, f))).answers) used.set(s.answer, (used.get(s.answer) ?? 0) + 1);
   }
 
+  // Every dated grid's words, for the 7-day rule: drafts on disk plus the themed specials.
+  const dated = [...fs.readdirSync(DRAFTS).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(DRAFTS, f)))),
+    ...fs.readdirSync(path.join(ROOT, 'data/themed')).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/themed', f))))];
+  const WINDOW = 7;
+  const blockedOn = (date) => new Set(dated.filter((d) => Math.abs(Date.parse(d.date) - Date.parse(date)) / 864e5 < WINDOW).flatMap((d) => d.answers.map((a) => a.answer)));
+
   const day = new Date(`${from}T12:00:00Z`);
   for (let n = 0; n < count; n++, day.setUTCDate(day.getUTCDate() + 1)) {
     const date = day.toISOString().slice(0, 10);
@@ -243,13 +257,18 @@ async function main() {
     const rng = mulberry32(hash(date + (kind ?? '')));
     const maxProper = size <= 5 ? 2 : size <= 7 ? 3 : 5;
     // Several good fills per day; keep the one made of the most everyday words.
+    const blocked = blockedOn(date);
     let rows = null, bestScore = -Infinity;
-    for (let attempt = 0, found = 0; found < (size <= 5 ? 1 : size <= 7 ? 8 : 4) && attempt < 400; attempt++) {
+    // --seconds N: give up on this date after N seconds (keeping the best fill so far), so a too-tight day fails fast.
+    const secs = Number(arg('seconds', 0)), deadline = secs ? Date.now() + secs * 1000 : Infinity;
+    for (let attempt = 0, found = 0; found < (size <= 5 ? 1 : size <= 7 ? 8 : 4) && attempt < 400 && Date.now() < deadline; attempt++) {
       const layout = size === 5 ? PATTERNS[Math.floor(rng() * PATTERNS.length)] : makePattern(size, rng, minLen);
-      const got = fill(layout, rng, used, { budget: size <= 7 ? 20000 : 60000 });
+      const got = fill(layout, rng, used, { budget: size <= 7 ? 20000 : 60000, blocked });
       if (!got) continue;
       const words = slotsOf(got).map((s) => s.cells.map(([r, c]) => got[r][c]).join(''));
       // Friendly fill: no repeated answers, only a few names/abbreviations.
+      // --min3 below 49 lets in rarer 3-letter words, but never more than 2 in one grid.
+      if (words.filter((w) => w.length === 3 && info.get(w).weight < 49).length > 2) continue;
       if (new Set(words).size !== words.length || words.filter((w) => info.get(w).kind === 'proper').length > maxProper) continue;
       found++;
       const score = words.reduce((n, w) => n + Math.min(Math.sqrt(info.get(w).weight), 10), 0) / words.length;
@@ -258,7 +277,9 @@ async function main() {
     if (!rows) throw new Error(`Could not fill a grid for ${date}`);
     const answers = slotsOf(rows).map((s) => ({ dir: s.dir, answer: s.cells.map(([r, c]) => rows[r][c]).join('') }));
     answers.forEach((a) => used.set(a.answer, (used.get(a.answer) ?? 0) + 1));
-    fs.writeFileSync(file, JSON.stringify({ date, ...(kind && { kind }), rows, answers }, null, 1) + '\n');
+    const draft = { date, ...(kind && { kind }), ...(rev && { rev }), rows, answers };
+    dated.push(draft);
+    fs.writeFileSync(file, JSON.stringify(draft, null, 1) + '\n');
     console.log(date, rows.join(' '));
   }
 

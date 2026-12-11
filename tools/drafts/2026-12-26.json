@@ -1,103 +1,71 @@
 {
  "date": "2026-12-26",
  "rows": [
-  "RAT#SIS",
-  "ONE#INK",
-  "TYRANNY",
-  "##RIG##",
-  "SCARLET",
-  "OUI#ERA",
-  "YEN#DEN"
+  "###THAT",
+  "###ROSE",
+  "##PARKS",
+  "AGAINST",
+  "COSTS##",
+  "INTO###",
+  "DEAR###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "RAT"
+   "answer": "THAT"
   },
   {
    "dir": "across",
-   "answer": "SIS"
+   "answer": "ROSE"
   },
   {
    "dir": "across",
-   "answer": "ONE"
+   "answer": "PARKS"
   },
   {
    "dir": "across",
-   "answer": "INK"
+   "answer": "AGAINST"
   },
   {
    "dir": "across",
-   "answer": "TYRANNY"
+   "answer": "COSTS"
   },
   {
    "dir": "across",
-   "answer": "RIG"
+   "answer": "INTO"
   },
   {
    "dir": "across",
-   "answer": "SCARLET"
-  },
-  {
-   "dir": "across",
-   "answer": "OUI"
-  },
-  {
-   "dir": "across",
-   "answer": "ERA"
-  },
-  {
-   "dir": "across",
-   "answer": "YEN"
-  },
-  {
-   "dir": "across",
-   "answer": "DEN"
+   "answer": "DEAR"
   },
   {
    "dir": "down",
-   "answer": "ROT"
+   "answer": "TRAITOR"
   },
   {
    "dir": "down",
-   "answer": "ANY"
+   "answer": "HORNS"
   },
   {
    "dir": "down",
-   "answer": "TERRAIN"
+   "answer": "ASKS"
   },
   {
    "dir": "down",
-   "answer": "SINGLED"
+   "answer": "TEST"
   },
   {
    "dir": "down",
-   "answer": "INN"
+   "answer": "PASTA"
   },
   {
    "dir": "down",
-   "answer": "SKY"
+   "answer": "ACID"
   },
   {
    "dir": "down",
-   "answer": "AIR"
-  },
-  {
-   "dir": "down",
-   "answer": "SOY"
-  },
-  {
-   "dir": "down",
-   "answer": "CUE"
-  },
-  {
-   "dir": "down",
-   "answer": "ERE"
-  },
-  {
-   "dir": "down",
-   "answer": "TAN"
+   "answer": "GONE"
   }
  ],
- "featured": "YEN"
+ "featured": "AGAINST"
 }

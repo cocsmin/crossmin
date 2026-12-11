@@ -1,103 +1,71 @@
 {
  "date": "2026-12-09",
  "rows": [
-  "SPA#TOO",
-  "KIN#AND",
-  "IGNORED",
-  "##OWN##",
-  "STYLISH",
-  "OWE#SEA",
-  "NOD#HEH"
+  "###SLUG",
+  "###HOBO",
+  "##LOVED",
+  "FLOWERS",
+  "RIVER##",
+  "OVER###",
+  "MESS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SPA"
+   "answer": "SLUG"
   },
   {
    "dir": "across",
-   "answer": "TOO"
+   "answer": "HOBO"
   },
   {
    "dir": "across",
-   "answer": "KIN"
+   "answer": "LOVED"
   },
   {
    "dir": "across",
-   "answer": "AND"
+   "answer": "FLOWERS"
   },
   {
    "dir": "across",
-   "answer": "IGNORED"
+   "answer": "RIVER"
   },
   {
    "dir": "across",
-   "answer": "OWN"
+   "answer": "OVER"
   },
   {
    "dir": "across",
-   "answer": "STYLISH"
-  },
-  {
-   "dir": "across",
-   "answer": "OWE"
-  },
-  {
-   "dir": "across",
-   "answer": "SEA"
-  },
-  {
-   "dir": "across",
-   "answer": "NOD"
-  },
-  {
-   "dir": "across",
-   "answer": "HEH"
+   "answer": "MESS"
   },
   {
    "dir": "down",
-   "answer": "SKI"
+   "answer": "SHOWERS"
   },
   {
    "dir": "down",
-   "answer": "PIG"
+   "answer": "LOVER"
   },
   {
    "dir": "down",
-   "answer": "ANNOYED"
+   "answer": "UBER"
   },
   {
    "dir": "down",
-   "answer": "TARNISH"
+   "answer": "GODS"
   },
   {
    "dir": "down",
-   "answer": "ONE"
+   "answer": "LOVES"
   },
   {
    "dir": "down",
-   "answer": "ODD"
+   "answer": "FROM"
   },
   {
    "dir": "down",
-   "answer": "OWL"
-  },
-  {
-   "dir": "down",
-   "answer": "SON"
-  },
-  {
-   "dir": "down",
-   "answer": "TWO"
-  },
-  {
-   "dir": "down",
-   "answer": "SEE"
-  },
-  {
-   "dir": "down",
-   "answer": "HAH"
+   "answer": "LIVE"
   }
  ],
- "featured": "IGNORED"
+ "featured": "UBER"
 }

@@ -2,20 +2,64 @@
  "date": "2026-12-01",
  "kind": "stella",
  "rows": [
-  "POW##ATE#",
-  "EVE##REST",
-  "REDS#TATA",
-  "ORGAN#MAD",
-  "##ETAIL##",
-  "OHH#PLEAD",
-  "FEEL#LATE",
-  "FREE##DON",
-  "#OLD##SPY"
+  "ART###EAT",
+  "PER#MARCH",
+  "ELABORATE",
+  "#ADOPT###",
+  "#YES#ITS#",
+  "###SUSHI#",
+  "ANCESTORS",
+  "HOUSE#SEA",
+  "ATE###END"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "POW"
+   "answer": "ART"
+  },
+  {
+   "dir": "across",
+   "answer": "EAT"
+  },
+  {
+   "dir": "across",
+   "answer": "PER"
+  },
+  {
+   "dir": "across",
+   "answer": "MARCH"
+  },
+  {
+   "dir": "across",
+   "answer": "ELABORATE"
+  },
+  {
+   "dir": "across",
+   "answer": "ADOPT"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "across",
+   "answer": "ITS"
+  },
+  {
+   "dir": "across",
+   "answer": "SUSHI"
+  },
+  {
+   "dir": "across",
+   "answer": "ANCESTORS"
+  },
+  {
+   "dir": "across",
+   "answer": "HOUSE"
+  },
+  {
+   "dir": "across",
+   "answer": "SEA"
   },
   {
    "dir": "across",
@@ -23,124 +67,72 @@
   },
   {
    "dir": "across",
-   "answer": "EVE"
-  },
-  {
-   "dir": "across",
-   "answer": "REST"
-  },
-  {
-   "dir": "across",
-   "answer": "REDS"
-  },
-  {
-   "dir": "across",
-   "answer": "TATA"
-  },
-  {
-   "dir": "across",
-   "answer": "ORGAN"
-  },
-  {
-   "dir": "across",
-   "answer": "MAD"
-  },
-  {
-   "dir": "across",
-   "answer": "ETAIL"
-  },
-  {
-   "dir": "across",
-   "answer": "OHH"
-  },
-  {
-   "dir": "across",
-   "answer": "PLEAD"
-  },
-  {
-   "dir": "across",
-   "answer": "FEEL"
-  },
-  {
-   "dir": "across",
-   "answer": "LATE"
-  },
-  {
-   "dir": "across",
-   "answer": "FREE"
-  },
-  {
-   "dir": "across",
-   "answer": "DON"
-  },
-  {
-   "dir": "across",
-   "answer": "OLD"
-  },
-  {
-   "dir": "across",
-   "answer": "SPY"
+   "answer": "END"
   },
   {
    "dir": "down",
-   "answer": "PERO"
+   "answer": "APE"
   },
   {
    "dir": "down",
-   "answer": "OVER"
+   "answer": "RELAY"
   },
   {
    "dir": "down",
-   "answer": "WEDGEHEEL"
+   "answer": "TRADE"
   },
   {
    "dir": "down",
-   "answer": "ART"
+   "answer": "ERA"
   },
   {
    "dir": "down",
-   "answer": "TEAMLEADS"
+   "answer": "ACT"
   },
   {
    "dir": "down",
-   "answer": "ESTA"
+   "answer": "THE"
   },
   {
    "dir": "down",
-   "answer": "TAD"
+   "answer": "MOP"
   },
   {
    "dir": "down",
-   "answer": "SAT"
+   "answer": "ARTIST"
   },
   {
    "dir": "down",
-   "answer": "NAP"
+   "answer": "BOSSES"
   },
   {
    "dir": "down",
-   "answer": "ILL"
+   "answer": "THOSE"
   },
   {
    "dir": "down",
-   "answer": "OFF"
+   "answer": "SIREN"
   },
   {
    "dir": "down",
-   "answer": "HERO"
+   "answer": "USE"
   },
   {
    "dir": "down",
-   "answer": "ATOP"
+   "answer": "AHA"
   },
   {
    "dir": "down",
-   "answer": "DENY"
+   "answer": "NOT"
   },
   {
    "dir": "down",
-   "answer": "LED"
+   "answer": "CUE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAD"
   }
  ],
- "featured": "ATE"
+ "featured": "ART"
 }

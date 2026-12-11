@@ -2,145 +2,137 @@
  "date": "2026-12-02",
  "kind": "stella",
  "rows": [
-  "##HUH#PRO",
-  "ARISE#RAW",
-  "ROPEADOPE",
-  "MAP#TAX##",
-  "#RIB#MIL#",
-  "##EYE#MUG",
-  "HAVEABITE",
-  "ERA#TOTEM",
-  "HEN#SOY##"
+  "LAP###WEB",
+  "AHH#OLIVE",
+  "KEY#NOTED",
+  "EASTERN##",
+  "#DIE#DEB#",
+  "##CLASSES",
+  "SPILL#SIP",
+  "ERASE#EGO",
+  "WON###SET"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "HUH"
+   "answer": "LAP"
   },
   {
    "dir": "across",
+   "answer": "WEB"
+  },
+  {
+   "dir": "across",
+   "answer": "AHH"
+  },
+  {
+   "dir": "across",
+   "answer": "OLIVE"
+  },
+  {
+   "dir": "across",
+   "answer": "KEY"
+  },
+  {
+   "dir": "across",
+   "answer": "NOTED"
+  },
+  {
+   "dir": "across",
+   "answer": "EASTERN"
+  },
+  {
+   "dir": "across",
+   "answer": "DIE"
+  },
+  {
+   "dir": "across",
+   "answer": "DEB"
+  },
+  {
+   "dir": "across",
+   "answer": "CLASSES"
+  },
+  {
+   "dir": "across",
+   "answer": "SPILL"
+  },
+  {
+   "dir": "across",
+   "answer": "SIP"
+  },
+  {
+   "dir": "across",
+   "answer": "ERASE"
+  },
+  {
+   "dir": "across",
+   "answer": "EGO"
+  },
+  {
+   "dir": "across",
+   "answer": "WON"
+  },
+  {
+   "dir": "across",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "LAKE"
+  },
+  {
+   "dir": "down",
+   "answer": "AHEAD"
+  },
+  {
+   "dir": "down",
+   "answer": "PHYSICIAN"
+  },
+  {
+   "dir": "down",
+   "answer": "WITNESSES"
+  },
+  {
+   "dir": "down",
+   "answer": "EVE"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  },
+  {
+   "dir": "down",
+   "answer": "LORDS"
+  },
+  {
+   "dir": "down",
+   "answer": "TELLS"
+  },
+  {
+   "dir": "down",
+   "answer": "BEIGE"
+  },
+  {
+   "dir": "down",
+   "answer": "ALE"
+  },
+  {
+   "dir": "down",
+   "answer": "SPOT"
+  },
+  {
+   "dir": "down",
+   "answer": "SEW"
+  },
+  {
+   "dir": "down",
    "answer": "PRO"
-  },
-  {
-   "dir": "across",
-   "answer": "ARISE"
-  },
-  {
-   "dir": "across",
-   "answer": "RAW"
-  },
-  {
-   "dir": "across",
-   "answer": "ROPEADOPE"
-  },
-  {
-   "dir": "across",
-   "answer": "MAP"
-  },
-  {
-   "dir": "across",
-   "answer": "TAX"
-  },
-  {
-   "dir": "across",
-   "answer": "RIB"
-  },
-  {
-   "dir": "across",
-   "answer": "MIL"
-  },
-  {
-   "dir": "across",
-   "answer": "EYE"
-  },
-  {
-   "dir": "across",
-   "answer": "MUG"
-  },
-  {
-   "dir": "across",
-   "answer": "HAVEABITE"
-  },
-  {
-   "dir": "across",
-   "answer": "ERA"
-  },
-  {
-   "dir": "across",
-   "answer": "TOTEM"
-  },
-  {
-   "dir": "across",
-   "answer": "HEN"
-  },
-  {
-   "dir": "across",
-   "answer": "SOY"
-  },
-  {
-   "dir": "down",
-   "answer": "HIPPIEVAN"
-  },
-  {
-   "dir": "down",
-   "answer": "USE"
-  },
-  {
-   "dir": "down",
-   "answer": "HEAT"
-  },
-  {
-   "dir": "down",
-   "answer": "PROXIMITY"
-  },
-  {
-   "dir": "down",
-   "answer": "RAP"
-  },
-  {
-   "dir": "down",
-   "answer": "OWE"
-  },
-  {
-   "dir": "down",
-   "answer": "ARM"
-  },
-  {
-   "dir": "down",
-   "answer": "ROAR"
-  },
-  {
-   "dir": "down",
-   "answer": "DAM"
-  },
-  {
-   "dir": "down",
-   "answer": "BYE"
-  },
-  {
-   "dir": "down",
-   "answer": "LUTE"
-  },
-  {
-   "dir": "down",
-   "answer": "EATS"
-  },
-  {
-   "dir": "down",
-   "answer": "GEM"
-  },
-  {
-   "dir": "down",
-   "answer": "HEH"
-  },
-  {
-   "dir": "down",
-   "answer": "ARE"
-  },
-  {
-   "dir": "down",
-   "answer": "BOO"
   }
  ],
- "featured": "EYE"
+ "featured": "BEIGE"
 }

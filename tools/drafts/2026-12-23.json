@@ -1,103 +1,71 @@
 {
  "date": "2026-12-23",
  "rows": [
-  "RAW#SHE",
-  "UGH#PEG",
-  "MOANING",
-  "##TAD##",
-  "DUCHESS",
-  "ASH#REP",
-  "YEA#SEA"
+  "###MALE",
+  "###AWAY",
+  "##CRANE",
+  "STORIES",
+  "ORBIT##",
+  "FIRE###",
+  "TOAD###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "RAW"
+   "answer": "MALE"
   },
   {
    "dir": "across",
-   "answer": "SHE"
+   "answer": "AWAY"
   },
   {
    "dir": "across",
-   "answer": "UGH"
+   "answer": "CRANE"
   },
   {
    "dir": "across",
-   "answer": "PEG"
+   "answer": "STORIES"
   },
   {
    "dir": "across",
-   "answer": "MOANING"
+   "answer": "ORBIT"
   },
   {
    "dir": "across",
-   "answer": "TAD"
+   "answer": "FIRE"
   },
   {
    "dir": "across",
-   "answer": "DUCHESS"
-  },
-  {
-   "dir": "across",
-   "answer": "ASH"
-  },
-  {
-   "dir": "across",
-   "answer": "REP"
-  },
-  {
-   "dir": "across",
-   "answer": "YEA"
-  },
-  {
-   "dir": "across",
-   "answer": "SEA"
+   "answer": "TOAD"
   },
   {
    "dir": "down",
-   "answer": "RUM"
+   "answer": "MARRIED"
   },
   {
    "dir": "down",
-   "answer": "AGO"
+   "answer": "AWAIT"
   },
   {
    "dir": "down",
-   "answer": "WHATCHA"
+   "answer": "LANE"
   },
   {
    "dir": "down",
-   "answer": "SPIDERS"
+   "answer": "EYES"
   },
   {
    "dir": "down",
-   "answer": "HEN"
+   "answer": "COBRA"
   },
   {
    "dir": "down",
-   "answer": "EGG"
+   "answer": "SOFT"
   },
   {
    "dir": "down",
-   "answer": "NAH"
-  },
-  {
-   "dir": "down",
-   "answer": "DAY"
-  },
-  {
-   "dir": "down",
-   "answer": "USE"
-  },
-  {
-   "dir": "down",
-   "answer": "SEE"
-  },
-  {
-   "dir": "down",
-   "answer": "SPA"
+   "answer": "TRIO"
   }
  ],
- "featured": "MOANING"
+ "featured": "STORIES"
 }

@@ -1,103 +1,71 @@
 {
  "date": "2026-12-17",
  "rows": [
-  "SIT#LOS",
-  "EVE#OWL",
-  "TYRANNY",
-  "##RIG##",
-  "AWARDED",
-  "DOC#AYE",
-  "DOE#YEN"
+  "###CRAB",
+  "###LAME",
+  "##MOTEL",
+  "PRESENT",
+  "LOTUS##",
+  "UBER###",
+  "MERE###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SIT"
+   "answer": "CRAB"
   },
   {
    "dir": "across",
-   "answer": "LOS"
+   "answer": "LAME"
   },
   {
    "dir": "across",
-   "answer": "EVE"
+   "answer": "MOTEL"
   },
   {
    "dir": "across",
-   "answer": "OWL"
+   "answer": "PRESENT"
   },
   {
    "dir": "across",
-   "answer": "TYRANNY"
+   "answer": "LOTUS"
   },
   {
    "dir": "across",
-   "answer": "RIG"
+   "answer": "UBER"
   },
   {
    "dir": "across",
-   "answer": "AWARDED"
-  },
-  {
-   "dir": "across",
-   "answer": "DOC"
-  },
-  {
-   "dir": "across",
-   "answer": "AYE"
-  },
-  {
-   "dir": "across",
-   "answer": "DOE"
-  },
-  {
-   "dir": "across",
-   "answer": "YEN"
+   "answer": "MERE"
   },
   {
    "dir": "down",
-   "answer": "SET"
+   "answer": "CLOSURE"
   },
   {
    "dir": "down",
-   "answer": "IVY"
+   "answer": "RATES"
   },
   {
    "dir": "down",
-   "answer": "TERRACE"
+   "answer": "AMEN"
   },
   {
    "dir": "down",
-   "answer": "LONGDAY"
+   "answer": "BELT"
   },
   {
    "dir": "down",
-   "answer": "OWN"
+   "answer": "METER"
   },
   {
    "dir": "down",
-   "answer": "SLY"
+   "answer": "PLUM"
   },
   {
    "dir": "down",
-   "answer": "AIR"
-  },
-  {
-   "dir": "down",
-   "answer": "ADD"
-  },
-  {
-   "dir": "down",
-   "answer": "WOO"
-  },
-  {
-   "dir": "down",
-   "answer": "EYE"
-  },
-  {
-   "dir": "down",
-   "answer": "DEN"
+   "answer": "ROBE"
   }
  ],
- "featured": "YEN"
+ "featured": "CRAB"
 }

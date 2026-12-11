@@ -98,6 +98,7 @@ function main() {
     usage[answer].uses++;
     return k ? { ...all[k], about: all[k].about || base.about } : base; // a fact about the word stays true whatever the clue
   };
+  const written = new Set();
   const emit = (draft, id, extra = {}) => {
     const { puzzle, missing: m } = toIpuz(draft, bank, rotate(draft.date, id));
     m.forEach((w) => missing.add(w));
@@ -107,6 +108,7 @@ function main() {
     draft.featured = featuredOf(draft, puzzle, id);
     Object.assign(puzzle, { 'com.crossmin:featured': draft.featured }, extra);
     fs.writeFileSync(path.join(OUT, `${id}.ipuz`), JSON.stringify(puzzle) + '\n');
+    written.add(`${id}.ipuz`);
     return puzzle;
   };
   fs.mkdirSync(OUT, { recursive: true });
@@ -155,6 +157,8 @@ function main() {
   for (const c of collections) assert.equal(folders.filter((f) => f.categories?.includes(c.category)).length, 1, `${c.slug}: category "${c.category}" must belong to exactly one folder in data/categories.json`);
   save(path.join(OUT, 'categories.json'), folders.map(({ categories = [], ...f }) => ({ ...f, series: collections.filter((c) => categories.includes(c.category) && !c.unlisted).map((c) => c.slug) })));
 
+  // A puzzle whose draft was deleted or regenerated away must not stay servable by its URL.
+  for (const f of fs.readdirSync(OUT)) if (f.endsWith('.ipuz') && !written.has(f)) fs.unlinkSync(path.join(OUT, f));
   console.log(`Built ${index.length} dated puzzles and ${collections.reduce((n, c) => n + c.puzzles.length, 0)} collection puzzles.`);
   if (missing.size) {
     console.error(`Missing clues for ${missing.size} answers:\n${[...missing].sort().join('\n')}`);

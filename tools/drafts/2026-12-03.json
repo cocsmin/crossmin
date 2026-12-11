@@ -1,103 +1,71 @@
 {
  "date": "2026-12-03",
  "rows": [
-  "SUN#CHI",
-  "EGO#YET",
-  "WHOSAYS",
-  "##DON##",
-  "TELLING",
-  "ARE#DOE",
-  "GAS#ERE"
+  "MASS###",
+  "ONCE###",
+  "STRAP##",
+  "TEASING",
+  "##POLAR",
+  "###NONE",
+  "###STAY"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "SUN"
+   "answer": "MASS"
   },
   {
    "dir": "across",
-   "answer": "CHI"
+   "answer": "ONCE"
   },
   {
    "dir": "across",
-   "answer": "EGO"
+   "answer": "STRAP"
   },
   {
    "dir": "across",
-   "answer": "YET"
+   "answer": "TEASING"
   },
   {
    "dir": "across",
-   "answer": "WHOSAYS"
+   "answer": "POLAR"
   },
   {
    "dir": "across",
-   "answer": "DON"
+   "answer": "NONE"
   },
   {
    "dir": "across",
-   "answer": "TELLING"
-  },
-  {
-   "dir": "across",
-   "answer": "ARE"
-  },
-  {
-   "dir": "across",
-   "answer": "DOE"
-  },
-  {
-   "dir": "across",
-   "answer": "GAS"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
+   "answer": "STAY"
   },
   {
    "dir": "down",
-   "answer": "SEW"
+   "answer": "MOST"
   },
   {
    "dir": "down",
-   "answer": "UGH"
+   "answer": "ANTE"
   },
   {
    "dir": "down",
-   "answer": "NOODLES"
+   "answer": "SCRAP"
   },
   {
    "dir": "down",
-   "answer": "CYANIDE"
+   "answer": "SEASONS"
   },
   {
    "dir": "down",
-   "answer": "HEY"
+   "answer": "PILOT"
   },
   {
    "dir": "down",
-   "answer": "ITS"
+   "answer": "NANA"
   },
   {
    "dir": "down",
-   "answer": "SOL"
-  },
-  {
-   "dir": "down",
-   "answer": "TAG"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
-  },
-  {
-   "dir": "down",
-   "answer": "NOR"
-  },
-  {
-   "dir": "down",
-   "answer": "GEE"
+   "answer": "GREY"
   }
  ],
- "featured": "WHOSAYS"
+ "featured": "ANTE"
 }

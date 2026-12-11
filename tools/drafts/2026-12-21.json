@@ -1,103 +1,71 @@
 {
  "date": "2026-12-21",
  "rows": [
-  "CON#DAD",
-  "AHA#ERA",
-  "THIRSTY",
-  "##LIP##",
-  "ORIGINS",
-  "NUN#TOE",
-  "EGG#ERE"
+  "###DISC",
+  "##SINCE",
+  "#HEAVEN",
+  "SERPENT",
+  "CLIENT#",
+  "ALERT##",
+  "MOSS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "CON"
+   "answer": "DISC"
   },
   {
    "dir": "across",
-   "answer": "DAD"
+   "answer": "SINCE"
   },
   {
    "dir": "across",
-   "answer": "AHA"
+   "answer": "HEAVEN"
   },
   {
    "dir": "across",
-   "answer": "ERA"
+   "answer": "SERPENT"
   },
   {
    "dir": "across",
-   "answer": "THIRSTY"
+   "answer": "CLIENT"
   },
   {
    "dir": "across",
-   "answer": "LIP"
+   "answer": "ALERT"
   },
   {
    "dir": "across",
-   "answer": "ORIGINS"
-  },
-  {
-   "dir": "across",
-   "answer": "NUN"
-  },
-  {
-   "dir": "across",
-   "answer": "TOE"
-  },
-  {
-   "dir": "across",
-   "answer": "EGG"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
+   "answer": "MOSS"
   },
   {
    "dir": "down",
-   "answer": "CAT"
+   "answer": "DIAPERS"
   },
   {
    "dir": "down",
-   "answer": "OHH"
+   "answer": "INVENT"
   },
   {
    "dir": "down",
-   "answer": "NAILING"
+   "answer": "SCENT"
   },
   {
    "dir": "down",
-   "answer": "DESPITE"
+   "answer": "CENT"
   },
   {
    "dir": "down",
-   "answer": "ART"
+   "answer": "SERIES"
   },
   {
    "dir": "down",
-   "answer": "DAY"
+   "answer": "HELLO"
   },
   {
    "dir": "down",
-   "answer": "RIG"
-  },
-  {
-   "dir": "down",
-   "answer": "ONE"
-  },
-  {
-   "dir": "down",
-   "answer": "RUG"
-  },
-  {
-   "dir": "down",
-   "answer": "NOR"
-  },
-  {
-   "dir": "down",
-   "answer": "SEE"
+   "answer": "SCAM"
   }
  ],
- "featured": "THIRSTY"
+ "featured": "SERPENT"
 }

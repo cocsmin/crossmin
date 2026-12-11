@@ -1,103 +1,71 @@
 {
  "date": "2026-12-28",
  "rows": [
-  "FED#BED",
-  "EAR#ARE",
-  "ETERNAL",
-  "##AID##",
-  "BAMBINO",
-  "AGE#TAN",
-  "GOD#SHE"
+  "###AGES",
+  "###CODE",
+  "##STAGE",
+  "STARTED",
+  "TALES##",
+  "ACTS###",
+  "BOSS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "FED"
+   "answer": "AGES"
   },
   {
    "dir": "across",
-   "answer": "BED"
+   "answer": "CODE"
   },
   {
    "dir": "across",
-   "answer": "EAR"
+   "answer": "STAGE"
   },
   {
    "dir": "across",
-   "answer": "ARE"
+   "answer": "STARTED"
   },
   {
    "dir": "across",
-   "answer": "ETERNAL"
+   "answer": "TALES"
   },
   {
    "dir": "across",
-   "answer": "AID"
+   "answer": "ACTS"
   },
   {
    "dir": "across",
-   "answer": "BAMBINO"
-  },
-  {
-   "dir": "across",
-   "answer": "AGE"
-  },
-  {
-   "dir": "across",
-   "answer": "TAN"
-  },
-  {
-   "dir": "across",
-   "answer": "GOD"
-  },
-  {
-   "dir": "across",
-   "answer": "SHE"
+   "answer": "BOSS"
   },
   {
    "dir": "down",
-   "answer": "FEE"
+   "answer": "ACTRESS"
   },
   {
    "dir": "down",
-   "answer": "EAT"
+   "answer": "GOATS"
   },
   {
    "dir": "down",
-   "answer": "DREAMED"
+   "answer": "EDGE"
   },
   {
    "dir": "down",
-   "answer": "BANDITS"
+   "answer": "SEED"
   },
   {
    "dir": "down",
-   "answer": "ERA"
+   "answer": "SALTS"
   },
   {
    "dir": "down",
-   "answer": "DEL"
+   "answer": "STAB"
   },
   {
    "dir": "down",
-   "answer": "RIB"
-  },
-  {
-   "dir": "down",
-   "answer": "BAG"
-  },
-  {
-   "dir": "down",
-   "answer": "AGO"
-  },
-  {
-   "dir": "down",
-   "answer": "NAH"
-  },
-  {
-   "dir": "down",
-   "answer": "ONE"
+   "answer": "TACO"
   }
  ],
- "featured": "BAMBINO"
+ "featured": "STARTED"
 }

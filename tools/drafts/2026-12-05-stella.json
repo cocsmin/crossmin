@@ -2,52 +2,60 @@
  "date": "2026-12-05",
  "kind": "stella",
  "rows": [
-  "#GOD#ACT#",
-  "ULNA#HORS",
-  "SEER#AREA",
-  "ENDED#NEW",
-  "##ODORS##",
-  "ILL#TOADS",
-  "TALE#BLUE",
-  "STAY#ISLE",
-  "#ERE#NAY#"
+  "BAM##TIFF",
+  "ICE#HONOR",
+  "DEN#ENTRY",
+  "##TARGET#",
+  "#SIR#UGH#",
+  "#HOTTER##",
+  "DINER#ILL",
+  "EVERY#TIE",
+  "LADY##YET"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "GOD"
+   "answer": "BAM"
   },
   {
    "dir": "across",
-   "answer": "ACT"
+   "answer": "TIFF"
   },
   {
    "dir": "across",
-   "answer": "ULNA"
+   "answer": "ICE"
   },
   {
    "dir": "across",
-   "answer": "HORS"
+   "answer": "HONOR"
   },
   {
    "dir": "across",
-   "answer": "SEER"
+   "answer": "DEN"
   },
   {
    "dir": "across",
-   "answer": "AREA"
+   "answer": "ENTRY"
   },
   {
    "dir": "across",
-   "answer": "ENDED"
+   "answer": "TARGET"
   },
   {
    "dir": "across",
-   "answer": "NEW"
+   "answer": "SIR"
   },
   {
    "dir": "across",
-   "answer": "ODORS"
+   "answer": "UGH"
+  },
+  {
+   "dir": "across",
+   "answer": "HOTTER"
+  },
+  {
+   "dir": "across",
+   "answer": "DINER"
   },
   {
    "dir": "across",
@@ -55,92 +63,76 @@
   },
   {
    "dir": "across",
-   "answer": "TOADS"
+   "answer": "EVERY"
   },
   {
    "dir": "across",
-   "answer": "TALE"
+   "answer": "TIE"
   },
   {
    "dir": "across",
-   "answer": "BLUE"
+   "answer": "LADY"
   },
   {
    "dir": "across",
-   "answer": "STAY"
-  },
-  {
-   "dir": "across",
-   "answer": "ISLE"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
-  },
-  {
-   "dir": "across",
-   "answer": "NAY"
+   "answer": "YET"
   },
   {
    "dir": "down",
-   "answer": "GLEN"
+   "answer": "BID"
   },
   {
    "dir": "down",
-   "answer": "ONEDOLLAR"
+   "answer": "ACE"
   },
   {
    "dir": "down",
-   "answer": "DARED"
+   "answer": "MENTIONED"
   },
   {
    "dir": "down",
-   "answer": "AHA"
+   "answer": "TONGUE"
   },
   {
    "dir": "down",
-   "answer": "CORNSALSA"
+   "answer": "INTEGRITY"
   },
   {
    "dir": "down",
-   "answer": "TREE"
+   "answer": "FORTH"
   },
   {
    "dir": "down",
-   "answer": "USE"
+   "answer": "FRY"
   },
   {
    "dir": "down",
-   "answer": "SAW"
+   "answer": "HER"
   },
   {
    "dir": "down",
-   "answer": "DOT"
+   "answer": "ARTERY"
   },
   {
    "dir": "down",
-   "answer": "ROBIN"
+   "answer": "SHIVA"
   },
   {
    "dir": "down",
-   "answer": "ITS"
+   "answer": "TRY"
   },
   {
    "dir": "down",
-   "answer": "LATE"
+   "answer": "DEL"
   },
   {
    "dir": "down",
-   "answer": "DULY"
+   "answer": "LIE"
   },
   {
    "dir": "down",
-   "answer": "SEE"
-  },
-  {
-   "dir": "down",
-   "answer": "EYE"
+   "answer": "LET"
   }
  ],
- "featured": "ERE"
+ "featured": "ICE"
 }

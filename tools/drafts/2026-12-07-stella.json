@@ -2,132 +2,124 @@
  "date": "2026-12-07",
  "kind": "stella",
  "rows": [
-  "HOW###ALE",
-  "ONE#ERROR",
-  "LID#LIEGE",
-  "LOGOFF###",
-  "ANEW#LAMA",
-  "###NEEDED",
-  "OFFER#ODD",
-  "FLORA#PIE",
-  "FUR###TAD"
+  "DAD#TERMS",
+  "AXE#EQUAL",
+  "TIP#AUNTY",
+  "ASTHMA###",
+  "##HALLS##",
+  "###TESTED",
+  "OPERA#RUE",
+  "FIRED#ARM",
+  "FEEDS#WOO"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "HOW"
+   "answer": "DAD"
   },
   {
    "dir": "across",
-   "answer": "ALE"
+   "answer": "TERMS"
   },
   {
    "dir": "across",
-   "answer": "ONE"
+   "answer": "AXE"
   },
   {
    "dir": "across",
-   "answer": "ERROR"
+   "answer": "EQUAL"
   },
   {
    "dir": "across",
-   "answer": "LID"
+   "answer": "TIP"
   },
   {
    "dir": "across",
-   "answer": "LIEGE"
+   "answer": "AUNTY"
   },
   {
    "dir": "across",
-   "answer": "LOGOFF"
+   "answer": "ASTHMA"
   },
   {
    "dir": "across",
-   "answer": "ANEW"
+   "answer": "HALLS"
   },
   {
    "dir": "across",
-   "answer": "LAMA"
+   "answer": "TESTED"
   },
   {
    "dir": "across",
-   "answer": "NEEDED"
+   "answer": "OPERA"
   },
   {
    "dir": "across",
-   "answer": "OFFER"
+   "answer": "RUE"
   },
   {
    "dir": "across",
-   "answer": "ODD"
+   "answer": "FIRED"
   },
   {
    "dir": "across",
-   "answer": "FLORA"
+   "answer": "ARM"
   },
   {
    "dir": "across",
-   "answer": "PIE"
+   "answer": "FEEDS"
   },
   {
    "dir": "across",
-   "answer": "FUR"
-  },
-  {
-   "dir": "across",
-   "answer": "TAD"
+   "answer": "WOO"
   },
   {
    "dir": "down",
-   "answer": "HOLLA"
+   "answer": "DATA"
   },
   {
    "dir": "down",
-   "answer": "ONION"
+   "answer": "AXIS"
   },
   {
    "dir": "down",
-   "answer": "WEDGE"
+   "answer": "DEPTH"
   },
   {
    "dir": "down",
-   "answer": "ARE"
+   "answer": "TEAMLEADS"
   },
   {
    "dir": "down",
-   "answer": "LOG"
+   "answer": "EQUALS"
   },
   {
    "dir": "down",
-   "answer": "ERE"
+   "answer": "RUN"
   },
   {
    "dir": "down",
-   "answer": "ELF"
+   "answer": "MAT"
   },
   {
    "dir": "down",
-   "answer": "RIFLE"
+   "answer": "SLY"
   },
   {
    "dir": "down",
-   "answer": "OWNER"
+   "answer": "HATRED"
   },
   {
    "dir": "down",
-   "answer": "ADOPT"
+   "answer": "STRAW"
   },
   {
    "dir": "down",
-   "answer": "MEDIA"
+   "answer": "EURO"
   },
   {
    "dir": "down",
-   "answer": "ADDED"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
+   "answer": "DEMO"
   },
   {
    "dir": "down",
@@ -135,12 +127,12 @@
   },
   {
    "dir": "down",
-   "answer": "FLU"
+   "answer": "PIE"
   },
   {
    "dir": "down",
-   "answer": "FOR"
+   "answer": "ERE"
   }
  ],
- "featured": "ONION"
+ "featured": "AXIS"
 }

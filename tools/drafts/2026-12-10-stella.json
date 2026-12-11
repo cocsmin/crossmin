@@ -2,56 +2,64 @@
  "date": "2026-12-10",
  "kind": "stella",
  "rows": [
-  "#VOW##IVY",
-  "MANO##LIE",
-  "AMEN#CLAN",
-  "LOS#JOE##",
-  "ESTRANGED",
-  "##RAW#ARE",
-  "BLOG#CLAM",
-  "OAK##ALSO",
-  "OWE##BYE#"
+  "##SEE#NOW",
+  "##CAR#APE",
+  "GUARANTEE",
+  "ANT#SOUR#",
+  "GATE#TRAY",
+  "#WEAK#ATE",
+  "PARTICLES",
+  "ARE#SOL##",
+  "LED#SPY##"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "VOW"
+   "answer": "SEE"
   },
   {
    "dir": "across",
-   "answer": "IVY"
+   "answer": "NOW"
   },
   {
    "dir": "across",
-   "answer": "MANO"
+   "answer": "CAR"
   },
   {
    "dir": "across",
-   "answer": "LIE"
+   "answer": "APE"
   },
   {
    "dir": "across",
-   "answer": "AMEN"
+   "answer": "GUARANTEE"
   },
   {
    "dir": "across",
-   "answer": "CLAN"
+   "answer": "ANT"
   },
   {
    "dir": "across",
-   "answer": "LOS"
+   "answer": "SOUR"
   },
   {
    "dir": "across",
-   "answer": "JOE"
+   "answer": "GATE"
   },
   {
    "dir": "across",
-   "answer": "ESTRANGED"
+   "answer": "TRAY"
   },
   {
    "dir": "across",
-   "answer": "RAW"
+   "answer": "WEAK"
+  },
+  {
+   "dir": "across",
+   "answer": "ATE"
+  },
+  {
+   "dir": "across",
+   "answer": "PARTICLES"
   },
   {
    "dir": "across",
@@ -59,88 +67,72 @@
   },
   {
    "dir": "across",
-   "answer": "BLOG"
+   "answer": "SOL"
   },
   {
    "dir": "across",
-   "answer": "CLAM"
+   "answer": "LED"
   },
   {
    "dir": "across",
-   "answer": "OAK"
-  },
-  {
-   "dir": "across",
-   "answer": "ALSO"
-  },
-  {
-   "dir": "across",
-   "answer": "OWE"
-  },
-  {
-   "dir": "across",
-   "answer": "BYE"
+   "answer": "SPY"
   },
   {
    "dir": "down",
-   "answer": "VAMOS"
+   "answer": "SCATTERED"
   },
   {
    "dir": "down",
-   "answer": "ONESTROKE"
+   "answer": "EAR"
   },
   {
    "dir": "down",
-   "answer": "WON"
+   "answer": "ERAS"
   },
   {
    "dir": "down",
-   "answer": "ILLEGALLY"
+   "answer": "NATURALLY"
   },
   {
    "dir": "down",
-   "answer": "VIA"
+   "answer": "OPERATE"
   },
   {
    "dir": "down",
-   "answer": "YEN"
+   "answer": "WEE"
   },
   {
    "dir": "down",
-   "answer": "MALE"
+   "answer": "GAG"
   },
   {
    "dir": "down",
-   "answer": "CON"
+   "answer": "UNAWARE"
   },
   {
    "dir": "down",
-   "answer": "JAW"
+   "answer": "NOT"
   },
   {
    "dir": "down",
-   "answer": "RAG"
+   "answer": "EAT"
   },
   {
    "dir": "down",
-   "answer": "ERASE"
+   "answer": "YES"
   },
   {
    "dir": "down",
-   "answer": "DEMO"
+   "answer": "KISS"
   },
   {
    "dir": "down",
-   "answer": "BOO"
+   "answer": "PAL"
   },
   {
    "dir": "down",
-   "answer": "LAW"
-  },
-  {
-   "dir": "down",
-   "answer": "CAB"
+   "answer": "COP"
   }
  ],
- "featured": "AMEN"
+ "featured": "SEE"
 }

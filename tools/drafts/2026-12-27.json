@@ -1,103 +1,71 @@
 {
  "date": "2026-12-27",
  "rows": [
-  "YUP#EVE",
-  "EGO#LOG",
-  "PHONING",
-  "##RAT##",
-  "ACEHIGH",
-  "HAS#SEE",
-  "ANT#TEN"
+  "###PLUS",
+  "###RISE",
+  "##TOKEN",
+  "DEEPEST",
+  "EUROS##",
+  "ARMS###",
+  "LOSE###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "YUP"
+   "answer": "PLUS"
   },
   {
    "dir": "across",
-   "answer": "EVE"
+   "answer": "RISE"
   },
   {
    "dir": "across",
-   "answer": "EGO"
+   "answer": "TOKEN"
   },
   {
    "dir": "across",
-   "answer": "LOG"
+   "answer": "DEEPEST"
   },
   {
    "dir": "across",
-   "answer": "PHONING"
+   "answer": "EUROS"
   },
   {
    "dir": "across",
-   "answer": "RAT"
+   "answer": "ARMS"
   },
   {
    "dir": "across",
-   "answer": "ACEHIGH"
-  },
-  {
-   "dir": "across",
-   "answer": "HAS"
-  },
-  {
-   "dir": "across",
-   "answer": "SEE"
-  },
-  {
-   "dir": "across",
-   "answer": "ANT"
-  },
-  {
-   "dir": "across",
-   "answer": "TEN"
+   "answer": "LOSE"
   },
   {
    "dir": "down",
-   "answer": "YEP"
+   "answer": "PROPOSE"
   },
   {
    "dir": "down",
-   "answer": "UGH"
+   "answer": "LIKES"
   },
   {
    "dir": "down",
-   "answer": "POOREST"
+   "answer": "USES"
   },
   {
    "dir": "down",
-   "answer": "ELITIST"
+   "answer": "SENT"
   },
   {
    "dir": "down",
-   "answer": "VON"
+   "answer": "TERMS"
   },
   {
    "dir": "down",
-   "answer": "EGG"
+   "answer": "DEAL"
   },
   {
    "dir": "down",
-   "answer": "NAH"
-  },
-  {
-   "dir": "down",
-   "answer": "AHA"
-  },
-  {
-   "dir": "down",
-   "answer": "CAN"
-  },
-  {
-   "dir": "down",
-   "answer": "GEE"
-  },
-  {
-   "dir": "down",
-   "answer": "HEN"
+   "answer": "EURO"
   }
  ],
- "featured": "PHONING"
+ "featured": "EURO"
 }

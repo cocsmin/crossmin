@@ -2,145 +2,145 @@
  "date": "2026-12-11",
  "kind": "stella",
  "rows": [
-  "##BAT#BRA",
-  "PROXY#LAD",
-  "ROLEPLAYS",
-  "ODD#EAT##",
-  "#SPY#MAN#",
-  "##RUB#NOD",
-  "TRIMESTER",
-  "RUN#TELLY",
-  "YET#SAY##"
+  "LOS##GEM#",
+  "OUT#TODAY",
+  "GRATITUDE",
+  "##TON#CAP",
+  "#SEW#JAM#",
+  "ACT#MET##",
+  "NARCOTICS",
+  "DREAM#OUI",
+  "#YEN##NET"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "BAT"
+   "answer": "LOS"
   },
   {
    "dir": "across",
-   "answer": "BRA"
+   "answer": "GEM"
   },
   {
    "dir": "across",
-   "answer": "PROXY"
+   "answer": "OUT"
   },
   {
    "dir": "across",
-   "answer": "LAD"
+   "answer": "TODAY"
   },
   {
    "dir": "across",
-   "answer": "ROLEPLAYS"
+   "answer": "GRATITUDE"
   },
   {
    "dir": "across",
-   "answer": "ODD"
+   "answer": "TON"
   },
   {
    "dir": "across",
-   "answer": "EAT"
+   "answer": "CAP"
   },
   {
    "dir": "across",
-   "answer": "SPY"
+   "answer": "SEW"
   },
   {
    "dir": "across",
-   "answer": "MAN"
+   "answer": "JAM"
   },
   {
    "dir": "across",
-   "answer": "RUB"
+   "answer": "ACT"
   },
   {
    "dir": "across",
-   "answer": "NOD"
+   "answer": "MET"
   },
   {
    "dir": "across",
-   "answer": "TRIMESTER"
+   "answer": "NARCOTICS"
   },
   {
    "dir": "across",
-   "answer": "RUN"
+   "answer": "DREAM"
   },
   {
    "dir": "across",
-   "answer": "TELLY"
+   "answer": "OUI"
   },
   {
    "dir": "across",
-   "answer": "YET"
+   "answer": "YEN"
   },
   {
    "dir": "across",
-   "answer": "SAY"
+   "answer": "NET"
   },
   {
    "dir": "down",
-   "answer": "BOLDPRINT"
+   "answer": "LOG"
   },
   {
    "dir": "down",
-   "answer": "AXE"
+   "answer": "OUR"
   },
   {
    "dir": "down",
-   "answer": "TYPE"
+   "answer": "STATETREE"
   },
   {
    "dir": "down",
-   "answer": "BLATANTLY"
+   "answer": "GOT"
   },
   {
    "dir": "down",
-   "answer": "RAY"
+   "answer": "EDUCATION"
   },
   {
    "dir": "down",
-   "answer": "ADS"
+   "answer": "MADAM"
   },
   {
    "dir": "down",
-   "answer": "PRO"
+   "answer": "TIN"
   },
   {
    "dir": "down",
-   "answer": "RODS"
+   "answer": "YEP"
   },
   {
    "dir": "down",
-   "answer": "LAM"
+   "answer": "TOW"
   },
   {
    "dir": "down",
-   "answer": "YUM"
+   "answer": "SCARY"
   },
   {
    "dir": "down",
-   "answer": "NOEL"
+   "answer": "JET"
   },
   {
    "dir": "down",
-   "answer": "BETS"
+   "answer": "AND"
   },
   {
    "dir": "down",
-   "answer": "DRY"
+   "answer": "MOM"
   },
   {
    "dir": "down",
-   "answer": "TRY"
+   "answer": "CAN"
   },
   {
    "dir": "down",
-   "answer": "RUE"
+   "answer": "CUE"
   },
   {
    "dir": "down",
-   "answer": "SEA"
+   "answer": "SIT"
   }
  ],
- "featured": "NOD"
+ "featured": "OUI"
 }

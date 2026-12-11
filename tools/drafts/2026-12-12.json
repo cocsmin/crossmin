@@ -1,103 +1,71 @@
 {
  "date": "2026-12-12",
  "rows": [
-  "LAM#ADS",
-  "EYE#DOE",
-  "TERRACE",
-  "##MOP##",
-  "SCATTER",
-  "OUI#ERE",
-  "LED#DAD"
+  "SWAT###",
+  "HALE###",
+  "IDEAS##",
+  "PERCENT",
+  "##THREE",
+  "###EVEN",
+  "###REDS"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "LAM"
+   "answer": "SWAT"
   },
   {
    "dir": "across",
-   "answer": "ADS"
+   "answer": "HALE"
   },
   {
    "dir": "across",
-   "answer": "EYE"
+   "answer": "IDEAS"
   },
   {
    "dir": "across",
-   "answer": "DOE"
+   "answer": "PERCENT"
   },
   {
    "dir": "across",
-   "answer": "TERRACE"
+   "answer": "THREE"
   },
   {
    "dir": "across",
-   "answer": "MOP"
+   "answer": "EVEN"
   },
   {
    "dir": "across",
-   "answer": "SCATTER"
-  },
-  {
-   "dir": "across",
-   "answer": "OUI"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
-  },
-  {
-   "dir": "across",
-   "answer": "LED"
-  },
-  {
-   "dir": "across",
-   "answer": "DAD"
+   "answer": "REDS"
   },
   {
    "dir": "down",
-   "answer": "LET"
+   "answer": "SHIP"
   },
   {
    "dir": "down",
-   "answer": "AYE"
+   "answer": "WADE"
   },
   {
    "dir": "down",
-   "answer": "MERMAID"
+   "answer": "ALERT"
   },
   {
    "dir": "down",
-   "answer": "ADAPTED"
+   "answer": "TEACHER"
   },
   {
    "dir": "down",
-   "answer": "DOC"
+   "answer": "SERVE"
   },
   {
    "dir": "down",
-   "answer": "SEE"
+   "answer": "NEED"
   },
   {
    "dir": "down",
-   "answer": "ROT"
-  },
-  {
-   "dir": "down",
-   "answer": "SOL"
-  },
-  {
-   "dir": "down",
-   "answer": "CUE"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
-  },
-  {
-   "dir": "down",
-   "answer": "RED"
+   "answer": "TENS"
   }
  ],
- "featured": "TERRACE"
+ "featured": "PERCENT"
 }

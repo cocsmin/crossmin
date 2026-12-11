@@ -1,103 +1,71 @@
 {
  "date": "2026-12-05",
  "rows": [
-  "TOY#HER",
-  "OUI#ARE",
-  "PREWRAP",
-  "##LAM##",
-  "BEDSIDE",
-  "AYE#NOR",
-  "RED#GEE"
+  "ALAS###",
+  "RULE###",
+  "CRANE##",
+  "HERSELF",
+  "##MORAL",
+  "###RITE",
+  "###SEED"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "TOY"
+   "answer": "ALAS"
   },
   {
    "dir": "across",
-   "answer": "HER"
+   "answer": "RULE"
   },
   {
    "dir": "across",
-   "answer": "OUI"
+   "answer": "CRANE"
   },
   {
    "dir": "across",
-   "answer": "ARE"
+   "answer": "HERSELF"
   },
   {
    "dir": "across",
-   "answer": "PREWRAP"
+   "answer": "MORAL"
   },
   {
    "dir": "across",
-   "answer": "LAM"
+   "answer": "RITE"
   },
   {
    "dir": "across",
-   "answer": "BEDSIDE"
-  },
-  {
-   "dir": "across",
-   "answer": "AYE"
-  },
-  {
-   "dir": "across",
-   "answer": "NOR"
-  },
-  {
-   "dir": "across",
-   "answer": "RED"
-  },
-  {
-   "dir": "across",
-   "answer": "GEE"
+   "answer": "SEED"
   },
   {
    "dir": "down",
-   "answer": "TOP"
+   "answer": "ARCH"
   },
   {
    "dir": "down",
-   "answer": "OUR"
+   "answer": "LURE"
   },
   {
    "dir": "down",
-   "answer": "YIELDED"
+   "answer": "ALARM"
   },
   {
    "dir": "down",
-   "answer": "HARMING"
+   "answer": "SENSORS"
   },
   {
    "dir": "down",
-   "answer": "ERA"
+   "answer": "EERIE"
   },
   {
    "dir": "down",
-   "answer": "REP"
+   "answer": "LATE"
   },
   {
    "dir": "down",
-   "answer": "WAS"
-  },
-  {
-   "dir": "down",
-   "answer": "BAR"
-  },
-  {
-   "dir": "down",
-   "answer": "EYE"
-  },
-  {
-   "dir": "down",
-   "answer": "DOE"
-  },
-  {
-   "dir": "down",
-   "answer": "ERE"
+   "answer": "FLED"
   }
  ],
- "featured": "PREWRAP"
+ "featured": "HERSELF"
 }

@@ -1,103 +1,71 @@
 {
  "date": "2026-12-04",
  "rows": [
-  "BAY#MAP",
-  "ERA#AGE",
-  "EMPEROR",
-  "##PAT##",
-  "SPIRITS",
-  "HEN#AHA",
-  "EGG#LET"
+  "###POLO",
+  "###RUIN",
+  "##TOTAL",
+  "GROCERY",
+  "LOWER##",
+  "USES###",
+  "EELS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "BAY"
+   "answer": "POLO"
   },
   {
    "dir": "across",
-   "answer": "MAP"
+   "answer": "RUIN"
   },
   {
    "dir": "across",
-   "answer": "ERA"
+   "answer": "TOTAL"
   },
   {
    "dir": "across",
-   "answer": "AGE"
+   "answer": "GROCERY"
   },
   {
    "dir": "across",
-   "answer": "EMPEROR"
+   "answer": "LOWER"
   },
   {
    "dir": "across",
-   "answer": "PAT"
+   "answer": "USES"
   },
   {
    "dir": "across",
-   "answer": "SPIRITS"
-  },
-  {
-   "dir": "across",
-   "answer": "HEN"
-  },
-  {
-   "dir": "across",
-   "answer": "AHA"
-  },
-  {
-   "dir": "across",
-   "answer": "EGG"
-  },
-  {
-   "dir": "across",
-   "answer": "LET"
+   "answer": "EELS"
   },
   {
    "dir": "down",
-   "answer": "BEE"
+   "answer": "PROCESS"
   },
   {
    "dir": "down",
-   "answer": "ARM"
+   "answer": "OUTER"
   },
   {
    "dir": "down",
-   "answer": "YAPPING"
+   "answer": "LIAR"
   },
   {
    "dir": "down",
-   "answer": "MARTIAL"
+   "answer": "ONLY"
   },
   {
    "dir": "down",
-   "answer": "AGO"
+   "answer": "TOWEL"
   },
   {
    "dir": "down",
-   "answer": "PER"
+   "answer": "GLUE"
   },
   {
    "dir": "down",
-   "answer": "EAR"
-  },
-  {
-   "dir": "down",
-   "answer": "SHE"
-  },
-  {
-   "dir": "down",
-   "answer": "PEG"
-  },
-  {
-   "dir": "down",
-   "answer": "THE"
-  },
-  {
-   "dir": "down",
-   "answer": "SAT"
+   "answer": "ROSE"
   }
  ],
- "featured": "EMPEROR"
+ "featured": "EELS"
 }

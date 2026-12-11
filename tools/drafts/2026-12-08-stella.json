@@ -2,145 +2,145 @@
  "date": "2026-12-08",
  "kind": "stella",
  "rows": [
-  "WHY##OUT#",
-  "OUI#FORAY",
-  "WHEREFORE",
-  "##LIE#LOS",
-  "#ADD#NOT#",
-  "BUS#LOG##",
-  "EDITORIAL",
-  "TIGHT#SHE",
-  "#ONE##TAG"
+  "##JOE#WOW",
+  "SPOIL#AAH",
+  "PUBLICITY",
+  "ABS#MATH#",
+  "###PIT###",
+  "#CLAN#WAH",
+  "WHATABORE",
+  "AIM#TOOTH",
+  "RAP#END##"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "WHY"
+   "answer": "JOE"
   },
   {
    "dir": "across",
-   "answer": "OUT"
-  },
-  {
-   "dir": "across",
-   "answer": "OUI"
-  },
-  {
-   "dir": "across",
-   "answer": "FORAY"
-  },
-  {
-   "dir": "across",
-   "answer": "WHEREFORE"
-  },
-  {
-   "dir": "across",
-   "answer": "LIE"
-  },
-  {
-   "dir": "across",
-   "answer": "LOS"
-  },
-  {
-   "dir": "across",
-   "answer": "ADD"
-  },
-  {
-   "dir": "across",
-   "answer": "NOT"
-  },
-  {
-   "dir": "across",
-   "answer": "BUS"
-  },
-  {
-   "dir": "across",
-   "answer": "LOG"
-  },
-  {
-   "dir": "across",
-   "answer": "EDITORIAL"
-  },
-  {
-   "dir": "across",
-   "answer": "TIGHT"
-  },
-  {
-   "dir": "across",
-   "answer": "SHE"
-  },
-  {
-   "dir": "across",
-   "answer": "ONE"
-  },
-  {
-   "dir": "across",
-   "answer": "TAG"
-  },
-  {
-   "dir": "down",
    "answer": "WOW"
   },
   {
-   "dir": "down",
-   "answer": "HUH"
+   "dir": "across",
+   "answer": "SPOIL"
+  },
+  {
+   "dir": "across",
+   "answer": "AAH"
+  },
+  {
+   "dir": "across",
+   "answer": "PUBLICITY"
+  },
+  {
+   "dir": "across",
+   "answer": "ABS"
+  },
+  {
+   "dir": "across",
+   "answer": "MATH"
+  },
+  {
+   "dir": "across",
+   "answer": "PIT"
+  },
+  {
+   "dir": "across",
+   "answer": "CLAN"
+  },
+  {
+   "dir": "across",
+   "answer": "WAH"
+  },
+  {
+   "dir": "across",
+   "answer": "WHATABORE"
+  },
+  {
+   "dir": "across",
+   "answer": "AIM"
+  },
+  {
+   "dir": "across",
+   "answer": "TOOTH"
+  },
+  {
+   "dir": "across",
+   "answer": "RAP"
+  },
+  {
+   "dir": "across",
+   "answer": "END"
   },
   {
    "dir": "down",
-   "answer": "YIELDSIGN"
+   "answer": "JOBS"
   },
   {
    "dir": "down",
-   "answer": "OOF"
+   "answer": "OIL"
   },
   {
    "dir": "down",
-   "answer": "UROLOGIST"
+   "answer": "ELIMINATE"
   },
   {
    "dir": "down",
-   "answer": "TAROT"
+   "answer": "WAIT"
   },
   {
    "dir": "down",
-   "answer": "FEE"
+   "answer": "OATH"
   },
   {
    "dir": "down",
-   "answer": "YES"
+   "answer": "WHY"
   },
   {
    "dir": "down",
-   "answer": "RID"
+   "answer": "SPA"
   },
   {
    "dir": "down",
-   "answer": "AUDIO"
+   "answer": "PUB"
   },
   {
    "dir": "down",
-   "answer": "NOR"
+   "answer": "CAT"
   },
   {
    "dir": "down",
-   "answer": "BET"
+   "answer": "PAT"
   },
   {
    "dir": "down",
-   "answer": "LOT"
+   "answer": "CHIA"
   },
   {
    "dir": "down",
-   "answer": "THE"
+   "answer": "LAMP"
   },
   {
    "dir": "down",
-   "answer": "AHA"
+   "answer": "WOOD"
   },
   {
    "dir": "down",
-   "answer": "LEG"
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "HEH"
+  },
+  {
+   "dir": "down",
+   "answer": "WAR"
+  },
+  {
+   "dir": "down",
+   "answer": "BON"
   }
  ],
- "featured": "OUI"
+ "featured": "SPA"
 }

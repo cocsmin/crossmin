@@ -2,56 +2,56 @@
  "date": "2026-12-12",
  "kind": "stella",
  "rows": [
-  "PUB###GOT",
-  "SNARE#OUI",
-  "STRAY#ERE",
-  "TIMBERS##",
-  "#LAB#EVE#",
-  "##GINFIZZ",
-  "OWN#EERIE",
-  "DOE#TRANS",
-  "DOT###LET"
+  "#DON#RID#",
+  "NOPE#ACID",
+  "ANEW#DEAR",
+  "HER#BADLY",
+  "##ALARM##",
+  "ACTOR#OWN",
+  "LOIN#ECHO",
+  "LOVE#SHED",
+  "#PER#SAW#"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "PUB"
+   "answer": "DON"
   },
   {
    "dir": "across",
-   "answer": "GOT"
+   "answer": "RID"
   },
   {
    "dir": "across",
-   "answer": "SNARE"
+   "answer": "NOPE"
   },
   {
    "dir": "across",
-   "answer": "OUI"
+   "answer": "ACID"
   },
   {
    "dir": "across",
-   "answer": "STRAY"
+   "answer": "ANEW"
   },
   {
    "dir": "across",
-   "answer": "ERE"
+   "answer": "DEAR"
   },
   {
    "dir": "across",
-   "answer": "TIMBERS"
+   "answer": "HER"
   },
   {
    "dir": "across",
-   "answer": "LAB"
+   "answer": "BADLY"
   },
   {
    "dir": "across",
-   "answer": "EVE"
+   "answer": "ALARM"
   },
   {
    "dir": "across",
-   "answer": "GINFIZZ"
+   "answer": "ACTOR"
   },
   {
    "dir": "across",
@@ -59,80 +59,88 @@
   },
   {
    "dir": "across",
-   "answer": "EERIE"
+   "answer": "LOIN"
   },
   {
    "dir": "across",
-   "answer": "DOE"
+   "answer": "ECHO"
   },
   {
    "dir": "across",
-   "answer": "TRANS"
+   "answer": "LOVE"
   },
   {
    "dir": "across",
-   "answer": "DOT"
+   "answer": "SHED"
   },
   {
    "dir": "across",
-   "answer": "LET"
+   "answer": "PER"
+  },
+  {
+   "dir": "across",
+   "answer": "SAW"
   },
   {
    "dir": "down",
-   "answer": "PSST"
+   "answer": "DONE"
   },
   {
    "dir": "down",
-   "answer": "UNTIL"
+   "answer": "OPERATIVE"
   },
   {
    "dir": "down",
-   "answer": "BARMAGNET"
+   "answer": "NEW"
   },
   {
    "dir": "down",
-   "answer": "GOESVIRAL"
+   "answer": "RADAR"
   },
   {
    "dir": "down",
-   "answer": "OUR"
+   "answer": "ICEDMOCHA"
   },
   {
    "dir": "down",
-   "answer": "TIE"
+   "answer": "DIAL"
   },
   {
    "dir": "down",
-   "answer": "RABBI"
+   "answer": "NAH"
   },
   {
    "dir": "down",
-   "answer": "EYE"
+   "answer": "DRY"
   },
   {
    "dir": "down",
-   "answer": "REFER"
+   "answer": "BAR"
   },
   {
    "dir": "down",
-   "answer": "EZINE"
+   "answer": "LONER"
   },
   {
    "dir": "down",
-   "answer": "NET"
+   "answer": "ALL"
   },
   {
    "dir": "down",
-   "answer": "ZEST"
+   "answer": "COOP"
   },
   {
    "dir": "down",
-   "answer": "ODD"
+   "answer": "WHEW"
   },
   {
    "dir": "down",
-   "answer": "WOO"
+   "answer": "NOD"
+  },
+  {
+   "dir": "down",
+   "answer": "ESS"
   }
  ],
- "featured": "OUI"
+ "featured": "DRY"
 }

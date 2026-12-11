@@ -1,103 +1,71 @@
 {
  "date": "2026-12-25",
  "rows": [
-  "RAM#POP",
-  "ICE#OWE",
-  "DENYING",
-  "##TEN##",
-  "MEISTER",
-  "AGO#ERE",
-  "TON#DAD"
+  "###IRIS",
+  "###NOSE",
+  "##WHOLE",
+  "SWEATER",
+  "WALLS##",
+  "IDLE###",
+  "MESS###"
  ],
  "answers": [
   {
    "dir": "across",
-   "answer": "RAM"
+   "answer": "IRIS"
   },
   {
    "dir": "across",
-   "answer": "POP"
+   "answer": "NOSE"
   },
   {
    "dir": "across",
-   "answer": "ICE"
+   "answer": "WHOLE"
   },
   {
    "dir": "across",
-   "answer": "OWE"
+   "answer": "SWEATER"
   },
   {
    "dir": "across",
-   "answer": "DENYING"
+   "answer": "WALLS"
   },
   {
    "dir": "across",
-   "answer": "TEN"
+   "answer": "IDLE"
   },
   {
    "dir": "across",
-   "answer": "MEISTER"
-  },
-  {
-   "dir": "across",
-   "answer": "AGO"
-  },
-  {
-   "dir": "across",
-   "answer": "ERE"
-  },
-  {
-   "dir": "across",
-   "answer": "TON"
-  },
-  {
-   "dir": "across",
-   "answer": "DAD"
+   "answer": "MESS"
   },
   {
    "dir": "down",
-   "answer": "RID"
+   "answer": "INHALES"
   },
   {
    "dir": "down",
-   "answer": "ACE"
+   "answer": "ROOTS"
   },
   {
    "dir": "down",
-   "answer": "MENTION"
+   "answer": "ISLE"
   },
   {
    "dir": "down",
-   "answer": "POINTED"
+   "answer": "SEER"
   },
   {
    "dir": "down",
-   "answer": "OWN"
+   "answer": "WELLS"
   },
   {
    "dir": "down",
-   "answer": "PEG"
+   "answer": "SWIM"
   },
   {
    "dir": "down",
-   "answer": "YES"
-  },
-  {
-   "dir": "down",
-   "answer": "MAT"
-  },
-  {
-   "dir": "down",
-   "answer": "EGO"
-  },
-  {
-   "dir": "down",
-   "answer": "ERA"
-  },
-  {
-   "dir": "down",
-   "answer": "RED"
+   "answer": "WADE"
   }
  ],
- "featured": "DENYING"
+ "featured": "WELLS"
 }
