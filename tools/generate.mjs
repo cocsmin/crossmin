@@ -38,7 +38,7 @@ async function download(base, file) {
 const PARTIAL = new Set('i my we you a an the to of in on at by for so as or and is it me us up be am are was no not too'.split(' '));
 // Allowed in the list but not what anyone wants in a friendly mini.
 // Second line: legal but joyless fill found while reviewing generated grids.
-const BLOCK = new Set(['ANUS', 'ARSE', 'ASS', 'ASSES', 'BOOBS', 'BUTT', 'CRAP', 'DAMN', 'NAZI', 'NAZIS', 'NEGRA', 'PENIS', 'PORN', 'RAPE', 'SEXY', 'SLUT', 'TITS', 'TURDS', 'ISIS', 'KKK',
+const BLOCK = new Set(['ANAL', 'ANUS', 'ARSE', 'ASS', 'ASSES', 'BOOBS', 'BUTT', 'CRAP', 'DAMN', 'NAZI', 'NAZIS', 'NEGRA', 'PENIS', 'PORN', 'RAPE', 'SEXY', 'SLUT', 'TITS', 'TURDS', 'ISIS', 'KKK',
   'HEE', 'HON', 'LES', 'NAE', 'NAW', 'EEP', 'ELS', 'OPS', 'ACIDTAB', 'EMEET', 'METH', 'BONG', 'GHB', 'LSD', 'COKE', 'HIGHON', 'STONED',
   'ACESPEC', 'ADUNITS', 'EGOSURF', 'EMSPACE', 'EROTICA', 'HEHHEHS', 'NERDRAP', 'SPOTADS', 'STEPUPS', 'THA', 'UHH', 'EELPIES', 'EELROLL', 'SHEGOAT', 'YOTEAMO', 'JOINNOW', 'PEE', 'GEISHAS', 'TOETAGS', 'ATELATE', 'KEPTMEN', 'LIETEST', 'MOREPAY', 'RYEBEER', 'RYESEED', 'XYPLANE', 'EROGENOUS', 'GOESSOLAR', 'OCEANTIDE', 'OLDPERSON', 'ONEHITTER', 'SHEDATEAR', 'ARTPOSTER', 'TEAMGAMES', 'ACTEDMAD', 'WERESET', 'HARDAGREE', 'ADSLOGANS', 'ATEALONE', 'NARROWGAP', 'USAGENOTE', 'DOESSHOTS', 'STEEPHILL', 'FLEWAKITE', 'LABORSONG', 'WAVYARROW', 'BWANA', 'WOAH', 'OPERAFANS', 'MAINENTRY', 'RURALAREA', 'CENSORBAR',
   'ARFED', 'HIALL', 'OCTAD', 'SACRA', 'XAXES', 'LDOPA', 'SDSU', 'HSU', 'SSR', 'ATS', 'AAVE', 'GSA', 'LYES', 'XES', 'NANAS', 'IOTAS', 'LIRAS', 'ERM', 'SLO', 'MDT', 'TSO', 'LOA', 'DIS', 'XEM', 'SEX', 'YEE', 'TEM', 'OKING', 'MES', 'ELL', 'SKAI']);

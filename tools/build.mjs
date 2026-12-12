@@ -78,7 +78,7 @@ function main() {
   // Builds one puzzle file. Returns the ipuz, or null when clues are missing.
   // Clue rotation: a word may come back, but its clue can't repeat within a week (nor twice on one day).
   // Every use is logged in data/clue-usage.json: word -> uses, clues available, and which clue each puzzle got.
-  const GAP = 7, lastUse = new Map(), usage = {};
+  const GAP = 30, lastUse = new Map(), usage = {}, short = new Map(); // a clue rests 30 days before it can come back
   // A clue that names another answer in the same grid gives it away, so such a clue is skipped when another is free.
   // Same rule as the leak test in tests/generate.test.mjs: short answers as whole words, 5+ letters anywhere in the letters.
   const names = (e, others) => [e.clue, e.nudge].some((text) => others.some((w) => (w.length <= 4
@@ -92,7 +92,7 @@ function main() {
     const free = (i) => day === null || last[i] === undefined || day - last[i] >= GAP;
     let k = all.findIndex((e, i) => free(i) && !names(e, others));
     if (k < 0) k = all.findIndex((_, i) => free(i)); // every free clue names a grid word: reported by the leak test
-    if (k < 0) throw new Error(`${answer} on ${date}: all ${all.length} of its clues were used in the last ${GAP} days. Add ${answer}/${all.length + 1} to data/clues.txt.`);
+    if (k < 0) { short.set(answer, Math.max(short.get(answer) ?? 0, all.length + 1)); k = 0; } // reported all together at the end
     if (day !== null) { last[k] = day; lastUse.set(answer, last); }
     (usage[answer] ??= { uses: 0, clues: all.length, log: [] }).log.push([id, k + 1]);
     usage[answer].uses++;
@@ -149,6 +149,7 @@ function main() {
     // unlisted: playable by direct link but not shown in any folder (personal series without a rights holder's permission).
     if (puzzles.length) collections.push({ slug: col.slug, category: col.category, title: typeset(col.title), subtitle: typeset(col.subtitle), blurb: typeset(col.blurb), notice: typeset(col.notice), ...(col.skin && { skin: col.skin }), ...(col.unlisted && { unlisted: true }), puzzles });
   }
+  if (short.size) throw new Error(`Clues used again within ${GAP} days. Add these to data/clues.txt:\n${[...short].map(([w, n]) => `${w}: needs at least ${n} clues`).join('\n')}`);
   save(path.join(ROOT, 'data/clue-usage.json'), Object.fromEntries(Object.entries(usage).sort(([a], [b]) => a.localeCompare(b))));
   save(path.join(OUT, 'collections.json'), collections);
 
