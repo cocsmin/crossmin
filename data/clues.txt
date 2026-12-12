@@ -2019,7 +2019,7 @@ NEED/2 | What a want isn't | "___ for Speed" (racing games)
 INTO/2 | Crazy about | Inside, like a room
 STAGE/2 | Platform in a theatre | Put on, as a play
 ACTRESS/2 | Dame Judi Dench, by trade | Hollywood star, perhaps
-GOATS/2 | Kids' parents, literally | Bearded farm animals
+GOATS/2 | Bearded farm animals with horns | Petting-zoo favourites that nibble your sleeve
 STARTED/2 | Began | Jumped in fright
 TALES/2 | Fables | "Canterbury ___" (Chaucer)
 IDLE/2 | Like an engine running in park | "Bone ___" (very lazy)
