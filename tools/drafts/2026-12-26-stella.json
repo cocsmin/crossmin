@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-26",
+ "kind": "stella",
+ "rows": [
+  "#TAG##COP",
+  "YADA#SOFA",
+  "ENDS#LOFT",
+  "SKI#TOP##",
+  "#SCREWED#",
+  "##TAN#ROB",
+  "WAIT#NANA",
+  "ALOE#ATOM",
+  "HEN##PER#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TAG"
+  },
+  {
+   "dir": "across",
+   "answer": "COP"
+  },
+  {
+   "dir": "across",
+   "answer": "YADA"
+  },
+  {
+   "dir": "across",
+   "answer": "SOFA"
+  },
+  {
+   "dir": "across",
+   "answer": "ENDS"
+  },
+  {
+   "dir": "across",
+   "answer": "LOFT"
+  },
+  {
+   "dir": "across",
+   "answer": "SKI"
+  },
+  {
+   "dir": "across",
+   "answer": "TOP"
+  },
+  {
+   "dir": "across",
+   "answer": "SCREWED"
+  },
+  {
+   "dir": "across",
+   "answer": "TAN"
+  },
+  {
+   "dir": "across",
+   "answer": "ROB"
+  },
+  {
+   "dir": "across",
+   "answer": "WAIT"
+  },
+  {
+   "dir": "across",
+   "answer": "NANA"
+  },
+  {
+   "dir": "across",
+   "answer": "ALOE"
+  },
+  {
+   "dir": "across",
+   "answer": "ATOM"
+  },
+  {
+   "dir": "across",
+   "answer": "HEN"
+  },
+  {
+   "dir": "across",
+   "answer": "PER"
+  },
+  {
+   "dir": "down",
+   "answer": "TANKS"
+  },
+  {
+   "dir": "down",
+   "answer": "ADDICTION"
+  },
+  {
+   "dir": "down",
+   "answer": "GAS"
+  },
+  {
+   "dir": "down",
+   "answer": "COOPERATE"
+  },
+  {
+   "dir": "down",
+   "answer": "OFF"
+  },
+  {
+   "dir": "down",
+   "answer": "PAT"
+  },
+  {
+   "dir": "down",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "SLOW"
+  },
+  {
+   "dir": "down",
+   "answer": "TEN"
+  },
+  {
+   "dir": "down",
+   "answer": "RATE"
+  },
+  {
+   "dir": "down",
+   "answer": "DONOR"
+  },
+  {
+   "dir": "down",
+   "answer": "BAM"
+  },
+  {
+   "dir": "down",
+   "answer": "WAH"
+  },
+  {
+   "dir": "down",
+   "answer": "ALE"
+  },
+  {
+   "dir": "down",
+   "answer": "NAP"
+  }
+ ],
+ "featured": "ADDICTION"
+}

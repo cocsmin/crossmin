@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-21",
+ "kind": "stella",
+ "rows": [
+  "#HID##SPA",
+  "SALE#SCAN",
+  "HILL#EASY",
+  "ERE#RATS#",
+  "##GHOST##",
+  "#BAIT#ERA",
+  "BALD#TRES",
+  "ABLE#WEEK",
+  "YAY##ODD#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HID"
+  },
+  {
+   "dir": "across",
+   "answer": "SPA"
+  },
+  {
+   "dir": "across",
+   "answer": "SALE"
+  },
+  {
+   "dir": "across",
+   "answer": "SCAN"
+  },
+  {
+   "dir": "across",
+   "answer": "HILL"
+  },
+  {
+   "dir": "across",
+   "answer": "EASY"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "RATS"
+  },
+  {
+   "dir": "across",
+   "answer": "GHOST"
+  },
+  {
+   "dir": "across",
+   "answer": "BAIT"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "BALD"
+  },
+  {
+   "dir": "across",
+   "answer": "TRES"
+  },
+  {
+   "dir": "across",
+   "answer": "ABLE"
+  },
+  {
+   "dir": "across",
+   "answer": "WEEK"
+  },
+  {
+   "dir": "across",
+   "answer": "YAY"
+  },
+  {
+   "dir": "across",
+   "answer": "ODD"
+  },
+  {
+   "dir": "down",
+   "answer": "HAIR"
+  },
+  {
+   "dir": "down",
+   "answer": "ILLEGALLY"
+  },
+  {
+   "dir": "down",
+   "answer": "DEL"
+  },
+  {
+   "dir": "down",
+   "answer": "SCATTERED"
+  },
+  {
+   "dir": "down",
+   "answer": "PASS"
+  },
+  {
+   "dir": "down",
+   "answer": "ANY"
+  },
+  {
+   "dir": "down",
+   "answer": "SHE"
+  },
+  {
+   "dir": "down",
+   "answer": "SEAS"
+  },
+  {
+   "dir": "down",
+   "answer": "ROT"
+  },
+  {
+   "dir": "down",
+   "answer": "HIDE"
+  },
+  {
+   "dir": "down",
+   "answer": "BABA"
+  },
+  {
+   "dir": "down",
+   "answer": "REED"
+  },
+  {
+   "dir": "down",
+   "answer": "ASK"
+  },
+  {
+   "dir": "down",
+   "answer": "BAY"
+  },
+  {
+   "dir": "down",
+   "answer": "TWO"
+  }
+ ],
+ "featured": "SPA"
+}

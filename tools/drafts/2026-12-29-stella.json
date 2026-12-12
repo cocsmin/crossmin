@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-29",
+ "kind": "stella",
+ "rows": [
+  "ARGH##RUB",
+  "BARE#SOME",
+  "LIAR#HOME",
+  "END#MOM##",
+  "#SUMMERS#",
+  "##AIM#AHA",
+  "PALS#STIR",
+  "OILS#HERE",
+  "TRY##ESTA"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "ARGH"
+  },
+  {
+   "dir": "across",
+   "answer": "RUB"
+  },
+  {
+   "dir": "across",
+   "answer": "BARE"
+  },
+  {
+   "dir": "across",
+   "answer": "SOME"
+  },
+  {
+   "dir": "across",
+   "answer": "LIAR"
+  },
+  {
+   "dir": "across",
+   "answer": "HOME"
+  },
+  {
+   "dir": "across",
+   "answer": "END"
+  },
+  {
+   "dir": "across",
+   "answer": "MOM"
+  },
+  {
+   "dir": "across",
+   "answer": "SUMMERS"
+  },
+  {
+   "dir": "across",
+   "answer": "AIM"
+  },
+  {
+   "dir": "across",
+   "answer": "AHA"
+  },
+  {
+   "dir": "across",
+   "answer": "PALS"
+  },
+  {
+   "dir": "across",
+   "answer": "STIR"
+  },
+  {
+   "dir": "across",
+   "answer": "OILS"
+  },
+  {
+   "dir": "across",
+   "answer": "HERE"
+  },
+  {
+   "dir": "across",
+   "answer": "TRY"
+  },
+  {
+   "dir": "across",
+   "answer": "ESTA"
+  },
+  {
+   "dir": "down",
+   "answer": "ABLE"
+  },
+  {
+   "dir": "down",
+   "answer": "RAINS"
+  },
+  {
+   "dir": "down",
+   "answer": "GRADUALLY"
+  },
+  {
+   "dir": "down",
+   "answer": "HER"
+  },
+  {
+   "dir": "down",
+   "answer": "ROOMRATES"
+  },
+  {
+   "dir": "down",
+   "answer": "UMM"
+  },
+  {
+   "dir": "down",
+   "answer": "BEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SHOE"
+  },
+  {
+   "dir": "down",
+   "answer": "MMM"
+  },
+  {
+   "dir": "down",
+   "answer": "MISS"
+  },
+  {
+   "dir": "down",
+   "answer": "SHIRT"
+  },
+  {
+   "dir": "down",
+   "answer": "AREA"
+  },
+  {
+   "dir": "down",
+   "answer": "POT"
+  },
+  {
+   "dir": "down",
+   "answer": "AIR"
+  },
+  {
+   "dir": "down",
+   "answer": "SHE"
+  }
+ ],
+ "featured": "AREA"
+}

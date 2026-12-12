@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-23",
+ "kind": "stella",
+ "rows": [
+  "PIT##BED#",
+  "ACED#ALAS",
+  "NEAR#HERO",
+  "##TUB#MEN",
+  "#DAMAGED#",
+  "HIS#RAN##",
+  "ANTS#STEP",
+  "SEEK#PAGE",
+  "#DRY##LOG"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "PIT"
+  },
+  {
+   "dir": "across",
+   "answer": "BED"
+  },
+  {
+   "dir": "across",
+   "answer": "ACED"
+  },
+  {
+   "dir": "across",
+   "answer": "ALAS"
+  },
+  {
+   "dir": "across",
+   "answer": "NEAR"
+  },
+  {
+   "dir": "across",
+   "answer": "HERO"
+  },
+  {
+   "dir": "across",
+   "answer": "TUB"
+  },
+  {
+   "dir": "across",
+   "answer": "MEN"
+  },
+  {
+   "dir": "across",
+   "answer": "DAMAGED"
+  },
+  {
+   "dir": "across",
+   "answer": "HIS"
+  },
+  {
+   "dir": "across",
+   "answer": "RAN"
+  },
+  {
+   "dir": "across",
+   "answer": "ANTS"
+  },
+  {
+   "dir": "across",
+   "answer": "STEP"
+  },
+  {
+   "dir": "across",
+   "answer": "SEEK"
+  },
+  {
+   "dir": "across",
+   "answer": "PAGE"
+  },
+  {
+   "dir": "across",
+   "answer": "DRY"
+  },
+  {
+   "dir": "across",
+   "answer": "LOG"
+  },
+  {
+   "dir": "down",
+   "answer": "PAN"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "TEATASTER"
+  },
+  {
+   "dir": "down",
+   "answer": "BAH"
+  },
+  {
+   "dir": "down",
+   "answer": "ELEMENTAL"
+  },
+  {
+   "dir": "down",
+   "answer": "DARED"
+  },
+  {
+   "dir": "down",
+   "answer": "DRUM"
+  },
+  {
+   "dir": "down",
+   "answer": "SON"
+  },
+  {
+   "dir": "down",
+   "answer": "BAR"
+  },
+  {
+   "dir": "down",
+   "answer": "DINED"
+  },
+  {
+   "dir": "down",
+   "answer": "GASP"
+  },
+  {
+   "dir": "down",
+   "answer": "HAS"
+  },
+  {
+   "dir": "down",
+   "answer": "SKY"
+  },
+  {
+   "dir": "down",
+   "answer": "EGO"
+  },
+  {
+   "dir": "down",
+   "answer": "PEG"
+  }
+ ],
+ "featured": "TEATASTER"
+}

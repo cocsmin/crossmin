@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-28",
+ "kind": "stella",
+ "rows": [
+  "RIB##CHEF",
+  "ERA#SHIVA",
+  "DOC#EATEN",
+  "SNORTS###",
+  "##NOTES##",
+  "###OLDEST",
+  "AWAKE#NOR",
+  "RAPID#DUE",
+  "KNEE##SLY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "RIB"
+  },
+  {
+   "dir": "across",
+   "answer": "CHEF"
+  },
+  {
+   "dir": "across",
+   "answer": "ERA"
+  },
+  {
+   "dir": "across",
+   "answer": "SHIVA"
+  },
+  {
+   "dir": "across",
+   "answer": "DOC"
+  },
+  {
+   "dir": "across",
+   "answer": "EATEN"
+  },
+  {
+   "dir": "across",
+   "answer": "SNORTS"
+  },
+  {
+   "dir": "across",
+   "answer": "NOTES"
+  },
+  {
+   "dir": "across",
+   "answer": "OLDEST"
+  },
+  {
+   "dir": "across",
+   "answer": "AWAKE"
+  },
+  {
+   "dir": "across",
+   "answer": "NOR"
+  },
+  {
+   "dir": "across",
+   "answer": "RAPID"
+  },
+  {
+   "dir": "across",
+   "answer": "DUE"
+  },
+  {
+   "dir": "across",
+   "answer": "KNEE"
+  },
+  {
+   "dir": "across",
+   "answer": "SLY"
+  },
+  {
+   "dir": "down",
+   "answer": "REDS"
+  },
+  {
+   "dir": "down",
+   "answer": "IRON"
+  },
+  {
+   "dir": "down",
+   "answer": "BACON"
+  },
+  {
+   "dir": "down",
+   "answer": "CHASED"
+  },
+  {
+   "dir": "down",
+   "answer": "HIT"
+  },
+  {
+   "dir": "down",
+   "answer": "EVE"
+  },
+  {
+   "dir": "down",
+   "answer": "FAN"
+  },
+  {
+   "dir": "down",
+   "answer": "SETTLED"
+  },
+  {
+   "dir": "down",
+   "answer": "ROOKIE"
+  },
+  {
+   "dir": "down",
+   "answer": "SENDS"
+  },
+  {
+   "dir": "down",
+   "answer": "SOUL"
+  },
+  {
+   "dir": "down",
+   "answer": "TREY"
+  },
+  {
+   "dir": "down",
+   "answer": "ARK"
+  },
+  {
+   "dir": "down",
+   "answer": "WAN"
+  },
+  {
+   "dir": "down",
+   "answer": "APE"
+  }
+ ],
+ "featured": "REDS"
+}

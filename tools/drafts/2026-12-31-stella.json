@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-31",
+ "kind": "stella",
+ "rows": [
+  "WIT##HAT#",
+  "ACE#HOURS",
+  "YELLOWTEA",
+  "##EAT#HAY",
+  "#SPY#ROT#",
+  "HAH#FAR##",
+  "UROLOGIST",
+  "MINOR#TEA",
+  "#SEW##YEP"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "WIT"
+  },
+  {
+   "dir": "across",
+   "answer": "HAT"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "HOURS"
+  },
+  {
+   "dir": "across",
+   "answer": "YELLOWTEA"
+  },
+  {
+   "dir": "across",
+   "answer": "EAT"
+  },
+  {
+   "dir": "across",
+   "answer": "HAY"
+  },
+  {
+   "dir": "across",
+   "answer": "SPY"
+  },
+  {
+   "dir": "across",
+   "answer": "ROT"
+  },
+  {
+   "dir": "across",
+   "answer": "HAH"
+  },
+  {
+   "dir": "across",
+   "answer": "FAR"
+  },
+  {
+   "dir": "across",
+   "answer": "UROLOGIST"
+  },
+  {
+   "dir": "across",
+   "answer": "MINOR"
+  },
+  {
+   "dir": "across",
+   "answer": "TEA"
+  },
+  {
+   "dir": "across",
+   "answer": "SEW"
+  },
+  {
+   "dir": "across",
+   "answer": "YEP"
+  },
+  {
+   "dir": "down",
+   "answer": "WAY"
+  },
+  {
+   "dir": "down",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "TELEPHONE"
+  },
+  {
+   "dir": "down",
+   "answer": "HOW"
+  },
+  {
+   "dir": "down",
+   "answer": "AUTHORITY"
+  },
+  {
+   "dir": "down",
+   "answer": "TREAT"
+  },
+  {
+   "dir": "down",
+   "answer": "HOT"
+  },
+  {
+   "dir": "down",
+   "answer": "SAY"
+  },
+  {
+   "dir": "down",
+   "answer": "LAY"
+  },
+  {
+   "dir": "down",
+   "answer": "SARIS"
+  },
+  {
+   "dir": "down",
+   "answer": "RAG"
+  },
+  {
+   "dir": "down",
+   "answer": "HUM"
+  },
+  {
+   "dir": "down",
+   "answer": "FOR"
+  },
+  {
+   "dir": "down",
+   "answer": "LOW"
+  },
+  {
+   "dir": "down",
+   "answer": "SEE"
+  },
+  {
+   "dir": "down",
+   "answer": "TAP"
+  }
+ ],
+ "featured": "ACE"
+}

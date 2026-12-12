@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-24",
+ "kind": "stella",
+ "rows": [
+  "SAY##HUM#",
+  "EYE#SARIS",
+  "TELEPHONE",
+  "##LAY#LOW",
+  "#HOT#FOR#",
+  "ROW#RAG##",
+  "AUTHORITY",
+  "TREAD#SEE",
+  "#SAT##TAP"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "SAY"
+  },
+  {
+   "dir": "across",
+   "answer": "HUM"
+  },
+  {
+   "dir": "across",
+   "answer": "EYE"
+  },
+  {
+   "dir": "across",
+   "answer": "SARIS"
+  },
+  {
+   "dir": "across",
+   "answer": "TELEPHONE"
+  },
+  {
+   "dir": "across",
+   "answer": "LAY"
+  },
+  {
+   "dir": "across",
+   "answer": "LOW"
+  },
+  {
+   "dir": "across",
+   "answer": "HOT"
+  },
+  {
+   "dir": "across",
+   "answer": "FOR"
+  },
+  {
+   "dir": "across",
+   "answer": "ROW"
+  },
+  {
+   "dir": "across",
+   "answer": "RAG"
+  },
+  {
+   "dir": "across",
+   "answer": "AUTHORITY"
+  },
+  {
+   "dir": "across",
+   "answer": "TREAD"
+  },
+  {
+   "dir": "across",
+   "answer": "SEE"
+  },
+  {
+   "dir": "across",
+   "answer": "SAT"
+  },
+  {
+   "dir": "across",
+   "answer": "TAP"
+  },
+  {
+   "dir": "down",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "AYE"
+  },
+  {
+   "dir": "down",
+   "answer": "YELLOWTEA"
+  },
+  {
+   "dir": "down",
+   "answer": "HAH"
+  },
+  {
+   "dir": "down",
+   "answer": "UROLOGIST"
+  },
+  {
+   "dir": "down",
+   "answer": "MINOR"
+  },
+  {
+   "dir": "down",
+   "answer": "SPY"
+  },
+  {
+   "dir": "down",
+   "answer": "SEW"
+  },
+  {
+   "dir": "down",
+   "answer": "EAT"
+  },
+  {
+   "dir": "down",
+   "answer": "HOURS"
+  },
+  {
+   "dir": "down",
+   "answer": "FAR"
+  },
+  {
+   "dir": "down",
+   "answer": "RAT"
+  },
+  {
+   "dir": "down",
+   "answer": "ROD"
+  },
+  {
+   "dir": "down",
+   "answer": "HAT"
+  },
+  {
+   "dir": "down",
+   "answer": "TEA"
+  },
+  {
+   "dir": "down",
+   "answer": "YEP"
+  }
+ ],
+ "featured": "EYE"
+}

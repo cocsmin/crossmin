@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-22",
+ "kind": "stella",
+ "rows": [
+  "#LID##BAG",
+  "SODA#SORE",
+  "ONEMINUTE",
+  "YEA#DOTS#",
+  "###BET###",
+  "#CHIA#FUR",
+  "WRITLARGE",
+  "HORS#HELD",
+  "OWE##HEY#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "LID"
+  },
+  {
+   "dir": "across",
+   "answer": "BAG"
+  },
+  {
+   "dir": "across",
+   "answer": "SODA"
+  },
+  {
+   "dir": "across",
+   "answer": "SORE"
+  },
+  {
+   "dir": "across",
+   "answer": "ONEMINUTE"
+  },
+  {
+   "dir": "across",
+   "answer": "YEA"
+  },
+  {
+   "dir": "across",
+   "answer": "DOTS"
+  },
+  {
+   "dir": "across",
+   "answer": "BET"
+  },
+  {
+   "dir": "across",
+   "answer": "CHIA"
+  },
+  {
+   "dir": "across",
+   "answer": "FUR"
+  },
+  {
+   "dir": "across",
+   "answer": "WRITLARGE"
+  },
+  {
+   "dir": "across",
+   "answer": "HORS"
+  },
+  {
+   "dir": "across",
+   "answer": "HELD"
+  },
+  {
+   "dir": "across",
+   "answer": "OWE"
+  },
+  {
+   "dir": "across",
+   "answer": "HEY"
+  },
+  {
+   "dir": "down",
+   "answer": "LONE"
+  },
+  {
+   "dir": "down",
+   "answer": "IDEA"
+  },
+  {
+   "dir": "down",
+   "answer": "DAM"
+  },
+  {
+   "dir": "down",
+   "answer": "BOUT"
+  },
+  {
+   "dir": "down",
+   "answer": "ARTS"
+  },
+  {
+   "dir": "down",
+   "answer": "GEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SOY"
+  },
+  {
+   "dir": "down",
+   "answer": "SNOT"
+  },
+  {
+   "dir": "down",
+   "answer": "IDEAL"
+  },
+  {
+   "dir": "down",
+   "answer": "BITS"
+  },
+  {
+   "dir": "down",
+   "answer": "CROW"
+  },
+  {
+   "dir": "down",
+   "answer": "HIRE"
+  },
+  {
+   "dir": "down",
+   "answer": "FREE"
+  },
+  {
+   "dir": "down",
+   "answer": "UGLY"
+  },
+  {
+   "dir": "down",
+   "answer": "RED"
+  },
+  {
+   "dir": "down",
+   "answer": "WHO"
+  },
+  {
+   "dir": "down",
+   "answer": "AHH"
+  }
+ ],
+ "featured": "GEE"
+}

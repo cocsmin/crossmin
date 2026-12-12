@@ -22,7 +22,7 @@ ANNAN | Kofi ___, former U.N. chief | Nobel Peace Prize winner from Ghana, 2001 
 APGOV | High school class with a May exam, informally | Senior-year class on the Constitution, for college credit | Short for AP U.S. Government and Politics.
 APIA | Capital of Samoa | Samoan capital that sounds like "ah, pee, ah" | Apia is the capital of Samoa, on the island of Upolu.
 ARE | "You ___ here" (mall-directory words) | Rhymes with "star"; a form of "be"
-ARGH | Pirate's grunt of frustration | A pirate's "arr", spelled with a G-H on the end
+ARGH | Pirate's grunt of frustration | Pirate-ish groan of frustration
 ASAHI | Japanese beer brand | "Super Dry" lager whose name means "morning sun"
 ASIDE | Stage whisper to the audience | "Joking ___..."
 ASK | Pose a question | "Don't ___, don't tell"
@@ -575,7 +575,7 @@ RIB | Bone you might gnaw at a barbecue | Tease
 RID | Freed, as a house of mice | "Good ___dance!"
 RIG | Offshore drilling platform | Fix, as a game
 ROB | Hold up, as a stagecoach in a Western | Short for Robert
-ROD | Long thin pole for catching fish | Hot ___
+ROD | Fishing pole | Lightning ___
 ROT | Decay, as fruit left too long | Learn by ___
 ROW | Line of seats | Pull the oars
 RUB | Back massage motion | "There's the ___" (Hamlet)
@@ -772,7 +772,7 @@ PYLON | Orange cone at a roadwork site | Power-line tower, in Britain
 RACE | Contest of speed | Tortoise vs. hare event
 RAMP | Slope for wheelchairs or skateboards | Skate park feature
 RARE | Hard to find, like a four-leaf clover | How a steak lover might order
-RATE | Price per hour | "First-___"
+RATE | Hourly charge | "First-___"
 RAY | Beam of light | Sting___ (flat swimmer with a barbed tail)
 RAYS | Beams of light | Tampa Bay baseball team
 REDHANDED | Caught in the act (hyph.) | With cookie crumbs still on your fingers
@@ -781,7 +781,7 @@ RELEASING | Letting go, as a dove at a wedding | Putting out, as an album
 REST | What a pause sign in sheet music asks for | "___ in peace"
 RESTSTOPS | Highway breaks (2 wds.) | Where road-trippers find vending machines
 ROBIN | Red-breasted bird | Batman's sidekick
-RODS | Long thin poles, as for fishing | Hot ___
+RODS | Long thin poles, as for fishing | Lightning ___
 ROLEPLAYS | Acts out parts | What D&D players do every session
 SAD | Feeling blue | Rhymes with "glad", but isn't
 SAIDGRACE | Gave thanks before a meal (2 wds.) | Bowed heads at Thanksgiving and did this
@@ -996,7 +996,7 @@ EPIC | Long heroic poem | Awesome, in slang
 ERASE | Wipe clean, as a whiteboard | What a pencil's pink end does
 ERRAND | Quick trip to the store | Chore run
 ESTRANGED | No longer close | Like a family member you don't speak to
-ETTU | Caesar's last words, before "Brute?" (2 wds.) | Latin for "and you?"
+ETTU | Caesar's last words, before "Brute?" (2 wds.) | Caesar's last words, "___, Brute?"
 FENCE | Yard border | Sport with foils and épées
 FERVENT | Passionate | Ardent, like a superfan
 FLORA | Plants of a region, as a botanist puts it | Fauna's partner
@@ -1092,7 +1092,7 @@ WON | Came first in a race | Korean currency
 WRAP | Sandwich rolled up in a flatbread | "That's a ___!" (end of filming)
 YAY | What kids shout when school is cancelled | Rhymes with "hey"
 YELL | Shout across a playground | What fans do at the referee
-YELLOWTEA | Rare lightly fermented Chinese brew (2 wds.) | Tea that's neither green nor black
+YELLOWTEA | Rare lightly fermented Chinese brew (2 wds.) | Chinese brew, neither green nor black (2 wds.)
 YETI | Abominable snowman | Himalayan legend, or a cooler brand
 YOGA | Downward dog practice | Workout with mats and namaste
 YOU | Second person | "I love ___"
@@ -1187,7 +1187,7 @@ CROW | Black bird | Gloat, like a rooster at dawn
 DUDES | Laid-back guys at a skate park | "The Big Lebowski" character, singular
 GOLDSMITH | Artisan who makes rings and bracelets | Craftsman who works with 24 karats
 GRIM | Bleak | ___ Reaper
-HAY | Dried grass a horse munches | "Hit the ___" (turn in for the night)
+HAY | Dried grass a horse munches | "Hit the ___" (go to bed)
 HEIR | Inheritor | Prince George, to the throne eventually
 HITPARADE | Top-40 chart (2 wds.) | Old radio countdown of the biggest songs
 ICEARENAS | Hockey venues (2 wds.) | Rinks with seats around them
@@ -1222,7 +1222,7 @@ STAG | Male deer with antlers | ___ party (bachelor do)
 TECH | Gadgets and gizmos, briefly | Big ___ (Silicon Valley giants)
 THUS | Therefore, in a formal argument | "___ Spake Zarathustra" (Nietzsche)
 TUB | Bath you soak in | Container of ice cream
-UGLY | Unattractive, like a bad holiday sweater | Duckling who became a swan
+UGLY | Unattractive, like a bad holiday sweater | Duckling that grew into a swan
 UNDO | Take back your last move | Ctrl+Z, in words
 YUAN | Money you'd spend in Beijing | Dynasty founded by Kublai Khan | The yuan is the unit; renminbi is the official name of China's currency.
 
@@ -1480,7 +1480,7 @@ SKY/2 | Blue overhead | Pie in the ___
 SLY/2 | Crafty | "On the ___" (secretly)
 SOL/2 | Sun, in Spanish | Hidden in "solo"
 SOL/3 | Our star, to an astronomer | "Do, re, mi, fa, ___"
-SON/2 | Boy, to his parents | Hidden in "season"
+SON/2 | A boy, to mum and dad | Hidden in "season"
 SPA/2 | Day of mud masks and robes | Hidden in "space"
 SPA/3 | Resort with hot springs | Hot tub, in Britain
 SPA/4 | Place to unwind with cucumber slices on your eyes | Hidden in "spare"
@@ -1530,14 +1530,14 @@ WIN/2 | Victory | ___-___ situation
 WOO/2 | Romance | "___ the crowd" (win them over)
 YARD/2 | 36 inches | Scotland ___
 YEA/2 | "Yes" vote | Hidden in "year"
-YELLOWTEA/2 | Chinese tea between green and black (2 wds.) | Brew named for a sunny colour
+YELLOWTEA/2 | Rare Chinese brew, between green and black (2 wds.) | Cuppa named after a sunny colour
 YEN/2 | Longing | Hidden in "hyena"
 YEN/3 | Money in Tokyo | A strong urge, as for travel
 YEP/2 | Casual "uh-huh" | Rhymes with "step"
 YEP/3 | Laid-back agreement | Opposite of "nope"
 YES/2 | Answer at a wedding, roughly | "___ or no?"
 YES/3 | Affirmative | Hidden in "eyes"
-YES/4 | Word that ends a debate in your favour | ___-man (a flatterer)
+YES/4 | "I do," in one word | ___-man (a flatterer)
 YET/2 | So far | "Not ___!"
 YET/3 | Still, nevertheless | Hidden in "yeti"
 YET/4 | "Are we there ___?" | "Yeti" without its last letter
@@ -1913,7 +1913,7 @@ ECHO | Sound that comes back from a canyon | Repeat what someone says
 FANTASIES | Daydreams about winning the lottery | Dragons-and-wizards book genre, plural
 FOREIGNER | Someone from abroad | Band behind "I Want to Know What Love Is"
 GRATITUDE | Feeling behind a thank-you note | Thankfulness
-GUARANTEE | Money-back promise | "I ___ you'll love it"
+GUARANTEE | Money-back promise | "I ___ you'll love it" | Guarantee and warranty come from the same old French root; one kept the g, the other the w.
 KISS | Peck on the cheek | ___ and make up
 LOVE | Zero, in tennis | "All you need is ___"
 MADAM | Polite "ma'am", in full | Palindromic title
@@ -2158,3 +2158,185 @@ ANIMATION/2 | Cartoon-making craft | Liveliness in someone's face
 IMITATION/2 | Fake, as leather | Impression of a celebrity
 ALONGSIDE/2 | Next to | Side by side with
 HATE/2 | Can't stand | "Love-___ relationship"
+# Stellas 21-31 Dec 2026
+EAT/4 | Grab a bite | "You are what you ___"
+PER/3 | Miles ___ hour | According to, as in "___ your request"
+END/4 | Football position near the line, in the US | Dead ___ (no way through)
+IDEA/2 | Light bulb moment | "I have no ___!"
+ABLE/2 | Competent | ___-bodied
+ABLE/3 | Palindrome start: "___ was I ere I saw Elba" | Capable
+AHH/3 | Sound of sinking into a hot bath | "Say ___" (doctor's request)
+DEB/3 | Society girl's debut, briefly | Short name for Deborah
+EGO/3 | Self-image | Alter ___
+ALE/4 | Ginger ___ | Brew that's darker than lager, often
+SEW/3 | Hem, as trousers | Stitch up
+SEW/4 | Mend a torn seam | Make clothes on a machine
+AREA/4 | Grey ___ (unclear zone) | Rest ___ (motorway stop)
+SCAN/2 | Skim, as a page for your name | Hospital image, like an MRI
+TEAR/2 | Drop on a crying cheek | Go at top speed, as in "___ down the road"
+SEDAN/2 | Saloon car, to Americans | Family car with a separate boot
+YEP/4 | "You got it" | Opposite of "nope"
+WEE/4 | Tiny, as a Scot would say | Teeny-weeny
+ANTE/4 | Buy-in at the card table | Raise, as in "up the ___"
+NANA/3 | Grandma, fondly | Banana, in toddler talk
+LIT/2 | Literature class, briefly | Like a candle at dinner
+NET/4 | Butterfly catcher's tool | Catch, like a fish
+MISS/2 | Feel sad without | Title for an unmarried woman
+ATOM/2 | Smallest unit of an element | "___ bomb"
+LIAR/2 | Teller of tall tales | Boy who cried wolf, for one
+HER/3 | Spike Jonze film about loving an AI | Possessive for a woman
+SHIVA/2 | Lord of the Dance in Hinduism | Jewish mourning period, in another spelling
+DEL/2 | ___ Monte (canned fruit brand) | Key paired with Ctrl and Alt
+ALAS/3 | Sadly | Old-fashioned sigh
+ESTA/2 | Spanish "this" (feminine) | "¿Cómo ___?" (how are you?)
+ACED/2 | Served a winner, untouched | Nailed, as an exam
+LOT/2 | Fate | Movie studio's back ___
+TUB/2 | Rubber duck's home | Rubber duck's home
+RATS/2 | Lab animals in mazes | "Darn it!"
+ONES/2 | Smallest bills | Digits on the far right
+FAN/3 | Hand-held cooler in a hot church | Sports supporter
+WHO/2 | Doctor ___ (time-travelling Time Lord) | Owl's question?
+MAT/3 | Wrestling surface | Place ___ (under a plate)
+SLY/3 | Like a wink at a secret | Stallone, informally
+AAH/3 | Sound of a spa visit | Wonder-struck sound
+PIT/3 | Bottomless one, in a phrase | Fire ___ (backyard gathering spot)
+AIM/2 | Goal | Line up a shot
+WAIT/2 | Server, as in "___ tables" | Stay put
+CHIA/2 | ___ Pet (sprouting terracotta figure) | Seed that turns gloopy in water
+ENDS/2 | Loose ___ (unfinished bits) | Wraps up
+BAD/2 | "My ___!" (oops) | Rotten, like an egg
+ARK/2 | Noah's boat | "Raiders of the Lost ___"
+ALOE/3 | Prickly plant on a windowsill | Soothing gel source
+USED/2 | Taken advantage of | Accustomed (to)
+BAG/2 | Magician's "___ of tricks" | Catch, as a prize
+RAPID/2 | Quick, as a heartbeat | ___ fire
+KNEE/2 | Joint with a cap | Bend the ___ (kneel)
+GUARANTEE/3 | Be sure of | Promise on a toaster box
+SPY/4 | "I ___ with my little eye" | 007, by trade
+SCATTERED/2 | Like clouds on a partly sunny day | Disorganised, as someone's thoughts
+PAL/3 | Mate | Buddy, in a cowboy film
+COP/3 | Copper | Grab, as in "___ a pair of sneakers"
+LOS/3 | Spanish "the" before a plural | "___ Angeles"
+TON/2 | Heavy weight | "A ___ of fun"
+AND/3 | "Bread ___ butter" | Ampersand, spelled out
+MOM/2 | Mum, in America | "___ and pop store"
+SAW/2 | Spotted | Proverb, like "Look before you leap"
+BAR/2 | Chocolate block | Lawyer's exam
+REDS/3 | Communists, in Cold War slang | Strawberries and cherries
+LID/2 | Eye cover | "Keep a ___ on it" (stay quiet)
+MODE/2 | Phone's airplane setting | Fashion
+STIR/2 | Commotion | Rouse from sleep
+FOR/3 | In favour of | Instead of
+MEN/2 | Chess pieces | Guys
+MEN/3 | "Twelve Angry ___" | Word after "Mad" in a TV title
+SOY/2 | Tofu's base | Bean behind edamame
+HUM/2 | Fridge's quiet noise | Buzz, like bees
+HUM/3 | Croon without words | Bustle, like a busy city
+RAG/2 | Tatty cloth used to dust | Newspaper, unflatteringly
+RAG/3 | Tease, as in "___ on someone" | Ragtime piece
+SKI/2 | Slalom on snow | Jet ___
+CAB/2 | Taxi | Truck driver's seat
+WAN/2 | Peaky | Pale and tired
+BARE/2 | Uncovered, like feet on a beach | "___ minimum"
+SHOE/2 | Horseshoe, for short | Cinderella's lost item
+HAH/3 | "Gotcha!" | Laughing "ha" with an extra letter
+LIMO/2 | Long luxury car | Chauffeur's car
+CRY/2 | Battle ___ | "Big girls don't ___"
+ROT/2 | Nonsense, to a Brit | What a forgotten banana does
+FREE/2 | "Get out of jail ___" card | Born ___ (lion film)
+SARIS/2 | Six-yard drapes worn in India | Silk wraps at a Diwali party
+LAY/2 | What hens do with eggs | ___ the table
+LOW/2 | Moo, poetically | Like a battery at 5%
+HOT/2 | Trending, as a topic | Spicy, like vindaloo
+UROLOGIST/2 | Kidney stone specialist | Specialist in the waterworks
+FAR/2 | ___ East | "So ___, so good"
+HAT/2 | What a magician pulls a rabbit from | "Hang on to your ___!"
+SALE | Sign that brings bargain hunters running | "Not for ___"
+HILL | What Jack and Jill went up | "Over the ___" (past one's prime)
+EASY | "___ peasy, lemon squeezy" | Like pie, or ABC
+GHOST | Sheet-wearing Halloween costume | Stop replying to texts without a word
+BAIT | Worm on a hook | Clickbait's lure
+BALD | Like Mr. Clean's head | Kind of eagle on the US seal
+WEEK | Seven days | "Thank God it's Friday" ends it, for many
+HAIR | What a barber cuts | "Let your ___ down"
+PASS | "You shall not ___!" (Gandalf) | Get through an exam
+SEAS | The seven ___ | High ___ (open ocean)
+BABA | Rum-soaked little cake | Ali ___ and the Forty Thieves
+REED | Thin stalk in a marsh | Part of a clarinet that vibrates
+SODA | Fizzy drink in America | Baking ___
+SORE | Aching after the gym | ___ loser
+DOTS | Polka ___ | Connect the ___
+HELD | Kept in your arms | "___ up" (delayed)
+LONE | Solitary, like a wolf | ___ Ranger
+BOUT | Boxing match | A short spell, as of flu
+ARTS | Painting, music and dance | ___ and crafts
+BITS | "___ and bobs" (odds and ends) | Small pieces
+HIRE | Take on staff | Rent, in Britain
+NEAR | Close by | "___ miss"
+DAMAGED | Dented and scratched | Hurt, like a reputation
+ANTS | Picnic crashers in a line | "___ in your pants" (can't sit still)
+SEEK | "Hide and ___" | Look for
+PAGE | One side of a sheet in a book | Call over a loudspeaker
+DRUM | Thing you beat in a band | Ear part that vibrates
+TELEPHONE | Bell's 1876 invention | Party game where a whisper gets garbled
+TELEPHONE/2 | Device with a rotary dial, once | Ring up
+AUTHORITY | Power to give orders | Expert on a subject
+AUTHORITY/2 | Someone who knows the most about a topic | Police, collectively, as in "the ___ies"
+TREAD | Tyre's grooved surface | "___ carefully" (be cautious)
+MINOR | Under 18 | Key with a sadder sound, in music
+MINOR/2 | Small, as a detail | ___ league
+HOURS | Twenty-four make a day | Office ___
+HOURS/2 | Ages, as in "I waited ___!" | Opening times
+LEGS | A table has four | "Break a ___!"
+TRAIL | Hiking path | Follow behind
+NAMES | What a bouncer checks off a list | Calls a spade a spade, say
+SOFA | Where you binge a series | Bed in the living room, for a guest
+LOFT | Attic room | High kick in golf
+SCREWED | Fastened with bolts | Twisted tight, like a jar lid
+TANKS | Homes for goldfish | Scuba divers' air supplies
+ADDICTION | Habit you can't kick | What "just one more episode" can become | Addiction comes from the Latin addicere, "to assign": in Rome, an addictus was someone handed over to a creditor.
+COOPERATE | Pull in the same direction | Play nicely with others
+SLOW | Like a snail | ___ and steady wins the race
+DONOR | Blood bank visitor | Name on a museum wall plaque
+BAGS | Luggage on the carousel | "___ of time" (plenty)
+DEAF | Unable to hear | "Fell on ___ ears"
+CARAVAN | Camels crossing the desert in a line | Holiday home towed behind a car
+AUTO | Car, informally | ___ pilot
+BLEW | Puffed out birthday candles | Messed up, like a big chance
+LOAN | Money from the bank | Lend
+SAFER | Less risky | Like a seatbelt compared to none
+ISOLATION | Quarantine | Being cut off from others
+VILLA | Holiday home with a pool | Aston ___ (Birmingham football club)
+CHEF | Kitchen boss in a tall white hat | Ratatouille's Remy, by ambition
+SNORTS | Laughs through the nose | Noises a pig makes
+NOTES | Lecture jottings | Do, re, mi and friends
+OLDEST | First-born, among siblings | Most ancient
+AWAKE | Up at 3 a.m. | Not asleep
+DUE | Expected, like a baby or a library book | "Credit where it's ___"
+BACON | Breakfast strips that sizzle | Bring home the ___
+CHASED | Ran after | Followed a shot with a softer drink
+SETTLED | Sorted, like an argument | Moved in for good
+ROOKIE | First-year player | Newbie on the police force
+SENDS | Mails | Thrills, as music might
+SOUL | Aretha Franklin's genre | "Bless my ___!"
+TREY | Three-pointer, in basketball slang | Three, in a deck of cards
+SOME | "___ Like It Hot" (Marilyn Monroe film) | Not all, not none
+HOME | Where the heart is, they say | Plate a baseball runner wants to reach
+SUMMERS | School holidays, mostly | Years, in old poems ("forty ___")
+PALS | Buddies | Pen ___ (letter-writing friends)
+HERE | Reply to a roll call | "Wish you were ___" (postcard line)
+RAINS | "When it ___, it pours" | Comes down in buckets
+GRADUALLY | Bit by bit | How a glacier moves
+SHIRT | Top with buttons and a collar | "Keep your ___ on!" (calm down)
+POT | Where the soup simmers | Pool of poker chips
+DRAIN | Where the bath water goes | Wear out, like a long meeting
+DETERMINE | Work out, like a detective | Settle, as a final score does
+SURE | "___ thing!" | Certain
+MUST | Essential item, like sunscreen in July | Have to
+HATED | Loathed | Like a villain in panto
+NAIL | Hit the ___ on the head | What a manicure polishes
+DINE | Eat a fancy dinner | Eat a fancy dinner out
+SNAP | Card game where you shout at matching pairs | Quick photo
+KITE | Toy flying on a string at the beach | "Go fly a ___!"
+SYNC | Lip-___ (mime to a song) | Match up, like devices
+TREAT | Trick or ___ | Pick up the bill

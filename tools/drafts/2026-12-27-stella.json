@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-27",
+ "kind": "stella",
+ "rows": [
+  "BAGS#SIS#",
+  "AGUA#USED",
+  "DEAF#MODE",
+  "##REP#LAB",
+  "#CARAVAN#",
+  "CON#LIT##",
+  "AUTO#LIMO",
+  "BLEW#LOAN",
+  "#DEN#ANTE"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "BAGS"
+  },
+  {
+   "dir": "across",
+   "answer": "SIS"
+  },
+  {
+   "dir": "across",
+   "answer": "AGUA"
+  },
+  {
+   "dir": "across",
+   "answer": "USED"
+  },
+  {
+   "dir": "across",
+   "answer": "DEAF"
+  },
+  {
+   "dir": "across",
+   "answer": "MODE"
+  },
+  {
+   "dir": "across",
+   "answer": "REP"
+  },
+  {
+   "dir": "across",
+   "answer": "LAB"
+  },
+  {
+   "dir": "across",
+   "answer": "CARAVAN"
+  },
+  {
+   "dir": "across",
+   "answer": "CON"
+  },
+  {
+   "dir": "across",
+   "answer": "LIT"
+  },
+  {
+   "dir": "across",
+   "answer": "AUTO"
+  },
+  {
+   "dir": "across",
+   "answer": "LIMO"
+  },
+  {
+   "dir": "across",
+   "answer": "BLEW"
+  },
+  {
+   "dir": "across",
+   "answer": "LOAN"
+  },
+  {
+   "dir": "across",
+   "answer": "DEN"
+  },
+  {
+   "dir": "across",
+   "answer": "ANTE"
+  },
+  {
+   "dir": "down",
+   "answer": "BAD"
+  },
+  {
+   "dir": "down",
+   "answer": "AGE"
+  },
+  {
+   "dir": "down",
+   "answer": "GUARANTEE"
+  },
+  {
+   "dir": "down",
+   "answer": "SAFER"
+  },
+  {
+   "dir": "down",
+   "answer": "SUM"
+  },
+  {
+   "dir": "down",
+   "answer": "ISOLATION"
+  },
+  {
+   "dir": "down",
+   "answer": "SEDAN"
+  },
+  {
+   "dir": "down",
+   "answer": "DEB"
+  },
+  {
+   "dir": "down",
+   "answer": "PAL"
+  },
+  {
+   "dir": "down",
+   "answer": "COULD"
+  },
+  {
+   "dir": "down",
+   "answer": "VILLA"
+  },
+  {
+   "dir": "down",
+   "answer": "CAB"
+  },
+  {
+   "dir": "down",
+   "answer": "OWN"
+  },
+  {
+   "dir": "down",
+   "answer": "MAT"
+  },
+  {
+   "dir": "down",
+   "answer": "ONE"
+  }
+ ],
+ "featured": "GUARANTEE"
+}

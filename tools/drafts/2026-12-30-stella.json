@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-30",
+ "kind": "stella",
+ "rows": [
+  "TOE##AND#",
+  "ANT#DRAIN",
+  "DETERMINE",
+  "#SURE#LET",
+  "###EAR###",
+  "ASK#MUST#",
+  "ANIMEEYES",
+  "HATED#NAH",
+  "#PEN##CRY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "TOE"
+  },
+  {
+   "dir": "across",
+   "answer": "AND"
+  },
+  {
+   "dir": "across",
+   "answer": "ANT"
+  },
+  {
+   "dir": "across",
+   "answer": "DRAIN"
+  },
+  {
+   "dir": "across",
+   "answer": "DETERMINE"
+  },
+  {
+   "dir": "across",
+   "answer": "SURE"
+  },
+  {
+   "dir": "across",
+   "answer": "LET"
+  },
+  {
+   "dir": "across",
+   "answer": "EAR"
+  },
+  {
+   "dir": "across",
+   "answer": "ASK"
+  },
+  {
+   "dir": "across",
+   "answer": "MUST"
+  },
+  {
+   "dir": "across",
+   "answer": "ANIMEEYES"
+  },
+  {
+   "dir": "across",
+   "answer": "HATED"
+  },
+  {
+   "dir": "across",
+   "answer": "NAH"
+  },
+  {
+   "dir": "across",
+   "answer": "PEN"
+  },
+  {
+   "dir": "across",
+   "answer": "CRY"
+  },
+  {
+   "dir": "down",
+   "answer": "TAD"
+  },
+  {
+   "dir": "down",
+   "answer": "ONES"
+  },
+  {
+   "dir": "down",
+   "answer": "ETTU"
+  },
+  {
+   "dir": "down",
+   "answer": "ARM"
+  },
+  {
+   "dir": "down",
+   "answer": "NAIL"
+  },
+  {
+   "dir": "down",
+   "answer": "DINE"
+  },
+  {
+   "dir": "down",
+   "answer": "DREAMED"
+  },
+  {
+   "dir": "down",
+   "answer": "NET"
+  },
+  {
+   "dir": "down",
+   "answer": "ERE"
+  },
+  {
+   "dir": "down",
+   "answer": "RUE"
+  },
+  {
+   "dir": "down",
+   "answer": "AAH"
+  },
+  {
+   "dir": "down",
+   "answer": "SNAP"
+  },
+  {
+   "dir": "down",
+   "answer": "KITE"
+  },
+  {
+   "dir": "down",
+   "answer": "SYNC"
+  },
+  {
+   "dir": "down",
+   "answer": "TEAR"
+  },
+  {
+   "dir": "down",
+   "answer": "MEN"
+  },
+  {
+   "dir": "down",
+   "answer": "SHY"
+  }
+ ],
+ "featured": "EAR"
+}

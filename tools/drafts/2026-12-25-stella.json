@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-25",
+ "kind": "stella",
+ "rows": [
+  "#THUS#POD",
+  "ARISE#OUI",
+  "SATELLITE",
+  "HIP#LOS##",
+  "#LAW#TON#",
+  "##RAY#NAY",
+  "SPARETIME",
+  "AID#LINEN",
+  "WEE#LEGS#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "THUS"
+  },
+  {
+   "dir": "across",
+   "answer": "POD"
+  },
+  {
+   "dir": "across",
+   "answer": "ARISE"
+  },
+  {
+   "dir": "across",
+   "answer": "OUI"
+  },
+  {
+   "dir": "across",
+   "answer": "SATELLITE"
+  },
+  {
+   "dir": "across",
+   "answer": "HIP"
+  },
+  {
+   "dir": "across",
+   "answer": "LOS"
+  },
+  {
+   "dir": "across",
+   "answer": "LAW"
+  },
+  {
+   "dir": "across",
+   "answer": "TON"
+  },
+  {
+   "dir": "across",
+   "answer": "RAY"
+  },
+  {
+   "dir": "across",
+   "answer": "NAY"
+  },
+  {
+   "dir": "across",
+   "answer": "SPARETIME"
+  },
+  {
+   "dir": "across",
+   "answer": "AID"
+  },
+  {
+   "dir": "across",
+   "answer": "LINEN"
+  },
+  {
+   "dir": "across",
+   "answer": "WEE"
+  },
+  {
+   "dir": "across",
+   "answer": "LEGS"
+  },
+  {
+   "dir": "down",
+   "answer": "TRAIL"
+  },
+  {
+   "dir": "down",
+   "answer": "HITPARADE"
+  },
+  {
+   "dir": "down",
+   "answer": "USE"
+  },
+  {
+   "dir": "down",
+   "answer": "SELL"
+  },
+  {
+   "dir": "down",
+   "answer": "POISONING"
+  },
+  {
+   "dir": "down",
+   "answer": "OUT"
+  },
+  {
+   "dir": "down",
+   "answer": "DIE"
+  },
+  {
+   "dir": "down",
+   "answer": "ASH"
+  },
+  {
+   "dir": "down",
+   "answer": "LOT"
+  },
+  {
+   "dir": "down",
+   "answer": "WAR"
+  },
+  {
+   "dir": "down",
+   "answer": "NAMES"
+  },
+  {
+   "dir": "down",
+   "answer": "YELL"
+  },
+  {
+   "dir": "down",
+   "answer": "YEN"
+  },
+  {
+   "dir": "down",
+   "answer": "SAW"
+  },
+  {
+   "dir": "down",
+   "answer": "PIE"
+  },
+  {
+   "dir": "down",
+   "answer": "TIE"
+  }
+ ],
+ "featured": "OUI"
+}
