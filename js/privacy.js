@@ -1,12 +1,12 @@
 // Copyright (c) 2026 Cosmin Secrier. All rights reserved. See LICENSE.
 // The privacy page (#/privacy). Static text written here, safe to insert as HTML.
 // Keep it true: every promise here is enforced in worker/index.js, migrations/ and wrangler.jsonc.
-export const PRIVACY_UPDATED = '10 December 2026 (progress sync and friends added)';
+export const PRIVACY_UPDATED = '12 December 2026 (anonymous visit counts added)';
 
 const SECTIONS = [
   ['short', 'The short version', `
     <ul>
-      <li>No ads, no tracking, no selling or sharing of data. Ever.</li>
+      <li>No ads, no tracking of you, no selling or sharing of data. Ever. Visits are only counted anonymously (see below).</li>
       <li>Without an account, nothing about you leaves your device.</li>
       <li>An account stores a name you pick, what’s needed to sign you in, and your puzzle saves so your progress follows you. No email, no password, no phone number.</li>
       <li>Friends you add see your name and your times and hints on puzzles. Nobody else does.</li>
@@ -38,6 +38,8 @@ const SECTIONS = [
       <li>Counting sign-in attempts and the human check on sign-up protect everyone’s accounts and keep the service running. The legal basis is Crossmin’s legitimate interest in keeping accounts safe (article 6(1)(f)).</li>
     </ul>
     <p>No data is used for advertising, profiling or automated decisions, and none is sold or given to anyone else.</p>`],
+  ['visits', 'Visit counts', `
+    <p>To know roughly how many people play, Crossmin uses Cloudflare Web Analytics. It counts page visits and how fast pages load, as totals. It sets no cookies, doesn’t use your IP address to follow you, and can’t tell who you are or link one visit to the next.</p>`],
   ['cookies', 'Cookies', `
     <p>Crossmin sets one cookie, <code>__Host-cm_session</code>, and only while you’re signed in. It keeps you signed in, can only be read by crossmin.app, and expires 60 days after you last used it, or when you sign out. Because it’s strictly necessary for a service you asked for, no cookie banner is needed. There are no tracking or advertising cookies. The human check on the sign-up form is run by Cloudflare in its own frame, under Cloudflare’s Turnstile privacy policy.</p>`],
   ['where', 'Where your data lives, and who handles it', `

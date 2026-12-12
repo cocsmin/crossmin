@@ -84,7 +84,7 @@ const TOPICS = [
       <li><b>Stuck for a while?</b> Take a nudge. That's what they're for.</li>
     </ul>`],
   ['data', 'Your progress and privacy', `
-    <p>Your progress, settings and challenges are saved in this browser. There are no ads and nothing is tracked.</p>
+    <p>Your progress, settings and challenges are saved in this browser. There are no ads and nothing tracks you; visits are only counted anonymously.</p>
     <p>An <a href="#/account">account</a> is optional. Signed in, your progress and streak follow you to every device. It stores a name you pick, your passkey and your puzzle saves, never an email or password, and you can download or delete it any time. The <a href="#/privacy">privacy page</a> has every detail.</p>
     <ul>
       <li>Without an account, clearing your browser's data for this site erases your progress.</li>
