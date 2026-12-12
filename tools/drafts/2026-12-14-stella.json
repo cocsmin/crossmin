@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-14",
+ "kind": "stella",
+ "rows": [
+  "HUG###FOR",
+  "USE#STOVE",
+  "MEN#CANAL",
+  "#SECONDLY",
+  "###HOG###",
+  "TOMATOES#",
+  "AMUSE#AHH",
+  "LATER#TOE",
+  "ERE###SOY"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "HUG"
+  },
+  {
+   "dir": "across",
+   "answer": "FOR"
+  },
+  {
+   "dir": "across",
+   "answer": "USE"
+  },
+  {
+   "dir": "across",
+   "answer": "STOVE"
+  },
+  {
+   "dir": "across",
+   "answer": "MEN"
+  },
+  {
+   "dir": "across",
+   "answer": "CANAL"
+  },
+  {
+   "dir": "across",
+   "answer": "SECONDLY"
+  },
+  {
+   "dir": "across",
+   "answer": "HOG"
+  },
+  {
+   "dir": "across",
+   "answer": "TOMATOES"
+  },
+  {
+   "dir": "across",
+   "answer": "AMUSE"
+  },
+  {
+   "dir": "across",
+   "answer": "AHH"
+  },
+  {
+   "dir": "across",
+   "answer": "LATER"
+  },
+  {
+   "dir": "across",
+   "answer": "TOE"
+  },
+  {
+   "dir": "across",
+   "answer": "ERE"
+  },
+  {
+   "dir": "across",
+   "answer": "SOY"
+  },
+  {
+   "dir": "down",
+   "answer": "HUM"
+  },
+  {
+   "dir": "down",
+   "answer": "USES"
+  },
+  {
+   "dir": "down",
+   "answer": "GENE"
+  },
+  {
+   "dir": "down",
+   "answer": "FOND"
+  },
+  {
+   "dir": "down",
+   "answer": "OVAL"
+  },
+  {
+   "dir": "down",
+   "answer": "RELY"
+  },
+  {
+   "dir": "down",
+   "answer": "SCOOTER"
+  },
+  {
+   "dir": "down",
+   "answer": "TANGO"
+  },
+  {
+   "dir": "down",
+   "answer": "CHASE"
+  },
+  {
+   "dir": "down",
+   "answer": "TALE"
+  },
+  {
+   "dir": "down",
+   "answer": "OMAR"
+  },
+  {
+   "dir": "down",
+   "answer": "MUTE"
+  },
+  {
+   "dir": "down",
+   "answer": "EATS"
+  },
+  {
+   "dir": "down",
+   "answer": "SHOO"
+  },
+  {
+   "dir": "down",
+   "answer": "HEY"
+  }
+ ],
+ "featured": "CANAL"
+}

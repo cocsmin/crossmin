@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-17",
+ "kind": "stella",
+ "rows": [
+  "##GAL#PAL",
+  "##UNAWARE",
+  "SHATTERED",
+  "EAR#EAT##",
+  "THAT#KISS",
+  "##NOT#COP",
+  "NATURALLY",
+  "OPERATE##",
+  "WEE#YES##"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "GAL"
+  },
+  {
+   "dir": "across",
+   "answer": "PAL"
+  },
+  {
+   "dir": "across",
+   "answer": "UNAWARE"
+  },
+  {
+   "dir": "across",
+   "answer": "SHATTERED"
+  },
+  {
+   "dir": "across",
+   "answer": "EAR"
+  },
+  {
+   "dir": "across",
+   "answer": "EAT"
+  },
+  {
+   "dir": "across",
+   "answer": "THAT"
+  },
+  {
+   "dir": "across",
+   "answer": "KISS"
+  },
+  {
+   "dir": "across",
+   "answer": "NOT"
+  },
+  {
+   "dir": "across",
+   "answer": "COP"
+  },
+  {
+   "dir": "across",
+   "answer": "NATURALLY"
+  },
+  {
+   "dir": "across",
+   "answer": "OPERATE"
+  },
+  {
+   "dir": "across",
+   "answer": "WEE"
+  },
+  {
+   "dir": "across",
+   "answer": "YES"
+  },
+  {
+   "dir": "down",
+   "answer": "GUARANTEE"
+  },
+  {
+   "dir": "down",
+   "answer": "ANT"
+  },
+  {
+   "dir": "down",
+   "answer": "LATE"
+  },
+  {
+   "dir": "down",
+   "answer": "PARTICLES"
+  },
+  {
+   "dir": "down",
+   "answer": "ARE"
+  },
+  {
+   "dir": "down",
+   "answer": "LED"
+  },
+  {
+   "dir": "down",
+   "answer": "WEAK"
+  },
+  {
+   "dir": "down",
+   "answer": "SET"
+  },
+  {
+   "dir": "down",
+   "answer": "HAH"
+  },
+  {
+   "dir": "down",
+   "answer": "TOUR"
+  },
+  {
+   "dir": "down",
+   "answer": "SOL"
+  },
+  {
+   "dir": "down",
+   "answer": "SPY"
+  },
+  {
+   "dir": "down",
+   "answer": "TRAY"
+  },
+  {
+   "dir": "down",
+   "answer": "NOW"
+  },
+  {
+   "dir": "down",
+   "answer": "APE"
+  },
+  {
+   "dir": "down",
+   "answer": "ATE"
+  }
+ ],
+ "featured": "EAR"
+}

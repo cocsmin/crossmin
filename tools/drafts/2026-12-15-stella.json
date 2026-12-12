@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-15",
+ "kind": "stella",
+ "rows": [
+  "#RAM##RAG",
+  "#EGO#WERE",
+  "BARB#HATE",
+  "ACE#MIL##",
+  "THERAPIST",
+  "##MOP#SHH",
+  "DYED#STAY",
+  "EONS#KID#",
+  "BUT##ICE#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "RAM"
+  },
+  {
+   "dir": "across",
+   "answer": "RAG"
+  },
+  {
+   "dir": "across",
+   "answer": "EGO"
+  },
+  {
+   "dir": "across",
+   "answer": "WERE"
+  },
+  {
+   "dir": "across",
+   "answer": "BARB"
+  },
+  {
+   "dir": "across",
+   "answer": "HATE"
+  },
+  {
+   "dir": "across",
+   "answer": "ACE"
+  },
+  {
+   "dir": "across",
+   "answer": "MIL"
+  },
+  {
+   "dir": "across",
+   "answer": "THERAPIST"
+  },
+  {
+   "dir": "across",
+   "answer": "MOP"
+  },
+  {
+   "dir": "across",
+   "answer": "SHH"
+  },
+  {
+   "dir": "across",
+   "answer": "DYED"
+  },
+  {
+   "dir": "across",
+   "answer": "STAY"
+  },
+  {
+   "dir": "across",
+   "answer": "EONS"
+  },
+  {
+   "dir": "across",
+   "answer": "KID"
+  },
+  {
+   "dir": "across",
+   "answer": "BUT"
+  },
+  {
+   "dir": "across",
+   "answer": "ICE"
+  },
+  {
+   "dir": "down",
+   "answer": "REACH"
+  },
+  {
+   "dir": "down",
+   "answer": "AGREEMENT"
+  },
+  {
+   "dir": "down",
+   "answer": "MOB"
+  },
+  {
+   "dir": "down",
+   "answer": "REALISTIC"
+  },
+  {
+   "dir": "down",
+   "answer": "ART"
+  },
+  {
+   "dir": "down",
+   "answer": "GEE"
+  },
+  {
+   "dir": "down",
+   "answer": "WHIP"
+  },
+  {
+   "dir": "down",
+   "answer": "BAT"
+  },
+  {
+   "dir": "down",
+   "answer": "MAP"
+  },
+  {
+   "dir": "down",
+   "answer": "RODS"
+  },
+  {
+   "dir": "down",
+   "answer": "SHADE"
+  },
+  {
+   "dir": "down",
+   "answer": "THY"
+  },
+  {
+   "dir": "down",
+   "answer": "DEB"
+  },
+  {
+   "dir": "down",
+   "answer": "YOU"
+  },
+  {
+   "dir": "down",
+   "answer": "SKI"
+  }
+ ],
+ "featured": "EGO"
+}

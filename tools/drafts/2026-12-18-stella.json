@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-18",
+ "kind": "stella",
+ "rows": [
+  "#BUM##PAD",
+  "BONUS#ALE",
+  "ANIMATION",
+  "NET#DARE#",
+  "###AND###",
+  "#RODE#DUH",
+  "LANDSCAPE",
+  "OIL#SALON",
+  "SLY##PEN#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "BUM"
+  },
+  {
+   "dir": "across",
+   "answer": "PAD"
+  },
+  {
+   "dir": "across",
+   "answer": "BONUS"
+  },
+  {
+   "dir": "across",
+   "answer": "ALE"
+  },
+  {
+   "dir": "across",
+   "answer": "ANIMATION"
+  },
+  {
+   "dir": "across",
+   "answer": "NET"
+  },
+  {
+   "dir": "across",
+   "answer": "DARE"
+  },
+  {
+   "dir": "across",
+   "answer": "AND"
+  },
+  {
+   "dir": "across",
+   "answer": "RODE"
+  },
+  {
+   "dir": "across",
+   "answer": "DUH"
+  },
+  {
+   "dir": "across",
+   "answer": "LANDSCAPE"
+  },
+  {
+   "dir": "across",
+   "answer": "OIL"
+  },
+  {
+   "dir": "across",
+   "answer": "SALON"
+  },
+  {
+   "dir": "across",
+   "answer": "SLY"
+  },
+  {
+   "dir": "across",
+   "answer": "PEN"
+  },
+  {
+   "dir": "down",
+   "answer": "BONE"
+  },
+  {
+   "dir": "down",
+   "answer": "UNIT"
+  },
+  {
+   "dir": "down",
+   "answer": "MUM"
+  },
+  {
+   "dir": "down",
+   "answer": "PAIR"
+  },
+  {
+   "dir": "down",
+   "answer": "ALOE"
+  },
+  {
+   "dir": "down",
+   "answer": "DEN"
+  },
+  {
+   "dir": "down",
+   "answer": "BAN"
+  },
+  {
+   "dir": "down",
+   "answer": "SADNESS"
+  },
+  {
+   "dir": "down",
+   "answer": "TAD"
+  },
+  {
+   "dir": "down",
+   "answer": "ADD"
+  },
+  {
+   "dir": "down",
+   "answer": "RAIL"
+  },
+  {
+   "dir": "down",
+   "answer": "ONLY"
+  },
+  {
+   "dir": "down",
+   "answer": "DALE"
+  },
+  {
+   "dir": "down",
+   "answer": "UPON"
+  },
+  {
+   "dir": "down",
+   "answer": "HEN"
+  },
+  {
+   "dir": "down",
+   "answer": "LOS"
+  },
+  {
+   "dir": "down",
+   "answer": "CAP"
+  }
+ ],
+ "featured": "ALOE"
+}

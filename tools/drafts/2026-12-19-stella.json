@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-19",
+ "kind": "stella",
+ "rows": [
+  "#LAM##OLD",
+  "RICE##BOO",
+  "IMITATION",
+  "GOD#LATTE",
+  "###FOX###",
+  "URBAN#TSK",
+  "REITERATE",
+  "GIN##OKAY",
+  "END##BEG#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "LAM"
+  },
+  {
+   "dir": "across",
+   "answer": "OLD"
+  },
+  {
+   "dir": "across",
+   "answer": "RICE"
+  },
+  {
+   "dir": "across",
+   "answer": "BOO"
+  },
+  {
+   "dir": "across",
+   "answer": "IMITATION"
+  },
+  {
+   "dir": "across",
+   "answer": "GOD"
+  },
+  {
+   "dir": "across",
+   "answer": "LATTE"
+  },
+  {
+   "dir": "across",
+   "answer": "FOX"
+  },
+  {
+   "dir": "across",
+   "answer": "URBAN"
+  },
+  {
+   "dir": "across",
+   "answer": "TSK"
+  },
+  {
+   "dir": "across",
+   "answer": "REITERATE"
+  },
+  {
+   "dir": "across",
+   "answer": "GIN"
+  },
+  {
+   "dir": "across",
+   "answer": "OKAY"
+  },
+  {
+   "dir": "across",
+   "answer": "END"
+  },
+  {
+   "dir": "across",
+   "answer": "BEG"
+  },
+  {
+   "dir": "down",
+   "answer": "LIMO"
+  },
+  {
+   "dir": "down",
+   "answer": "ACID"
+  },
+  {
+   "dir": "down",
+   "answer": "MET"
+  },
+  {
+   "dir": "down",
+   "answer": "OBIT"
+  },
+  {
+   "dir": "down",
+   "answer": "LOOT"
+  },
+  {
+   "dir": "down",
+   "answer": "DONE"
+  },
+  {
+   "dir": "down",
+   "answer": "RIG"
+  },
+  {
+   "dir": "down",
+   "answer": "ALONE"
+  },
+  {
+   "dir": "down",
+   "answer": "TAX"
+  },
+  {
+   "dir": "down",
+   "answer": "FAT"
+  },
+  {
+   "dir": "down",
+   "answer": "URGE"
+  },
+  {
+   "dir": "down",
+   "answer": "REIN"
+  },
+  {
+   "dir": "down",
+   "answer": "BIND"
+  },
+  {
+   "dir": "down",
+   "answer": "TAKE"
+  },
+  {
+   "dir": "down",
+   "answer": "STAG"
+  },
+  {
+   "dir": "down",
+   "answer": "KEY"
+  },
+  {
+   "dir": "down",
+   "answer": "ROB"
+  }
+ ],
+ "featured": "LATTE"
+}

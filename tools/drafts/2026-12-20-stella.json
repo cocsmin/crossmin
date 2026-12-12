@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-20",
+ "kind": "stella",
+ "rows": [
+  "#FIN#AAH#",
+  "MAMA#BLAH",
+  "ARMS#SOLO",
+  "TEETH#NEW",
+  "##DYING##",
+  "CHI#MESSY",
+  "READ#VILE",
+  "YETI#EDIT",
+  "#LEG#REP#"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "FIN"
+  },
+  {
+   "dir": "across",
+   "answer": "AAH"
+  },
+  {
+   "dir": "across",
+   "answer": "MAMA"
+  },
+  {
+   "dir": "across",
+   "answer": "BLAH"
+  },
+  {
+   "dir": "across",
+   "answer": "ARMS"
+  },
+  {
+   "dir": "across",
+   "answer": "SOLO"
+  },
+  {
+   "dir": "across",
+   "answer": "TEETH"
+  },
+  {
+   "dir": "across",
+   "answer": "NEW"
+  },
+  {
+   "dir": "across",
+   "answer": "DYING"
+  },
+  {
+   "dir": "across",
+   "answer": "CHI"
+  },
+  {
+   "dir": "across",
+   "answer": "MESSY"
+  },
+  {
+   "dir": "across",
+   "answer": "READ"
+  },
+  {
+   "dir": "across",
+   "answer": "VILE"
+  },
+  {
+   "dir": "across",
+   "answer": "YETI"
+  },
+  {
+   "dir": "across",
+   "answer": "EDIT"
+  },
+  {
+   "dir": "across",
+   "answer": "LEG"
+  },
+  {
+   "dir": "across",
+   "answer": "REP"
+  },
+  {
+   "dir": "down",
+   "answer": "FARE"
+  },
+  {
+   "dir": "down",
+   "answer": "IMMEDIATE"
+  },
+  {
+   "dir": "down",
+   "answer": "NASTY"
+  },
+  {
+   "dir": "down",
+   "answer": "ABS"
+  },
+  {
+   "dir": "down",
+   "answer": "ALONGSIDE"
+  },
+  {
+   "dir": "down",
+   "answer": "HALE"
+  },
+  {
+   "dir": "down",
+   "answer": "MAT"
+  },
+  {
+   "dir": "down",
+   "answer": "HOW"
+  },
+  {
+   "dir": "down",
+   "answer": "HIM"
+  },
+  {
+   "dir": "down",
+   "answer": "NEVER"
+  },
+  {
+   "dir": "down",
+   "answer": "CRY"
+  },
+  {
+   "dir": "down",
+   "answer": "HEEL"
+  },
+  {
+   "dir": "down",
+   "answer": "SLIP"
+  },
+  {
+   "dir": "down",
+   "answer": "YET"
+  },
+  {
+   "dir": "down",
+   "answer": "DIG"
+  }
+ ],
+ "featured": "CHI"
+}

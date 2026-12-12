@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-16",
+ "kind": "stella",
+ "rows": [
+  "CAB##WAN#",
+  "AHA#PILOT",
+  "TERMINATE",
+  "#MEAT#SEA",
+  "###DIP###",
+  "BON#FILM#",
+  "EVOLUTION",
+  "DEVIL#FLU",
+  "#NAP##TEN"
+ ],
+ "answers": [
+  {
+   "dir": "across",
+   "answer": "CAB"
+  },
+  {
+   "dir": "across",
+   "answer": "WAN"
+  },
+  {
+   "dir": "across",
+   "answer": "AHA"
+  },
+  {
+   "dir": "across",
+   "answer": "PILOT"
+  },
+  {
+   "dir": "across",
+   "answer": "TERMINATE"
+  },
+  {
+   "dir": "across",
+   "answer": "MEAT"
+  },
+  {
+   "dir": "across",
+   "answer": "SEA"
+  },
+  {
+   "dir": "across",
+   "answer": "DIP"
+  },
+  {
+   "dir": "across",
+   "answer": "BON"
+  },
+  {
+   "dir": "across",
+   "answer": "FILM"
+  },
+  {
+   "dir": "across",
+   "answer": "EVOLUTION"
+  },
+  {
+   "dir": "across",
+   "answer": "DEVIL"
+  },
+  {
+   "dir": "across",
+   "answer": "FLU"
+  },
+  {
+   "dir": "across",
+   "answer": "NAP"
+  },
+  {
+   "dir": "across",
+   "answer": "TEN"
+  },
+  {
+   "dir": "down",
+   "answer": "CAT"
+  },
+  {
+   "dir": "down",
+   "answer": "AHEM"
+  },
+  {
+   "dir": "down",
+   "answer": "BARE"
+  },
+  {
+   "dir": "down",
+   "answer": "WIN"
+  },
+  {
+   "dir": "down",
+   "answer": "ALAS"
+  },
+  {
+   "dir": "down",
+   "answer": "NOTE"
+  },
+  {
+   "dir": "down",
+   "answer": "PITIFUL"
+  },
+  {
+   "dir": "down",
+   "answer": "TEA"
+  },
+  {
+   "dir": "down",
+   "answer": "MAD"
+  },
+  {
+   "dir": "down",
+   "answer": "PIT"
+  },
+  {
+   "dir": "down",
+   "answer": "BED"
+  },
+  {
+   "dir": "down",
+   "answer": "OVEN"
+  },
+  {
+   "dir": "down",
+   "answer": "NOVA"
+  },
+  {
+   "dir": "down",
+   "answer": "LIFT"
+  },
+  {
+   "dir": "down",
+   "answer": "MOLE"
+  },
+  {
+   "dir": "down",
+   "answer": "LIP"
+  },
+  {
+   "dir": "down",
+   "answer": "NUN"
+  }
+ ],
+ "featured": "AHA"
+}

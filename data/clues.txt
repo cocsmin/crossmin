@@ -957,7 +957,7 @@ ALMAMATER | One's old school (2 wds.) | Latin for "nourishing mother"
 ALSO | In addition, as well | "___ known as..."
 ANECDOTES | Short personal stories | Dinner-party tales that start "This one time..."
 ANEW | All over again | "Begin ___" (start over)
-ANIMATION | Cartoon-making | What Pixar and Ghibli do
+ANIMATION | Cartoon-making | What Pixar and Ghibli do | Snow White and the Seven Dwarfs (1937) was the first full-length cel-animated feature film.
 ANONYMITY | What a masked vigilante wants to keep | What an online username can give you
 APES | Copies | Gorillas and chimps
 ATTA | "___ boy!" (praise for a puppy) | Start of a cheer for a good dog
@@ -1100,7 +1100,7 @@ AIDES | Assistants to a senator, e.g. | Staffers on Capitol Hill
 ALIVE | Breathing and kicking | "Staying ___" (Bee Gees hit)
 ALLY | Friend on your side in a fight | McBeal of TV law
 ALONETIME | Solo hours to recharge (2 wds.) | What an introvert craves after a party
-ALONGSIDE | Side by side with | How a tugboat pulls up to a ship
+ALONGSIDE | Side by side with | How a tugboat pulls up to a ship | Alongside began as a sailor's word, for a ship lying side by side with a pier or another ship.
 ANGELEYES | Clint Eastwood foe in "The Good, the Bad and the Ugly" (2 wds.) | Abba song with a heavenly gaze
 ANIMEEYES | Huge sparkly cartoon pupils (2 wds.) | Big, shiny look in Japanese cartoons
 ARRAY | Impressive spread, as of dishes at a buffet | Programmer's indexed list
@@ -1134,7 +1134,7 @@ HOT | Like a jalapeño or July | Popular, as a new trend
 HUTCH | Wooden house for a pet bunny | China cabinet
 HYPOCRITE | Do-as-I-say type | Smoker who lectures you about smoking
 ILLUSIONS | Tricks a magician pulls on stage | Mirages, say
-IMITATION | Knock-off of a designer handbag | "The sincerest form of flattery"
+IMITATION | Knock-off of a designer handbag | "The sincerest form of flattery" | "Imitation is the sincerest form of flattery" is usually credited to the writer Charles Caleb Colton, in 1820.
 IMMENSE | Vast, like an ocean | Like a blue whale, next to a mouse
 JAM | What goes on toast with butter | Traffic ___
 KNEAD | Work, as dough | What a cat does on a blanket
@@ -1195,7 +1195,7 @@ MARAUDERS | Raiders | Harry Potter's map of Hogwarts, named for them
 MICA | Shimmery mineral | Glittery flecks in granite
 MOODRINGS | '70s jewelry that changes color (2 wds.) | They claim to read your feelings on your finger
 PHEW | "That was close!" | Sound of wiping your brow
-REITERATE | Repeat for emphasis | What a teacher does with the test date, all week
+REITERATE | Repeat for emphasis | What a teacher does with the test date, all week | Reiterate is a little redundant: iterate already means to say or do again.
 TERRITORY | Domain | Guam, for the U.S.
 ATLAS | Book of maps | Titan who holds up the sky
 DECADENCE | Self-indulgent luxury | Chocolate lava cake, in a word
@@ -2046,3 +2046,115 @@ COBRA/2 | King ___ (longest venomous snake) | Yoga pose lifting the chest off th
 SOFT/2 | Like a whisper | ___ spot (fondness)
 TRIO/2 | Harry, Ron and Hermione | Musical group of three
 ROSE/3 | Tint of glasses for seeing only the good | Climbed, like prices
+# Stellas 14-20 Dec 2026
+END/3 | "The ___" (last words on a film screen) | Goal of a means
+AHH/2 | Sound after the first sip of hot cocoa | Noise at the dentist, on request
+RICE/2 | Once thrown at newlyweds | Risotto grain
+UPON/2 | "Once ___ a time" | Atop
+MOB/2 | Swarm around, like fans at a premiere | The Mafia, informally
+MET/3 | New York's famous opera house, for short | Satisfied, as a deadline
+WEE/3 | "___ hours" (just after midnight) | Little, to a Glaswegian
+URGE/2 | Itch to do something | Press, as "I ___ you to reconsider"
+MEAT/2 | Main part of an argument | ___ and potatoes
+OLD/2 | ___ Faithful (Yellowstone geyser) | Stale, like news
+STAY/2 | "___!" (command to a dog) | Visit at a hotel
+PILOT/2 | Test episode for a TV show | Small flame on a gas stove
+MAD/2 | Cuckoo | Angry, in American English
+SHH/2 | Finger-to-lips sound | "Spoilers!" reaction
+PAD/2 | Apartment, in slang | Lily ___ (frog's seat)
+NET/3 | What a trapeze artist hopes not to need | Profit after expenses
+USES/3 | Takes advantage of | A Swiss Army knife has many
+ONLY/2 | "If ___…" (wishful start) | Solely
+ALAS/2 | "___, poor Yorick!" | Woe is me
+HIM/2 | Hers's partner on towels | That fellow
+OVEN/2 | Dutch ___ (heavy pot) | Kitchen box that bakes
+PIT/2 | Orchestra's spot below the stage | Formula 1 stop
+OIL/2 | Painter's medium on canvas | Stuff that's drilled for
+CAT/2 | Garfield or Tom | Cool jazz guy, in beatnik slang
+BON/2 | ___ voyage! | ___ appétit!
+WERE/2 | "If I ___ a rich man" | Existed, plural
+ALOE/2 | ___ vera | Spiky succulent in skincare
+NOW/2 | "___ or never!" | This very second
+GUARANTEE/2 | Warranty | Promise as a sure thing
+TRAY/2 | Cafeteria carrier | Ice cube ___
+PARTICLES/2 | Atoms' tinier bits | Specks of dust
+NATURALLY/2 | Without makeup or filters | As you'd expect
+OPERATE/2 | Do surgery | Work, as a machine
+UNAWARE/2 | In the dark about | Oblivious
+KISS/2 | Hershey's chocolate shape | "Seal it with a ___"
+CAP/2 | Bottle top | Maximum limit, as on spending
+AND/2 | "Rock ___ roll" | Ampersand's meaning
+ACID/3 | Sharp, as a tongue | Battery fluid, often
+DONE/2 | Finished, like a steak | "___ and dusted"
+NEW/2 | "What's ___?" (catch-up question) | Just out
+HALE/2 | Robust | Fit as a fiddle, in old phrasing
+NOVA/2 | "Bossa ___" (Brazilian music style) | Star that suddenly brightens
+THAT/2 | "___'s all, folks!" | "This or ___?"
+ARMS/2 | Coat of ___ (family crest) | Things a sofa has, too
+STOVE | Cooker you put pots on | Wood-burning heater in a cabin
+MEN | Gents on a restroom sign | "Little Women" counterparts?
+SECONDLY | Word after "firstly" | Point number two
+TOMATOES | Salsa and ketchup base | Botanically fruit, in the kitchen vegetables
+LATER | "See you ___!" | Afterwards
+GENE | Unit of heredity on a chromosome | Kelly who sang in the rain
+FOND | Like a memory that makes you smile | "Absence makes the heart grow ___er"
+RELY | Count (on) | Depend
+SCOOTER | Vespa, e.g. | Kick-push ride on the pavement
+TANGO | Argentine dance with dramatic dips | "It takes two to ___"
+CHASE | Run after | Car ___ (action-movie staple)
+MUTE | Silence button | Make quiet, as a video call mic
+SHOO | "Go away!" to a cat | Wave off
+THERAPIST | Counsellor with a couch | Mental health pro
+REACH | Stretch for the top shelf | Arm's length, roughly
+AGREEMENT | Handshake deal | Being on the same page
+REALISTIC | Down-to-earth | Lifelike, like a painting
+WHIP | Beat cream until stiff | Party official who counts votes
+FILM | Movie | Thin layer, like on cling wrap
+EVOLUTION | Darwin's big idea | Gradual change over time
+DEVIL | Little red guy on one shoulder | "Speak of the ___"
+AHEM | Throat clear for attention | "Excuse me…"
+BARE | Naked | Not a stitch on the trees in winter
+NOTE | Musical tone | Sticky reminder on the fridge
+PITIFUL | Pathetic | Deserving sympathy
+LIFT | Elevator, in Britain | Free ride
+MOLE | Burrowing garden digger | Spy inside the agency
+SHATTERED | Smashed into pieces | Exhausted, in British slang
+TOUR | Band's road trip | Guided walk through a museum
+BONUS | Extra money at year end | Unexpected perk
+DARE | Truth or ___ | Challenge
+RODE | Took the bus | Sat on a horse
+DUH | "Obviously!" | Sarcastic "you think?"
+LANDSCAPE | Wide view of the countryside | Phone orientation, sideways
+SALON | Hair studio | Art exhibition hall in old Paris
+BONE | What a dog buries in the garden | Funny ___ (the elbow spot that tingles)
+UNIT | A metre or a kilogram | Apartment in a block
+SADNESS | The blue emotion in "Inside Out" | What a rainy Sunday can bring
+RAIL | What a train runs on | Banister you hold on the stairs
+DALE | Chip's chipmunk partner | Valley, in poetry
+URBAN | ___ legend (story everyone's friend-of-a-friend swears is true) | Like city life
+OKAY | Thumbs-up word | "Are you ___?"
+LIMO | Stretch ride to the prom | Celebrity's car with tinted windows
+LOOT | Pirate's haul | Ransack
+ALONE | "Home ___" (Christmas film) | Solo, with no company
+BIND | Tight spot | Tie up, like a book's pages
+TAKE | One run-through of a film scene | "___ it easy"
+MAMA | "___ Mia!" (ABBA song) | Baby's first word, often
+TEETH | What a comb and a saw both have | "By the skin of your ___"
+DYING | Desperate, as in "___ to know" | Like a phone at 1%
+READ | What you do with a novel | Understood, on a walkie-talkie
+VILE | Disgusting, like spoiled milk | Utterly wicked
+FARE | Price of a bus ticket | Get along, as in "You'll ___ well"
+IMMEDIATE | Right away, no waiting | ___ family (parents and siblings) | Immediate comes from Latin for "with nothing in between."
+NASTY | Like a bad cold, or a mean comment | Unpleasant
+NEVER | "___ say ___" | Not once, not ever
+HEEL | Back of a shoe | Command for a dog to walk close
+SLIP | Banana peel's danger | Freudian ___
+DIG | Archaeologist's site | Subtle jab, as in "a ___ at someone"
+GAL/2 | Woman, in folksy talk | Guy's counterpart
+ANT/3 | Picnic crasher in a long line | Tiny worker in a colony
+LED/3 | Was in front | Light bulb type, for short
+WEAK/3 | Like a flimsy excuse | Watery, as tea
+ANIMATION/2 | Cartoon-making craft | Liveliness in someone's face
+IMITATION/2 | Fake, as leather | Impression of a celebrity
+ALONGSIDE/2 | Next to | Side by side with
+HATE/2 | Can't stand | "Love-___ relationship"
